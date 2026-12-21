@@ -1,0 +1,234 @@
+en	tr	pos	source	example_en	example_tr
+address	adres	1	spoken	Is this your new address?	Bu senin yeni adresin mi?
+adhesive bandage	yara bandı	1	cldr-1FA79
+aisle seat	koridor tarafındaki koltuk	1	spoken
+appointment reminder	randevu hatırlatması	1	spoken
+arrival time	varış saati	1	spoken
+ask for directions	yol tarifi istemek	2	spoken
+baby chick	civciv	1	cldr-1F424
+baggage allowance	bagaj hakkı	1	spoken
+baggage claim	bagaj teslim	1	cldr-1F6C4
+ballet shoes	bale ayakkabıları	1	cldr-1FA70
+bathroom	banyo	1	spoken	The bathroom is upstairs.	Banyo üst katta.
+beer mug	bira kupası	1	cldr-1F37A
+beverage box	içecek kutusu	1	cldr-1F9C3
+bill	hesap	1	spoken	Could we have the bill, please?	Hesabı alabilir miyiz lütfen?
+billed cap	siperli şapka	1	cldr-1F9E2
+boarding pass	biniş kartı	1	spoken	I saved my boarding pass on my phone.	Biniş kartımı telefonuma kaydettim.
+book a table	masa ayırtmak	2	spoken
+breakfast	kahvaltı	1	spoken	Breakfast starts at seven.	Kahvaltı yedide başlıyor.
+bus	otobüs	1	spoken	The bus is five minutes late.	Otobüs beş dakika gecikti.
+bus stop	otobüs durağı	1	spoken	The next bus stop is by the park.	Bir sonraki otobüs durağı parkın yanında.
+camera with flash	flaşlı fotoğraf makinesi	1	cldr-1F4F8
+camping	kamp	1	cldr-1F3D5
+cancel an appointment	randevuyu iptal etmek	2	spoken
+canned food	konserve gıda	1	cldr-1F96B
+carry-on luggage	kabin bagajı	1	spoken
+catch a train	trene yetişmek	2	spoken
+change	değişiklik	1	spoken	There's a small change in the plan.	Planda küçük bir değişiklik var.
+change	değiştirmek	2	spoken	Can I change my seat?	Koltuk yerimi değiştirebilir miyim?
+charge the phone	telefonu şarj etmek	2	spoken
+charging cable	şarj kablosu	1	spoken
+checked baggage	kayıtlı bagaj	1	spoken
+cheese wedge	peynir dilimi	1	cldr-1F9C0
+chess pawn	piyon	1	cldr-265F
+chopsticks	yemek çubukları	1	cldr-1F962
+circus tent	sirk çadırı	1	cldr-1F3AA
+cityscape	şehir manzarası	1	cldr-1F3D9
+clear the table	sofrayı toplamak	2	spoken
+cocktail glass	kokteyl kadehi	1	cldr-1F378
+coffee	kahve	1	spoken	Would you like some coffee?	Biraz kahve ister misin?
+coin	bozuk para	1	cldr-1FA99
+connecting flight	aktarmalı uçuş	1	spoken	We missed our connecting flight in Rome.	Roma'da aktarmalı uçuşumuzu kaçırdık.
+cooking	yemek pişirme	1	cldr-1F373
+cup with straw	pipetli bardak	1	cldr-1F964
+curly hair	kıvırcık saç	1	cldr-1F9B1
+curry rice	körili pilav	1	cldr-1F35B
+customer service	müşteri hizmetleri	1	spoken
+day off	izin günü	1	spoken
+deciduous tree	yaprak döken ağaç	1	cldr-1F333
+delivery truck	nakliye kamyonu	1	cldr-1F69A
+department store	çok katlı mağaza	1	cldr-1F3EC
+departure gate	biniş kapısı	1	spoken
+departure time	kalkış saati	1	spoken
+dinner	akşam yemeği	1	spoken	What's for dinner?	Akşam yemeğinde ne var?
+direct flight	direkt uçuş	1	spoken
+dish soap	bulaşık deterjanı	1	spoken
+diving mask	dalgıç maskesi	1	cldr-1F93F
+do the dishes	bulaşıkları yıkamak	2	spoken	I'll do the dishes after dinner.	Yemekten sonra bulaşıkları ben yıkayacağım.
+do the laundry	çamaşır yıkamak	2	spoken
+dodo	dodo kuşu	1	cldr-1F9A4
+double room	çift kişilik yataklı oda	1	spoken
+drop of blood	kan damlası	1	cldr-1FA78
+ear of corn	mısır koçanı	1	cldr-1F33D
+electricity bill	elektrik faturası	1	spoken
+emergency contact	acil durumda aranacak kişi	1	spoken
+empty nest	boş yuva	1	cldr-1FAB9
+entrance	giriş	1	spoken	The entrance is on the left.	Giriş solda.
+evergreen tree	yaprak dökmeyen ağaç	1	cldr-1F332
+fire engine	itfaiye arabası	1	cldr-1F692
+first aid kit	ilk yardım çantası	1	spoken	Where do you keep the first aid kit?	İlk yardım çantasını nerede tutuyorsunuz?
+first quarter moon	ilk dördün	1	cldr-1F313
+fitting room	deneme kabini	1	spoken
+flat shoe	düz ayakkabı	1	cldr-1F97F
+flatbread	yassı ekmek	1	cldr-1FAD3
+food allergy	gıda alerjisi	1	spoken	Do you have a food allergy?	Gıda alerjiniz var mı?
+fork and knife	çatal ve bıçak	1	cldr-1F374
+fortune cookie	fal kurabiyesi	1	cldr-1F960
+four leaf clover	dört yapraklı yonca	1	cldr-1F340
+fried shrimp	kızarmış karides	1	cldr-1F364
+game die	oyun zarı	1	cldr-1F3B2
+get a refund	para iadesi almak	2	spoken
+get off the bus	otobüsten inmek	2	spoken
+get on the bus	otobüse binmek	2	spoken
+ginger root	kök zencefil	1	cldr-1FADA
+give someone a ride	birini arabayla bırakmak	2	spoken
+goal net	kale ağı	1	cldr-1F945
+graduation cap	mezuniyet kepi	1	cldr-1F393
+green apple	yeşil elma	1	cldr-1F34F
+green salad	yeşil salata	1	cldr-1F957
+grocery shopping	market alışverişi	1	spoken
+high-heeled shoe	yüksek topuklu ayakkabı	1	cldr-1F460
+high-speed train	yüksek hızlı tren	1	cldr-1F684
+hiking boot	yürüyüş botu	1	cldr-1F97E
+honey pot	bal kabı	1	cldr-1F36F
+hot beverage	sıcak içecek	1	cldr-2615
+hot pepper	acı biber	1	cldr-1F336
+house with garden	bahçeli ev	1	cldr-1F3E1
+household chores	ev işleri	1	spoken
+identification card	kimlik kartı	1	cldr-1FAAA
+internet connection	internet bağlantısı	1	spoken
+kitchen knife	mutfak bıçağı	1	cldr-1F52A
+lab coat	laboratuvar önlüğü	1	cldr-1F97C
+last quarter moon	son dördün	1	cldr-1F317
+late checkout	geç çıkış	1	spoken
+laundry detergent	çamaşır deterjanı	1	spoken
+leafless tree	yapraksız ağaç	1	cldr-1FABE
+leafy green	yeşil yapraklı sebze	1	cldr-1F96C
+leave a message	mesaj bırakmak	2	spoken
+lost and found	kayıp eşya bürosu	1	spoken	I left your scarf at the lost and found.	Atkını kayıp eşya bürosuna bıraktım.
+lost property	kayıp eşya	1	spoken
+lotion bottle	losyon şişesi	1	cldr-1F9F4
+luggage storage	bagaj emanet hizmeti	1	spoken
+lunch	öğle yemeği	1	spoken	We had lunch together.	Birlikte öğle yemeği yedik.
+magic wand	sihirli asa	1	cldr-1FA84
+main course	ana yemek	1	spoken
+make a reservation	rezervasyon yaptırmak	2	spoken
+make an appointment	randevu almak	2	spoken	I'd like to make an appointment for Friday.	Cuma gününe randevu almak istiyorum.
+maple leaf	akçaağaç yaprağı	1	cldr-1F341
+market	pazar	1	spoken	We went to the market early.	Pazara erken gittik.
+meat on bone	kemikli et	1	cldr-1F356
+meeting point	buluşma noktası	1	spoken	The main entrance is our meeting point.	Buluşma noktamız ana giriş.
+menu	menü	1	spoken	May I see the menu?	Menüye bakabilir miyim?
+miss the bus	otobüsü kaçırmak	2	spoken
+missed call	cevapsız arama	1	spoken
+mobile data	mobil veri	1	spoken
+motor boat	motorlu tekne	1	cldr-1F6E5
+motorized wheelchair	elektrikli tekerlekli sandalye	1	cldr-1F9BC
+mouse trap	fare kapanı	1	cldr-1FAA4
+movie camera	film kamerası	1	cldr-1F3A5
+musical note	müzik notası	1	cldr-1F3B5
+nazar amulet	nazarlık	1	cldr-1F9FF
+one-piece swimsuit	tek parça mayo	1	cldr-1FA71
+one-way ticket	tek yön bilet	1	spoken
+opening hours	açılış saatleri	1	spoken
+palm tree	palmiye ağacı	1	cldr-1F334
+paperclip	ataş	1	cldr-1F4CE
+passenger ship	yolcu gemisi	1	cldr-1F6F3
+passport control	pasaport kontrolü	1	cldr-1F6C2
+pay by card	kartla ödemek	2	spoken
+pay in cash	nakit ödemek	2	spoken
+pedestrian crossing	yaya geçidi	1	spoken	Use the pedestrian crossing near the school.	Okulun yanındaki yaya geçidini kullan.
+performing arts	sahne sanatları	1	cldr-1F3AD
+phone charger	telefon şarj cihazı	1	spoken
+ping pong	masa tenisi	1	cldr-1F3D3
+playground slide	kaydırak	1	cldr-1F6DD
+police car	polis arabası	1	cldr-1F693
+postal code	posta kodu	1	spoken	Enter your postal code here.	Posta kodunuzu buraya yazın.
+potable water	içilebilir su	1	cldr-1F6B0
+potted plant	saksı bitkisi	1	cldr-1FAB4
+power outlet	elektrik prizi	1	spoken
+price	fiyat	1	spoken	Does the price include breakfast?	Kahvaltı fiyata dâhil mi?
+price tag	fiyat etiketi	1	spoken	The coat has no price tag.	Montun fiyat etiketi yok.
+public holiday	resmî tatil	1	spoken
+puzzle piece	yapboz parçası	1	cldr-1F9E9
+racing car	yarış arabası	1	cldr-1F3CE
+railway car	vagon	1	cldr-1F683
+railway track	tren yolu	1	cldr-1F6E4
+red apple	kırmızı elma	1	cldr-1F34E
+red envelope	kırmızı zarf	1	cldr-1F9E7
+red hair	kızıl saç	1	cldr-1F9B0
+refund request	para iadesi talebi	1	spoken	Your refund request was approved.	Para iadesi talebiniz onaylandı.
+restroom	tuvalet	1	cldr-1F6BB
+return policy	iade koşulları	1	spoken
+return ticket	dönüş bileti	1	spoken
+rice ball	pirinç topu	1	cldr-1F359
+ring buoy	cankurtaran simidi	1	cldr-1F6DF
+ringed planet	halkalı gezegen	1	cldr-1FA90
+roller coaster	hız treni	1	cldr-1F3A2
+room	oda	1	spoken	Our room has a balcony.	Odamızın balkonu var.
+room service	oda servisi	1	spoken	We ordered breakfast from room service.	Oda servisinden kahvaltı söyledik.
+round-trip ticket	gidiş dönüş bileti	1	spoken
+run errands	günlük işleri halletmek	2	spoken
+running shirt	koşu tişörtü	1	cldr-1F3BD
+running shoe	koşu ayakkabısı	1	cldr-1F45F
+rush hour	trafiğin yoğun olduğu saat	1	spoken
+seat belt	emniyet kemeri	1	spoken	Please fasten your seat belt.	Lütfen emniyet kemerinizi bağlayın.
+self-checkout	self servis kasa	1	spoken
+service charge	servis ücreti	1	spoken
+service dog	yardımcı köpek	1	cldr-1F415-200D-1F9BA
+set an alarm	alarm kurmak	2	spoken
+set the table	sofrayı kurmak	2	spoken
+sewing needle	dikiş iğnesi	1	cldr-1FAA1
+shopping	alışveriş	1	spoken	Let's go shopping on Saturday.	Cumartesi alışverişe gidelim.
+shopping cart	alışveriş arabası	1	spoken	She put the apples in the shopping cart.	Elmaları alışveriş arabasına koydu.
+shopping list	alışveriş listesi	1	spoken	Add milk to the shopping list.	Alışveriş listesine süt ekle.
+side dish	garnitür	1	spoken	We had rice as a side dish.	Garnitür olarak pilav yedik.
+single room	tek kişilik oda	1	spoken	Do you have a single room for tonight?	Bu gece için tek kişilik odanız var mı?
+sled	kızak	1	cldr-1F6F7
+snow-capped mountain	karla kaplı dağ	1	cldr-1F3D4
+sorry	özür dilerim	7	spoken	Sorry, I forgot to call.	Özür dilerim, aramayı unuttum.
+sparkling water	gazlı su	1	spoken
+speedboat	sürat teknesi	1	cldr-1F6A4
+spider web	örümcek ağı	1	cldr-1F578
+station	istasyon	1	spoken	Let's meet outside the station.	İstasyonun önünde buluşalım.
+still water	gazsız su	1	spoken
+stop	durmak	2	spoken	The train stops here.	Tren burada duruyor.
+stop sign	dur işareti	1	cldr-1F6D1
+street address	açık adres	1	spoken
+subway station	metro istasyonu	1	spoken
+take a day off	bir gün izin almak	2	spoken
+take a nap	kestirmek	2	spoken	I'm going to take a nap before work.	İşten önce biraz kestireceğim.
+take out the trash	çöpü çıkarmak	2	spoken
+tap water	musluk suyu	1	spoken	Is the tap water safe to drink?	Musluk suyu içilebilir mi?
+taxi	taksi	1	spoken	Shall we take a taxi?	Taksiye binelim mi?
+taxi stand	taksi durağı	1	spoken	There's a taxi stand outside the hotel.	Otelin önünde bir taksi durağı var.
+teapot	demlik	1	cldr-1FAD6
+telephone receiver	ahize	1	cldr-1F4DE
+text message	kısa mesaj	1	spoken
+thanks	teşekkürler	7	spoken	Thanks for the lift.	Beni bıraktığın için teşekkürler.
+ticket	bilet	1	spoken	I bought a ticket online.	İnternetten bilet aldım.
+today	bugün	4	spoken	Is the shop open today?	Dükkân bugün açık mı?
+tonight	bu akşam	4	spoken	Are you free tonight?	Bu akşam müsait misin?
+train	tren	1	spoken	The train leaves at noon.	Tren öğlen kalkıyor.
+train station	tren istasyonu	1	spoken	The train station is across the street.	Tren istasyonu karşı tarafta.
+trip	gezi	1	spoken	We took a day trip to the coast.	Sahile günübirlik bir gezi yaptık.
+tropical drink	tropik içecek	1	cldr-1F379
+tropical fish	tropikal balık	1	cldr-1F420
+twin room	iki ayrı yataklı oda	1	spoken
+two-hump camel	iki hörgüçlü deve	1	cldr-1F42B
+videocassette	videokaset	1	cldr-1F4FC
+voice message	sesli mesaj	1	spoken
+waiting room	bekleme odası	1	spoken	Please take a seat in the waiting room.	Lütfen bekleme odasında oturun.
+wake-up call	uyandırma servisi	1	spoken
+walk	yürümek	2	spoken	I walk to work every day.	Her gün işe yürüyerek gidiyorum.
+walking distance	yürüme mesafesi	1	spoken
+wallet	cüzdan	1	spoken	I left my wallet at home.	Cüzdanımı evde bıraktım.
+water bill	su faturası	1	spoken
+welcome	hoş geldiniz	7	spoken	Welcome to our new office.	Yeni ofisimize hoş geldiniz.
+white cane	görme engelli bastonu	1	cldr-1F9AF
+white flower	beyaz çiçek	1	cldr-1F4AE
+white hair	beyaz saç	1	cldr-1F9B3
+wilted flower	solmuş çiçek	1	cldr-1F940
+window seat	pencere kenarı koltuk	1	spoken
+wrapped gift	paketlenmiş hediye	1	cldr-1F381

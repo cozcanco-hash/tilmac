@@ -14,7 +14,7 @@ import {
 import { useRouter } from "next/navigation";
 import { Search, X, ArrowRight, Clock } from "lucide-react";
 import type { AutocompleteItem } from "@/lib/dictionary";
-import { termPath } from "@/lib/turkish";
+import { lookupText, sameSpelling, termPath } from "@/lib/turkish";
 
 const TR_CHARS = ["ç", "ğ", "ı", "ö", "ş", "ü"];
 const RECENT_STORAGE_KEY = "tilmac:recent-searches:v1";
@@ -164,7 +164,7 @@ function SearchBarInner({
 
   const navigateToTerm = useCallback(
     (term: string, lang?: "en" | "tr") => {
-      const clean = term.trim();
+      const clean = lookupText(term);
       if (!clean) return;
       setOpen(false);
       setActiveIndex(-1);
@@ -225,7 +225,9 @@ function SearchBarInner({
     () => (trimmedQuery ? trimmedQuery.split(/\s+/).filter(Boolean).length : 0),
     [trimmedQuery]
   );
-  const isSentenceMode = wordCount >= 3 && !items.some(item => item.term.toLowerCase() === trimmedQuery.toLowerCase());
+  const isSentenceMode = wordCount >= 3 && !items.some(
+    item => sameSpelling(item.term, lookupText(trimmedQuery), item.lang)
+  );
 
   const dropdownOptions = useMemo<DropdownOption[]>(() => {
     if (trimmedQuery.length === 0) {

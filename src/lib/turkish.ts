@@ -39,6 +39,11 @@ export function toTurkishLower(input: string): string {
     .replace(/\s+/g, " ");
 }
 
+// Phone keyboards often insert curly apostrophes and non-breaking hyphens.
+export function lookupText(input: string): string {
+  return input.trim().normalize("NFC").replace(/[‘’ʼ]/g, "'").replace(/[‐‑]/g, "-");
+}
+
 export function foldTurkish(input: string): string {
   if (!input) return "";
   return input
@@ -57,7 +62,8 @@ export function spelling(term: string, lang: "tr" | "en"): string {
 }
 
 export function sameSpelling(a: string, b: string, lang: "tr" | "en"): boolean {
-  return spelling(a, lang) === spelling(b, lang);
+  const phrase = (s: string) => s.includes(" ") ? s.replace(/[?!.…]+$/, "") : s;
+  return spelling(phrase(a), lang) === spelling(phrase(b), lang);
 }
 
 export function termPath(term: string, lang?: "tr" | "en") {

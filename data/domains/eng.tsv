@@ -1,0 +1,216 @@
+en	tr	pos	source	example_en	example_tr
+acceleration	ivme	1	engineering	The sensor records acceleration.	Sensör ivmeyi kaydediyor.
+acceptance criteria	kabul kriterleri	1	engineering	The supplier met all the acceptance criteria.	Tedarikçi tüm kabul kriterlerini karşıladı.
+additive manufacturing	eklemeli imalat	1	engineering
+alternating current	alternatif akım	1	engineering	The motor runs on alternating current.	Motor alternatif akımla çalışıyor.
+ambient temperature	ortam sıcaklığı	1	engineering
+angular velocity	açısal hız	1	engineering	We calculated the angular velocity of the wheel.	Tekerleğin açısal hızını hesapladık.
+arcminute	açısal dakika	1	cldr-angle-arc-minute
+arcsecond	açısal saniye	1	cldr-angle-arc-second
+assembly	montaj	1	engineering	Assembly takes thirty minutes.	Montaj otuz dakika sürer.
+assembly drawing	montaj resmi	1	engineering
+assembly line	montaj hattı	1	engineering
+ball bearing	bilyalı rulman	1	engineering
+battery capacity	batarya kapasitesi	1	engineering
+becquerel	bekerel	1	cldr-energy-becquerel
+bending moment	eğilme momenti	1	engineering
+bill of materials	malzeme listesi	1	engineering
+boiling point	kaynama noktası	1	engineering	The boiling point changes with pressure.	Kaynama noktası basınca göre değişir.
+British thermal unit	İngiliz ısı birimi	1	cldr-energy-british-thermal-unit
+building construction	bina inşaatı	1	cldr-1F3D7
+bushel	buşel	1	cldr-volume-bushel
+calibration certificate	kalibrasyon sertifikası	1	metrology
+calibration curve	kalibrasyon eğrisi	1	metrology
+calibration interval	kalibrasyon aralığı	1	metrology
+carbon steel	karbon çeliği	1	engineering
+center of gravity	ağırlık merkezi	1	engineering	The vehicle has a low center of gravity.	Aracın ağırlık merkezi yere yakın.
+centimeter	santimetre	1	cldr-length-centimeter
+certified reference material	sertifikalı referans malzeme	1	metrology
+check valve	çekvalf	1	engineering
+circuit breaker	devre kesici	1	engineering	The circuit breaker tripped.	Devre kesici akımı kesti.
+coefficient of friction	sürtünme katsayısı	1	engineering	The surface finish affects the coefficient of friction.	Yüzey kalitesi sürtünme katsayısını etkiler.
+composite material	kompozit malzeme	1	engineering
+compressed air	basınçlı hava	1	engineering	The tool runs on compressed air.	Alet basınçlı havayla çalışıyor.
+compressive strength	basınç dayanımı	1	engineering
+control knobs	kontrol düğmeleri	1	cldr-1F39B
+control panel	kontrol paneli	1	engineering
+control system	kontrol sistemi	1	engineering
+corrective action	düzeltici faaliyet	1	engineering
+corrective maintenance	düzeltici bakım	1	engineering
+corrosion resistance	korozyon direnci	1	engineering
+cross section	kesit	1	engineering	The drawing shows a cross section of the pipe.	Çizim borunun kesitini gösteriyor.
+cross-sectional area	kesit alanı	1	engineering
+cubic centimeter	santimetreküp	1	cldr-volume-cubic-centimeter
+cubic inch	inç küp	1	cldr-volume-cubic-inch
+cubic kilometer	kilometreküp	1	cldr-volume-cubic-kilometer
+cutting speed	kesme hızı	1	engineering
+cycle time	çevrim süresi	1	engineering
+defect	kusur	1	engineering	The inspection revealed a manufacturing defect.	İncelemede bir imalat kusuru ortaya çıktı.
+degree Celsius	santigrat derece	1	cldr-temperature-celsius
+degree Fahrenheit	fahrenhayt derece	1	cldr-temperature-fahrenheit
+density	yoğunluk	1	engineering	The density of water varies with temperature.	Suyun yoğunluğu sıcaklıkla değişir.
+design life	tasarım ömrü	1	engineering
+design specification	tasarım şartnamesi	1	engineering
+dimensional tolerance	boyutsal tolerans	1	engineering
+direct current	doğru akım	1	engineering	The battery supplies direct current.	Batarya doğru akım sağlıyor.
+downtime	duruş süresi	1	engineering
+drive shaft	tahrik mili	1	engineering
+dynamic load	dinamik yük	1	engineering
+Earth mass	Dünya kütlesi	1	cldr-mass-earth-mass
+earth radius	Dünya yarıçapı	1	cldr-length-earth-radius
+elastic modulus	elastisite modülü	1	engineering
+electric motor	elektrik motoru	1	engineering	An electric motor drives the pump.	Pompayı bir elektrik motoru çalıştırıyor.
+electric plug	elektrik fişi	1	cldr-1F50C
+electrical resistance	elektriksel direnç	1	engineering
+electronvolt	elektronvolt	1	cldr-energy-electronvolt
+emergency stop button	acil durdurma düğmesi	1	engineering
+energy consumption	enerji tüketimi	1	engineering
+energy efficiency	enerji verimliliği	1	engineering	The new windows improve energy efficiency.	Yeni pencereler enerji verimliliğini artırıyor.
+engineering drawing	teknik resim	1	engineering
+equipment	ekipman	1	engineering	We checked the safety equipment.	Güvenlik ekipmanını kontrol ettik.
+expanded uncertainty	genişletilmiş belirsizlik	1	metrology
+exploded view	patlatılmış görünüş	1	engineering
+factor of safety	güvenlik katsayısı	1	engineering
+factory acceptance test	fabrika kabul testi	1	engineering
+failure mode	arıza türü	1	engineering
+failure rate	arıza oranı	1	engineering
+fatigue strength	yorulma dayanımı	1	engineering
+feedback loop	geri besleme döngüsü	1	engineering
+film projector	film projektörü	1	cldr-1F4FD
+finite element analysis	sonlu elemanlar analizi	1	engineering	We used finite element analysis to study the frame.	Gövdeyi incelemek için sonlu elemanlar analizi kullandık.
+finite element method	sonlu elemanlar yöntemi	1	engineering
+flow rate	debi	1	engineering
+fluid mechanics	akışkanlar mekaniği	1	engineering	She teaches fluid mechanics.	Akışkanlar mekaniği dersi veriyor.
+frequency	frekans	1	engineering	We measured the signal frequency.	Sinyalin frekansını ölçtük.
+frequency response	frekans tepkisi	1	engineering
+g-force	g kuvveti	1	cldr-acceleration-g-force
+gear ratio	dişli oranı	1	engineering
+gigawatt	gigavat	1	cldr-power-gigawatt
+goggles	koruyucu gözlük	1	cldr-1F97D
+heat	ısı	1	engineering	The metal transfers heat quickly.	Metal ısıyı hızlı iletir.
+heat transfer	ısı transferi	1	engineering
+heat treatment	ısıl işlem	1	engineering
+hectoliter	hektolitre	1	cldr-volume-hectoliter
+hectopascal	hektopaskal	1	cldr-pressure-hectopascal
+hydraulic cylinder	hidrolik silindir	1	engineering
+hydraulic pump	hidrolik pompa	1	engineering
+impact test	darbe deneyi	1	engineering
+inch of mercury	inç cıva	1	cldr-pressure-inch-ofhg
+injection molding	enjeksiyon kalıplama	1	engineering
+inspection	muayene	1	engineering	The tank passed the final inspection.	Tank son muayeneden geçti.
+kilogram-force	kilogram-kuvvet	1	cldr-force-kilogram-force
+kilojoule	kilojul	1	cldr-energy-kilojoule
+kilopascal	kilopaskal	1	cldr-pressure-kilopascal
+kilowatt hour	kilovatsaat	1	cldr-energy-kilowatt-hour
+leak test	sızdırmazlık testi	1	engineering
+load capacity	yük kapasitesi	1	engineering
+load-bearing capacity	taşıma kapasitesi	1	engineering
+lumen	lümen	1	cldr-light-lumen
+maintenance	bakım	1	engineering	The machine needs regular maintenance.	Makinenin düzenli bakıma ihtiyacı var.
+maintenance schedule	bakım takvimi	1	engineering
+mass	kütle	1	engineering	We measured the mass of the sample.	Numunenin kütlesini ölçtük.
+mass flow rate	kütlesel debi	1	engineering
+material	malzeme	1	engineering	This material resists heat.	Bu malzeme ısıya dayanır.
+mean time between failures	arızalar arası ortalama süre	1	engineering
+mean time to repair	ortalama onarım süresi	1	engineering
+measurement accuracy	ölçüm doğruluğu	1	metrology
+measurement error	ölçüm hatası	1	metrology
+measurement precision	ölçüm kesinliği	1	metrology
+measurement range	ölçüm aralığı	1	metrology
+measurement result	ölçüm sonucu	1	metrology
+measurement standard	ölçüm standardı	1	metrology
+measurement uncertainty	ölçüm belirsizliği	1	metrology	The certificate states the measurement uncertainty.	Sertifikada ölçüm belirsizliği belirtiliyor.
+measurement unit	ölçü birimi	1	metrology
+measuring instrument	ölçüm cihazı	1	metrology
+megaliter	megalitre	1	cldr-volume-megaliter
+megapascal	megapaskal	1	cldr-pressure-megapascal
+melting point	erime noktası	1	engineering	The alloy has a low melting point.	Alaşımın erime noktası düşük.
+metrological traceability	metrolojik izlenebilirlik	1	metrology
+microsecond	mikrosaniye	1	cldr-duration-microsecond
+milliampere	miliamper	1	cldr-electric-milliampere
+millibar	milibar	1	cldr-pressure-millibar
+millimeter of mercury	milimetre cıva	1	cldr-pressure-millimeter-ofhg
+milliwatt	milivat	1	cldr-power-milliwatt
+moment of inertia	eylemsizlik momenti	1	engineering
+natural frequency	doğal frekans	1	engineering
+newton-meter	newton metre	1	cldr-torque-newton-meter
+non-destructive testing	tahribatsız muayene	1	engineering
+occupational health and safety	iş sağlığı ve güvenliği	1	engineering
+oil drum	petrol varili	1	cldr-1F6E2
+operating pressure	çalışma basıncı	1	engineering
+operating temperature	çalışma sıcaklığı	1	engineering
+pascal	paskal	1	cldr-pressure-pascal
+personal protective equipment	kişisel koruyucu donanım	1	engineering
+petri dish	petri kabı	1	cldr-1F9EB
+plastic deformation	plastik şekil değiştirme	1	engineering
+pneumatic system	pnömatik sistem	1	engineering
+power consumption	güç tüketimi	1	engineering
+power output	çıkış gücü	1	engineering
+power supply	güç kaynağı	1	engineering	The display needs a separate power supply.	Ekran için ayrı bir güç kaynağı gerekiyor.
+predictive maintenance	kestirimci bakım	1	engineering	The factory uses sensors for predictive maintenance.	Fabrika kestirimci bakım için sensör kullanıyor.
+pressure	basınç	1	engineering	The pressure dropped suddenly.	Basınç aniden düştü.
+pressure drop	basınç düşümü	1	engineering	The gauge showed a pressure drop.	Manometre basınç düşümünü gösterdi.
+pressure gauge	manometre	1	engineering
+pressure sensor	basınç sensörü	1	engineering	The technician replaced the pressure sensor.	Teknisyen basınç sensörünü değiştirdi.
+printed circuit board	baskılı devre kartı	1	engineering	The printed circuit board fits inside the case.	Baskılı devre kartı kutunun içine sığıyor.
+production capacity	üretim kapasitesi	1	engineering
+production line	üretim hattı	1	engineering
+production planning	üretim planlama	1	engineering
+programmable logic controller	programlanabilir mantık denetleyicisi	1	engineering
+protective coating	koruyucu kaplama	1	engineering
+quality assurance	kalite güvencesi	1	engineering
+quality control	kalite kontrol	1	engineering	Every batch goes through quality control.	Her parti kalite kontrolden geçiyor.
+random error	rastgele hata	1	metrology
+rated power	anma gücü	1	engineering
+reference material	referans malzeme	1	metrology
+reinforced concrete	betonarme	1	engineering	The bridge is made of reinforced concrete.	Köprü betonarmeden yapılmış.
+relative humidity	bağıl nem	1	engineering	The sensor measures relative humidity.	Sensör bağıl nemi ölçüyor.
+risk assessment	risk değerlendirmesi	1	engineering
+rotational speed	dönme hızı	1	engineering
+routine maintenance	rutin bakım	1	engineering
+safety factor	emniyet katsayısı	1	engineering
+safety valve	emniyet valfi	1	engineering
+safety vest	güvenlik yeleği	1	cldr-1F9BA
+sampling rate	örnekleme hızı	1	engineering
+satellite antenna	uydu anteni	1	cldr-1F4E1
+service life	kullanım ömrü	1	engineering
+shear force	kesme kuvveti	1	engineering
+short circuit	kısa devre	1	engineering	A short circuit damaged the board.	Kısa devre karta zarar verdi.
+signal processing	sinyal işleme	1	engineering
+signal-to-noise ratio	sinyal-gürültü oranı	1	engineering
+solar mass	Güneş kütlesi	1	cldr-mass-solar-mass
+solar panel	güneş paneli	1	engineering	There is a solar panel on the roof.	Çatıda bir güneş paneli var.
+solar radius	Güneş yarıçapı	1	cldr-length-solar-radius
+spare part	yedek parça	1	engineering	We ordered a spare part for the pump.	Pompa için yedek parça sipariş ettik.
+specific heat capacity	özgül ısı kapasitesi	1	engineering
+square kilometer	kilometrekare	1	cldr-area-square-kilometer
+square meter	metrekare	1	cldr-area-square-meter
+stainless steel	paslanmaz çelik	1	engineering	The tank is made of stainless steel.	Tank paslanmaz çelikten yapılmış.
+standard operating procedure	standart çalışma prosedürü	1	engineering
+standard uncertainty	standart belirsizlik	1	metrology
+static load	statik yük	1	engineering
+steradian	steradyan	1	cldr-angle-steradian
+stress concentration	gerilme yığılması	1	engineering
+structural analysis	yapısal analiz	1	engineering
+studio microphone	stüdyo mikrofonu	1	cldr-1F399
+surface roughness	yüzey pürüzlülüğü	1	engineering
+systematic error	sistematik hata	1	metrology
+technical specification	teknik şartname	1	engineering
+temperature	sıcaklık	1	engineering	The temperature rose by two degrees.	Sıcaklık iki derece yükseldi.
+tensile test	çekme deneyi	1	engineering
+thermal conductivity	ısıl iletkenlik	1	engineering	We measured the thermal conductivity of the panel.	Panelin ısıl iletkenliğini ölçtük.
+thermal expansion	ısıl genleşme	1	engineering
+thermal insulation	ısı yalıtımı	1	engineering
+tolerance range	tolerans aralığı	1	engineering
+toolbox	alet çantası	1	cldr-1F9F0
+triangular ruler	gönye	1	cldr-1F4D0
+velocity	hız	1	engineering	We measured the velocity of the air.	Havanın hızını ölçtük.
+vibration analysis	titreşim analizi	1	engineering
+visual inspection	görsel muayene	1	engineering
+voltage	gerilim	1	engineering	The voltage stayed constant.	Gerilim sabit kaldı.
+voltage drop	gerilim düşümü	1	engineering
+watt	vat	1	cldr-power-watt
+welding process	kaynak işlemi	1	engineering
+wind turbine	rüzgâr türbini	1	engineering	The wind turbine is undergoing maintenance.	Rüzgâr türbini bakımda.
+wiring diagram	bağlantı şeması	1	engineering
+yield strength	akma dayanımı	1	engineering

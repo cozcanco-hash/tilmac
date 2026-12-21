@@ -1,0 +1,90 @@
+en	tr	example_en	example_tr	category	en_url	en_author	tr_url	tr_author
+accidentally	kazara	I accidentally spilled the milk.	Sütü kazara döktüm.	general	https://tatoeba.org/en/sentences/show/3822436	CK	https://tatoeba.org/en/sentences/show/3888421	duran
+actor	aktör	He is not a singer, but an actor.	Şarkıcı değil, aktör.	general	https://tatoeba.org/en/sentences/show/294495	CM	https://tatoeba.org/en/sentences/show/9587354	evka
+airbag	hava yastığı	The airbag saved my life.	Hava yastığı hayatımı kurtardı.	eng	https://tatoeba.org/en/sentences/show/3241659	CK	https://tatoeba.org/en/sentences/show/3961007	duran
+answering machine	telesekreter	You should buy an answering machine.	Bir telesekreter almalısın.	general	https://tatoeba.org/en/sentences/show/68857	CK	https://tatoeba.org/en/sentences/show/1690967	duran
+bank account	banka hesabı	I'd like to open a bank account.	Bir banka hesabı açmak istiyorum.	trade	https://tatoeba.org/en/sentences/show/2459475	sharptoothed	https://tatoeba.org/en/sentences/show/4075740	deyta
+bank robbery	banka soygunu	A bank robbery took place here three days ago.	Üç gün önce burada bir banka soygunu gerçekleşti.	law	https://tatoeba.org/en/sentences/show/5807216	CK	https://tatoeba.org/en/sentences/show/5807262	duran
+bath	banyo	I think I'll take a bath tonight.	Sanırım bu gece banyo yapacağım.	general	https://tatoeba.org/en/sentences/show/257634	CK	https://tatoeba.org/en/sentences/show/1611840	duran
+button	düğme	Have you ever sewed on a button?	Hiç düğme diktin mi?	general	https://tatoeba.org/en/sentences/show/1723034	Amastan	https://tatoeba.org/en/sentences/show/3935839	duran
+cage	kafes	This cage is made of wire.	Bu kafes telden yapılmıştır.	general	https://tatoeba.org/en/sentences/show/61243	CK	https://tatoeba.org/en/sentences/show/1296173	duran
+capacity	kapasite	The hall was filled to capacity.	Salon tam kapasite doluydu.	trade	https://tatoeba.org/en/sentences/show/33641	CM	https://tatoeba.org/en/sentences/show/4458307	duran
+castle	kale	The old castle is in a sad state.	Eski kale üzücü bir durumda.	general	https://tatoeba.org/en/sentences/show/48151	sacredceltic	https://tatoeba.org/en/sentences/show/5349651	deyta
+cause	sebep	There is no cause for complaint.	Şikâyet için sebep yok.	general	https://tatoeba.org/en/sentences/show/318672	CK	https://tatoeba.org/en/sentences/show/1424633	duran
+cheap	ucuz	Do you know a cheap hotel nearby?	Yakınlarda ucuz bir otel biliyor musun?	general	https://tatoeba.org/en/sentences/show/2315153	CK	https://tatoeba.org/en/sentences/show/2316754	Gulo_Luscus
+citizen	vatandaş	A good citizen obeys the laws.	İyi bir vatandaş yasalara uyar.	law	https://tatoeba.org/en/sentences/show/273660	CK	https://tatoeba.org/en/sentences/show/1514037	duran
+clutch	debriyaj	The clutch isn't working right.	Debriyaj doğru çalışmıyor.	eng	https://tatoeba.org/en/sentences/show/5751377	zumley	https://tatoeba.org/en/sentences/show/5751810	duran
+coat	palto	A coat is an article of clothing.	Palto bir giyim eşyasıdır.	general	https://tatoeba.org/en/sentences/show/268352	CK	https://tatoeba.org/en/sentences/show/2950416	deyta
+company	firma	The company laid off five people.	Firma beş kişiyi işten çıkardı.	trade	https://tatoeba.org/en/sentences/show/755220	sctld	https://tatoeba.org/en/sentences/show/1060750	duran
+computer engineer	bilgisayar mühendisi	My nephew works as a computer engineer.	Yeğenim bilgisayar mühendisi olarak çalışır.	comp	https://tatoeba.org/en/sentences/show/5354997	joshodude_1308	https://tatoeba.org/en/sentences/show/5356022	deyta
+concrete	somut	Let's consider a concrete example.	Somut bir örnek düşünelim.	general	https://tatoeba.org/en/sentences/show/5725984	CM	https://tatoeba.org/en/sentences/show/6039857	deyta
+contract	kontrat	We need to have a contract.	Bir kontrat yapmamız gerekiyor.	law	https://tatoeba.org/en/sentences/show/464426	lukaszpp	https://tatoeba.org/en/sentences/show/2811088	User20656
+cool	serin	It's cool this morning, isn't it?	Bu sabah serin, değil mi?	general	https://tatoeba.org/en/sentences/show/242228	CK	https://tatoeba.org/en/sentences/show/1613452	duran
+credit card	kredi kartı	Can I use a credit card for payment?	Ödeme için kredi kartı kullanabilir miyim?	trade	https://tatoeba.org/en/sentences/show/403876	luthorl	https://tatoeba.org/en/sentences/show/1059429	duran
+delicious	lezzetli	She cooked us a delicious dinner.	Bize lezzetli bir akşam yemeği pişirdi.	general	https://tatoeba.org/en/sentences/show/314070	CK	https://tatoeba.org/en/sentences/show/1616323	duran
+device	alet	This device may come in handy.	Bu alet faydalı olabilir.	comp	https://tatoeba.org/en/sentences/show/954427	CK	https://tatoeba.org/en/sentences/show/1545995	duran
+disclaimer	sorumluluk reddi	Please read our disclaimer.	Lütfen sorumluluk reddi beyanımızı okuyun.	law	https://tatoeba.org/en/sentences/show/5738011	CM	https://tatoeba.org/en/sentences/show/6008124	deyta
+electric current	elektrik akımı	An electric current can generate magnetism.	Elektrik akımı manyetizma oluşturabilir.	eng	https://tatoeba.org/en/sentences/show/279237	CK	https://tatoeba.org/en/sentences/show/1739326	freefighter
+everything	her şey	Everything I've told you is true.	Sana söylediğim her şey doğru.	general	https://tatoeba.org/en/sentences/show/3201706	CK	https://tatoeba.org/en/sentences/show/3963629	duran
+everywhere	her yer	It'll be crowded everywhere today.	Bugün her yer kalabalık olacak.	general	https://tatoeba.org/en/sentences/show/3737148	CK	https://tatoeba.org/en/sentences/show/3748844	duran
+extension cord	uzatma kablosu	This extension cord is too short.	Bu uzatma kablosu çok kısa.	eng	https://tatoeba.org/en/sentences/show/3962671	JSakuragi	https://tatoeba.org/en/sentences/show/4280607	duran
+feedback	geri bildirim	We want to get people's feedback.	İnsanlardan geri bildirim almak istiyoruz.	trade	https://tatoeba.org/en/sentences/show/5726126	CM	https://tatoeba.org/en/sentences/show/6039491	deyta
+flashlight	el feneri	We should've brought a flashlight.	Bir el feneri getirmeliydik.	general	https://tatoeba.org/en/sentences/show/2720099	CK	https://tatoeba.org/en/sentences/show/3118441	duran
+forward	ileri	The men began to march forward.	Adamlar ileri doğru yürümeye başladılar.	general	https://tatoeba.org/en/sentences/show/807104	Source_VOA	https://tatoeba.org/en/sentences/show/1407986	duran
+friend	dost	A friend in need is a friend indeed.	Gerçek dost kara günde belli olur.	general	https://tatoeba.org/en/sentences/show/32841	Zifre	https://tatoeba.org/en/sentences/show/1091046	duran
+front door	ön kapı	The front door remained locked.	Ön kapı kilitli kaldı.	general	https://tatoeba.org/en/sentences/show/271702	CK	https://tatoeba.org/en/sentences/show/1387576	duran
+harvest	hasat	The harvest was good this year.	Bu yıl hasat iyiydi.	general	https://tatoeba.org/en/sentences/show/9701899	Taam	https://tatoeba.org/en/sentences/show/10656137	janTuki
+head	kafa	Have you ever had a head injury?	Hiç kafa travması geçirmiş miydiniz?	general	https://tatoeba.org/en/sentences/show/9849619	NurseMeeks	https://tatoeba.org/en/sentences/show/9853226	soliloquist
+helmet	kask	Neither was wearing a helmet.	Her ikisi de kask takmıyordu.	eng	https://tatoeba.org/en/sentences/show/5735639	CM	https://tatoeba.org/en/sentences/show/6022437	deyta
+horn	korna	I heard a horn honking.	Bir korna sesi duydum.	general	https://tatoeba.org/en/sentences/show/3823741	CK	https://tatoeba.org/en/sentences/show/3876377	duran
+hourglass	kum saati	My uncle gave me an hourglass.	Amcam bana bir kum saati verdi.	general	https://tatoeba.org/en/sentences/show/1172825	CM	https://tatoeba.org/en/sentences/show/4838033	deyta
+individual	birey	Each individual is different.	Her birey farklıdır.	general	https://tatoeba.org/en/sentences/show/239821	CM	https://tatoeba.org/en/sentences/show/2806289	duran
+laptop	dizüstü bilgisayar	I'll give you a laptop computer.	Sana bir dizüstü bilgisayar vereceğim.	comp	https://tatoeba.org/en/sentences/show/3717845	AlanF_US	https://tatoeba.org/en/sentences/show/1313955	duran
+letter	harf	A capital letter is used at the beginning of a sentence.	Büyük harf bir cümlenin başında kullanılır.	general	https://tatoeba.org/en/sentences/show/320024	CK	https://tatoeba.org/en/sentences/show/4724392	duran
+life	hayat	I can't imagine life without you.	Sensiz bir hayat hayal edemem.	general	https://tatoeba.org/en/sentences/show/252796	CK	https://tatoeba.org/en/sentences/show/524296	duran
+local	yerel	We have to respect local customs.	Yerel geleneklere saygı duymak zorundayız.	general	https://tatoeba.org/en/sentences/show/22815	Dejo	https://tatoeba.org/en/sentences/show/3597402	deyta
+love	sevgi	Children need love and attention.	Çocukların sevgi ve ilgiye ihtiyacı var.	general	https://tatoeba.org/en/sentences/show/3160480	Hybrid	https://tatoeba.org/en/sentences/show/3163456	duran
+magic	büyü	There's no such thing as black magic.	Kara büyü diye bir şey yoktur.	general	https://tatoeba.org/en/sentences/show/3721362	CM	https://tatoeba.org/en/sentences/show/5547600	deyta
+malice	kötü niyet	There was no malice in what he did.	Onun yaptığında hiçbir kötü niyet yoktu.	law	https://tatoeba.org/en/sentences/show/28597	Eldad	https://tatoeba.org/en/sentences/show/1076806	duran
+metaphor	metafor	I thought it was just a metaphor.	Bunun sadece bir metafor olduğunu düşündüm.	general	https://tatoeba.org/en/sentences/show/1961364	CK	https://tatoeba.org/en/sentences/show/5682846	duran
+middle class	orta sınıf	The middle class is struggling.	Orta sınıf mücadele ediyor.	trade	https://tatoeba.org/en/sentences/show/5363906	CK	https://tatoeba.org/en/sentences/show/5365186	deyta
+never	hiçbir zaman	I almost never eat lunch at home.	Neredeyse hiçbir zaman evde öğle yemeği yemem.	general	https://tatoeba.org/en/sentences/show/8480314	shekitten	https://tatoeba.org/en/sentences/show/8573815	Delayedecholalia
+next	ertesi	The next day, I went to the river.	Ertesi gün, nehre gittim.	general	https://tatoeba.org/en/sentences/show/529792	CM	https://tatoeba.org/en/sentences/show/5366041	deyta
+of age	reşit	He will come of age next year.	O gelecek yıl reşit olacak.	law	https://tatoeba.org/en/sentences/show/2264238	sharptoothed	https://tatoeba.org/en/sentences/show/5561115	duran
+on strike	grevde	Bus drivers are on strike today.	Otobüs şoförleri bugün grevde.	trade	https://tatoeba.org/en/sentences/show/8395933	CK	https://tatoeba.org/en/sentences/show/10255290	tulin
+pepper	karabiber	Do you want fresh ground pepper on your salad?	Salatanda taze çekilmiş karabiber istiyor musun?	general	https://tatoeba.org/en/sentences/show/2031525	CK	https://tatoeba.org/en/sentences/show/3952443	duran
+personal computer	kişisel bilgisayar	She got her daughter a personal computer.	Kızına bir kişisel bilgisayar aldı.	comp	https://tatoeba.org/en/sentences/show/317131	CK	https://tatoeba.org/en/sentences/show/1780526	duran
+play	oyun	Both work and play are important.	Hem iş hem de oyun önemlidir.	general	https://tatoeba.org/en/sentences/show/320425	CK	https://tatoeba.org/en/sentences/show/1101470	duran
+power failure	elektrik kesintisi	What will happen if there's a power failure now?	Şimdi elektrik kesintisi olursa ne olur?	eng	https://tatoeba.org/en/sentences/show/241575	CK	https://tatoeba.org/en/sentences/show/1466096	duran
+priceless	paha biçilemez	These paintings are priceless.	Bu resimler paha biçilemez.	general	https://tatoeba.org/en/sentences/show/9945586	ddnktr	https://tatoeba.org/en/sentences/show/9945619	SSibelty
+property	mülk	We own this property.	Bu mülk bize ait.	law	https://tatoeba.org/en/sentences/show/3312844	CK	https://tatoeba.org/en/sentences/show/3649554	Katabasis
+rational	rasyonel	Let's try to be rational.	Rasyonel olmaya çalışalım.	general	https://tatoeba.org/en/sentences/show/3392562	CK	https://tatoeba.org/en/sentences/show/4174098	duran
+real	hakiki	This is a real diamond.	Bu hakiki elmas.	general	https://tatoeba.org/en/sentences/show/7953996	Hybrid	https://tatoeba.org/en/sentences/show/8225976	soliloquist
+renewable energy	yenilenebilir enerji	We must develop renewable energy sources.	Yenilenebilir enerji kaynaklarımızı geliştirmeliyiz.	eng	https://tatoeba.org/en/sentences/show/248727	CK	https://tatoeba.org/en/sentences/show/1790287	duran
+request	istek	This is a rather unusual request.	Bu oldukça sıra dışı bir istek.	trade	https://tatoeba.org/en/sentences/show/4824063	Hybrid	https://tatoeba.org/en/sentences/show/4854831	duran
+ridiculous	saçma	These allegations are ridiculous.	Bu suçlamalar saçma.	general	https://tatoeba.org/en/sentences/show/2439795	Hybrid	https://tatoeba.org/en/sentences/show/2485489	duran
+schedule	program	Let's talk about tomorrow's schedule.	Yarınki program hakkında konuşalım.	trade	https://tatoeba.org/en/sentences/show/3181954	CK	https://tatoeba.org/en/sentences/show/3957357	duran
+screenshot	ekran görüntüsü	Can you send me a screenshot?	Bana bir ekran görüntüsü gönderebilir misin?	comp	https://tatoeba.org/en/sentences/show/2763237	CM	https://tatoeba.org/en/sentences/show/3992798	duran
+second	saniye	Could I talk to you for a second?	Sizinle bir saniye konuşabilir miyim?	general	https://tatoeba.org/en/sentences/show/3181857	CK	https://tatoeba.org/en/sentences/show/5421197	deyta
+soy milk	soya sütü	Add plain yogurt and soy milk.	Sade yoğurt ve soya sütü ekleyin.	general	https://tatoeba.org/en/sentences/show/1556857	brymck	https://tatoeba.org/en/sentences/show/4827932	deyta
+spaceship	uzay gemisi	The spaceship made a perfect landing.	Uzay gemisi mükemmel bir iniş yaptı.	general	https://tatoeba.org/en/sentences/show/27026	CK	https://tatoeba.org/en/sentences/show/1711426	duran
+stick	çubuk	Stir the paint with a stick.	Boyayı bir çubuk yardımıyla karıştır.	general	https://tatoeba.org/en/sentences/show/1503064	CK	https://tatoeba.org/en/sentences/show/2083245	freefighter
+straight	dürüst	Look, I want to be straight about this.	Bak, bu konuda dürüst olmak istiyorum.	general	https://tatoeba.org/en/sentences/show/2026445	CK	https://tatoeba.org/en/sentences/show/3956572	duran
+tax evasion	vergi kaçakçılığı	He was arrested on charges of tax evasion.	Vergi kaçakçılığı suçundan tutuklandı.	law	https://tatoeba.org/en/sentences/show/301372	CK	https://tatoeba.org/en/sentences/show/1794490	duran
+tax exemption	vergi muafiyeti	We're applying for a tax exemption.	Vergi muafiyeti başvurusu yapıyoruz.	trade	https://tatoeba.org/en/sentences/show/11554699	CK	https://tatoeba.org/en/sentences/show/11554766	janTuki
+television show	televizyon programı	The television show was interrupted by a special news report.	Özel haber nedeniyle televizyon programı kesildi.	general	https://tatoeba.org/en/sentences/show/50218	CM	https://tatoeba.org/en/sentences/show/510047	deyta
+that	o kadar	For me, it's not that big a deal.	Bu benim için o kadar önemli bir şey değil.	general	https://tatoeba.org/en/sentences/show/9615220	CK	https://tatoeba.org/en/sentences/show/9616448	soliloquist
+traffic light	trafik ışığı	The traffic light changed to red.	Trafik ışığı kırmızıya döndü.	general	https://tatoeba.org/en/sentences/show/268846	CK	https://tatoeba.org/en/sentences/show/1620351	duran
+training	antrenman	I love training with my friends.	Arkadaşlarımla antrenman yapmayı seviyorum.	general	https://tatoeba.org/en/sentences/show/5729478	CM	https://tatoeba.org/en/sentences/show/6032752	deyta
+trap	tuzak	How do we know this isn't a trap?	Bunun bir tuzak olmadığını nasıl biliyoruz?	general	https://tatoeba.org/en/sentences/show/3731448	CM	https://tatoeba.org/en/sentences/show/4773939	deyta
+trial	duruşma	A trial date hasn't been set yet.	Duruşma tarihi henüz belli değil.	law	https://tatoeba.org/en/sentences/show/9736085	CK	https://tatoeba.org/en/sentences/show/9736098	soliloquist
+underwear	iç çamaşırı	This underwear needs to be washed.	Bu iç çamaşırı yıkanmalı.	general	https://tatoeba.org/en/sentences/show/2774066	sharptoothed	https://tatoeba.org/en/sentences/show/3843330	duran
+upside down	altüst	Everything is upside down.	Her şey altüst.	general	https://tatoeba.org/en/sentences/show/383646	Dorenda	https://tatoeba.org/en/sentences/show/4442241	duran
+view	manzara	This is a pretty view, isn't it?	Bu güzel bir manzara, değil mi?	general	https://tatoeba.org/en/sentences/show/1126681	CK	https://tatoeba.org/en/sentences/show/4900795	duran
+virtual reality	sanal gerçeklik	Is virtual reality just a fad?	Sanal gerçeklik sadece geçici bir moda mıdır?	comp	https://tatoeba.org/en/sentences/show/6033940	mailohilohi	https://tatoeba.org/en/sentences/show/6034814	deyta
+wand	değnek	This is a magic wand.	Bu sihirli bir değnek.	general	https://tatoeba.org/en/sentences/show/3976579	Hybrid	https://tatoeba.org/en/sentences/show/3988101	duran
+watch	kol saati	The watch on the desk is mine.	Sıranın üstündeki kol saati benimkidir.	general	https://tatoeba.org/en/sentences/show/20535	CK	https://tatoeba.org/en/sentences/show/3751294	vvv123
+what	ne kadar	To what degree can we trust him?	Ona ne kadar güvenebiliriz?	general	https://tatoeba.org/en/sentences/show/249258	CK	https://tatoeba.org/en/sentences/show/4621254	violetanka
+when	ne zaman	Do you remember when we did that?	Bunu ne zaman yaptığımızı hatırlıyor musun?	general	https://tatoeba.org/en/sentences/show/6910049	CK	https://tatoeba.org/en/sentences/show/6911427	duran
+whole	bütün	Have you read the whole document?	Bütün belgeyi okudun mu?	general	https://tatoeba.org/en/sentences/show/6111039	CK	https://tatoeba.org/en/sentences/show/6111692	duran
+wrong	yanlış	Are you saying that that's wrong?	Onun yanlış olduğunu mu söylüyorsun?	general	https://tatoeba.org/en/sentences/show/4011831	CK	https://tatoeba.org/en/sentences/show/4306415	duran

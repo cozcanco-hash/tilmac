@@ -4,10 +4,11 @@ import { autocompleteTerms, searchDictionary } from "../src/lib/dictionary";
 import { getCategoryCatalog, getCategoryDetails, getDailyPick } from "../src/lib/word-of-day";
 import { fromTermSlug, toTermSlug } from "../src/lib/turkish";
 import { getSqliteLexiconStats, sitemapPages, sitemapTerms, sqliteGetCategoryEntries } from "../src/lib/sqlite-lexicon";
+import { readDomainData } from "./domain-data";
 
 test("the reviewed archive is the serving dictionary", () => {
   const stats = getSqliteLexiconStats();
-  assert.equal(stats?.version, "v5-reviewed");
+  assert.equal(stats?.version, "v6-domains");
   assert.ok(stats.headwordsCount > 180000);
   assert.equal(getCategoryCatalog().reduce((n,c) => n + c.count, 0), stats.pairsCount);
 });
@@ -111,4 +112,47 @@ test("sitemaps have unique, reachable headwords in bounded chunks", () => {
   const terms = new Set(parts.flat());
   assert.equal(terms.size, getSqliteLexiconStats()?.sitemapCount);
   for (const term of ["su","şu","kar","kâr","run","machine learning","I"]) assert.ok(terms.has(term), term);
+});
+
+test("each domain pair is searchable in both directions, with the right examples", async () => {
+  const { pairs, supplements } = readDomainData();
+  const stats = getSqliteLexiconStats()!;
+  assert.ok(stats.pairsCount >= 210279 && stats.examplesCount >= 17720 && stats.headwordsCount >= 194417);
+  const errors: string[] = [];
+  for (const { en, tr, exEn, exTr } of [...pairs, ...supplements]) {
+    const forward = await searchDictionary(en, "en");
+    const reverse = await searchDictionary(tr, "tr");
+    // Match the exact sense ID even when a display gloss adds explanatory text.
+    const found = forward.enToTr.filter(row => reverse.trToEn.some(back =>
+      back.id === row.id.replace("sq-en-", "sq-tr-") &&
+      (!exEn || (row.exampleEn === exEn && back.exampleTr === exTr))
+    ));
+    if (found.length !== 1) errors.push(en + " / " + tr + " (" + found.length + ")");
+  }
+  assert.deepEqual(errors, []);
+});
+
+test("mobile punctuation, abbreviations, and domain phrases resolve directly", async () => {
+  for (const [q, target] of [
+    ["I’m on my way!", "yoldayım"], ["I can’t make it.", "gelemeyeceğim"],
+    ["Can I pay by card?", "kartla ödeyebilir miyim"], ["coffee", "kahve"],
+    ["payment terms", "ödeme koşulları"], ["cash flow statement", "nakit akış tablosu"],
+    ["son teslim tarihi", "deadline"], ["KPI", "temel performans göstergesi"],
+    ["right to a fair trial", "adil yargılanma hakkı"], ["adil yargılanma hakkı", "right to a fair trial"],
+    ["data processing agreement", "veri işleme sözleşmesi"], ["court", "mahkeme"],
+    ["hearing", "duruşma"], ["server", "sunucu"], ["API", "uygulama programlama arayüzü"],
+    ["two‑factor authentication", "iki faktörlü kimlik doğrulama"],
+    ["kestirimci bakım", "predictive maintenance"], ["measurement uncertainty", "ölçüm belirsizliği"],
+  ]) {
+    const result = await searchDictionary(q);
+    const direct = [...result.enToTr, ...result.trToEn];
+    assert.equal(direct[0]?.targetTerm, target, q);
+    assert.equal(result.sentenceBreakdown, undefined, q);
+    assert.equal(result.diacriticCorrectedFrom, null, q);
+    assert.equal((await autocompleteTerms(q))[0]?.previewTarget, target, q);
+  }
+  for (const [slug, q] of [["daily","I’m on my way"], ["law","right to a fair trial"],
+    ["trade","cash flow statement"], ["comp","root cause analysis"], ["eng","predictive maintenance"]]) {
+    assert.ok(sqliteGetCategoryEntries(slug, {query:q})!.totalMatched >= 1, q);
+  }
 });

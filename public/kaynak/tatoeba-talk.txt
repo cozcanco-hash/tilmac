@@ -1,0 +1,300 @@
+en	tr	en_url	en_author	tr_url	tr_author
+After you	Önce siz buyurun	https://tatoeba.org/en/sentences/show/505870	wma	https://tatoeba.org/en/sentences/show/3865226	duran
+Anything else	Başka bir şey var mı	https://tatoeba.org/en/sentences/show/434224	lukaszpp	https://tatoeba.org/en/sentences/show/2000218	duran
+Are you busy	Meşgul müsün	https://tatoeba.org/en/sentences/show/68948	adjusting	https://tatoeba.org/en/sentences/show/612632	duran
+Are you cold	Üşüyor musun	https://tatoeba.org/en/sentences/show/2244935	CK	https://tatoeba.org/en/sentences/show/2581056	duran
+Are you coming	Geliyor musun	https://tatoeba.org/en/sentences/show/1417464	CK	https://tatoeba.org/en/sentences/show/1475032	duran
+Are you free tonight	Bu gece boş musun	https://tatoeba.org/en/sentences/show/243262	CK	https://tatoeba.org/en/sentences/show/1265623	duran
+Are you hungry	Aç mısın	https://tatoeba.org/en/sentences/show/434242	lukaszpp	https://tatoeba.org/en/sentences/show/2003205	duran
+Are you kidding me	Benimle dalga mı geçiyorsun	https://tatoeba.org/en/sentences/show/1152017	Shishir	https://tatoeba.org/en/sentences/show/1056664	duran
+Are you listening	Dinliyor musun	https://tatoeba.org/en/sentences/show/775986	CM	https://tatoeba.org/en/sentences/show/2025596	duran
+Are you ready	Hazır mısın	https://tatoeba.org/en/sentences/show/376424	saeb	https://tatoeba.org/en/sentences/show/747615	deyta
+Are you serious	Ciddi misin	https://tatoeba.org/en/sentences/show/373215	kotobaboke	https://tatoeba.org/en/sentences/show/1289015	duran
+Are you sure	Emin misin	https://tatoeba.org/en/sentences/show/1326	brauliobezerra	https://tatoeba.org/en/sentences/show/585889	duran
+Are you thirsty	Susadın mı	https://tatoeba.org/en/sentences/show/434258	lukaszpp	https://tatoeba.org/en/sentences/show/2009318	duran
+Are you tired	Yorgun musun	https://tatoeba.org/en/sentences/show/317830	CK	https://tatoeba.org/en/sentences/show/528843	duran
+Be quiet	Sessiz ol	https://tatoeba.org/en/sentences/show/1275396	jakov	https://tatoeba.org/en/sentences/show/1249933	duran
+Call an ambulance	Bir ambulans çağırın	https://tatoeba.org/en/sentences/show/19587	CK	https://tatoeba.org/en/sentences/show/1255044	duran
+Call me	Ara beni	https://tatoeba.org/en/sentences/show/1553532	CK	https://tatoeba.org/en/sentences/show/2050477	freefighter
+Call me back	Beni tekrar ara	https://tatoeba.org/en/sentences/show/5800174	Hybrid	https://tatoeba.org/en/sentences/show/5800204	deyta
+Call the police	Polis çağır	https://tatoeba.org/en/sentences/show/1718	CK	https://tatoeba.org/en/sentences/show/585909	duran
+Calm down	Sakin ol artık	https://tatoeba.org/en/sentences/show/1123494	Scott	https://tatoeba.org/en/sentences/show/3740641	vvv123
+Can I ask you something	Size bir şey sorabilir miyim	https://tatoeba.org/en/sentences/show/1125825	Scott	https://tatoeba.org/en/sentences/show/1490643	duran
+Can I call you	Sizi arayabilir miyim	https://tatoeba.org/en/sentences/show/3327385	CK	https://tatoeba.org/en/sentences/show/3327539	deyta
+Can I help you	Sana yardım edebilir miyim	https://tatoeba.org/en/sentences/show/25095	CK	https://tatoeba.org/en/sentences/show/509034	duran
+Can I join you	Size katılabilir miyim	https://tatoeba.org/en/sentences/show/1886277	CK	https://tatoeba.org/en/sentences/show/595251	duran
+Can I try it on	Onu deneyebilir miyim	https://tatoeba.org/en/sentences/show/3327445	CK	https://tatoeba.org/en/sentences/show/2045190	duran
+Can you do me a favor	Bana bir iyilik yapar mısın	https://tatoeba.org/en/sentences/show/1675186	CM	https://tatoeba.org/en/sentences/show/1142039	duran
+Can you hear me	Beni duyabiliyor musun	https://tatoeba.org/en/sentences/show/250795	CK	https://tatoeba.org/en/sentences/show/1252839	duran
+Can you help me	Bana yardım edebilir misin	https://tatoeba.org/en/sentences/show/434410	lukaszpp	https://tatoeba.org/en/sentences/show/403980	duran
+Can you repeat that	Onu tekrarlayabilir misin	https://tatoeba.org/en/sentences/show/2553620	CK	https://tatoeba.org/en/sentences/show/4275157	duran
+Can you see me	Beni görebiliyor musun	https://tatoeba.org/en/sentences/show/3737810	CK	https://tatoeba.org/en/sentences/show/3746654	duran
+Can you show me	Bana gösterebilir misin	https://tatoeba.org/en/sentences/show/2210814	Hybrid	https://tatoeba.org/en/sentences/show/3496916	deyta
+Can you speak English	İngilizce konuşabiliyor musun	https://tatoeba.org/en/sentences/show/26170	CK	https://tatoeba.org/en/sentences/show/403970	deyta
+Catch you later	Daha sonra görüşürüz	https://tatoeba.org/en/sentences/show/1324323	Scott	https://tatoeba.org/en/sentences/show/1257365	duran
+Cheer up	Neşelen	https://tatoeba.org/en/sentences/show/239441	CM	https://tatoeba.org/en/sentences/show/1071092	duran
+Close the door	Kapıyı kapat	https://tatoeba.org/en/sentences/show/405379	brauliobezerra	https://tatoeba.org/en/sentences/show/751736	duran
+Come back soon	Yakında tekrar gel	https://tatoeba.org/en/sentences/show/52118	brauliobezerra	https://tatoeba.org/en/sentences/show/1475041	duran
+Come here	Buraya gel	https://tatoeba.org/en/sentences/show/39944	Swift	https://tatoeba.org/en/sentences/show/1014772	duran
+Come on in	Girin	https://tatoeba.org/en/sentences/show/348107	Zifre	https://tatoeba.org/en/sentences/show/481024	deyta
+Come with me	Benimle birlikte gel	https://tatoeba.org/en/sentences/show/434458	lukaszpp	https://tatoeba.org/en/sentences/show/1257981	duran
+Could you do me a favor	Bana bir iyilik yapar mısın	https://tatoeba.org/en/sentences/show/485496	CK	https://tatoeba.org/en/sentences/show/1142039	duran
+Could you help me	Bana yardımcı olabilir misiniz	https://tatoeba.org/en/sentences/show/64405	CK	https://tatoeba.org/en/sentences/show/1255333	duran
+Could you repeat that	Tekrar eder misiniz	https://tatoeba.org/en/sentences/show/327331	CK	https://tatoeba.org/en/sentences/show/1271323	duran
+Could you say that again	Onu tekrar söyler misiniz	https://tatoeba.org/en/sentences/show/1060025	Trailsend	https://tatoeba.org/en/sentences/show/1088861	duran
+Could you speak more slowly	Daha yavaş konuşabilir misiniz	https://tatoeba.org/en/sentences/show/434474	lukaszpp	https://tatoeba.org/en/sentences/show/815739	ocos
+Could you tell me	Bana söyler misiniz	https://tatoeba.org/en/sentences/show/1663393	liwan1208	https://tatoeba.org/en/sentences/show/2025637	duran
+Do you have a minute	Bir dakikanız var mı	https://tatoeba.org/en/sentences/show/40097	CK	https://tatoeba.org/en/sentences/show/1264095	duran
+Do you need anything	Bir şeye ihtiyacın var mı	https://tatoeba.org/en/sentences/show/1886071	CK	https://tatoeba.org/en/sentences/show/2073417	duran
+Do you speak English	İngilizce konuşuyor musun	https://tatoeba.org/en/sentences/show/378270	saeb	https://tatoeba.org/en/sentences/show/516328	deyta
+Don't be afraid	Korkma	https://tatoeba.org/en/sentences/show/19170	CK	https://tatoeba.org/en/sentences/show/764694	kyusufsami
+Don't be late	Geç kalma	https://tatoeba.org/en/sentences/show/277394	CK	https://tatoeba.org/en/sentences/show/1474853	duran
+Don't be silly	Aptal olma	https://tatoeba.org/en/sentences/show/282402	Zifre	https://tatoeba.org/en/sentences/show/631335	duran
+Don't forget	Unutma	https://tatoeba.org/en/sentences/show/1844224	CK	https://tatoeba.org/en/sentences/show/3985361	duran
+Don't give up	Pes etme	https://tatoeba.org/en/sentences/show/278606	CK	https://tatoeba.org/en/sentences/show/2000316	duran
+Don't mention it	Bir şey değil	https://tatoeba.org/en/sentences/show/63874	CK	https://tatoeba.org/en/sentences/show/403964	soliloquist
+Don't worry about it	Merak etmeyin	https://tatoeba.org/en/sentences/show/20391	CK	https://tatoeba.org/en/sentences/show/2077858	duran
+Enjoy your meal	Afiyet olsun	https://tatoeba.org/en/sentences/show/2370	CK	https://tatoeba.org/en/sentences/show/478766	soliloquist
+Everything is fine	Her şey yolunda	https://tatoeba.org/en/sentences/show/56082	CK	https://tatoeba.org/en/sentences/show/1253515	vvv123
+Follow me	Beni izle	https://tatoeba.org/en/sentences/show/250135	CK	https://tatoeba.org/en/sentences/show/1473368	duran
+Give me a call	Beni ara	https://tatoeba.org/en/sentences/show/2250333	CK	https://tatoeba.org/en/sentences/show/2528671	duran
+Give me a minute	Bana bir dakika ver	https://tatoeba.org/en/sentences/show/595454	CK	https://tatoeba.org/en/sentences/show/2018422	duran
+Go ahead	Devam et	https://tatoeba.org/en/sentences/show/38546	CM	https://tatoeba.org/en/sentences/show/1249932	duran
+Go on	Devam et	https://tatoeba.org/en/sentences/show/2230774	CK	https://tatoeba.org/en/sentences/show/1249932	duran
+Go straight ahead	Dümdüz gidin	https://tatoeba.org/en/sentences/show/269559	CK	https://tatoeba.org/en/sentences/show/1256061	duran
+Hang on	Dayan	https://tatoeba.org/en/sentences/show/1894404	Spamster	https://tatoeba.org/en/sentences/show/3566001	vvv123
+Happy birthday	İyi ki doğdun	https://tatoeba.org/en/sentences/show/453219	CM	https://tatoeba.org/en/sentences/show/531643	duran
+Have a good day	İyi günler	https://tatoeba.org/en/sentences/show/3326719	CK	https://tatoeba.org/en/sentences/show/483504	duran
+Have a good flight	İyi uçuşlar	https://tatoeba.org/en/sentences/show/3428375	CK	https://tatoeba.org/en/sentences/show/1257293	duran
+Have a good time	İyi eğlenceler	https://tatoeba.org/en/sentences/show/21269	CK	https://tatoeba.org/en/sentences/show/1253334	duran
+Have a nice trip	İyi yolculuklar	https://tatoeba.org/en/sentences/show/339238	nickyeow	https://tatoeba.org/en/sentences/show/474033	deyta
+Have a nice weekend	İyi hafta sonları	https://tatoeba.org/en/sentences/show/325845	CK	https://tatoeba.org/en/sentences/show/1921374	freefighter
+Have a seat	Oturun	https://tatoeba.org/en/sentences/show/1553500	CK	https://tatoeba.org/en/sentences/show/1491321	duran
+Help yourself	Buyurun alın	https://tatoeba.org/en/sentences/show/54454	CK	https://tatoeba.org/en/sentences/show/1251061	duran
+Hold on	Bekle	https://tatoeba.org/en/sentences/show/1357000	sacredceltic	https://tatoeba.org/en/sentences/show/3056420	Themis06
+How are you doing	Nasılsın	https://tatoeba.org/en/sentences/show/38926	Zifre	https://tatoeba.org/en/sentences/show/373321	duran
+How can I get there	Oraya nasıl gidebilirim	https://tatoeba.org/en/sentences/show/435128	lukaszpp	https://tatoeba.org/en/sentences/show/585613	deyta
+How did it go	Nasıl geçti	https://tatoeba.org/en/sentences/show/2649216	CK	https://tatoeba.org/en/sentences/show/4558353	duran
+How do you know	Nereden biliyorsun	https://tatoeba.org/en/sentences/show/454417	CM	https://tatoeba.org/en/sentences/show/2009903	duran
+How far is it	Ne kadar uzakta	https://tatoeba.org/en/sentences/show/436123	lukaszpp	https://tatoeba.org/en/sentences/show/2000404	duran
+How have you been	Görüşmeyeli nasılsın	https://tatoeba.org/en/sentences/show/64533	CK	https://tatoeba.org/en/sentences/show/8879952	ondal30
+How long does it take	Ne kadar sürer	https://tatoeba.org/en/sentences/show/36829	CK	https://tatoeba.org/en/sentences/show/1039753	duran
+How much is it	Fiyatı ne kadar	https://tatoeba.org/en/sentences/show/2418	brauliobezerra	https://tatoeba.org/en/sentences/show/765023	kyusufsami
+How much is this	Bunun fiyatı nedir	https://tatoeba.org/en/sentences/show/925040	zvaigzne	https://tatoeba.org/en/sentences/show/1080682	duran
+How nice	Ne kadar güzel	https://tatoeba.org/en/sentences/show/1913091	CK	https://tatoeba.org/en/sentences/show/2000397	duran
+How was your day	Günün nasıl geçti	https://tatoeba.org/en/sentences/show/953356	CK	https://tatoeba.org/en/sentences/show/1254989	duran
+I agree	Katılıyorum	https://tatoeba.org/en/sentences/show/436281	lukaszpp	https://tatoeba.org/en/sentences/show/2036701	duran
+I agree with you	Seninle aynı fikirdeyim	https://tatoeba.org/en/sentences/show/257058	CK	https://tatoeba.org/en/sentences/show/958650	bluwy
+I believe you	Sana inanıyorum	https://tatoeba.org/en/sentences/show/17421	CK	https://tatoeba.org/en/sentences/show/639530	duran
+I can't believe it	Ben ona inanamıyorum	https://tatoeba.org/en/sentences/show/2076	Swift	https://tatoeba.org/en/sentences/show/2042312	duran
+I can't hear you	Seni duyamıyorum	https://tatoeba.org/en/sentences/show/320093	CK	https://tatoeba.org/en/sentences/show/1254881	duran
+I can't help it	Elimde değil	https://tatoeba.org/en/sentences/show/42602	CK	https://tatoeba.org/en/sentences/show/1252591	duran
+I can't remember	Ben hatırlayamıyorum	https://tatoeba.org/en/sentences/show/550246	CK	https://tatoeba.org/en/sentences/show/1254955	duran
+I can't wait	Sabırsızlanıyorum	https://tatoeba.org/en/sentences/show/1908927	Spamster	https://tatoeba.org/en/sentences/show/1997302	duran
+I didn't mean it	Ben onu demek istemedim	https://tatoeba.org/en/sentences/show/41556	CK	https://tatoeba.org/en/sentences/show/1253477	duran
+I disagree	Ben katılmıyorum	https://tatoeba.org/en/sentences/show/2111806	CK	https://tatoeba.org/en/sentences/show/3268974	duran
+I don't feel well	İyi hissetmiyorum	https://tatoeba.org/en/sentences/show/1717	Swift	https://tatoeba.org/en/sentences/show/403939	duran
+I don't get it	Anlamadım	https://tatoeba.org/en/sentences/show/38392	CK	https://tatoeba.org/en/sentences/show/475537	deyta
+I don't remember	Ben hatırlamıyorum	https://tatoeba.org/en/sentences/show/550248	CK	https://tatoeba.org/en/sentences/show/1254957	duran
+I doubt it	Şüpheliyim	https://tatoeba.org/en/sentences/show/1114337	shanghainese	https://tatoeba.org/en/sentences/show/4520504	duran
+I feel better	Daha iyi hissediyorum	https://tatoeba.org/en/sentences/show/2245739	CK	https://tatoeba.org/en/sentences/show/2049375	duran
+I feel sick	Kendimi kötü hissediyorum	https://tatoeba.org/en/sentences/show/759379	vgigregg	https://tatoeba.org/en/sentences/show/1995300	duran
+I forgot	Unuttum	https://tatoeba.org/en/sentences/show/436603	lukaszpp	https://tatoeba.org/en/sentences/show/1871884	duran
+I get it	Anlıyorum	https://tatoeba.org/en/sentences/show/1691393	aka_aj	https://tatoeba.org/en/sentences/show/585633	deyta
+I got it	Anladım	https://tatoeba.org/en/sentences/show/433472	CK	https://tatoeba.org/en/sentences/show/1370929	duran
+I guess so	Sanırım öyle	https://tatoeba.org/en/sentences/show/3820733	CK	https://tatoeba.org/en/sentences/show/1249919	duran
+I have a headache	Benim başım ağrıyor	https://tatoeba.org/en/sentences/show/1712	CK	https://tatoeba.org/en/sentences/show/459306	deyta
+I have no clue	Hiçbir fikrim yok	https://tatoeba.org/en/sentences/show/2563243	CK	https://tatoeba.org/en/sentences/show/1212655	duran
+I have no idea	Hiçbir fikrim yok	https://tatoeba.org/en/sentences/show/273786	CK	https://tatoeba.org/en/sentences/show/1212655	duran
+I have to go	Gitmeliyim	https://tatoeba.org/en/sentences/show/1887384	CK	https://tatoeba.org/en/sentences/show/1034583	duran
+I hope not	Umarım değildir	https://tatoeba.org/en/sentences/show/51119	CK	https://tatoeba.org/en/sentences/show/1249914	duran
+I hope so	Öyle umuyorum	https://tatoeba.org/en/sentences/show/51142	CK	https://tatoeba.org/en/sentences/show/1474418	duran
+I knew it	Onu biliyordum	https://tatoeba.org/en/sentences/show/1209117	CK	https://tatoeba.org/en/sentences/show/1995309	duran
+I know what you mean	Ne demek istediğinizi biliyorum	https://tatoeba.org/en/sentences/show/17198	CK	https://tatoeba.org/en/sentences/show/1262425	duran
+I like this	Bunu seviyorum	https://tatoeba.org/en/sentences/show/2245943	CK	https://tatoeba.org/en/sentences/show/2011017	duran
+I miss you	Seni özledim	https://tatoeba.org/en/sentences/show/1308	brauliobezerra	https://tatoeba.org/en/sentences/show/630939	duran
+I missed you	Seni özledim	https://tatoeba.org/en/sentences/show/407574	Scott	https://tatoeba.org/en/sentences/show/630939	duran
+I need a break	Bir molaya ihtiyacım var	https://tatoeba.org/en/sentences/show/2387427	CK	https://tatoeba.org/en/sentences/show/1479627	duran
+I promise	Söz veriyorum	https://tatoeba.org/en/sentences/show/2111800	CK	https://tatoeba.org/en/sentences/show/3985109	duran
+I see	Anlıyorum	https://tatoeba.org/en/sentences/show/2111796	CK	https://tatoeba.org/en/sentences/show/585633	deyta
+I suppose so	Sanırım öyle	https://tatoeba.org/en/sentences/show/51064	CK	https://tatoeba.org/en/sentences/show/1249919	duran
+I trust you	Sana güveniyorum	https://tatoeba.org/en/sentences/show/457741	sacredceltic	https://tatoeba.org/en/sentences/show/588918	duran
+I understand	Anlıyorum	https://tatoeba.org/en/sentences/show/433468	CK	https://tatoeba.org/en/sentences/show/585633	deyta
+I want one	Ondan bir tane istiyorum	https://tatoeba.org/en/sentences/show/1749476	Spamster	https://tatoeba.org/en/sentences/show/7785265	evka
+I was just kidding	Sadece şaka yapıyordum	https://tatoeba.org/en/sentences/show/2548844	CK	https://tatoeba.org/en/sentences/show/2673896	Gulo_Luscus
+I was wrong	Hatalıydım	https://tatoeba.org/en/sentences/show/472431	blay_paul	https://tatoeba.org/en/sentences/show/853976	duran
+I'd like some coffee	Biraz kahve istiyorum	https://tatoeba.org/en/sentences/show/2011594	CK	https://tatoeba.org/en/sentences/show/4575369	duran
+I'd like some water	Biraz su istiyorum	https://tatoeba.org/en/sentences/show/270740	CK	https://tatoeba.org/en/sentences/show/1370974	duran
+I'll be back soon	Yakında döneceğim	https://tatoeba.org/en/sentences/show/52115	CK	https://tatoeba.org/en/sentences/show/1054440	duran
+I'll be right back	Hemen döneceğim	https://tatoeba.org/en/sentences/show/53489	CK	https://tatoeba.org/en/sentences/show/1257493	duran
+I'll be there	Orada olacağım	https://tatoeba.org/en/sentences/show/2247682	CK	https://tatoeba.org/en/sentences/show/2566335	duran
+I'll call you	Seni arayacağım	https://tatoeba.org/en/sentences/show/624894	saeb	https://tatoeba.org/en/sentences/show/873234	bluwy
+I'll call you back	Ben seni tekrar arayacağım	https://tatoeba.org/en/sentences/show/508782	kebukebu	https://tatoeba.org/en/sentences/show/2048890	duran
+I'll call you later	Seni daha sonra arayacağım	https://tatoeba.org/en/sentences/show/71680	CK	https://tatoeba.org/en/sentences/show/1272983	duran
+I'll do my best	Ben elimden gelenin en iyisini yapacağım	https://tatoeba.org/en/sentences/show/266872	CK	https://tatoeba.org/en/sentences/show/1252892	duran
+I'll let you know	Size bildireceğim	https://tatoeba.org/en/sentences/show/1911834	CK	https://tatoeba.org/en/sentences/show/2030164	duran
+I'll take it	Onu alacağım	https://tatoeba.org/en/sentences/show/54925	CK	https://tatoeba.org/en/sentences/show/1250534	duran
+I'll try	Deneyeceğim	https://tatoeba.org/en/sentences/show/2111768	CK	https://tatoeba.org/en/sentences/show/585646	duran
+I'm afraid not	Korkarım ki öyle değil	https://tatoeba.org/en/sentences/show/20899	CK	https://tatoeba.org/en/sentences/show/1251616	duran
+I'm afraid so	Maalesef öyle	https://tatoeba.org/en/sentences/show/245254	CK	https://tatoeba.org/en/sentences/show/1251369	duran
+I'm all right	Ben iyiyim	https://tatoeba.org/en/sentences/show/1789243	Spamster	https://tatoeba.org/en/sentences/show/1071067	duran
+I'm almost there	Neredeyse oradayım	https://tatoeba.org/en/sentences/show/5758172	CM	https://tatoeba.org/en/sentences/show/5760502	duran
+I'm back	Geri döndüm	https://tatoeba.org/en/sentences/show/564159	darinmex	https://tatoeba.org/en/sentences/show/2001455	duran
+I'm bored	Sıkıldım	https://tatoeba.org/en/sentences/show/431539	Clavain	https://tatoeba.org/en/sentences/show/403930	Adopter
+I'm confused	Kafam karıştı	https://tatoeba.org/en/sentences/show/280122	CK	https://tatoeba.org/en/sentences/show/1250636	duran
+I'm doing well	İyiyim	https://tatoeba.org/en/sentences/show/749758	sctld	https://tatoeba.org/en/sentences/show/2004733	duran
+I'm excited	Ben heyecanlıyım	https://tatoeba.org/en/sentences/show/1408720	CK	https://tatoeba.org/en/sentences/show/1995352	duran
+I'm exhausted	Ben çok yorgunum	https://tatoeba.org/en/sentences/show/20405	CK	https://tatoeba.org/en/sentences/show/459314	duran
+I'm freezing	Çok üşüyorum	https://tatoeba.org/en/sentences/show/21140	CK	https://tatoeba.org/en/sentences/show/1250519	duran
+I'm full	Tokum	https://tatoeba.org/en/sentences/show/433863	CK	https://tatoeba.org/en/sentences/show/1257550	duran
+I'm glad to hear that	Bunu duyduğuma sevindim	https://tatoeba.org/en/sentences/show/254847	CK	https://tatoeba.org/en/sentences/show/1269848	duran
+I'm happy	Ben mutluyum	https://tatoeba.org/en/sentences/show/1872056	Eldad	https://tatoeba.org/en/sentences/show/946520	duran
+I'm here	Buradayım	https://tatoeba.org/en/sentences/show/2111726	CK	https://tatoeba.org/en/sentences/show/2004753	duran
+I'm home	Evdeyim	https://tatoeba.org/en/sentences/show/2111725	CK	https://tatoeba.org/en/sentences/show/2021970	duran
+I'm hungry	Ben açım	https://tatoeba.org/en/sentences/show/404096	CK	https://tatoeba.org/en/sentences/show/475606	deyta
+I'm in a hurry	Acelem var	https://tatoeba.org/en/sentences/show/508463	CK	https://tatoeba.org/en/sentences/show/923863	duran
+I'm just kidding	Sadece şaka yapıyorum	https://tatoeba.org/en/sentences/show/398513	CM	https://tatoeba.org/en/sentences/show/1060854	duran
+I'm just looking	Sadece bakıyorum	https://tatoeba.org/en/sentences/show/499998	drnm2	https://tatoeba.org/en/sentences/show/2021981	duran
+I'm late	Ben geciktim	https://tatoeba.org/en/sentences/show/2123622	CK	https://tatoeba.org/en/sentences/show/4521078	duran
+I'm learning English	İngilizce öğreniyorum	https://tatoeba.org/en/sentences/show/1188743	cntrational	https://tatoeba.org/en/sentences/show/2084909	duran
+I'm nervous	Gerginim	https://tatoeba.org/en/sentences/show/2111708	CK	https://tatoeba.org/en/sentences/show/1474957	duran
+I'm ready	Hazırım	https://tatoeba.org/en/sentences/show/2123619	CK	https://tatoeba.org/en/sentences/show/2580610	duran
+I'm running late	Geç kalıyorum	https://tatoeba.org/en/sentences/show/2248237	CK	https://tatoeba.org/en/sentences/show/2558647	duran
+I'm serious	Ben ciddiyim	https://tatoeba.org/en/sentences/show/433675	CK	https://tatoeba.org/en/sentences/show/1250012	duran
+I'm sleepy	Uykum var	https://tatoeba.org/en/sentences/show/322707	CK	https://tatoeba.org/en/sentences/show/1995067	duran
+I'm sorry to hear that	Bunu duyduğuma üzgünüm	https://tatoeba.org/en/sentences/show/41762	CK	https://tatoeba.org/en/sentences/show/1273155	duran
+I'm sure	Eminim	https://tatoeba.org/en/sentences/show/2283730	CK	https://tatoeba.org/en/sentences/show/640885	duran
+I'm tired	Ben yorgunum	https://tatoeba.org/en/sentences/show/1705	brauliobezerra	https://tatoeba.org/en/sentences/show/475591	duran
+I'm worried	Endişeliyim	https://tatoeba.org/en/sentences/show/2111667	CK	https://tatoeba.org/en/sentences/show/4520954	duran
+I've got to go	Gitmem gerek	https://tatoeba.org/en/sentences/show/241054	CK	https://tatoeba.org/en/sentences/show/1252186	duran
+Is everything all right	Her şey yolunda mı	https://tatoeba.org/en/sentences/show/28177	CK	https://tatoeba.org/en/sentences/show/1254882	tulin
+Is it far	O uzak mı	https://tatoeba.org/en/sentences/show/1308427	CK	https://tatoeba.org/en/sentences/show/4520515	duran
+Is it free	O ücretsiz mi	https://tatoeba.org/en/sentences/show/322841	CK	https://tatoeba.org/en/sentences/show/1249926	duran
+Is that all	Hepsi bu mu	https://tatoeba.org/en/sentences/show/28376	CK	https://tatoeba.org/en/sentences/show/1250016	duran
+Is this seat taken	Bu koltuk dolu mu	https://tatoeba.org/en/sentences/show/58210	CK	https://tatoeba.org/en/sentences/show/923105	maydoo
+Is this yours	Bu senin mi	https://tatoeba.org/en/sentences/show/1436332	marcelostockle	https://tatoeba.org/en/sentences/show/2001492	duran
+It doesn't matter	Bu önemli değil	https://tatoeba.org/en/sentences/show/37894	CK	https://tatoeba.org/en/sentences/show/459535	duran
+It doesn't matter to me	Benim için fark etmez	https://tatoeba.org/en/sentences/show/433522	Swift	https://tatoeba.org/en/sentences/show/1045106	duran
+It was an accident	O bir kazaydı	https://tatoeba.org/en/sentences/show/1897727	CK	https://tatoeba.org/en/sentences/show/2049947	duran
+It was nice meeting you	Seninle tanışmak güzeldi	https://tatoeba.org/en/sentences/show/3184582	CK	https://tatoeba.org/en/sentences/show/2467194	neytiri
+It's broken	O bozuk	https://tatoeba.org/en/sentences/show/2187199	CK	https://tatoeba.org/en/sentences/show/3526446	vvv123
+It's cold today	Bugün hava soğuk	https://tatoeba.org/en/sentences/show/242809	CK	https://tatoeba.org/en/sentences/show/1252825	duran
+It's getting late	Geç oluyor	https://tatoeba.org/en/sentences/show/599230	Dejo	https://tatoeba.org/en/sentences/show/1479818	duran
+It's my fault	Benim hatam	https://tatoeba.org/en/sentences/show/660437	CM	https://tatoeba.org/en/sentences/show/1058790	duran
+It's my turn	Sıra bende	https://tatoeba.org/en/sentences/show/1652321	Spamster	https://tatoeba.org/en/sentences/show/1997477	duran
+It's nice to meet you	Tanıştığımıza memnun oldum	https://tatoeba.org/en/sentences/show/64723	CK	https://tatoeba.org/en/sentences/show/403974	deyta
+It's okay	Sorun değil	https://tatoeba.org/en/sentences/show/2123589	CK	https://tatoeba.org/en/sentences/show/864771	duran
+It's still early	Hâlâ erken	https://tatoeba.org/en/sentences/show/2249295	CK	https://tatoeba.org/en/sentences/show/2532311	duran
+It's time to go	Gitme zamanı	https://tatoeba.org/en/sentences/show/266757	CK	https://tatoeba.org/en/sentences/show/1252891	duran
+It's too expensive	O çok pahalı	https://tatoeba.org/en/sentences/show/276955	CK	https://tatoeba.org/en/sentences/show/1258707	duran
+It's too late	Vakit çok geç	https://tatoeba.org/en/sentences/show/1894557	CK	https://tatoeba.org/en/sentences/show/2001814	duran
+It's up to you	Bu size kalmış	https://tatoeba.org/en/sentences/show/237713	CK	https://tatoeba.org/en/sentences/show/1252183	duran
+It's your choice	O senin seçimin	https://tatoeba.org/en/sentences/show/863717	cris	https://tatoeba.org/en/sentences/show/864092	duran
+It's your turn	Sıra sizde	https://tatoeba.org/en/sentences/show/370937	saeb	https://tatoeba.org/en/sentences/show/6628559	quagliarella
+Just a minute	Bir dakika	https://tatoeba.org/en/sentences/show/12621	Swift	https://tatoeba.org/en/sentences/show/1061674	duran
+Keep it up	Devam et	https://tatoeba.org/en/sentences/show/45024	CK	https://tatoeba.org/en/sentences/show/1995134	duran
+Leave it to me	Onu bana bırak	https://tatoeba.org/en/sentences/show/321442	CK	https://tatoeba.org/en/sentences/show/1252311	duran
+Let me help you	Sana yardım edeyim	https://tatoeba.org/en/sentences/show/64396	CK	https://tatoeba.org/en/sentences/show/1119578	duran
+Let me see	Bir bakayım	https://tatoeba.org/en/sentences/show/65316	CK	https://tatoeba.org/en/sentences/show/1249940	duran
+Let me try	Denememe izin ver	https://tatoeba.org/en/sentences/show/1554612	CK	https://tatoeba.org/en/sentences/show/1995138	duran
+Let's do it	Hadi yapalım	https://tatoeba.org/en/sentences/show/1115731	CE	https://tatoeba.org/en/sentences/show/1995552	duran
+Let's get started	Başlayalım	https://tatoeba.org/en/sentences/show/442919	CK	https://tatoeba.org/en/sentences/show/1084865	duran
+Let's go home	Eve gidelim	https://tatoeba.org/en/sentences/show/773455	marloncori	https://tatoeba.org/en/sentences/show/1475238	duran
+Let's see	Bir görelim	https://tatoeba.org/en/sentences/show/2111618	CK	https://tatoeba.org/en/sentences/show/4520938	duran
+Let's try again	Tekrar deneyelim	https://tatoeba.org/en/sentences/show/31484	CK	https://tatoeba.org/en/sentences/show/1252540	duran
+Make a wish	Bir dilek tut	https://tatoeba.org/en/sentences/show/954159	CK	https://tatoeba.org/en/sentences/show/1250029	duran
+May I come in	Girebilir miyim	https://tatoeba.org/en/sentences/show/456355	lukaszpp	https://tatoeba.org/en/sentences/show/2001919	duran
+Maybe next time	Belki gelecek sefer	https://tatoeba.org/en/sentences/show/1516119	gonnastop	https://tatoeba.org/en/sentences/show/2012857	duran
+Nice to see you	Seni gördüğüme sevindim	https://tatoeba.org/en/sentences/show/32688	CK	https://tatoeba.org/en/sentences/show/476284	soliloquist
+No problem	Sorun yok	https://tatoeba.org/en/sentences/show/413611	blay_paul	https://tatoeba.org/en/sentences/show/585641	duran
+No way	Mümkün değil	https://tatoeba.org/en/sentences/show/2175	CM	https://tatoeba.org/en/sentences/show/3056481	Themis06
+Open the window	Pencereyi aç	https://tatoeba.org/en/sentences/show/274210	CK	https://tatoeba.org/en/sentences/show/1475587	duran
+Pay attention	Dikkat et	https://tatoeba.org/en/sentences/show/3185801	CK	https://tatoeba.org/en/sentences/show/4520451	duran
+Please be quiet	Lütfen sessiz ol	https://tatoeba.org/en/sentences/show/3704891	andrewgtreantos	https://tatoeba.org/en/sentences/show/4314142	duran
+Please come in	Lütfen içeri gel	https://tatoeba.org/en/sentences/show/435705	CK	https://tatoeba.org/en/sentences/show/1252329	duran
+Please sit down	Lütfen otur	https://tatoeba.org/en/sentences/show/1222430	Zifre	https://tatoeba.org/en/sentences/show/2013108	duran
+Please speak slowly	Lütfen yavaş konuşun	https://tatoeba.org/en/sentences/show/403059	Ramses	https://tatoeba.org/en/sentences/show/2067362	duran
+Please wait	Lütfen bekle	https://tatoeba.org/en/sentences/show/2111568	CK	https://tatoeba.org/en/sentences/show/4521104	duran
+Say that again	Onu tekrar söyle	https://tatoeba.org/en/sentences/show/1841181	CK	https://tatoeba.org/en/sentences/show/2006342	duran
+See you around	Görüşürüz	https://tatoeba.org/en/sentences/show/32690	CK	https://tatoeba.org/en/sentences/show/1251639	duran
+See you soon	Yakında görüşürüz	https://tatoeba.org/en/sentences/show/32672	CK	https://tatoeba.org/en/sentences/show/459328	deyta
+See you then	Sonra görüşürüz	https://tatoeba.org/en/sentences/show/47013	CK	https://tatoeba.org/en/sentences/show/473734	deyta
+See you tonight	Bu gece görüşürüz	https://tatoeba.org/en/sentences/show/2648979	CK	https://tatoeba.org/en/sentences/show/4538988	duran
+Slow down	Yavaşla	https://tatoeba.org/en/sentences/show/3022436	sharptoothed	https://tatoeba.org/en/sentences/show/3495282	maydoo
+Sorry I'm late	Geç kaldığım için üzgünüm	https://tatoeba.org/en/sentences/show/808702	ryanthewired	https://tatoeba.org/en/sentences/show/357922	Denizar
+Sorry to bother you	Sizi rahatsız ettiğim için üzgünüm	https://tatoeba.org/en/sentences/show/461156	jeanne	https://tatoeba.org/en/sentences/show/1414188	duran
+Stop here	Burada dur	https://tatoeba.org/en/sentences/show/2111500	CK	https://tatoeba.org/en/sentences/show/4518373	duran
+Take care of yourself	Kendinize iyi bakın	https://tatoeba.org/en/sentences/show/64257	CK	https://tatoeba.org/en/sentences/show/1269561	duran
+Take it easy	Sakin ol	https://tatoeba.org/en/sentences/show/20335	CK	https://tatoeba.org/en/sentences/show/585604	duran
+Take your time	Acele etmeyin	https://tatoeba.org/en/sentences/show/30121	CK	https://tatoeba.org/en/sentences/show/1251632	duran
+Thanks for coming	Geldiğin için teşekkürler	https://tatoeba.org/en/sentences/show/1820281	Spamster	https://tatoeba.org/en/sentences/show/2036638	duran
+Thanks for everything	Her şey için teşekkürler	https://tatoeba.org/en/sentences/show/2107841	Eldad	https://tatoeba.org/en/sentences/show/3762882	deyta
+That makes sense	Mantıklı	https://tatoeba.org/en/sentences/show/780859	sacredceltic	https://tatoeba.org/en/sentences/show/870225	bluwy
+That will do	Yeterli	https://tatoeba.org/en/sentences/show/31582	CK	https://tatoeba.org/en/sentences/show/1250525	duran
+That's a good idea	İyi bir fikir	https://tatoeba.org/en/sentences/show/1568	CK	https://tatoeba.org/en/sentences/show/2050814	duran
+That's a great idea	O harika bir fikir	https://tatoeba.org/en/sentences/show/42740	CK	https://tatoeba.org/en/sentences/show/1260320	duran
+That's all	Hepsi bu	https://tatoeba.org/en/sentences/show/43098	CK	https://tatoeba.org/en/sentences/show/1249950	duran
+That's amazing	İnanılmaz	https://tatoeba.org/en/sentences/show/954329	CK	https://tatoeba.org/en/sentences/show/2006807	duran
+That's enough	Yeter	https://tatoeba.org/en/sentences/show/433680	CK	https://tatoeba.org/en/sentences/show/8327310	soliloquist
+That's great	Bu harika	https://tatoeba.org/en/sentences/show/1349181	sacredceltic	https://tatoeba.org/en/sentences/show/2000058	duran
+That's it	Hepsi bu kadar	https://tatoeba.org/en/sentences/show/270709	mamat	https://tatoeba.org/en/sentences/show/948530	duran
+That's not true	O doğru değil	https://tatoeba.org/en/sentences/show/954334	CK	https://tatoeba.org/en/sentences/show/1060344	duran
+That's right	Doğru	https://tatoeba.org/en/sentences/show/433490	CK	https://tatoeba.org/en/sentences/show/1108976	duran
+That's too bad	Bu çok kötü	https://tatoeba.org/en/sentences/show/433625	CK	https://tatoeba.org/en/sentences/show/1252325	duran
+Turn left	Sola dön	https://tatoeba.org/en/sentences/show/464284	lukaszpp	https://tatoeba.org/en/sentences/show/1064453	duran
+Turn right	Sağa dön	https://tatoeba.org/en/sentences/show/464290	lukaszpp	https://tatoeba.org/en/sentences/show/1307920	duran
+Wait a minute	Bir dakika	https://tatoeba.org/en/sentences/show/697243	rpglover64	https://tatoeba.org/en/sentences/show/1628771	freefighter
+Wait a second	Bir saniye bekle	https://tatoeba.org/en/sentences/show/1850245	CK	https://tatoeba.org/en/sentences/show/1880606	duran
+Wait for me	Beni bekle	https://tatoeba.org/en/sentences/show/2253852	CK	https://tatoeba.org/en/sentences/show/2522855	duran
+Wait here	Burada bekle	https://tatoeba.org/en/sentences/show/1841188	CK	https://tatoeba.org/en/sentences/show/2522851	duran
+Watch your step	Adımına dikkat et	https://tatoeba.org/en/sentences/show/274491	CK	https://tatoeba.org/en/sentences/show/1224575	duran
+We'll see	Göreceğiz	https://tatoeba.org/en/sentences/show/2203796	CK	https://tatoeba.org/en/sentences/show/2637320	duran
+We're almost there	Biz neredeyse oradayız	https://tatoeba.org/en/sentences/show/71664	CK	https://tatoeba.org/en/sentences/show/1257595	duran
+We're late	Geç kaldık	https://tatoeba.org/en/sentences/show/2107352	CK	https://tatoeba.org/en/sentences/show/1997066	duran
+We're on our way	Yoldayız	https://tatoeba.org/en/sentences/show/1740866	Spamster	https://tatoeba.org/en/sentences/show/2024308	duran
+We're ready	Biz hazırız	https://tatoeba.org/en/sentences/show/2107356	CK	https://tatoeba.org/en/sentences/show/2650719	duran
+Welcome back	Tekrar hoş geldiniz	https://tatoeba.org/en/sentences/show/1627336	Spamster	https://tatoeba.org/en/sentences/show/2000157	duran
+Welcome home	Eve hoş geldin	https://tatoeba.org/en/sentences/show/64693	Scott	https://tatoeba.org/en/sentences/show/403962	duran
+What a pity	Yazık	https://tatoeba.org/en/sentences/show/24885	CK	https://tatoeba.org/en/sentences/show/1474353	duran
+What a relief	Dünya varmış	https://tatoeba.org/en/sentences/show/2254534	CK	https://tatoeba.org/en/sentences/show/3957893	Gulo_Luscus
+What a surprise	Ne sürpriz	https://tatoeba.org/en/sentences/show/18893	CK	https://tatoeba.org/en/sentences/show/788399	duran
+What about you	Peki ya sen	https://tatoeba.org/en/sentences/show/1642551	CK	https://tatoeba.org/en/sentences/show/479290	duran
+What are you looking for	Ne arıyorsunuz	https://tatoeba.org/en/sentences/show/16255	CK	https://tatoeba.org/en/sentences/show/1282611	duran
+What day is it today	Bugün hangi gün	https://tatoeba.org/en/sentences/show/476431	minshirui	https://tatoeba.org/en/sentences/show/476494	duran
+What do you do	Ne iş yapıyorsun	https://tatoeba.org/en/sentences/show/17125	CK	https://tatoeba.org/en/sentences/show/403968	duran
+What do you mean	Ne demek istiyorsun	https://tatoeba.org/en/sentences/show/24706	CK	https://tatoeba.org/en/sentences/show/1253350	duran
+What do you recommend	Ne tavsiye edersiniz	https://tatoeba.org/en/sentences/show/65040	CK	https://tatoeba.org/en/sentences/show/1269584	duran
+What do you think	Ne düşünüyorsunuz	https://tatoeba.org/en/sentences/show/914029	Jane_Austen	https://tatoeba.org/en/sentences/show/1480019	duran
+What does it mean	Bu ne anlama geliyor	https://tatoeba.org/en/sentences/show/43211	CK	https://tatoeba.org/en/sentences/show/1255199	duran
+What does that mean	Bu ne anlama geliyor	https://tatoeba.org/en/sentences/show/954533	CK	https://tatoeba.org/en/sentences/show/1255199	duran
+What for	Ne için	https://tatoeba.org/en/sentences/show/24867	CK	https://tatoeba.org/en/sentences/show/1473359	duran
+What happened	Ne oldu	https://tatoeba.org/en/sentences/show/375822	megamanenm	https://tatoeba.org/en/sentences/show/1997074	duran
+What is it	O nedir	https://tatoeba.org/en/sentences/show/42849	brauliobezerra	https://tatoeba.org/en/sentences/show/479381	duran
+What time is it now	Şu anda saat kaç	https://tatoeba.org/en/sentences/show/455073	CM	https://tatoeba.org/en/sentences/show/2024379	duran
+What's going on	Neler oluyor	https://tatoeba.org/en/sentences/show/25125	CK	https://tatoeba.org/en/sentences/show/1216066	duran
+What's new	Son durum ne	https://tatoeba.org/en/sentences/show/25029	CK	https://tatoeba.org/en/sentences/show/479255	duran
+What's that	O nedir	https://tatoeba.org/en/sentences/show/66989	CK	https://tatoeba.org/en/sentences/show/479381	duran
+What's the matter	Sorun ne	https://tatoeba.org/en/sentences/show/394894	Dorenda	https://tatoeba.org/en/sentences/show/482007	duran
+What's the rush	Acele nedir	https://tatoeba.org/en/sentences/show/1839623	CK	https://tatoeba.org/en/sentences/show/2017123	duran
+What's the weather like	Hava nasıl	https://tatoeba.org/en/sentences/show/442070	CK	https://tatoeba.org/en/sentences/show/480660	duran
+What's wrong	Sorun nedir	https://tatoeba.org/en/sentences/show/1226128	CK	https://tatoeba.org/en/sentences/show/1055757	duran
+What's your last name	Soyadın ne	https://tatoeba.org/en/sentences/show/2072325	CK	https://tatoeba.org/en/sentences/show/2664320	Gulo_Luscus
+What's your name	Adın ne	https://tatoeba.org/en/sentences/show/408293	CK	https://tatoeba.org/en/sentences/show/459288	soliloquist
+When did you get here	Buraya ne zaman geldiniz	https://tatoeba.org/en/sentences/show/954601	CK	https://tatoeba.org/en/sentences/show/1271728	duran
+When will you be back	Ne zaman döneceksin	https://tatoeba.org/en/sentences/show/24604	adjusting	https://tatoeba.org/en/sentences/show/862096	duran
+Where are you going	Nereye gidiyorsun	https://tatoeba.org/en/sentences/show/416367	phrasemix	https://tatoeba.org/en/sentences/show/479242	duran
+Where have you been	Neredeydin	https://tatoeba.org/en/sentences/show/6026	CK	https://tatoeba.org/en/sentences/show/475255	duran
+Where is the restroom	Tuvalet nerede	https://tatoeba.org/en/sentences/show/689073	Eldad	https://tatoeba.org/en/sentences/show/698004	soliloquist
+Where is the station	İstasyon nerede	https://tatoeba.org/en/sentences/show/544611	CK	https://tatoeba.org/en/sentences/show/1267414	duran
+Where's the station	İstasyon nerede	https://tatoeba.org/en/sentences/show/2254667	CK	https://tatoeba.org/en/sentences/show/1267414	duran
+Who is it	O kim	https://tatoeba.org/en/sentences/show/428379	witbrock	https://tatoeba.org/en/sentences/show/479391	duran
+Who's calling	Kim arıyor	https://tatoeba.org/en/sentences/show/2549674	CK	https://tatoeba.org/en/sentences/show/1525607	animyrch
+Will you join us	Bize katılır mısınız	https://tatoeba.org/en/sentences/show/237669	CK	https://tatoeba.org/en/sentences/show/1254167	duran
+Wish me luck	Bana şans dile	https://tatoeba.org/en/sentences/show/2254917	CK	https://tatoeba.org/en/sentences/show/2521950	duran
+Would you like some coffee	Biraz kahve ister misin	https://tatoeba.org/en/sentences/show/62220	CK	https://tatoeba.org/en/sentences/show/479279	duran
+Would you like some tea	Biraz çay ister misin	https://tatoeba.org/en/sentences/show/3123338	CK	https://tatoeba.org/en/sentences/show/1327864	duran
+You decide	Sen karar ver	https://tatoeba.org/en/sentences/show/1747551	belgavox	https://tatoeba.org/en/sentences/show/4647348	duran
+You have the wrong number	Yanlış numara çevirdiniz	https://tatoeba.org/en/sentences/show/20854	CK	https://tatoeba.org/en/sentences/show/1293187	duran
+You're absolutely right	Kesinlikle haklısın	https://tatoeba.org/en/sentences/show/737667	Eldad	https://tatoeba.org/en/sentences/show/1065592	duran
+You're kidding	Dalga geçiyorsun	https://tatoeba.org/en/sentences/show/433881	CK	https://tatoeba.org/en/sentences/show/585617	duran
+You're wrong	Yanılıyorsun	https://tatoeba.org/en/sentences/show/1169990	etoile	https://tatoeba.org/en/sentences/show/2000211	duran

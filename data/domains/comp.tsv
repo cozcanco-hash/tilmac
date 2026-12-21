@@ -1,0 +1,319 @@
+en	tr	pos	source	example_en	example_tr
+2FA	iki faktörlü kimlik doğrulama	1	abbreviation
+acceptance test	kabul testi	1	software
+access control	erişim denetimi	1	software	We reviewed the access control settings.	Erişim denetimi ayarlarını gözden geçirdik.
+access permission	erişim izni	1	software
+access token	erişim belirteci	1	software
+address bar	adres çubuğu	1	software
+ahead-of-time compilation	önceden derleme	1	platform
+AI	yapay zekâ	1	abbreviation
+alternative text	alternatif metin	1	software
+API	uygulama programlama arayüzü	1	abbreviation	The API returns a list of cities.	Uygulama programlama arayüzü şehirlerin listesini döndürüyor.
+API endpoint	API uç noktası	1	software
+API gateway	API ağ geçidi	1	platform	All requests pass through the API gateway.	Tüm istekler API ağ geçidinden geçiyor.
+application programming interface	uygulama programlama arayüzü	1	software	The service has a public application programming interface.	Hizmetin herkese açık bir uygulama programlama arayüzü var.
+application server	uygulama sunucusu	1	software
+asynchronous programming	eş zamansız programlama	1	software
+audit log	denetim günlüğü	1	software
+audit trail	denetim izi	1	office	Each change leaves an audit trail.	Her değişiklik bir denetim izi bırakır.
+authorization	yetkilendirme	1	software	An authorization error blocked the request.	Bir yetkilendirme hatası isteği engelledi.
+automatic scaling	otomatik ölçeklendirme	1	software
+availability zone	kullanılabilirlik alanı	1	platform
+back up data	verileri yedeklemek	2	software
+backup	yedek	1	software	Keep a backup of this file.	Bu dosyanın bir yedeğini saklayın.
+backup copy	yedek kopya	1	software
+bandwidth	bant genişliği	1	software	Video calls require more bandwidth.	Görüntülü görüşmeler daha fazla bant genişliği gerektirir.
+base class library	temel sınıf kitaplığı	1	platform
+binary search	ikili arama	1	software
+binary tree	ikili ağaç	1	software
+bookmark	yer işareti	1	cldr-1F516
+boolean value	mantıksal değer	1	software
+breaking change	geriye dönük uyumluluğu bozan değişiklik	1	software
+browser	tarayıcı	1	software	Open the link in your browser.	Bağlantıyı tarayıcınızda açın.
+browser cache	tarayıcı önbelleği	1	software
+browser extension	tarayıcı uzantısı	1	software
+bug fix	hata düzeltmesi	1	software
+cache invalidation	önbelleği geçersiz kılma	1	software
+cache miss	önbellek ıskası	1	software	A cache miss triggered a database query.	Önbellek ıskası bir veri tabanı sorgusu başlattı.
+call stack	çağrı yığını	1	software
+central processing unit	merkezî işlem birimi	1	software	The central processing unit executes instructions.	Merkezî işlem birimi komutları yürütür.
+character encoding	karakter kodlaması	1	software
+check box	onay kutusu	1	software
+circuit breaker pattern	devre kesici deseni	1	platform
+class library	sınıf kitaplığı	1	platform
+clear the cache	önbelleği temizlemek	2	software
+client-side rendering	istemci tarafında oluşturma	1	software
+cloud storage	bulut depolama	1	software
+code coverage	kod kapsamı	1	software
+code review	kod incelemesi	1	software	We found the error during code review.	Hatayı kod incelemesi sırasında bulduk.
+coding	kodlama	1	software	I enrolled in a coding course.	Bir kodlama kursuna kaydoldum.
+command line	komut satırı	1	software
+command-line interface	komut satırı arayüzü	1	software
+commit message	işleme iletisi	1	software
+common language runtime	ortak dil çalışma zamanı	1	platform
+composite key	bileşik anahtar	1	software
+computer mouse	bilgisayar faresi	1	cldr-1F5B1
+computer vision	bilgisayarlı görü	1	software
+configuration file	yapılandırma dosyası	1	software
+confusion matrix	karışıklık matrisi	1	software
+connection pool	bağlantı havuzu	1	software
+connection string	bağlantı dizesi	1	software
+connection timeout	bağlantı zaman aşımı	1	software
+container image	kapsayıcı görüntüsü	1	software
+content delivery network	içerik dağıtım ağı	1	software
+continuous delivery	sürekli teslim	1	software
+continuous deployment	sürekli dağıtım	1	software	The team enabled continuous deployment.	Ekip sürekli dağıtımı etkinleştirdi.
+continuous integration	sürekli entegrasyon	1	software	Our continuous integration system runs the tests.	Testleri sürekli entegrasyon sistemimiz çalıştırıyor.
+CPU	merkezî işlem birimi	1	abbreviation
+dark mode	koyu mod	1	software
+data analysis	veri analizi	1	software	We use Python for data analysis.	Veri analizi için Python kullanıyoruz.
+data cleansing	veri temizleme	1	software
+data integrity	veri bütünlüğü	1	software
+data lake	veri gölü	1	software
+data loss	veri kaybı	1	software
+data model	veri modeli	1	software
+data pipeline	veri işlem hattı	1	software
+data replication	veri çoğaltma	1	software
+data set	veri kümesi	1	software
+data structure	veri yapısı	1	software
+data synchronization	veri eşitleme	1	software
+data type	veri türü	1	software
+data validation	veri doğrulama	1	software
+data visualization	veri görselleştirme	1	software
+data warehouse	veri ambarı	1	software	Sales records are stored in the data warehouse.	Satış kayıtları veri ambarında tutuluyor.
+database index	veri tabanı dizini	1	software
+database management system	veri tabanı yönetim sistemi	1	software	The team chose a new database management system.	Ekip yeni bir veri tabanı yönetim sistemi seçti.
+database migration	veri tabanı geçişi	1	software
+database query	veri tabanı sorgusu	1	software
+database schema	veri tabanı şeması	1	software
+debug	hata ayıklamak	2	software	I used the logs to debug the program.	Programda hata ayıklamak için günlükleri kullandım.
+deep learning	derin öğrenme	1	software	The new model uses deep learning.	Yeni model derin öğrenme kullanıyor.
+default gateway	varsayılan ağ geçidi	1	software
+default value	varsayılan değer	1	software
+dependency injection	bağımlılık enjeksiyonu	1	software	Dependency injection makes testing easier.	Bağımlılık enjeksiyonu testleri kolaylaştırır.
+dependency management	bağımlılık yönetimi	1	software
+deploy	yayına almak	2	software	We deploy the new version on Friday.	Yeni sürümü cuma günü yayına alıyoruz.
+deploy an application	uygulamayı dağıtmak	2	software
+deployment pipeline	dağıtım işlem hattı	1	software	The deployment pipeline runs after the tests.	Dağıtım işlem hattı testlerden sonra çalışıyor.
+developer	yazılım geliştirici	1	software	The developer fixed the bug.	Yazılım geliştirici hatayı düzeltti.
+development environment	geliştirme ortamı	1	software
+digital signature	dijital imza	1	software
+disaster recovery	olağanüstü durum kurtarma	1	platform
+disaster recovery plan	felaket kurtarma planı	1	software
+disk space	disk alanı	1	software
+disk usage	disk kullanımı	1	software
+distributed database	dağıtık veri tabanı	1	software
+distributed system	dağıtık sistem	1	software
+DNS	alan adı sistemi	1	abbreviation	We updated the DNS records.	Alan adı sistemi kayıtlarını güncelledik.
+domain name	alan adı	1	software
+domain name system	alan adı sistemi	1	software
+drop-down menu	açılır menü	1	software
+eject button	çıkarma düğmesi	1	cldr-23CF
+end-to-end encryption	uçtan uca şifreleme	1	software
+end-to-end test	uçtan uca test	1	software
+environment variable	ortam değişkeni	1	software	Set the port using an environment variable.	Bağlantı noktasını bir ortam değişkeniyle ayarlayın.
+error code	hata kodu	1	software
+error handling	hata yönetimi	1	software
+error message	hata iletisi	1	software
+event-driven architecture	olay güdümlü mimari	1	platform
+exception handling	istisna yönetimi	1	software
+fault tolerance	hata toleransı	1	platform	We added a second node to improve fault tolerance.	Hata toleransını artırmak için ikinci bir düğüm ekledik.
+feature branch	özellik dalı	1	software
+feature extraction	öznitelik çıkarımı	1	software
+file extension	dosya uzantısı	1	software
+file path	dosya yolu	1	software
+file size	dosya boyutu	1	software
+file system	dosya sistemi	1	software
+finite state machine	sonlu durum makinesi	1	software
+fix a bug	yazılım hatasını düzeltmek	2	software
+floating-point number	kayan noktalı sayı	1	software
+foreign key	yabancı anahtar	1	software	The foreign key links the order to a customer.	Yabancı anahtar siparişi bir müşteriye bağlıyor.
+framework	yazılım çatısı	1	software	We built the app with a new framework.	Uygulamayı yeni bir yazılım çatısıyla geliştirdik.
+full backup	tam yedekleme	1	software
+full-text search	tam metin arama	1	software	The archive supports full-text search.	Arşiv tam metin aramayı destekliyor.
+functional programming	fonksiyonel programlama	1	software	We studied functional programming last term.	Geçen dönem fonksiyonel programlama çalıştık.
+garbage collection	çöp toplama	1	platform	Garbage collection frees unused memory.	Çöp toplama işlemi kullanılmayan belleği serbest bırakır.
+generative AI	üretken yapay zekâ	1	software	The workshop covers generative AI tools.	Atölyede üretken yapay zekâ araçları ele alınıyor.
+generative artificial intelligence	üretken yapay zekâ	1	software
+GPU	grafik işlem birimi	1	abbreviation
+graphics processing unit	grafik işlem birimi	1	software
+hash table	karma tablosu	1	software
+high availability	yüksek kullanılabilirlik	1	platform
+horizontal scaling	yatay ölçeklendirme	1	software
+HTTP request	HTTP isteği	1	software
+image recognition	görüntü tanıma	1	software
+incident management	olay yönetimi	1	software
+incident response	olay müdahalesi	1	software
+incremental backup	artımlı yedekleme	1	software
+information security	bilgi güvenliği	1	software	All staff attended information security training.	Tüm çalışanlar bilgi güvenliği eğitimine katıldı.
+integer overflow	tam sayı taşması	1	software
+integration test	entegrasyon testi	1	software	The integration test found a connection issue.	Entegrasyon testi bir bağlantı sorunu ortaya çıkardı.
+interface	arayüz	1	software	The new interface is easy to use.	Yeni arayüzün kullanımı kolay.
+intermediate language	ara dil	1	platform
+internet service provider	internet servis sağlayıcısı	1	software
+IoT	nesnelerin interneti	1	abbreviation
+IP address	IP adresi	1	software
+joystick	oyun çubuğu	1	cldr-1F579
+JSON	JavaScript nesne gösterimi	1	abbreviation
+just-in-time compilation	tam zamanında derleme	1	platform
+kernel	çekirdek	1	software	The operating system loads the kernel.	İşletim sistemi çekirdeği yüklüyor.
+keyboard navigation	klavyeyle gezinme	1	software
+keyboard shortcut	klavye kısayolu	1	software
+lazy loading	gecikmeli yükleme	1	software
+learning rate	öğrenme oranı	1	software
+linked list	bağlı liste	1	software
+LLM	büyük dil modeli	1	abbreviation
+load balancer	yük dengeleyici	1	platform	The load balancer distributes requests across three servers.	Yük dengeleyici istekleri üç sunucuya dağıtıyor.
+load balancing	yük dengeleme	1	software
+load testing	yük testi	1	software
+local area network	yerel alan ağı	1	software	The printers share a local area network.	Yazıcılar aynı yerel alan ağını kullanıyor.
+local repository	yerel depo	1	software
+log file	günlük dosyası	1	software
+loss function	kayıp fonksiyonu	1	software
+low battery	düşük pil	1	cldr-1FAAB
+machine translation	makine çevirisi	1	software
+maintenance window	bakım aralığı	1	software
+managed code	yönetilen kod	1	platform
+memory allocation	bellek ayırma	1	software
+memory usage	bellek kullanımı	1	software
+merge conflict	birleştirme çakışması	1	software	Both developers helped resolve the merge conflict.	İki geliştirici de birleştirme çakışmasını çözmeye yardım etti.
+merge request	birleştirme isteği	1	software
+message queue	ileti kuyruğu	1	platform
+MFA	çok faktörlü kimlik doğrulama	1	abbreviation
+microservices architecture	mikro hizmetler mimarisi	1	platform
+ML	makine öğrenmesi	1	abbreviation
+model evaluation	model değerlendirmesi	1	software
+model training	model eğitimi	1	software
+monitoring system	izleme sistemi	1	software
+multi-factor authentication	çok faktörlü kimlik doğrulama	1	software
+network	ağ	1	software	The two devices share a network.	İki cihaz aynı ağı kullanıyor.
+network interface	ağ arayüzü	1	software
+network latency	ağ gecikmesi	1	software
+network traffic	ağ trafiği	1	software
+neural network	sinir ağı	1	software	The neural network classifies images.	Sinir ağı görüntüleri sınıflandırıyor.
+NLP	doğal dil işleme	1	abbreviation
+object storage	nesne depolama	1	software
+object-oriented programming	nesne yönelimli programlama	1	software	The course introduces object-oriented programming.	Ders nesne yönelimli programlamaya giriş niteliğindedir.
+open source software	açık kaynaklı yazılım	1	software
+operating system	işletim sistemi	1	software	Which operating system do you use?	Hangi işletim sistemini kullanıyorsunuz?
+optical disk	optik disk	1	cldr-1F4BF
+package manager	paket yöneticisi	1	platform
+packet loss	paket kaybı	1	software
+page load time	sayfa yüklenme süresi	1	software	Smaller images reduced page load time.	Daha küçük görseller sayfa yüklenme süresini kısalttı.
+password manager	parola yöneticisi	1	software
+password reset	parola sıfırlama	1	software
+pause button	duraklatma düğmesi	1	cldr-23F8
+petabyte	petabayt	1	cldr-digital-petabyte
+plain text	düz metin	1	software
+primary key	birincil anahtar	1	software	Each row has a unique primary key.	Her satırın benzersiz bir birincil anahtarı var.
+processor	işlemci	1	software	This laptop has a faster processor.	Bu dizüstü bilgisayarda daha hızlı bir işlemci var.
+production environment	canlı ortam	1	software
+progress bar	ilerleme çubuğu	1	software
+proxy server	vekil sunucu	1	software	The browser uses a proxy server.	Tarayıcı bir vekil sunucu kullanıyor.
+pull request	kod birleştirme isteği	1	software
+QA	kalite güvencesi	1	abbreviation
+query optimization	sorgu iyileştirme	1	software
+query plan	sorgu planı	1	software
+random access memory	rastgele erişimli bellek	1	software
+read-only access	salt okunur erişim	1	software
+record button	kayıt düğmesi	1	cldr-23FA
+recovery point objective	kurtarma noktası hedefi	1	platform
+recovery time objective	kurtarma süresi hedefi	1	platform
+referential integrity	başvuru bütünlüğü	1	software
+regression test	regresyon testi	1	software
+regular expression	düzenli ifade	1	software	This regular expression matches dates.	Bu düzenli ifade tarihlerle eşleşir.
+reinforcement learning	pekiştirmeli öğrenme	1	software
+relational database	ilişkisel veri tabanı	1	software
+release notes	sürüm notları	1	software
+remote repository	uzak depo	1	software
+repository	kod deposu	1	software	The tests are in the same repository.	Testler aynı kod deposunda.
+request body	istek gövdesi	1	software
+request header	istek başlığı	1	software
+request timeout	istek zaman aşımı	1	software
+reset a password	parolayı sıfırlamak	2	software
+resource group	kaynak grubu	1	platform
+response body	yanıt gövdesi	1	software
+response header	yanıt başlığı	1	software
+response time	yanıt süresi	1	software	The median response time fell to fifty milliseconds.	Ortanca yanıt süresi elli milisaniyeye düştü.
+responsive design	duyarlı tasarım	1	software
+restore a backup	yedekten geri yüklemek	2	software
+restore point	geri yükleme noktası	1	software
+retry pattern	yeniden deneme deseni	1	platform
+return value	dönüş değeri	1	software
+reverse proxy	ters vekil sunucu	1	software	A reverse proxy routes incoming requests.	Ters vekil sunucu gelen istekleri yönlendiriyor.
+revert a change	değişikliği geri almak	2	software
+role-based access control	rol tabanlı erişim denetimi	1	software
+root cause analysis	kök neden analizi	1	software	The team completed the root cause analysis.	Ekip kök neden analizini tamamladı.
+root directory	kök dizin	1	software
+router	yönlendirici	1	software	The router is near the window.	Yönlendirici pencerenin yanında.
+run a test	test çalıştırmak	2	software
+runtime environment	çalışma zamanı ortamı	1	platform
+runtime error	çalışma zamanı hatası	1	software
+scheduled maintenance	planlı bakım	1	software
+screen reader	ekran okuyucu	1	software	We tested the form with a screen reader.	Formu ekran okuyucuyla test ettik.
+scroll bar	kaydırma çubuğu	1	software	Use the scroll bar to move down the page.	Sayfada aşağı inmek için kaydırma çubuğunu kullanın.
+search engine optimization	arama motoru optimizasyonu	1	software
+search query	arama sorgusu	1	software
+security patch	güvenlik yaması	1	software
+security update	güvenlik güncellemesi	1	software
+sentiment analysis	duygu analizi	1	software
+server	sunucu	1	software	The server is online again.	Sunucu yeniden çevrim içi.
+server-side rendering	sunucu tarafında oluşturma	1	software
+service level agreement	hizmet düzeyi anlaşması	1	software
+service outage	hizmet kesintisi	1	software
+session timeout	oturum zaman aşımı	1	software
+share the screen	ekranı paylaşmak	2	software
+single sign-on	tek oturum açma	1	software	The portal supports single sign-on.	Portal tek oturum açmayı destekliyor.
+SLA	hizmet düzeyi anlaşması	1	abbreviation
+solid-state drive	katı hâl sürücüsü	1	software
+source code	kaynak kod	1	software
+source control	kaynak kod yönetimi	1	software
+space complexity	alan karmaşıklığı	1	software
+speech recognition	konuşma tanıma	1	software	The app supports speech recognition in Turkish.	Uygulama Türkçe konuşma tanımayı destekliyor.
+SSD	katı hâl sürücüsü	1	abbreviation
+stack trace	yığın izi	1	software
+staging environment	yayın öncesi test ortamı	1	software
+status code	durum kodu	1	software
+stop button	durdurma düğmesi	1	cldr-23F9
+storage	depolama	1	software	We need more storage space.	Daha fazla depolama alanına ihtiyacımız var.
+storage account	depolama hesabı	1	platform
+stress testing	stres testi	1	software
+subnet mask	alt ağ maskesi	1	software
+supervised learning	denetimli öğrenme	1	software
+syntax error	söz dizimi hatası	1	software
+technical debt	teknik borç	1	software	We set aside time to reduce technical debt.	Teknik borcu azaltmak için zaman ayırdık.
+terabyte	terabayt	1	cldr-digital-terabyte
+test case	test senaryosu	1	software
+test data	test verisi	1	software
+test environment	test ortamı	1	software
+test set	test kümesi	1	software
+test suite	test paketi	1	software
+text classification	metin sınıflandırma	1	software
+thread pool	iş parçacığı havuzu	1	software
+thread safety	iş parçacığı güvenliği	1	software
+time complexity	zaman karmaşıklığı	1	software
+training set	eğitim kümesi	1	software
+transaction log	işlem günlüğü	1	software
+two-factor authentication	iki faktörlü kimlik doğrulama	1	software	I enabled two-factor authentication on my account.	Hesabımda iki faktörlü kimlik doğrulamayı etkinleştirdim.
+type safety	tür güvenliği	1	platform
+UI	kullanıcı arayüzü	1	abbreviation
+unique constraint	benzersizlik kısıtı	1	software
+unit test	birim testi	1	software	We wrote a unit test for the new function.	Yeni fonksiyon için bir birim testi yazdık.
+unmanaged code	yönetilmeyen kod	1	platform
+unsupervised learning	denetimsiz öğrenme	1	software
+up arrow	yukarı ok	1	cldr-2B06
+user acceptance testing	kullanıcı kabul testi	1	software
+UX	kullanıcı deneyimi	1	abbreviation
+validation set	doğrulama kümesi	1	software
+version control	sürüm kontrolü	1	software
+version control system	sürüm kontrol sistemi	1	software
+vertical scaling	dikey ölçeklendirme	1	software
+vibration mode	titreşim modu	1	cldr-1F4F3
+virtual machine	sanal makine	1	platform	I created a virtual machine for testing.	Test için bir sanal makine oluşturdum.
+virtual network	sanal ağ	1	platform
+virtual private network	sanal özel ağ	1	abbreviation
+VPN	sanal özel ağ	1	abbreviation
+web server	web sunucusu	1	software	The web server responded immediately.	Web sunucusu hemen yanıt verdi.
+wide area network	geniş alan ağı	1	software	A wide area network connects our offices.	Ofislerimizi geniş alan ağı birbirine bağlıyor.
+wireless network	kablosuz ağ	1	software	Please connect to the guest wireless network.	Lütfen misafirler için ayrılan kablosuz ağa bağlanın.
+working directory	çalışma dizini	1	software

@@ -1,0 +1,316 @@
+en	tr	pos	source	example_en	example_tr
+access to justice	adalete erişim	1	legal
+acquittal	beraat	1	justice	The trial ended in an acquittal.	Yargılama beraatle sonuçlandı.
+administrative court	idare mahkemesi	1	legal
+administrative fine	idari para cezası	1	legal
+admissibility criteria	kabul edilebilirlik koşulları	1	echr
+admissible evidence	kabul edilebilir delil	1	legal
+advisory opinion	danışma görüşü	1	echr
+alternative dispute resolution	alternatif uyuşmazlık çözümü	1	legal
+appellate court	üst derece mahkemesi	1	justice
+applicable law	uygulanacak hukuk	1	legal
+arbitral award	hakem kararı	1	legal
+arbitral tribunal	hakem heyeti	1	legal
+arbitrary detention	keyfî tutma	1	legal
+arbitration agreement	tahkim anlaşması	1	legal
+arbitration clause	tahkim şartı	1	legal	The contract contains an arbitration clause.	Sözleşmede tahkim şartı yer alıyor.
+arrest warrant	yakalama emri	1	justice
+assignment of claims	alacağın devri	1	legal
+attachment of assets	mal varlığının haczi	1	legal
+authorized signatory	imza yetkilisi	1	legal
+automatic renewal	otomatik yenileme	1	legal
+bad faith	kötü niyet	1	legal
+bench trial	jürisiz yargılama	1	justice
+beyond a reasonable doubt	her türlü makul şüphenin ötesinde	7	justice
+binding corporate rules	bağlayıcı şirket kuralları	1	legal
+binding precedent	bağlayıcı emsal karar	1	justice
+biometric data	biyometrik veri	1	kvkk
+breach	ihlal	1	legal	The lawyer reported a breach of the agreement.	Avukat sözleşme ihlalini bildirdi.
+breach of confidentiality	gizlilik ihlali	1	legal
+breach of contract	sözleşmeye aykırılık	1	legal	The supplier denied the alleged breach of contract.	Tedarikçi sözleşmeye aykırılık iddiasını reddetti.
+bring an action	dava açmak	2	legal
+case file	dava dosyası	1	legal
+case number	dosya numarası	1	legal
+certified copy	onaylı suret	1	legal
+chain of custody	delil muhafaza zinciri	1	legal
+choice of law	hukuk seçimi	1	legal
+circumstantial evidence	dolaylı delil	1	justice
+civil action	hukuk davası	1	justice
+civil case	hukuk davası	1	justice	The civil case is still pending.	Hukuk davası hâlâ devam ediyor.
+civil complaint	dava dilekçesi	1	justice
+civil court	hukuk mahkemesi	1	legal	The civil court heard both parties.	Hukuk mahkemesi her iki tarafı da dinledi.
+civil liability	hukuki sorumluluk	1	legal
+civil rights and obligations	medeni hak ve yükümlülükler	1	echr
+claim damages	tazminat talep etmek	2	legal
+clause	madde	1	legal	The last clause deals with payment.	Son madde ödemeyle ilgili.
+collective bargaining agreement	toplu iş sözleşmesi	1	legal
+collective expulsion	toplu sınır dışı etme	1	echr
+commercial court	ticaret mahkemesi	1	legal
+community service order	kamu hizmetinde çalışma kararı	1	legal
+compensatory damages	telafi edici tazminat	1	legal
+conditional release	koşullu salıverilme	1	legal
+confidentiality clause	gizlilik maddesi	1	legal
+conflict of interest	çıkar çatışması	1	legal	She disclosed a potential conflict of interest.	Olası bir çıkar çatışmasını bildirdi.
+conflict of laws	kanunlar ihtilafı	1	legal
+consent	rıza	1	legal	The form records the patient's consent.	Form hastanın rızasını kayıt altına alıyor.
+constitutional court	anayasa mahkemesi	1	legal	The constitutional court reviewed the law.	Anayasa mahkemesi kanunu inceledi.
+constitutional review	anayasaya uygunluk denetimi	1	legal
+consumer court	tüketici mahkemesi	1	legal
+consumer rights	tüketici hakları	1	legal
+contractual liability	sözleşmeden doğan sorumluluk	1	legal
+contractual obligation	sözleşmeden doğan yükümlülük	1	legal
+conviction	mahkûmiyet	1	justice
+cooling-off period	cayma süresi	1	legal
+copyright infringement	telif hakkı ihlali	1	legal	The publisher alleged copyright infringement.	Yayınevi telif hakkı ihlalinde bulunulduğunu öne sürdü.
+counterclaim	karşı dava	1	justice	The defendant filed a counterclaim.	Davalı karşı dava açtı.
+court fees	mahkeme harçları	1	legal
+court hearing	duruşma	1	legal
+court of appeals	temyiz mahkemesi	1	justice
+court of first instance	ilk derece mahkemesi	1	legal
+court order	mahkeme kararı	1	legal
+criminal case	ceza davası	1	justice	The lawyer is working on a criminal case.	Avukat bir ceza davası üzerinde çalışıyor.
+criminal charge	suç isnadı	1	echr
+criminal court	ceza mahkemesi	1	legal	The criminal court heard the witness.	Ceza mahkemesi tanığı dinledi.
+criminal investigation	ceza soruşturması	1	legal
+criminal liability	ceza sorumluluğu	1	legal
+criminal proceedings	ceza yargılaması	1	legal
+criminal record	adli sicil	1	legal
+cross-border data transfer	sınır ötesi veri aktarımı	1	legal
+cross-examination	çapraz sorgu	1	justice	The witness clarified the date during cross-examination.	Tanık çapraz sorgu sırasında tarihi netleştirdi.
+data filing system	veri kayıt sistemi	1	kvkk
+data minimization	veri minimizasyonu	1	legal
+data processing agreement	veri işleme sözleşmesi	1	legal	The parties signed a data processing agreement.	Taraflar veri işleme sözleşmesi imzaladı.
+data processor	veri işleyen	1	kvkk	The agreement lists the duties of the data processor.	Sözleşme veri işleyenin görevlerini sıralıyor.
+data protection impact assessment	veri koruma etki değerlendirmesi	1	legal
+data protection officer	veri koruma görevlisi	1	legal
+data retention period	veri saklama süresi	1	legal
+data security	veri güvenliği	1	kvkk
+data subject	ilgili kişi	1	kvkk	The data subject requested a copy of the records.	İlgili kişi kayıtların bir örneğini istedi.
+date of signature	imza tarihi	1	legal
+death penalty	ölüm cezası	1	echr	The country abolished the death penalty.	Ülke ölüm cezasını kaldırdı.
+default interest	temerrüt faizi	1	legal
+default judgment	gıyabi karar	1	legal
+defective goods	ayıplı mal	1	legal
+defense attorney	savunma avukatı	1	justice
+degrading treatment	aşağılayıcı muamele	1	echr
+detention order	tutuklama kararı	1	legal
+direct evidence	doğrudan delil	1	justice
+direct examination	doğrudan sorgu	1	justice
+dismiss a case	davayı reddetmek	2	legal
+dismiss a claim	talebi reddetmek	2	legal
+dispute resolution	uyuşmazlık çözümü	1	legal
+dissenting opinion	karşı oy	1	legal
+distance contract	mesafeli sözleşme	1	legal
+documentary evidence	belge niteliğinde delil	1	legal
+domestic remedies	iç hukuk yolları	1	echr	The lawyer examined the available domestic remedies.	Avukat mevcut iç hukuk yollarını inceledi.
+duty of care	özen yükümlülüğü	1	legal
+duty of loyalty	sadakat yükümlülüğü	1	legal
+duty to inform	aydınlatma yükümlülüğü	1	legal
+effective date	yürürlük tarihi	1	legal
+electronic evidence	elektronik delil	1	legal
+employment contract	iş sözleşmesi	1	legal
+enforcement	icra	1	legal	The creditor requested enforcement of the judgment.	Alacaklı kararın icrasını talep etti.
+enforcement office	icra dairesi	1	legal
+enter into a contract	sözleşme akdetmek	2	legal
+entire agreement clause	sözleşmenin bütünlüğü maddesi	1	legal
+entry into force	yürürlüğe girme	1	legal
+equality of arms	silahların eşitliği	1	legal
+European Convention on Human Rights	Avrupa İnsan Hakları Sözleşmesi	1	echr
+European Court of Human Rights	Avrupa İnsan Hakları Mahkemesi	1	echr	She applied to the European Court of Human Rights.	Avrupa İnsan Hakları Mahkemesine başvurdu.
+eviction order	tahliye kararı	1	legal
+evidence	delil	1	justice	The court considered the new evidence.	Mahkeme yeni delili değerlendirdi.
+exclusive jurisdiction	münhasır yetki	1	legal
+execution of judgments	kararların infazı	1	echr
+exhaustion of domestic remedies	iç hukuk yollarının tüketilmesi	1	echr
+expert report	bilirkişi raporu	1	legal
+expert witness	uzman tanık	1	justice
+explicit consent	açık rıza	1	kvkk	The form asks for explicit consent.	Formda açık rıza isteniyor.
+eyewitness testimony	görgü tanığı ifadesi	1	legal
+fair hearing	adil yargılama	1	legal
+family court	aile mahkemesi	1	legal
+file a complaint	şikâyette bulunmak	2	legal
+file a lawsuit	dava açmak	2	legal	The tenant decided to file a lawsuit.	Kiracı dava açmaya karar verdi.
+file an objection	itirazda bulunmak	2	legal
+final judgment	kesinleşmiş karar	1	echr
+fixed-term employment contract	belirli süreli iş sözleşmesi	1	legal
+force majeure clause	mücbir sebep maddesi	1	legal
+forced labour	zorla çalıştırma	1	echr
+foreign arbitral award	yabancı hakem kararı	1	legal
+freedom of assembly	toplantı özgürlüğü	1	echr
+freedom of assembly and association	toplantı ve dernek kurma özgürlüğü	1	echr
+freedom of association	örgütlenme özgürlüğü	1	echr
+freedom of conscience	vicdan özgürlüğü	1	echr
+freedom of expression	ifade özgürlüğü	1	echr	The case concerns freedom of expression.	Dava ifade özgürlüğüyle ilgili.
+freedom of movement	serbest dolaşım özgürlüğü	1	echr
+freedom of religion	din özgürlüğü	1	echr	The panel discussed freedom of religion.	Panelde din özgürlüğü tartışıldı.
+freedom of thought	düşünce özgürlüğü	1	echr
+freedom of thought, conscience and religion	düşünce, vicdan ve din özgürlüğü	1	echr
+friendly settlement	dostane çözüm	1	echr	The parties reached a friendly settlement.	Taraflar dostane çözüme ulaştı.
+fundamental rights and freedoms	temel hak ve özgürlükler	1	kvkk
+GDPR	Genel Veri Koruma Tüzüğü	1	abbreviation	The team held a workshop on the GDPR.	Ekip Genel Veri Koruma Tüzüğü üzerine bir atölye düzenledi.
+General Data Protection Regulation	Genel Veri Koruma Tüzüğü	1	abbreviation
+genetic data	genetik veri	1	kvkk
+give evidence	tanıklık etmek	2	legal
+good faith	iyi niyet	1	legal	The parties negotiated in good faith.	Taraflar iyi niyetle müzakere etti.
+grand jury	büyük jüri	1	justice
+grant an injunction	tedbir kararı vermek	2	legal
+gross negligence	ağır ihmal	1	legal
+hearing	duruşma	1	justice	The hearing starts at nine.	Duruşma saat dokuzda başlıyor.
+hearing date	duruşma tarihi	1	legal
+inadmissible evidence	kabul edilemez delil	1	legal
+independent and impartial tribunal	bağımsız ve tarafsız mahkeme	1	echr
+individual application	bireysel başvuru	1	echr
+industrial property	sınai mülkiyet	1	legal
+inheritance	miras	1	legal	The dispute concerns an inheritance.	Uyuşmazlık bir mirasla ilgili.
+inhuman treatment	insanlık dışı muamele	1	echr
+injured party	zarar gören taraf	1	echr
+intellectual property rights	fikrî mülkiyet hakları	1	legal
+interim decision	ara karar	1	legal
+interim injunction	ihtiyati tedbir	1	legal
+international commercial arbitration	uluslararası ticari tahkim	1	legal
+judge	hâkim	1	justice	The judge read the decision aloud.	Hâkim kararı yüksek sesle okudu.
+judicial independence	yargı bağımsızlığı	1	legal
+judicial remedy	yargı yolu	1	legal
+judicial review	yargısal denetim	1	legal
+jurisdiction clause	yetki şartı	1	legal
+jury trial	jürili yargılama	1	justice
+just satisfaction	adil tazmin	1	echr
+labour court	iş mahkemesi	1	legal
+land registry	tapu sicili	1	legal
+lease agreement	kira sözleşmesi	1	legal
+legal aid	adli yardım	1	legal
+legal assistance	hukuki yardım	1	echr
+legal basis	hukuki dayanak	1	legal
+legal certainty	hukuki güvenlik	1	legal
+legal costs	yargılama giderleri	1	legal
+legal person	tüzel kişi	1	kvkk	The applicant is a legal person.	Başvuru sahibi bir tüzel kişi.
+legal remedy	hukuki başvuru yolu	1	legal
+legal representative	yasal temsilci	1	legal
+legal standing	dava açma ehliyeti	1	legal
+legitimate interest	meşru menfaat	1	kvkk
+life imprisonment	müebbet hapis	1	legal
+limitation of liability	sorumluluğun sınırlandırılması	1	legal
+limitation period	zamanaşımı süresi	1	legal
+limited liability	sınırlı sorumluluk	1	legal
+lodge an appeal	kanun yoluna başvurmak	2	legal
+loss of profit	kâr kaybı	1	legal
+mandatory mediation	zorunlu arabuluculuk	1	legal
+material breach	esaslı ihlal	1	legal
+mediation agreement	arabuluculuk anlaşması	1	legal
+miscarriage of justice	adli hata	1	echr
+natural person	gerçek kişi	1	kvkk
+NDA	gizlilik sözleşmesi	1	abbreviation	Please read the NDA before signing.	Lütfen imzalamadan önce gizlilik sözleşmesini okuyun.
+negotiable instruments	kıymetli evrak	1	legal	We studied negotiable instruments in commercial law.	Ticaret hukuku dersinde kıymetli evrak konusunu işledik.
+non-compete clause	rekabet yasağı maddesi	1	legal
+non-disclosure agreement	gizlilik sözleşmesi	1	legal	The consultant signed a non-disclosure agreement.	Danışman gizlilik sözleşmesi imzaladı.
+non-pecuniary damage	manevi zarar	1	legal
+notarized copy	noter onaylı suret	1	legal
+notice of appeal	kanun yoluna başvuru bildirimi	1	legal
+notice period	ihbar süresi	1	legal	The contract specifies a notice period.	Sözleşmede bir ihbar süresi belirtiliyor.
+obligation	yükümlülük	1	legal	The contract creates a payment obligation.	Sözleşme ödeme yükümlülüğü doğuruyor.
+occupational safety	iş güvenliği	1	legal
+offence	suç	1	justice	The law defines the offence.	Kanun suçu tanımlıyor.
+offense	suç	1	justice	The court reviewed the alleged offense.	Mahkeme iddia edilen suçu inceledi.
+overturn a judgment	kararı bozmak	2	legal
+patent application	patent başvurusu	1	legal
+pay in lieu of notice	ihbar tazminatı	1	legal
+payment order	ödeme emri	1	legal
+pecuniary damage	maddi zarar	1	legal
+penalty	ceza	1	legal	The contract specifies a penalty for late delivery.	Sözleşme geç teslimat için ceza öngörüyor.
+period for appeal	kanun yoluna başvuru süresi	1	legal
+personal data breach	kişisel veri ihlali	1	legal	The company reported a personal data breach.	Şirket bir kişisel veri ihlali bildirdi.
+personal data protection	kişisel verilerin korunması	1	kvkk
+Personal Data Protection Law	Kişisel Verilerin Korunması Kanunu	1	abbreviation
+physical evidence	maddi delil	1	legal
+plea bargain	savunma pazarlığı	1	justice
+plead guilty	suçu kabul etmek	2	legal
+plead not guilty	suçlamayı reddetmek	2	legal
+power of attorney	vekâletname	1	legal	The bank asked for a power of attorney.	Banka vekâletname istedi.
+pre-trial detention	tutukluluk	1	legal
+preliminary injunction	ihtiyati tedbir	1	legal	The court granted a preliminary injunction.	Mahkeme ihtiyati tedbir kararı verdi.
+presumption of innocence	masumiyet karinesi	1	justice	The judge emphasized the presumption of innocence.	Hâkim masumiyet karinesini vurguladı.
+principle of legality	kanunilik ilkesi	1	legal
+principle of proportionality	ölçülülük ilkesi	1	legal
+prison sentence	hapis cezası	1	legal
+privacy notice	aydınlatma metni	1	legal	The website has a new privacy notice.	Sitede yeni bir aydınlatma metni var.
+privacy policy	gizlilik politikası	1	legal
+probable cause	makul sebep	1	justice
+processing of personal data	kişisel verilerin işlenmesi	1	kvkk
+prohibition of discrimination	ayrımcılık yasağı	1	echr
+prohibition of torture	işkence yasağı	1	echr
+prosecution	kovuşturma	1	justice	The report describes the prosecution stage.	Rapor kovuşturma aşamasını anlatıyor.
+prosecutor	savcı	1	justice	The prosecutor called a witness.	Savcı bir tanık çağırdı.
+protection of property	mülkiyetin korunması	1	echr
+protective order	koruma kararı	1	legal
+provisional measure	geçici tedbir	1	legal
+public defender	devlet tarafından görevlendirilen savunma avukatı	1	justice
+public hearing	aleni duruşma	1	echr
+public prosecutor	Cumhuriyet savcısı	1	legal
+punitive damages	cezalandırıcı tazminat	1	legal	The jury awarded punitive damages.	Jüri cezalandırıcı tazminata hükmetti.
+purpose limitation	amaçla sınırlılık	1	legal
+reasonable suspicion	makul şüphe	1	echr
+reasonable time	makul süre	1	echr
+reasoned judgment	gerekçeli karar	1	legal
+recognition and enforcement	tanıma ve tenfiz	1	legal
+remedy	hukuki çare	1	legal	They sought a legal remedy.	Hukuki bir çare aradılar.
+right of access	erişim hakkı	1	legal
+right of appeal	kanun yoluna başvurma hakkı	1	legal
+right of defence	savunma hakkı	1	legal
+right of way	geçit hakkı	1	legal
+right to a fair trial	adil yargılanma hakkı	1	echr	The report examines the right to a fair trial.	Rapor adil yargılanma hakkını ele alıyor.
+right to an effective remedy	etkili başvuru hakkı	1	echr	The application concerns the right to an effective remedy.	Başvuru etkili başvuru hakkıyla ilgili.
+right to be forgotten	unutulma hakkı	1	legal	The article discusses the right to be forgotten.	Makale unutulma hakkını ele alıyor.
+right to counsel	avukat yardımından yararlanma hakkı	1	legal
+right to data portability	veri taşınabilirliği hakkı	1	legal
+right to education	eğitim hakkı	1	echr
+right to erasure	silme hakkı	1	legal
+right to free elections	serbest seçim hakkı	1	echr
+right to liberty and security	özgürlük ve güvenlik hakkı	1	echr
+right to life	yaşam hakkı	1	echr
+right to marry	evlenme hakkı	1	echr
+right to object	itiraz hakkı	1	legal
+right to privacy	özel hayatın gizliliği hakkı	1	kvkk
+right to rectification	düzeltme hakkı	1	legal
+right to remain silent	susma hakkı	1	legal
+right to respect for private and family life	özel ve aile hayatına saygı hakkı	1	echr
+rule of law	hukukun üstünlüğü	1	legal	The seminar focused on the rule of law.	Seminerde hukukun üstünlüğü üzerinde duruldu.
+search warrant	arama kararı	1	justice	The judge issued a search warrant.	Hâkim arama kararı verdi.
+seat of arbitration	tahkim yeri	1	legal
+securities	menkul kıymetler	1	legal	The agreement covers several types of securities.	Anlaşma çeşitli menkul kıymetleri kapsıyor.
+security deposit	güvence bedeli	1	legal
+service of process	adli tebligat	1	legal
+settle a dispute	uyuşmazlığı çözmek	2	legal
+settlement agreement	sulh sözleşmesi	1	legal
+severability clause	bölünebilirlik maddesi	1	legal
+severance pay	kıdem tazminatı	1	legal	The employee claimed severance pay.	Çalışan kıdem tazminatı talep etti.
+sole arbitrator	tek hakem	1	legal
+special categories of personal data	özel nitelikli kişisel veriler	1	kvkk
+standard contractual clauses	standart sözleşme maddeleri	1	legal
+standard of proof	ispat ölçüsü	1	justice
+statute of limitations	zamanaşımı süresi	1	legal	The parties disputed when the statute of limitations began to run.	Taraflar zamanaşımı süresinin ne zaman işlemeye başladığı konusunda anlaşamadı.
+statutory interest	kanuni faiz	1	legal
+statutory obligation	kanuni yükümlülük	1	legal
+strict liability	kusursuz sorumluluk	1	legal	The lecture compares negligence and strict liability.	Derste ihmal ile kusursuz sorumluluk karşılaştırılıyor.
+suspended sentence	ertelenmiş ceza	1	legal
+terminate a contract	sözleşmeyi feshetmek	2	legal
+termination by mutual agreement	karşılıklı anlaşmayla sona erdirme	1	legal
+termination clause	fesih maddesi	1	legal
+termination for cause	haklı nedenle fesih	1	legal
+territorial jurisdiction	yer bakımından yetki	1	legal
+title deed	tapu senedi	1	legal
+trade secret	ticari sır	1	legal	The company treats the formula as a trade secret.	Şirket formülü ticari sır olarak saklıyor.
+trademark registration	marka tescili	1	legal
+transfer of personal data	kişisel verilerin aktarılması	1	kvkk
+unfair competition	haksız rekabet	1	legal
+unfair dismissal	haksız fesih	1	legal
+unlawfully obtained evidence	hukuka aykırı elde edilen delil	1	legal
+uphold a decision	kararı onamak	2	legal
+waive a right	bir haktan feragat etmek	2	legal
+withdraw consent	rızayı geri almak	2	legal
+withdrawal of consent	rızanın geri alınması	1	legal
+witness	tanık	1	justice	The witness answered the judge's questions.	Tanık hâkimin sorularını yanıtladı.
+witness protection	tanık koruma	1	legal	The prosecutor requested witness protection.	Savcı tanık koruma tedbiri talep etti.
+witness statement	tanık ifadesi	1	legal
+witness testimony	tanık beyanı	1	justice
+workplace harassment	iş yerinde taciz	1	legal
+written notice	yazılı bildirim	1	legal

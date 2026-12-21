@@ -36,3 +36,13 @@ Node.js 24 ve `npm ci` ile kurulum yapın. `npm run dev`, `npm test` ve `npm run
 - Vercel işlevlerine yalnızca üretilen `data/tilmac-reviewed.sqlite.gz` eklenir. Bu dosya Git'e girmez. Geri alınacak veya düzeltilecek maddeler özgün arşivden karşılaştırılabilir. Yeni bir kaynak derlenirse yayından önce aynı hazırlık adımını ve testleri çalıştırın.
 - `npm test` tam yazım, dil seçimi, çekim, öneri, örnek cümle, kategori sayfalaması ve site haritası kontrollerini çalıştırır. `npm run lint`, `npm run typecheck` ve `npm run build` uygulamanın diğer kontrolleridir.
 - `/api/health` üzerinden sözlük sürümünü ve güncel sayıları kontrol edebilirsiniz. `/api/search?q=is&lang=tr` ve `/api/search?q=is&lang=en` aynı yazımdaki iki dil seçeneğini gösterir. `/sitemap.xml` ana sayfaları ve ilk iki kaynak katmanından seçilen kelime sayfalarını listeler.
+
+## Alan sözlükleri (v6-domains)
+
+`scripts/domain-data.ts` günlük kullanım (`common`, `daily`), iş İngilizcesi (`trade`), hukuk (`law`), bilişim (`comp`) ve mühendislik (`eng`) için `data/domains/` altındaki TSV dosyalarını okur. Her satırda İngilizce terim, Türkçe karşılık, sözcük türü kodu ve kaynak kodu bulunur. Örnek varsa İngilizce ve Türkçe cümleleri son iki sütuna birlikte ekleyin. Derleme sırasında veriler yerel SQLite arşivine işlenir. Arama sırasında kaynak sitelere istek gönderilmez.
+
+- `cldr-` ile başlayan kodlar Unicode CLDR JSON 48.0.0 içindeki ölçü birimi tanımlayıcılarını veya nesne adlarının Unicode kod noktalarını belirtir. İngilizce ve Türkçe adlar aynı kimlik üzerinden eşleştirilir. Lisans `public/kaynak/unicode.txt` dosyasındadır.
+- `tcmb`, `echr`, `kvkk`, `justice`, `platform` ve `metrology` ilgili kurumun terim veya bağlam için başvuru kaynağı olduğunu gösterir. `spoken`, `office`, `legal`, `software`, `engineering` ve `abbreviation` editoryal katkılardır. Kaynak bağlantıları ve kullanım notları `/kaynaklar` sayfasındadır.
+- `public/kaynak/tatoeba-talk.txt` son noktalama işaretleri kaldırılan 299 konuşma kalıbını, `public/kaynak/tatoeba-examples.txt` ise anlamla eşleştirilen 89 özgün cümle çiftini içerir. Her iki dil için yazar ve cümle bağlantılarını koruyun. Kaynak [ManyThings](https://www.manythings.org/anki/) üzerinden alınan 13 Şubat 2026 tarihli `tur-eng.zip` arşividir (SHA-256 `ba3f28044f920aa8cd8239f7cced0d5eb7c326071185ad1343cb3be15d05306b`).
+
+Yeni kayıt ekledikten sonra `npm test` ile arşivi yeniden oluşturup her kaydın iki yönde de bulunabildiğini ve örneklerin doğru karşılığa bağlı olduğunu denetleyin.

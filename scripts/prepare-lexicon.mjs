@@ -7,8 +7,10 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { CATEGORIES } from "../src/data/seed-lexicon.ts";
 import { REVIEWED_PAIRS } from "../src/data/reviewed.ts";
-import { foldTurkish, spelling } from "../src/lib/turkish.ts";
+import { foldTurkish, spelling, sameSpelling } from "../src/lib/turkish.ts";
+import { readDomainData } from "./domain-data.ts";
 
+const { pairs: domains, supplements } = readDomainData();
 const dir = mkdtempSync(join(tmpdir(), "tilmac-build-"));
 const path = join(dir, "lexicon.sqlite");
 const output = "data/tilmac-reviewed.sqlite.gz";
@@ -18,6 +20,7 @@ const exclude = [
   ["a female given name", ["Su", "Günaydın"]], ["applewood", ["elma"]], ["waldorf salad", ["elma"]], ["bonjour", ["günaydın"]],
   ["revenue", ["kâr"]], ["renting", ["kâr"]], ["hire", ["kâr"]],
   ["benefit", ["kar"]], ["interest", ["kar"]], ["ie", ["iş"]], ["overrun", ["run"]],
+  ["remedy", ["tıp"]], ["assets", ["(çog)"]],
 ];
 const dbFile = gunzipSync(readFileSync("data/tilmac-lexicon.sqlite.gz"));
 writeFileSync(path, dbFile);
@@ -43,27 +46,60 @@ try {
   const remove = db.prepare("DELETE FROM pairs WHERE en_fold=? AND tr_clean=?");
   for (const [en, words] of exclude) for (const tr of words) remove.run(en, tr);
 
-  const lookup = db.prepare("SELECT id,en_ipa FROM pairs WHERE en_fold=? AND tr_fold=? AND tr_clean=? AND en=?");
+  // These spelling corrections preserve the lookup key. Reuse the original IDs.
+  db.exec(`
+    UPDATE pairs SET tr='hâkim', tr_clean='hâkim' WHERE en='judge' AND tr='hakim';
+    UPDATE pairs SET tr='mülakat', tr_clean='mülakat' WHERE en='interview' AND tr='mülâkat';
+    UPDATE pairs SET tr='vekâletname', tr_clean='vekâletname' WHERE en='power of attorney' AND tr='vekaletname';
+    UPDATE pairs SET tier=2 WHERE (en='court' AND tr_clean='kort')
+      OR (en='bandwidth' AND cat_id=5) OR (en='power of attorney' AND cat_id=6);
+    UPDATE pairs SET cat_id=2 WHERE en='server' AND tr_clean='hizmetçi';
+  `);
   const save = db.prepare("INSERT OR REPLACE INTO pairs VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)");
   const token = db.prepare("INSERT INTO compound_tokens VALUES (?,?,?,?)");
   const clearTokens = db.prepare("DELETE FROM compound_tokens WHERE pair_id=?");
   db.exec("CREATE INDEX idx_token_pair ON compound_tokens(pair_id)");
-  for (const pair of REVIEWED_PAIRS) {
+  const candidates = db.prepare(`SELECT * FROM pairs
+    WHERE en_fold=? AND tr_fold=? ORDER BY tier, cat_id, sort_rank, popularity DESC, id`);
+  const findPair = (en, tr) => candidates.all(foldTurkish(en), foldTurkish(tr))
+    .find(row => sameSpelling(row.en, en, "en") && sameSpelling(row.tr_clean, tr, "tr"));
+  function writePair(pair, domain = false) {
     const { en, tr, enPos, trPos, cat, rank, popularity, exEn, exTr } = pair;
     const enFold = foldTurkish(en), trFold = foldTurkish(tr);
-    const old = lookup.get(enFold, trFold, tr, en);
+    const old = domain ? findPair(en, tr) : candidates.all(enFold, trFold)
+      .find(row => row.en === en && row.tr_clean === tr);
     const category = CATEGORIES.find(c => c.slug === cat);
     if (!category || !enFold || !trFold) throw new Error("Invalid reviewed entry: " + en);
-    const { lastInsertRowid: id } = save.run(old?.id ?? null, en, enFold, enPos, old?.en_ipa ?? null,
-      tr, tr, trFold, trPos, category.id, rank, popularity, 1, exEn, exTr);
+    if (domain && old && !exEn) throw new Error("Duplicate domain pair: " + en + " / " + tr);
+    // Keep established editorial glosses, IDs and pronunciation when adding context.
+    const keep = domain && old?.tier === 1;
+    const score = keep ? old.popularity : popularity;
+    const { lastInsertRowid: id } = save.run(old?.id ?? null, en, enFold, keep ? old.en_pos : enPos, old?.en_ipa ?? null,
+      keep ? old.tr : tr, tr, trFold, keep ? old.tr_pos : trPos, keep ? old.cat_id : category.id,
+      keep ? old.sort_rank : rank, score, 1, exEn ?? null, exTr ?? null);
     if (old) clearTokens.run(id);
     for (const [lang, text] of [["en", enFold], ["tr", trFold]]) {
       if (!/[ -]/.test(text)) continue;
       for (const word of new Set(text.split(/[ -]+/))) {
-        if (word.length >= 2 && !["of","the","to","in"].includes(word)) token.run(word, lang, id, popularity);
+        if (word.length >= 2 && !["of","the","to","in"].includes(word)) token.run(word, lang, id, score);
       }
     }
   }
+
+  for (const pair of REVIEWED_PAIRS) writePair(pair);
+  const initial = db.prepare("SELECT COUNT(*) n FROM pairs").get().n;
+  for (const pair of domains) writePair(pair, true);
+  const added = db.prepare("SELECT COUNT(*) n FROM pairs").get().n - initial;
+
+  // Attach corpus examples only to the correct sense, without displacing any existing example.
+  const attach = db.prepare("UPDATE pairs SET ex_en=?, ex_tr=?, cat_id=? WHERE id=?");
+  for (const { en, tr, exEn, exTr, cat } of supplements) {
+    const row = findPair(en, tr);
+    const category = CATEGORIES.find(c => c.slug === cat);
+    if (!category || !row || row.ex_en || row.ex_tr) throw new Error("Check example target: " + en + " / " + tr);
+    attach.run(exEn, exTr, row.tier === 1 ? row.cat_id : category.id, row.id);
+  }
+  console.log("New domain pairs:", added, "existing pairs enriched:", domains.length - added + supplements.length);
 
   db.exec(`
     DROP INDEX idx_token_pair;
@@ -102,21 +138,23 @@ try {
   }
   db.exec(`
     INSERT OR REPLACE INTO meta VALUES('sitemap_count',(SELECT count(*) FROM sitemap_terms));
-    UPDATE meta SET value='v5-reviewed' WHERE key='version';
+    UPDATE meta SET value='v6-domains' WHERE key='version';
+    UPDATE meta SET value=value || ' + Tilmaç alan terimleri + Unicode CLDR 48 (Unicode-3.0) + Tatoeba / ManyThings (CC BY 2.0 FR)' WHERE key='sources';
     UPDATE meta SET value=(SELECT count(*) FROM pairs) WHERE key='pairs_count';
     UPDATE meta SET value=(SELECT count(*) * 2 FROM pairs) WHERE key='directional_senses';
     UPDATE meta SET value=(SELECT count(*) FROM headwords) WHERE key='headwords_count';
     UPDATE meta SET value=(SELECT count(*) FROM pairs WHERE ex_en IS NOT NULL AND ex_tr IS NOT NULL) WHERE key='examples_count';
     UPDATE meta SET value=(SELECT count(*) FROM pairs WHERE en_fold GLOB '*[ -]*' OR tr_fold GLOB '*[ -]*') WHERE key='compounds_count';
     COMMIT;
+    VACUUM;
   `);
   const counts = Object.fromEntries(db.prepare("SELECT key,value FROM meta").all().map(row => [row.key,row.value]));
   if (Number(counts.pairs_count) < originalCount * 0.95 || db.prepare("PRAGMA quick_check").get().quick_check !== "ok") {
     throw new Error("Lexicon validation failed");
   }
-  console.log("Reviewed lexicon:", counts.headwords_count, "headwords,", counts.pairs_count, "pairs");
+  console.log("Reviewed lexicon:", counts.headwords_count, "headwords,", counts.pairs_count, "pairs,", counts.examples_count, "examples");
   db.close();
-  writeFileSync(output + ".tmp", gzipSync(readFileSync(path)));
+  writeFileSync(output + ".tmp", gzipSync(readFileSync(path), { level: 7 }));
   renameSync(output + ".tmp", output);
 } finally {
   rmSync(dir, { recursive: true, force: true });

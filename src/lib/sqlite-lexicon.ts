@@ -3,7 +3,7 @@ import os from "node:os";
 import path from "node:path";
 import zlib from "node:zlib";
 import { CATEGORIES, POS_MAP, type CategoryDef, type LanguageCode, type PosCode } from "@/data/seed-lexicon";
-import { foldTurkish, sameSpelling, spelling } from "./turkish";
+import { foldTurkish, lookupText, sameSpelling, spelling } from "./turkish";
 
 interface SqliteStatement {
   all(...params: unknown[]): Record<string, unknown>[];
@@ -113,7 +113,7 @@ function resolveSqlitePath(): string | null {
   const stat = fs.statSync(/*turbopackIgnore: true*/ gzPath);
   const tmpTarget = path.join(
     os.tmpdir(),
-    `tilmac-lexicon-v5-${stat.size}-${Math.trunc(stat.mtimeMs)}.sqlite`
+    `tilmac-lexicon-v6-${stat.size}-${Math.trunc(stat.mtimeMs)}.sqlite`
   );
   if (fs.existsSync(/*turbopackIgnore: true*/ tmpTarget)) {
     return tmpTarget;
@@ -443,7 +443,9 @@ export function sqliteAutocomplete(
     }
   };
   append([...exact, ...exactPrefix]);
-  if (results.length < limit && prefixFold.length >= 3) {
+  // Avoid a full dictionary scan once a multi-word prefix has indexed matches.
+  // Keep the infix fallback for individual words and otherwise empty results.
+  if (results.length < limit && prefixFold.length >= 3 && (!results.length || !prefixFold.includes(" "))) {
     append(_stmts.autocompleteContains.all(`% ${prefixFold}%`, limit * 2).map(mapHeadword));
   }
   return results;
@@ -571,7 +573,7 @@ export function sqliteGetCategoryCatalog(): SqliteCategorySummary[] | null {
 export function sqliteCategoryLetters(id: number): Record<string, number> {
   const db = getSqliteDb();
   if (!db) return {};
-  const rows = getSqliteLexiconStats()?.version === "v5-reviewed"
+  const rows = db.prepare("SELECT 1 FROM sqlite_schema WHERE name='category_letters'").get()
     ? db.prepare("SELECT letter, n FROM category_letters WHERE cat_id=?").all(id)
     : db.prepare("SELECT upper(substr(en_fold,1,1)) letter, count(*) n FROM pairs WHERE cat_id=? GROUP BY letter").all(id);
   return Object.fromEntries(rows.map(row => [String(row.letter), Number(row.n)]));
@@ -617,7 +619,7 @@ export function sqliteGetCategoryEntries(
   const whereParts = ["cat_id = ?"];
   const params: unknown[] = [category.id];
 
-  const qFold = options?.query ? foldTurkish(options.query) : "";
+  const qFold = options?.query ? foldTurkish(lookupText(options.query)) : "";
   if (qFold) {
     whereParts.push("(en_fold LIKE ? OR tr_fold LIKE ?)");
     params.push(`%${qFold}%`, `%${qFold}%`);

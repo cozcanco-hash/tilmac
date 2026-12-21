@@ -78,9 +78,9 @@ export default function RootLayout({
               <span className="footer-sep" aria-hidden="true">
                 ·
               </span>
-              <span>
-                Açık kaynak derlem: Wiktionary (CC BY-SA 4.0), FreeDict, Tatoeba (CC BY 2.0)
-              </span>
+              <a href="/kaynaklar" style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                Kaynaklar ve lisanslar
+              </a>
             </span>
 
             <span className="footer-shortcuts" aria-label="Klavye kısayolları">

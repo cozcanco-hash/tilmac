@@ -28,6 +28,11 @@ export default async function sitemap({ id }: { id: Promise<string> }): Promise<
       priority: 0.9,
     },
     {
+      url: `${SITE_URL}/kaynaklar`,
+      changeFrequency: "monthly",
+      priority: 0.4,
+    },
+    {
       url: `${SITE_URL}/baglam`,
       changeFrequency: "weekly",
       priority: 0.9,

@@ -1,0 +1,407 @@
+en	tr	pos	source	example_en	example_tr
+account statement	hesap özeti	1	office
+accounts payable	ticari borçlar	1	office
+accounts receivable	ticari alacaklar	1	office
+accrued interest	birikmiş faiz	1	tcmb
+action item	yapılacak iş	1	office	Each action item has an owner.	Yapılacak her işin bir sorumlusu var.
+action plan	eylem planı	1	office
+advance payment	avans	1	tcmb
+after-sales service	satış sonrası hizmet	1	office
+agenda	gündem	1	office	What is on today's agenda?	Bugünün gündeminde ne var?
+ahead of schedule	takvimin ilerisinde	3	office
+annual general meeting	olağan genel kurul toplantısı	1	office
+annual leave	yıllık izin	1	office	I'm on annual leave next week.	Gelecek hafta yıllık izindeyim.
+annual report	faaliyet raporu	1	office
+annual revenue	yıllık gelir	1	office
+approval process	onay süreci	1	office
+as agreed	anlaştığımız üzere	7	office
+as discussed	görüştüğümüz üzere	7	office	As discussed, the new prices apply from June.	Görüştüğümüz üzere yeni fiyatlar hazirandan itibaren geçerli.
+as requested	talep ettiğiniz üzere	7	office
+as soon as possible	mümkün olan en kısa sürede	7	office
+assets	varlıklar	1	office	We listed the company's assets.	Şirketin varlıklarını listeledik.
+at your earliest convenience	size uygun olan en kısa zamanda	7	office
+automatic reply	otomatik yanıt	1	office
+B2B	işletmeler arası ticaret	1	abbreviation
+B2C	işletmeden tüketiciye ticaret	1	abbreviation
+balance of payments	ödemeler dengesi	1	tcmb	The report examines the balance of payments.	Rapor ödemeler dengesini inceliyor.
+balance sheet	bilanço	1	office	The loan appears on our balance sheet.	Kredi bilançomuzda yer alıyor.
+bank transfer	banka havalesi	1	office
+bar chart	çubuk grafiği	1	cldr-1F4CA
+base effect	baz etkisi	1	tcmb
+basis point	baz puan	1	tcmb	One basis point equals one hundredth of a percentage point.	Bir baz puan, bir yüzde puanın yüzde birine eşittir.
+bear market	ayı piyasası	1	tcmb	Share prices fell during the bear market.	Ayı piyasasında hisse fiyatları düştü.
+behind schedule	takvimin gerisinde	3	office
+best regards	saygılarımla	7	office	Best regards, Ayşe	Saygılarımla, Ayşe
+bid-ask spread	alış-satış farkı	1	tcmb
+billing address	fatura adresi	1	office
+board meeting	yönetim kurulu toplantısı	1	office
+brand awareness	marka bilinirliği	1	office
+break even	başabaş noktasına ulaşmak	2	office
+break-even point	başabaş noktası	1	office	The café reached its break-even point in July.	Kafe temmuzda başabaş noktasına ulaştı.
+briefing note	bilgi notu	1	office
+bring the meeting forward	toplantıyı öne almak	2	office
+budget	bütçe	1	office	We agreed on a budget.	Bir bütçe üzerinde anlaştık.
+budget allocation	bütçe tahsisi	1	office
+budget overrun	bütçe aşımı	1	office
+budget variance	bütçe sapması	1	office
+bulk order	toplu sipariş	1	office
+bull market	boğa piyasası	1	tcmb	The bull market lasted two years.	Boğa piyasası iki yıl sürdü.
+business case	iş gerekçesi	1	office
+business continuity plan	iş sürekliliği planı	1	office
+business development	iş geliştirme	1	office
+business hours	mesai saatleri	1	office
+business model	iş modeli	1	office	Our business model relies on subscriptions.	İş modelimiz aboneliklere dayanıyor.
+business partner	iş ortağı	1	office
+business requirements	iş gereksinimleri	1	office
+business trip	iş seyahati	1	office
+by close of business	mesai bitimine kadar	7	office
+by the end of the day	gün sonuna kadar	7	office	Please send the draft by the end of the day.	Lütfen taslağı gün sonuna kadar gönderin.
+calendar invite	takvim daveti	1	office
+call option	alım opsiyonu	1	tcmb
+cancel an order	siparişi iptal etmek	2	office
+capital expenditure	sermaye harcaması	1	office	The board approved next year's capital expenditure.	Yönetim kurulu gelecek yılın sermaye harcamasını onayladı.
+capital increase	sermaye artırımı	1	office
+capital market	sermaye piyasası	1	tcmb	The report covers recent capital market trends.	Rapor sermaye piyasasındaki son eğilimleri ele alıyor.
+cash flow statement	nakit akış tablosu	1	office	Please attach the latest cash flow statement.	Lütfen son nakit akış tablosunu ekleyin.
+central bank independence	merkez bankası bağımsızlığı	1	tcmb
+central bank intervention	merkez bankası müdahalesi	1	tcmb
+CEO	icra kurulu başkanı	1	abbreviation
+CFO	finans direktörü	1	abbreviation
+chair a meeting	toplantıya başkanlık etmek	2	office
+churn rate	müşteri kayıp oranı	1	office
+competitive advantage	rekabet avantajı	1	office
+compound interest rate	bileşik faiz oranı	1	tcmb
+confirm receipt	teslim alındığını teyit etmek	2	office
+consumer price index	tüketici fiyat endeksi	1	tcmb
+contact details	iletişim bilgileri	1	office	Please update your contact details.	Lütfen iletişim bilgilerinizi güncelleyin.
+contingency plan	acil durum planı	1	office
+conversion rate	dönüşüm oranı	1	office
+core inflation	çekirdek enflasyon	1	tcmb	The chart shows the change in core inflation.	Grafik çekirdek enflasyondaki değişimi gösteriyor.
+cost estimate	maliyet tahmini	1	office
+cost of goods sold	satılan malın maliyeti	1	office	The cost of goods sold rose in June.	Haziranda satılan malın maliyeti arttı.
+cost reduction	maliyet azaltma	1	office
+country risk	ülke riski	1	tcmb
+cover letter	ön yazı	1	office
+credit crunch	kredi arzı daralması	1	tcmb
+credit limit	kredi limiti	1	office
+credit risk	kredi riski	1	tcmb
+critical path	kritik yol	1	office
+cross rate	çapraz kur	1	tcmb
+CTO	teknoloji direktörü	1	abbreviation
+currency in circulation	dolaşımdaki para	1	tcmb
+currency risk	kur riski	1	tcmb
+current account	cari işlemler hesabı	1	tcmb
+current assets	dönen varlıklar	1	office
+current exchange rate	cari kur	1	tcmb
+current liabilities	kısa vadeli yükümlülükler	1	office
+customer acquisition	müşteri edinme	1	office
+customer acquisition cost	müşteri edinme maliyeti	1	office	The campaign lowered our customer acquisition cost.	Kampanya müşteri edinme maliyetimizi düşürdü.
+customer feedback	müşteri geri bildirimi	1	office
+customer lifetime value	müşteri yaşam boyu değeri	1	office
+customer retention	müşteriyi elde tutma	1	office
+customer satisfaction	müşteri memnuniyeti	1	office
+customer support	müşteri desteği	1	office
+cut costs	maliyetleri düşürmek	2	office
+deadline	son teslim tarihi	1	office	The deadline is next Friday.	Son teslim tarihi gelecek cuma.
+decision maker	karar verici	1	office
+deliverables	proje çıktıları	1	office	The agreement lists all deliverables.	Anlaşmada tüm proje çıktıları sıralanıyor.
+delivery	teslimat	1	office	Delivery is free on Fridays.	Cuma günleri teslimat ücretsizdir.
+delivery address	teslimat adresi	1	office
+delivery time	teslim süresi	1	office
+deposit	depozito	1	office	We paid a deposit for the apartment.	Daire için depozito ödedik.
+direct report	doğrudan bağlı çalışan	1	office
+disinflation	dezenflasyon	1	tcmb
+does that work for you	bu size uygun mu	7	office
+due date	son ödeme tarihi	1	office
+early redemption	erken itfa	1	tcmb
+economic confidence index	ekonomik güven endeksi	1	tcmb
+efficient market hypothesis	etkin piyasa hipotezi	1	tcmb
+electronic money	elektronik para	1	tcmb
+electronic money institution	elektronik para kuruluşu	1	tcmb
+email attachment	e-posta eki	1	office
+email thread	e-posta yazışma zinciri	1	office
+employee benefits	çalışanlara sağlanan yan haklar	1	office
+employee onboarding	işe uyum süreci	1	office
+employee retention	çalışanları elde tutma	1	office
+entrepreneur	girişimci	1	office	The entrepreneur founded two companies.	Girişimci iki şirket kurdu.
+estimated completion date	tahmini tamamlanma tarihi	1	office
+estimated delivery date	tahmini teslim tarihi	1	office
+executive summary	yönetici özeti	1	office
+expense reimbursement	masraf iadesi	1	office
+expense report	masraf raporu	1	office
+extend the deadline	son teslim tarihini uzatmak	2	office
+extension request	süre uzatma talebi	1	office
+feasibility study	fizibilite çalışması	1	office
+file cabinet	dosya dolabı	1	cldr-1F5C4
+file folder	dosya klasörü	1	cldr-1F4C1
+final approval	nihai onay	1	office
+financial literacy	finansal okuryazarlık	1	tcmb	The school offers a financial literacy course.	Okulda finansal okuryazarlık dersi veriliyor.
+financial stability	finansal istikrar	1	tcmb
+financial statements	finansal tablolar	1	office
+fiscal quarter	mali çeyrek	1	office
+fiscal year	mali yıl	1	office	Our fiscal year ends in March.	Mali yılımız martta sona eriyor.
+fixed assets	duran varlıklar	1	office
+flexible working hours	esnek çalışma saatleri	1	office
+floating exchange rate regime	dalgalı kur rejimi	1	tcmb
+follow-up email	takip e-postası	1	office
+follow-up meeting	takip toplantısı	1	office	Can we schedule a follow-up meeting for Friday?	Cuma gününe bir takip toplantısı planlayabilir miyiz?
+for your approval	onayınıza	7	office
+for your information	bilginize	7	office	For your information, the meeting starts at ten.	Bilginize, toplantı saat onda başlayacak.
+for your review	incelemeniz için	7	office
+foreign trade balance	dış ticaret dengesi	1	tcmb
+free cash flow	serbest nakit akışı	1	office	Free cash flow improved in the second quarter.	İkinci çeyrekte serbest nakit akışı iyileşti.
+funding round	yatırım turu	1	office
+get back to someone	birine geri dönüş yapmak	2	office
+give notice	fesih bildiriminde bulunmak	2	office
+gross domestic product	gayri safi yurt içi hasıla	1	tcmb
+gross national product	gayri safi milli hasıla	1	tcmb
+gross profit	brüt kâr	1	office
+gross profit margin	brüt kâr marjı	1	office
+gross salary	brüt maaş	1	office
+handover meeting	devir teslim toplantısı	1	office
+handover notes	devir teslim notları	1	office
+hedging	riskten korunma	1	tcmb
+hiring	işe alım	1	office	Hiring starts next month.	İşe alım gelecek ay başlıyor.
+house price index	konut fiyat endeksi	1	tcmb
+HR	insan kaynakları	1	abbreviation
+human resources	insan kaynakları	1	office	Send the form to human resources.	Formu insan kaynaklarına gönderin.
+human resources department	insan kaynakları departmanı	1	office
+hybrid work	hibrit çalışma	1	office
+I look forward to hearing from you	yanıtınızı bekliyorum	7	office	I look forward to hearing from you about the role.	Pozisyonla ilgili yanıtınızı bekliyorum.
+in stock	stokta mevcut	3	office
+income statement	gelir tablosu	1	office	The income statement shows a small profit.	Gelir tablosunda küçük bir kâr görünüyor.
+independent audit	bağımsız denetim	1	office
+inflation expectations	enflasyon beklentileri	1	tcmb
+inflation forecast	enflasyon tahmini	1	tcmb
+inflation risk premium	enflasyon risk primi	1	tcmb
+inflation target	enflasyon hedefi	1	tcmb
+inflation targeting	enflasyon hedeflemesi	1	tcmb
+installment plan	taksit planı	1	office
+interbank money market	bankalararası para piyasası	1	tcmb
+interest rate	faiz oranı	1	tcmb	Is the interest rate fixed?	Faiz oranı sabit mi?
+internal audit	iç denetim	1	office
+internship	staj	1	office	I applied for a summer internship.	Yaz stajı için başvurdum.
+interview	mülakat	1	office	My interview lasted an hour.	Mülakatım bir saat sürdü.
+inventory	envanter	1	office	We check our inventory every Friday.	Her cuma envanterimizi kontrol ediyoruz.
+inventory turnover	stok devir hızı	1	office	We track inventory turnover each month.	Stok devir hızını her ay takip ediyoruz.
+invoice amount	fatura tutarı	1	office
+invoice date	fatura tarihi	1	office
+invoice number	fatura numarası	1	office
+issue an invoice	fatura düzenlemek	2	office
+job application	iş başvurusu	1	office	Did you get my job application?	İş başvurum elinize ulaştı mı?
+job description	görev tanımı	1	office
+job interview	iş görüşmesi	1	office	I have a job interview on Monday.	Pazartesi bir iş görüşmem var.
+job offer	iş teklifi	1	office
+job posting	iş ilanı	1	office
+keep someone in the loop	birini gelişmelerden haberdar etmek	2	office
+key account manager	kilit müşteri yöneticisi	1	office
+key performance indicator	temel performans göstergesi	1	office	Delivery time is a key performance indicator for our team.	Teslim süresi ekibimiz için temel bir performans göstergesidir.
+kick-off meeting	proje başlangıç toplantısı	1	office
+kickoff meeting	proje başlangıç toplantısı	1	office
+kind regards	saygılarımla	7	office
+KPI	temel performans göstergesi	1	abbreviation	We track each KPI on a dashboard.	Her temel performans göstergesini bir panelde izliyoruz.
+late payment	gecikmiş ödeme	1	office
+late payment fee	gecikme bedeli	1	office
+leave request	izin talebi	1	office
+lender of last resort	nihai kredi mercii	1	tcmb
+line manager	doğrudan bağlı olunan yönetici	1	office
+liquidity risk	likidite riski	1	tcmb
+lump sum payment	toplu ödeme	1	office
+make an offer	teklifte bulunmak	2	office
+market entry	pazara giriş	1	office
+market interest rate	piyasa faiz oranı	1	tcmb
+market research	pazar araştırması	1	office
+market share	pazar payı	1	office	Our market share grew last year.	Geçen yıl pazar payımız arttı.
+meet a deadline	teslim tarihine yetişmek	2	office	We hired extra staff to meet a deadline.	Teslim tarihine yetişmek için ek personel aldık.
+meeting agenda	toplantı gündemi	1	office
+meeting invitation	toplantı daveti	1	office
+meeting minutes	toplantı tutanağı	1	office	I'll send the meeting minutes this afternoon.	Toplantı tutanağını öğleden sonra göndereceğim.
+memo	not	1	cldr-1F4DD
+minimum order quantity	asgari sipariş miktarı	1	office	The minimum order quantity is fifty boxes.	Asgari sipariş miktarı elli kutudur.
+minimum viable product	asgari uygulanabilir ürün	1	office
+minutes of the meeting	toplantı tutanağı	1	office
+miss a deadline	teslim tarihini kaçırmak	2	office
+monetary policy	para politikası	1	tcmb	The committee discussed monetary policy.	Komite para politikasını görüştü.
+monetary transmission mechanism	parasal aktarım mekanizması	1	tcmb
+money market	para piyasası	1	tcmb
+monthly recurring revenue	aylık tekrarlayan gelir	1	office
+net income	net gelir	1	office
+net profit margin	net kâr marjı	1	office
+net salary	net maaş	1	office
+net working capital	net işletme sermayesi	1	office
+offer letter	iş teklifi mektubu	1	office
+office building	ofis binası	1	cldr-1F3E2
+on track	planlandığı gibi ilerleyen	3	office
+onboarding process	işe uyum süreci	1	office
+one-on-one meeting	bire bir görüşme	1	office
+open issue	çözüme kavuşmamış konu	1	office
+open market operations	açık piyasa işlemleri	1	tcmb
+operating cash flow	faaliyetlerden kaynaklanan nakit akışı	1	office
+operating expenses	faaliyet giderleri	1	office
+operating profit	faaliyet kârı	1	office
+operational risk	operasyonel risk	1	tcmb
+order confirmation	sipariş onayı	1	office
+order number	sipariş numarası	1	office
+order tracking	sipariş takibi	1	office
+organizational chart	organizasyon şeması	1	office
+out of office	ofis dışında	7	office
+out of stock	stokta kalmamış	3	office
+out-of-office message	ofis dışı otomatik yanıtı	1	office
+output gap	çıktı açığı	1	tcmb
+outsourcing	dış kaynak kullanımı	1	office	We discussed the cost of outsourcing.	Dış kaynak kullanımının maliyetini tartıştık.
+outstanding balance	ödenmemiş bakiye	1	office
+outstanding invoice	ödenmemiş fatura	1	office
+over budget	bütçeyi aşan	3	office
+overdue invoice	vadesi geçmiş fatura	1	office	We sent a reminder about the overdue invoice.	Vadesi geçmiş fatura için bir hatırlatma gönderdik.
+overtime pay	fazla mesai ücreti	1	office
+paid leave	ücretli izin	1	office
+parental leave	ebeveyn izni	1	office
+partial payment	kısmi ödeme	1	office
+pay in advance	peşin ödemek	2	office
+pay slip	maaş bordrosu	1	office
+payment due date	son ödeme tarihi	1	office	The payment due date is printed in bold.	Son ödeme tarihi kalın harflerle yazılmış.
+payment institution	ödeme kuruluşu	1	tcmb
+payment reminder	ödeme hatırlatması	1	office
+payment schedule	ödeme planı	1	office
+payment system	ödeme sistemi	1	tcmb
+payment terms	ödeme koşulları	1	office	Our payment terms are listed on the invoice.	Ödeme koşullarımız faturada belirtilmiştir.
+payroll	maaş bordrosu	1	office	Check the payroll for errors.	Maaş bordrosunda hata olup olmadığını kontrol edin.
+payroll tax	ücret üzerinden alınan vergi	1	office
+pending approval	onay bekliyor	7	office
+performance appraisal	performans değerlendirmesi	1	office
+performance bonus	performans primi	1	office
+performance review	performans değerlendirmesi	1	office
+place an order	sipariş vermek	2	office
+please confirm receipt	lütfen teslim aldığınızı teyit edin	7	office
+please find attached	ekte bulabilirsiniz	7	office	Please find attached our revised offer.	Güncel teklifimizi ekte bulabilirsiniz.
+please keep me posted	lütfen beni gelişmelerden haberdar edin	7	office
+please let me know	lütfen bana haber verin	7	office
+point of contact	irtibat kişisi	1	office
+postpone a meeting	toplantıyı ertelemek	2	office
+price quotation	fiyat teklifi	1	office
+price quote	fiyat teklifi	1	office
+price stability	fiyat istikrarı	1	tcmb
+pricing strategy	fiyatlandırma stratejisi	1	office	We revised our pricing strategy.	Fiyatlandırma stratejimizi gözden geçirdik.
+primary income account	birincil gelir hesabı	1	tcmb
+primary market	birincil piyasa	1	tcmb
+pro forma invoice	proforma fatura	1	office
+probationary period	deneme süresi	1	office	My probationary period ends in May.	Deneme sürem mayısta bitiyor.
+procurement	satın alma	1	office	Our procurement team requested three quotes.	Satın alma ekibimiz üç fiyat teklifi istedi.
+procurement process	satın alma süreci	1	office
+product launch	ürün lansmanı	1	office
+profit and loss statement	kâr ve zarar tablosu	1	office
+proforma invoice	proforma fatura	1	office	Please send a proforma invoice before shipment.	Lütfen sevkiyattan önce proforma fatura gönderin.
+progress report	ilerleme raporu	1	office
+project charter	proje başlatma belgesi	1	office
+project deliverable	proje çıktısı	1	office
+project manager	proje yöneticisi	1	office
+project milestone	proje kilometre taşı	1	office
+project scope	proje kapsamı	1	office
+project sponsor	proje sponsoru	1	office
+project timeline	proje takvimi	1	office
+proof of concept	kavram kanıtlama	1	office
+prospective customer	potansiyel müşteri	1	office
+purchase requisition	satın alma talebi	1	office
+quantitative easing	nicel genişleme	1	tcmb
+quantity discount	miktar indirimi	1	office
+quotation	fiyat teklifi	1	office	The quotation is valid for one week.	Fiyat teklifi bir hafta geçerlidir.
+quote	fiyat teklifi	1	office	Can you send us a quote?	Bize fiyat teklifi gönderebilir misiniz?
+raise capital	sermaye toplamak	2	office
+reach an agreement	anlaşmaya varmak	2	office
+real effective exchange rate	reel efektif döviz kuru	1	tcmb
+real interest rate	reel faiz oranı	1	tcmb
+real time gross settlement	gerçek zamanlı brüt mutabakat	1	tcmb
+receipt	makbuz	1	office	Please keep the receipt.	Lütfen makbuzu saklayın.
+recruitment	işe alım	1	office	We handle recruitment internally.	İşe alımı kendi bünyemizde yürütüyoruz.
+recurring meeting	düzenli tekrarlanan toplantı	1	office
+recurring revenue	tekrarlayan gelir	1	office
+refund	para iadesi	1	office	I requested a refund.	Para iadesi talep ettim.
+remote work	uzaktan çalışma	1	office
+reorder point	yeniden sipariş noktası	1	office
+request for information	bilgi talebi	1	office
+request for proposal	teklif çağrısı	1	office
+request for quotation	fiyat teklifi talebi	1	office	We sent a request for quotation to three suppliers.	Üç tedarikçiye fiyat teklifi talebi gönderdik.
+reschedule	yeniden planlamak	2	office	We need to reschedule the interview.	Mülakatı yeniden planlamamız gerekiyor.
+reschedule a meeting	toplantının zamanını değiştirmek	2	office	I need to reschedule a meeting with a client.	Bir müşteriyle yapacağım toplantının zamanını değiştirmem gerekiyor.
+resource allocation	kaynak tahsisi	1	office
+retained earnings	geçmiş yıl kârları	1	office
+return on investment	yatırım getirisi	1	office	How do you measure return on investment?	Yatırım getirisini nasıl ölçüyorsunuz?
+RFP	teklif çağrısı	1	abbreviation
+RFQ	fiyat teklifi talebi	1	abbreviation
+risk appetite	risk iştahı	1	tcmb	The survey measures investors' risk appetite.	Anket yatırımcıların risk iştahını ölçüyor.
+risk premium	risk primi	1	tcmb
+ROI	yatırım getirisi	1	abbreviation	We compared the ROI of both projects.	İki projenin yatırım getirisini karşılaştırdık.
+safety stock	emniyet stoku	1	office
+salary	maaş	1	office	They offered a higher salary.	Daha yüksek bir maaş teklif ettiler.
+salary expectation	maaş beklentisi	1	office
+salary range	maaş aralığı	1	office
+sales forecast	satış tahmini	1	office	The sales forecast covers six months.	Satış tahmini altı aylık dönemi kapsıyor.
+sales pipeline	satış fırsatları havuzu	1	office
+sales representative	satış temsilcisi	1	office
+sales target	satış hedefi	1	office
+schedule a meeting	toplantı planlamak	2	office
+scheduling conflict	takvim çakışması	1	office
+scope creep	kontrolsüz kapsam genişlemesi	1	office
+scope of work	işin kapsamı	1	office	Installation is outside the scope of work.	Kurulum işin kapsamı dışında.
+secondary market	ikincil piyasa	1	tcmb
+seed funding	başlangıç finansmanı	1	office
+senior management	üst yönetim	1	office
+settle an invoice	faturayı ödemek	2	office
+shadow banking	gölge bankacılık	1	tcmb
+shareholder equity	özkaynak	1	office
+shift schedule	vardiya çizelgesi	1	office
+shipping costs	kargo masrafları	1	office
+short position	açık pozisyon	1	tcmb
+short selling	açığa satış işlemi	1	tcmb
+sick leave	hastalık izni	1	office	Our manager is on sick leave.	Müdürümüz hastalık izninde.
+simple interest rate	basit faiz oranı	1	tcmb
+spiral calendar	spiral takvim	1	cldr-1F5D3
+spiral notepad	spiral not defteri	1	cldr-1F5D2
+spot market	spot piyasa	1	tcmb
+staff turnover	personel devir hızı	1	office
+stand-up meeting	ayaküstü toplantı	1	office
+starting salary	başlangıç maaşı	1	office
+startup	girişim	1	office	She joined a startup last year.	Geçen yıl bir girişime katıldı.
+statement of work	iş tanımı belgesi	1	office
+status meeting	durum değerlendirme toplantısı	1	office
+status update	durum güncellemesi	1	office
+stock level	stok seviyesi	1	office
+subject line	konu satırı	1	office
+submission deadline	son teslim tarihi	1	office
+submit a proposal	teklif sunmak	2	office
+subscription	abonelik	1	office	You can renew your subscription online.	Aboneliğinizi internet üzerinden yenileyebilirsiniz.
+supplier	tedarikçi	1	office	The supplier confirmed our order.	Tedarikçi siparişimizi onayladı.
+supplier evaluation	tedarikçi değerlendirmesi	1	office
+supply chain management	tedarik zinciri yönetimi	1	office
+systemic risk	sistemik risk	1	tcmb
+take minutes	toplantı tutanağı tutmak	2	office
+take time off	izin almak	2	office
+target audience	hedef kitle	1	office
+target date	hedef tarih	1	office
+team leader	ekip lideri	1	office
+team meeting	ekip toplantısı	1	office
+tear-off calendar	koparmalı takvim	1	cldr-1F4C6
+terms of payment	ödeme koşulları	1	office
+terms of trade	dış ticaret hadleri	1	tcmb
+thank you for your prompt reply	hızlı yanıtınız için teşekkür ederim	7	office
+thank you for your time	zaman ayırdığınız için teşekkür ederim	7	office
+time slot	zaman aralığı	1	office	Which time slot works for you?	Hangi zaman aralığı size uygun?
+transaction fee	işlem ücreti	1	office
+travel allowance	seyahat ödeneği	1	office
+travel expenses	seyahat giderleri	1	office
+turnaround time	işin tamamlanma süresi	1	office
+unit labour cost	birim işgücü maliyeti	1	tcmb
+unit price	birim fiyat	1	office
+unpaid leave	ücretsiz izin	1	office
+validity period	geçerlilik süresi	1	office
+value at risk	riske maruz değer	1	tcmb
+value proposition	değer önerisi	1	office
+velocity of money	paranın dolaşım hızı	1	tcmb
+venture capital	girişim sermayesi	1	office	The company raised venture capital last year.	Şirket geçen yıl girişim sermayesi topladı.
+weekly update	haftalık bilgilendirme	1	office
+work breakdown structure	iş kırılım yapısı	1	office
+work overtime	fazla mesai yapmak	2	office
+working capital	işletme sermayesi	1	office	The new orders require more working capital.	Yeni siparişler için daha fazla işletme sermayesi gerekiyor.
+working day	iş günü	1	office	We ship orders the next working day.	Siparişleri bir sonraki iş günü kargoya veriyoruz.
+workload	iş yükü	1	office
+written confirmation	yazılı teyit	1	office

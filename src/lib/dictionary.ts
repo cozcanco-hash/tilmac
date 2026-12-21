@@ -13,6 +13,7 @@ import {
 } from "@/data/seed-lexicon";
 import {
   foldTurkish,
+  lookupText,
   guessFoldedStems,
   stringSimilarity,
   toTurkishLower,
@@ -875,7 +876,7 @@ export async function searchDictionary(
   rawQuery: string,
   language?: LanguageCode
 ): Promise<DictionarySearchResult> {
-  const trimmed = rawQuery.trim();
+  const trimmed = lookupText(rawQuery);
   if (!trimmed) {
     return {
       query: "",
@@ -1164,6 +1165,7 @@ export async function autocompleteTerms(
   rawPrefix: string,
   limit = 8
 ): Promise<AutocompleteItem[]> {
+  rawPrefix = lookupText(rawPrefix);
   const prefixFold = foldTurkish(rawPrefix);
   if (!prefixFold) return [];
 
