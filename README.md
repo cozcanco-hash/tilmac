@@ -27,3 +27,12 @@ npm run db:push
 npm run db:seed
 npm run dev
 ```
+
+## Yerel sözlük ve yayın doğrulaması
+
+Node.js 24 ve `npm ci` ile kurulum yapın. `npm run dev`, `npm test` ve `npm run build` öncesinde `npm run lexicon` otomatik çalışır. Neon ve Redis tanımlanmadan da SQLite ile arama yapılabilir.
+
+- `data/tilmac-lexicon.sqlite.gz` özgün arşivdir. `scripts/prepare-lexicon.mjs` bu arşivi geçici dizinde açar. Parantezi bozuk satırları, tek başına çeviri oluşturmayan yönlendirmeleri ve belirlenen yanlış çiftleri ayırır. `src/data/reviewed.ts` içindeki örnekli maddeleri uygular. Başlıkları, harf sayılarını ve site haritalarını yeniden hesaplar.
+- Vercel işlevlerine yalnızca üretilen `data/tilmac-reviewed.sqlite.gz` eklenir. Bu dosya Git'e girmez. Geri alınacak veya düzeltilecek maddeler özgün arşivden karşılaştırılabilir. Yeni bir kaynak derlenirse yayından önce aynı hazırlık adımını ve testleri çalıştırın.
+- `npm test` tam yazım, dil seçimi, çekim, öneri, örnek cümle, kategori sayfalaması ve site haritası kontrollerini çalıştırır. `npm run lint`, `npm run typecheck` ve `npm run build` uygulamanın diğer kontrolleridir.
+- `/api/health` üzerinden sözlük sürümünü ve güncel sayıları kontrol edebilirsiniz. `/api/search?q=is&lang=tr` ve `/api/search?q=is&lang=en` aynı yazımdaki iki dil seçeneğini gösterir. `/sitemap.xml` ana sayfaları ve ilk iki kaynak katmanından seçilen kelime sayfalarını listeler.

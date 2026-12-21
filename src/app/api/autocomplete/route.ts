@@ -25,11 +25,11 @@ export async function GET(request: NextRequest) {
   }
 
   const prefixFold = foldTurkish(q).slice(0, 32);
-  const cacheKey = `tilmac:ac:v1:${prefixFold}`;
+  const cacheKey = `tilmac:ac:v2:${q.normalize("NFC").slice(0, 120)}`;
   const redis = getRedis();
 
   try {
-    if (redis && prefixFold) {
+    if (redis && q.length <= 120 && prefixFold) {
       const cached = await redis.get<AutocompleteItem[]>(cacheKey);
       if (cached) {
         metric("autocomplete.queries", 1, {
@@ -53,7 +53,7 @@ export async function GET(request: NextRequest) {
 
     const items = await autocompleteTerms(q, 8);
 
-    if (redis && prefixFold && items.length > 0) {
+    if (redis && q.length <= 120 && prefixFold && items.length > 0) {
       redis.set(cacheKey, items, { ex: 3600 }).catch(() => {});
     }
 

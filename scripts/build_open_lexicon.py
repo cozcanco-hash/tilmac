@@ -254,7 +254,7 @@ def strip_parens(text: str) -> str:
 
 
 def is_valid_term(text: str, max_len: int = 68, max_words: int = 7) -> bool:
-    if not text or len(text) < 2 or len(text) > max_len:
+    if not text or (len(text) < 2 and text not in {"I", "a", "o"}) or len(text) > max_len:
         return False
     if BAD_CHAR_RE.search(text) or DIGIT_HEAVY_RE.search(text):
         return False
@@ -421,7 +421,7 @@ def main():
             return
         en_f = fold_tr(en_c)
         tr_f = fold_tr(tr_clean)
-        if not en_f or not tr_f or len(en_f) < 2 or len(tr_f) < 2:
+        if not en_f or not tr_f or (len(en_f) < 2 and en_c not in {"I", "a"}) or (len(tr_f) < 2 and tr_c != "o"):
             return
         # Skip trivial identical proper-noun copies unless curated
         if tier >= 3 and en_f == tr_f and len(en_f) > 3 and en_c[0].isupper():
@@ -441,7 +441,7 @@ def main():
         if cat_id == 4 and en_pos == 2:
             en_pos = 5
 
-        key = (en_f, tr_f)
+        key = (en_c.lower(), tr_clean.replace("I", "ı").replace("İ", "i").lower())
         existing = pairs.get(key)
         if existing is None:
             pairs[key] = {
@@ -983,11 +983,11 @@ def main():
             compounds_total += 1
 
         cat_tr = cat_id_to_tr.get(p["cat_id"], "Genel")
-        ek = ("en", p["en_fold"])
+        ek = ("en", p["en"].lower())
         if ek not in headword_map or p["pop"] > headword_map[ek][6]:
             headword_map[ek] = ("en", p["en"], p["en_fold"], p["en_pos"], p["tr_clean"], cat_tr, p["pop"], en_is_comp)
 
-        tk = ("tr", p["tr_fold"])
+        tk = ("tr", p["tr_clean"].replace("I", "ı").replace("İ", "i").lower())
         if tk not in headword_map or p["pop"] > headword_map[tk][6]:
             headword_map[tk] = ("tr", p["tr_clean"], p["tr_fold"], p["tr_pos"], p["en"], cat_tr, p["pop"], tr_is_comp)
 

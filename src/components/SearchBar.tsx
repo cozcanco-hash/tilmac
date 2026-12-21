@@ -14,7 +14,7 @@ import {
 import { useRouter } from "next/navigation";
 import { Search, X, ArrowRight, Clock } from "lucide-react";
 import type { AutocompleteItem } from "@/lib/dictionary";
-import { toTermSlug } from "@/lib/turkish";
+import { termPath } from "@/lib/turkish";
 
 const TR_CHARS = ["ç", "ğ", "ı", "ö", "ş", "ü"];
 const RECENT_STORAGE_KEY = "tilmac:recent-searches:v1";
@@ -163,14 +163,14 @@ function SearchBarInner({
   }, []);
 
   const navigateToTerm = useCallback(
-    (term: string) => {
+    (term: string, lang?: "en" | "tr") => {
       const clean = term.trim();
       if (!clean) return;
       setOpen(false);
       setActiveIndex(-1);
       saveRecentSearch(clean);
       startTransition(() => {
-        router.push(`/cevir/${toTermSlug(clean)}`);
+        router.push(termPath(clean, lang));
       });
     },
     [router, saveRecentSearch]
@@ -184,18 +184,15 @@ function SearchBarInner({
       setItems([]);
       return;
     }
-    const cached = cacheRef.current.get(trimmed.toLowerCase());
-    if (cached) {
-      setItems(cached);
-    }
+    setItems(cacheRef.current.get(trimmed) ?? []);
   }, []);
 
   // Debounced autocomplete fetch for uncached queries
   useEffect(() => {
     const trimmed = query.trim();
-    if (trimmed.length < 1) return;
+    if (!open || trimmed.length < 1) return;
 
-    const key = trimmed.toLowerCase();
+    const key = trimmed;
     if (cacheRef.current.has(key)) return;
 
     const controller = new AbortController();
@@ -208,6 +205,7 @@ function SearchBarInner({
         if (!res.ok) return;
         const data = (await res.json()) as { items?: AutocompleteItem[] };
         const list = data.items ?? [];
+        if (controller.signal.aborted) return;
         cacheRef.current.set(key, list);
         setItems(list);
         setActiveIndex(-1);
@@ -220,14 +218,14 @@ function SearchBarInner({
       clearTimeout(timer);
       controller.abort();
     };
-  }, [query]);
+  }, [query, open]);
 
   const trimmedQuery = query.trim();
   const wordCount = useMemo(
     () => (trimmedQuery ? trimmedQuery.split(/\s+/).filter(Boolean).length : 0),
     [trimmedQuery]
   );
-  const isSentenceMode = wordCount >= 3;
+  const isSentenceMode = wordCount >= 3 && !items.some(item => item.term.toLowerCase() === trimmedQuery.toLowerCase());
 
   const dropdownOptions = useMemo<DropdownOption[]>(() => {
     if (trimmedQuery.length === 0) {
@@ -260,10 +258,17 @@ function SearchBarInner({
   const isRecentDropdown =
     trimmedQuery.length === 0 && recentSearches.length > 0;
 
+  useEffect(() => {
+    if (showDropdown && activeIndex >= 0) {
+      document.getElementById(`search-option-${activeIndex}`)?.scrollIntoView({ block: "nearest" });
+    }
+  }, [showDropdown, activeIndex]);
+
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     if (showDropdown && activeIndex >= 0 && dropdownOptions[activeIndex]) {
-      navigateToTerm(dropdownOptions[activeIndex].term);
+      const selected = dropdownOptions[activeIndex];
+      navigateToTerm(selected.term, selected.kind === "autocomplete" ? selected.item.lang : undefined);
     } else {
       navigateToTerm(query);
     }
@@ -307,7 +312,11 @@ function SearchBarInner({
   };
 
   return (
-    <div className="search-shell" ref={containerRef}>
+    <div className="search-shell" ref={containerRef}
+      onBlur={event => {
+        if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false);
+      }}
+    >
       <div style={{ position: "relative" }}>
         <form
           onSubmit={handleSubmit}
@@ -365,9 +374,11 @@ function SearchBarInner({
               setOpen(true);
             }}
             onKeyDown={handleKeyDown}
-            placeholder="Kelime, deyim veya cümle yazın..."
+            placeholder="Kelime veya ifade ara"
             className="search-input"
             role="combobox"
+            aria-label="Sözlükte ara"
+            aria-activedescendant={showDropdown && activeIndex >= 0 ? `search-option-${activeIndex}` : undefined}
             aria-expanded={showDropdown}
             aria-autocomplete="list"
             aria-controls="autocomplete-listbox"
@@ -400,7 +411,7 @@ function SearchBarInner({
             className="search-submit-btn"
             disabled={isPending}
           >
-            <span>Çevir</span>
+            <span>Ara</span>
             <ArrowRight size={14} strokeWidth={1.9} />
           </button>
 
@@ -437,6 +448,7 @@ function SearchBarInner({
                   <button
                     key={option.key}
                     type="button"
+                    id={`search-option-${idx}`}
                     role="option"
                     aria-selected={isActive}
                     className={`ac-sentence-action ${
@@ -468,6 +480,7 @@ function SearchBarInner({
                   <button
                     key={option.key}
                     type="button"
+                    id={`search-option-${idx}`}
                     role="option"
                     aria-selected={isActive}
                     className={`ac-item ${isActive ? "ac-item-active" : ""}`}
@@ -496,12 +509,13 @@ function SearchBarInner({
                 <button
                   key={option.key}
                   type="button"
+                  id={`search-option-${idx}`}
                   role="option"
                   aria-selected={isActive}
                   className={`ac-item ${isActive ? "ac-item-active" : ""}`}
                   onMouseEnter={() => setActiveIndex(idx)}
                   onMouseDown={(e) => e.preventDefault()}
-                  onClick={() => navigateToTerm(item.term)}
+                  onClick={() => navigateToTerm(item.term, item.lang)}
                 >
                   <span className="ac-left">
                     <span

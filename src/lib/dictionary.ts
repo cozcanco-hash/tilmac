@@ -16,6 +16,8 @@ import {
   guessFoldedStems,
   stringSimilarity,
   toTurkishLower,
+  spelling,
+  sameSpelling,
 } from "./turkish";
 import {
   analyzeSentence,
@@ -81,6 +83,8 @@ export interface DictionarySearchResult {
   normalizedFold: string;
   canonicalDisplayTerm: string;
   primaryIpa?: string;
+  primaryLang?: LanguageCode;
+  alternatives?: Array<{ term: string; lang: LanguageCode; target: string }>;
   resolvedLemma: ResolvedLemmaInfo | null;
   diacriticCorrectedFrom: string | null;
   enToTr: TranslationRow[];
@@ -116,7 +120,7 @@ interface IndexedCorpus {
 let _corpus: IndexedCorpus | null = null;
 
 function getPosAbbr(pos: number, lang: LanguageCode): string {
-  const code = (pos >= 1 && pos <= 8 ? pos : 1) as PosCode;
+  const code = (pos >= 1 && pos <= 10 ? pos : 1) as PosCode;
   return lang === "tr" ? POS_MAP[code].abbrTr : POS_MAP[code].abbrEn;
 }
 
@@ -240,7 +244,7 @@ function buildEmbeddedCorpus(): IndexedCorpus {
       byFoldTr.set(trBaseFold, baseList);
     }
 
-    const enKey = `en:${enFold}`;
+    const enKey = `en:${spelling(pair.en, "en")}`;
     if (!seenAutocomplete.has(enKey)) {
       seenAutocomplete.set(enKey, {
         term: pair.en,
@@ -258,7 +262,7 @@ function buildEmbeddedCorpus(): IndexedCorpus {
       });
     }
 
-    const trKey = `tr:${trBaseFold}`;
+    const trKey = `tr:${spelling(cleanTrBase, "tr")}`;
     if (!seenAutocomplete.has(trKey)) {
       seenAutocomplete.set(trKey, {
         term: cleanTrBase,
@@ -421,11 +425,87 @@ function collectCategories(rows: TranslationRow[]): CategoryDef[] {
   return CATEGORIES.filter((c) => present.has(c.slug));
 }
 
-function searchEmbeddedCorpus(rawQuery: string): DictionarySearchResult {
+/**
+ * Folding finds candidates, not synonyms. Pick a spelling and language before
+ * exposing senses. Keep the others as navigable headwords, including homographs.
+ */
+function selectHeadword(
+  query: string,
+  lemma: ResolvedLemmaInfo | null,
+  en: TranslationRow[],
+  tr: TranslationRow[],
+  preferred?: LanguageCode
+) {
+  const surface = lemma?.lemma ?? query;
+  const language = lemma?.lang ?? preferred;
+  const candidates = [...en, ...tr];
+  const score = (row: TranslationRow) => {
+    const exact = sameSpelling(surface, row.sourceTerm, row.sourceLang);
+    return (exact ? 16 : 0) +
+      (language === row.sourceLang ? 8 : 0) +
+      (surface === row.sourceTerm ? 4 : 0) +
+      (row.categoryOrder === 1 ? 2 : 0) +
+      (row.sourceLang === "tr" && /[çğıöşüİ]/i.test(surface) ? 1 : 0);
+  };
+  // Keep editorial order on ties.
+  const first = candidates.reduce<TranslationRow | undefined>(
+    (best, row) => !best || score(row) > score(best) ? row : best, undefined
+  );
+  const primaryLang = first?.sourceLang;
+  const canonicalDisplayTerm = first?.sourceTerm ?? query;
+  const variants = new Map<string, { term: string; lang: LanguageCode; target: string }>();
+  const direct = candidates.filter(row => {
+    if (row.sourceLang === primaryLang &&
+        sameSpelling(row.sourceTerm, canonicalDisplayTerm, primaryLang)) return true;
+    const key = row.sourceLang + ":" + spelling(row.sourceTerm, row.sourceLang);
+    if (!variants.has(key)) {
+      variants.set(key, { term: row.sourceTerm, lang: row.sourceLang, target: row.targetTerm });
+    }
+    return false;
+  });
+  return {
+    primaryLang,
+    canonicalDisplayTerm,
+    alternatives: [...variants.values()],
+    primaryIpa: direct.find(row => row.sourceIpa)?.sourceIpa,
+    diacriticCorrectedFrom: !lemma && first && !sameSpelling(query, canonicalDisplayTerm, first.sourceLang) ? query : null,
+    enToTr: primaryLang === "en" ? direct : [],
+    trToEn: primaryLang === "tr" ? direct : [],
+  };
+}
+
+function finishSearch(
+  result: Omit<DictionarySearchResult, "primaryIpa" | "canonicalDisplayTerm" | "diacriticCorrectedFrom" | "totalCount" | "availableCategories">,
+  language?: LanguageCode
+): DictionarySearchResult {
+  const head = selectHeadword(result.query, result.resolvedLemma, result.enToTr, result.trToEn, language);
+  // The token index also uses folded keys. Keep only compounds containing
+  // the chosen spelling, so “kar” cannot inherit “kâr marjı”.
+  const matches = (row: TranslationRow) => {
+    if (!head.primaryLang) return true;
+    if (row.sourceLang !== head.primaryLang) return false;
+    const tokens = (term: string) => spelling(term, row.sourceLang).match(/[\p{L}\p{N}]+/gu) ?? [];
+    const source = new Set(tokens(row.sourceTerm));
+    return tokens(head.canonicalDisplayTerm).every(token => source.has(token));
+  };
+  const compoundsEnToTr = result.compoundsEnToTr.filter(matches);
+  const compoundsTrToEn = result.compoundsTrToEn.filter(matches);
+  const rows = [...head.enToTr, ...head.trToEn, ...compoundsEnToTr, ...compoundsTrToEn];
+  return {
+    ...result,
+    ...head,
+    compoundsEnToTr,
+    compoundsTrToEn,
+    totalCount: rows.length,
+    availableCategories: collectCategories(rows),
+  };
+}
+
+
+function searchEmbeddedCorpus(rawQuery: string, language?: LanguageCode): DictionarySearchResult {
   const corpus = buildEmbeddedCorpus();
   const trimmed = rawQuery.trim();
   const qFold = foldTurkish(trimmed);
-  const qLowerTr = toTurkishLower(trimmed);
 
   let effectiveFold = qFold;
   let resolvedLemma: ResolvedLemmaInfo | null = null;
@@ -494,24 +574,10 @@ function searchEmbeddedCorpus(rawQuery: string): DictionarySearchResult {
   ];
 
   // Tier 5: Multi-word sentence & expression breakdown (2+ words)
-  const isMultiWord = countSentenceWords(trimmed) >= 2;
+  const isMultiWord = !enToTr.length && !trToEn.length && countSentenceWords(trimmed) >= 2;
   const sentenceBreakdown = isMultiWord
     ? analyzeSentenceEmbedded(trimmed, corpus)
     : undefined;
-
-  // Canonical display term & diacritic correction detection (e.g. "cagrisim" -> "çağrışım")
-  const primaryHeadword =
-    trToEn[0]?.sourceTerm ?? enToTr[0]?.sourceTerm ?? trimmed;
-  const diacriticCorrectedFrom =
-    !resolvedLemma &&
-    (trToEn.length > 0 || enToTr.length > 0) &&
-    toTurkishLower(primaryHeadword) !== qLowerTr
-      ? trimmed
-      : null;
-
-  const primaryIpa =
-    enToTr.find((r) => r.sourceIpa)?.sourceIpa ??
-    trToEn.find((r) => r.targetIpa)?.targetIpa;
 
   // Fuzzy "Did you mean?" suggestions when zero direct/compound/sentence results
   let suggestions: string[] = [];
@@ -533,23 +599,18 @@ function searchEmbeddedCorpus(rawQuery: string): DictionarySearchResult {
     suggestions = scored.slice(0, 6).map((x) => x.term);
   }
 
-  return {
+  return finishSearch({
     query: trimmed,
     normalizedFold: effectiveFold,
-    canonicalDisplayTerm: primaryHeadword,
-    primaryIpa,
     resolvedLemma,
-    diacriticCorrectedFrom,
     enToTr,
     trToEn,
     compoundsEnToTr,
     compoundsTrToEn,
-    availableCategories: collectCategories(allMatched),
     suggestions,
-    totalCount: allMatched.length,
     dataSource: "embedded-corpus",
     ...(sentenceBreakdown !== undefined ? { sentenceBreakdown } : {}),
-  };
+  }, language);
 }
 
 function mapSqlitePairToRow(
@@ -611,7 +672,7 @@ const CURATED_INFLECTION_MAP = new Map<
   ])
 );
 
-function searchSqliteLexicon(rawQuery: string): DictionarySearchResult {
+function searchSqliteLexicon(rawQuery: string, language?: LanguageCode): DictionarySearchResult {
   const trimmed = rawQuery.trim();
   const qFold = foldTurkish(trimmed);
   const qLowerTr = toTurkishLower(trimmed);
@@ -622,23 +683,11 @@ function searchSqliteLexicon(rawQuery: string): DictionarySearchResult {
   let enRaw = sqliteLookupByEnFold(effectiveFold, 50);
   let trRaw = sqliteLookupByTrFold(effectiveFold, 50);
 
-  const hasTier1Exact =
-    enRaw.some((p) => p.tier === 1) || trRaw.some((p) => p.tier === 1);
-  const hasExactTurkishDiacritic =
-    trRaw.some((p) => toTurkishLower(p.trClean) === qLowerTr) ||
-    enRaw.some((p) => toTurkishLower(p.en) === qLowerTr);
-
-  // Check curated inflections (e.g. went->go, ran->run, kitabı->kitap, şehri->şehir, aklı->akıl, dilmac->tilmaç)
-  // when there is no Tier-1 curated direct entry for the inflected surface form itself.
+  const exact = trRaw.some(p => sameSpelling(p.trClean, trimmed, "tr")) ||
+    enRaw.some(p => sameSpelling(p.en, trimmed, "en"));
   const curatedInf = CURATED_INFLECTION_MAP.get(qFold);
-  const shouldUseCuratedInf =
-    Boolean(curatedInf) &&
-    !hasTier1Exact &&
-    (!hasExactTurkishDiacritic ||
-      curatedInf!.lang === "en" ||
-      curatedInf!.rawFormLower === qLowerTr);
-
-  if (shouldUseCuratedInf && curatedInf) {
+  if (!exact && curatedInf &&
+      (curatedInf.rawFormLower === qLowerTr || (!enRaw.length && !trRaw.length))) {
     const hitEn = sqliteLookupByEnFold(curatedInf.lemmaFold, 50);
     const hitTr = sqliteLookupByTrFold(curatedInf.lemmaFold, 50);
     if (hitEn.length > 0 || hitTr.length > 0) {
@@ -656,8 +705,7 @@ function searchSqliteLexicon(rawQuery: string): DictionarySearchResult {
     // Also disambiguate explicit Turkish diacritic forms like "kitabı" (book-ACC) vs "kitabi" (bookish)
     // when the user typed exact Turkish letters that do NOT match the folded homograph!
     (enRaw.length > 0 || trRaw.length > 0) &&
-    !hasTier1Exact &&
-    !hasExactTurkishDiacritic &&
+    !exact &&
     /[çğıöşü]/.test(qLowerTr) &&
     qFold.length >= 4
   ) {
@@ -772,23 +820,10 @@ function searchSqliteLexicon(rawQuery: string): DictionarySearchResult {
   ];
 
   // Tier 5: Multi-word sentence & expression breakdown across full open-source lexicon
-  const isMultiWord = countSentenceWords(trimmed) >= 2;
+  const isMultiWord = !enToTr.length && !trToEn.length && countSentenceWords(trimmed) >= 2;
   const sentenceBreakdown = isMultiWord
     ? analyzeSentenceSqlite(trimmed)
     : undefined;
-
-  const primaryHeadword =
-    trToEn[0]?.sourceTerm ?? enToTr[0]?.sourceTerm ?? trimmed;
-  const diacriticCorrectedFrom =
-    !resolvedLemma &&
-    (trToEn.length > 0 || enToTr.length > 0) &&
-    toTurkishLower(primaryHeadword) !== qLowerTr
-      ? trimmed
-      : null;
-
-  const primaryIpa =
-    enToTr.find((r) => r.sourceIpa)?.sourceIpa ??
-    trToEn.find((r) => r.targetIpa)?.targetIpa;
 
   // Fuzzy "Did you mean?" suggestions using indexed prefix candidate pool
   const suggestions: string[] = [];
@@ -818,23 +853,18 @@ function searchSqliteLexicon(rawQuery: string): DictionarySearchResult {
     }
   }
 
-  return {
+  return finishSearch({
     query: trimmed,
     normalizedFold: effectiveFold,
-    canonicalDisplayTerm: primaryHeadword,
-    primaryIpa,
     resolvedLemma,
-    diacriticCorrectedFrom,
     enToTr,
     trToEn,
     compoundsEnToTr,
     compoundsTrToEn,
-    availableCategories: collectCategories(allMatched),
     suggestions,
-    totalCount: allMatched.length,
     dataSource: "open-lexicon-sqlite",
     ...(sentenceBreakdown !== undefined ? { sentenceBreakdown } : {}),
-  };
+  }, language);
 }
 
 /**
@@ -842,7 +872,8 @@ function searchSqliteLexicon(rawQuery: string): DictionarySearchResult {
  * uses the compiled open-source SQLite lexicon when present, and falls back to the embedded corpus.
  */
 export async function searchDictionary(
-  rawQuery: string
+  rawQuery: string,
+  language?: LanguageCode
 ): Promise<DictionarySearchResult> {
   const trimmed = rawQuery.trim();
   if (!trimmed) {
@@ -870,16 +901,15 @@ export async function searchDictionary(
   const db = getDb();
   if (!db) {
     if (isSqliteLexiconAvailable()) {
-      return searchSqliteLexicon(trimmed);
+      return searchSqliteLexicon(trimmed, language);
     }
-    return searchEmbeddedCorpus(trimmed);
+    return searchEmbeddedCorpus(trimmed, language);
   }
 
   try {
     const sourceTerms = alias(schema.terms, "source_terms");
     const targetTerms = alias(schema.terms, "target_terms");
     const qFold = foldTurkish(trimmed);
-    const qLowerTr = toTurkishLower(trimmed);
 
     let effectiveFold = qFold;
     let resolvedLemma: ResolvedLemmaInfo | null = null;
@@ -1019,7 +1049,7 @@ export async function searchDictionary(
         .select({ count: sql<number>`count(*)::int` })
         .from(schema.terms);
       if (count === 0) {
-        return searchEmbeddedCorpus(trimmed);
+        return searchEmbeddedCorpus(trimmed, language);
       }
     }
 
@@ -1087,14 +1117,9 @@ export async function searchDictionary(
     const compoundsEnToTr = dedupedCompounds.filter((r) => r.sourceLang === "en");
     const compoundsTrToEn = dedupedCompounds.filter((r) => r.sourceLang === "tr");
 
-    const allMatched = [
-      ...enToTr,
-      ...trToEn,
-      ...compoundsEnToTr,
-      ...compoundsTrToEn,
-    ];
+    const allMatched = [...enToTr, ...trToEn, ...compoundsEnToTr, ...compoundsTrToEn];
 
-    const isMultiWord = countSentenceWords(trimmed) >= 2;
+    const isMultiWord = !enToTr.length && !trToEn.length && countSentenceWords(trimmed) >= 2;
     const sentenceBreakdown = isMultiWord
       ? (await analyzeSentence(trimmed, buildEmbeddedCorpus())).sentenceBreakdown
       : undefined;
@@ -1114,39 +1139,21 @@ export async function searchDictionary(
       suggestions = Array.from(new Set(fuzzyRows.map((r) => r.term)));
     }
 
-    const primaryHeadword =
-      trToEn[0]?.sourceTerm ?? enToTr[0]?.sourceTerm ?? trimmed;
-    const diacriticCorrectedFrom =
-      !resolvedLemma &&
-      (trToEn.length > 0 || enToTr.length > 0) &&
-      toTurkishLower(primaryHeadword) !== qLowerTr
-        ? trimmed
-        : null;
-
-    const primaryIpa =
-      enToTr.find((r) => r.sourceIpa)?.sourceIpa ??
-      trToEn.find((r) => r.targetIpa)?.targetIpa;
-
-    return {
+    return finishSearch({
       query: trimmed,
       normalizedFold: effectiveFold,
-      canonicalDisplayTerm: primaryHeadword,
-      primaryIpa,
       resolvedLemma,
-      diacriticCorrectedFrom,
       enToTr,
       trToEn,
       compoundsEnToTr,
       compoundsTrToEn,
-      availableCategories: collectCategories(allMatched),
       suggestions,
-      totalCount: allMatched.length,
       dataSource: "neon-postgres",
       ...(sentenceBreakdown !== undefined ? { sentenceBreakdown } : {}),
-    };
+    }, language);
   } catch (err) {
     console.error("Neon query error, serving embedded fallback:", err);
-    return searchEmbeddedCorpus(trimmed);
+    return searchEmbeddedCorpus(trimmed, language);
   }
 }
 
@@ -1217,7 +1224,7 @@ export async function autocompleteTerms(
   }
 
   if (isSqliteLexiconAvailable()) {
-    const sqItems = sqliteAutocomplete(prefixFold, limit);
+    const sqItems = sqliteAutocomplete(rawPrefix, limit);
     if (sqItems.length > 0) {
       return sqItems.map((item) => ({
         term: item.term,

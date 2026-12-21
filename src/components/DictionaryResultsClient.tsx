@@ -2,9 +2,9 @@
 
 import { useState, useMemo, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { ArrowUpRight, Bookmark, Check, Copy } from "lucide-react";
+import { ArrowUpRight, Bookmark, Check, Copy, SlidersHorizontal } from "lucide-react";
 import type { DictionarySearchResult, TranslationRow } from "@/lib/dictionary";
-import { foldTurkish, toTermSlug } from "@/lib/turkish";
+import { foldTurkish, termPath, toTermSlug } from "@/lib/turkish";
 import type { RelatedTermItem } from "@/lib/word-of-day";
 import { ContextAnalyzerPanel } from "./ContextAnalyzerPanel";
 import { PronounceButton } from "./PronounceButton";
@@ -47,7 +47,7 @@ export function DictionaryResultsClient({
 }: DictionaryResultsClientProps) {
   return (
     <DictionaryResultsInner
-      key={`${result.normalizedFold}::${result.query}`}
+      key={`${result.normalizedFold}::${result.query}::${result.primaryLang}`}
       result={result}
       relatedTerms={relatedTerms}
     />
@@ -58,6 +58,8 @@ function DictionaryResultsInner({
   result,
   relatedTerms = [],
 }: DictionaryResultsClientProps) {
+  const [expanded, setExpanded] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [direction, setDirection] = useState<DirectionFilter>("all");
   const [senseQuery, setSenseQuery] = useState<string>("");
@@ -190,16 +192,25 @@ function DictionaryResultsInner({
     });
   };
 
-  const hasEnglishHeadword =
-    result.enToTr.length > 0 || result.compoundsEnToTr.length > 0;
-  const hasTurkishHeadword =
-    result.trToEn.length > 0 || result.compoundsTrToEn.length > 0;
+  const hasEnglishHeadword = result.primaryLang === "en";
+  const hasTurkishHeadword = result.primaryLang === "tr";
+  const direct = hasTurkishHeadword ? trToEnFiltered : enToTrFiltered;
+  const preview = direct.slice(0, 3);
+  const remaining = visibleFilteredCount - preview.length;
+  const filtering = effectiveCategory !== "all" || !!foldedSenseQuery || direction !== "all";
+  const showRest = expanded || filtering || !preview.length;
+  const rowActions = { showExamples, copiedId, savedIds, onCopy: handleCopy, onBookmark: handleBookmark };
 
   return (
-    <div>
+    <div className="dictionary-results">
       {/* Headword Title + IPA + Multi-Accent Pronunciations */}
       <div className="term-header-card">
         <div className="term-headline-group">
+          {result.primaryLang && (
+            <span className="translation-direction">
+              {hasEnglishHeadword ? "İngilizce → Türkçe" : "Türkçe → İngilizce"}
+            </span>
+          )}
           <div className="term-title-row">
             <h1 className="term-h1">
               {result.canonicalDisplayTerm || result.query}
@@ -254,9 +265,8 @@ function DictionaryResultsInner({
         <div className="resolution-banner" role="status">
           <span>
             <strong>&ldquo;{result.resolvedLemma.originalQuery}&rdquo;</strong>{" "}
-            ({result.resolvedLemma.note}) kök madde olan{" "}
-            <strong>&ldquo;{result.resolvedLemma.lemma}&rdquo;</strong> olarak
-            çözümlendi.
+            araması için ({result.resolvedLemma.note}){" "}
+            <strong>&ldquo;{result.resolvedLemma.lemma}&rdquo;</strong> gösteriliyor.
           </span>
         </div>
       ) : null}
@@ -298,8 +308,8 @@ function DictionaryResultsInner({
               return (
                 <Link
                   key={`${item.canonicalTerm}-${item.matchedText}-${idx}`}
-                  href={`/cevir/${toTermSlug(stripClarification(item.canonicalTerm))}`}
-                  prefetch={true}
+                  href={termPath(stripClarification(item.canonicalTerm), item.lang)}
+                  prefetch={false}
                   className="sentence-row"
                 >
                   <div
@@ -372,10 +382,30 @@ function DictionaryResultsInner({
         </section>
       ) : null}
 
-      {/* Direction, Category Count Chips & Quick Sense Filter (>6 results) */}
+      {/* Keep the first meanings above secondary controls. */}
       {result.totalCount > 0 ? (
-        <div className="filter-bar">
-          {(hasBothDirections || result.totalCount > 6) ? (
+        <>
+          {preview.length > 0 && (
+            <MatrixSection title="İlk anlamlar" badge="" rows={preview} lead {...rowActions} />
+          )}
+          <div className="sense-controls">
+            {remaining > 0 && preview.length > 0 && !filtering && (
+              <button type="button" className="more-senses" aria-expanded={expanded}
+                onClick={() => setExpanded(!expanded)}>
+                {expanded ? "Daha az göster" : `Diğer anlamlar (${remaining})`}
+              </button>
+            )}
+            {(result.totalCount > 1 || hasAnyExample) && (
+              <button type="button" className="sense-filters" aria-expanded={filtersOpen}
+                aria-controls="sense-filter-panel" onClick={() => setFiltersOpen(!filtersOpen)}>
+                <SlidersHorizontal size={15} aria-hidden="true" />
+                Filtreler{filtering ? " •" : ""}
+              </button>
+            )}
+          </div>
+          <div id="sense-filter-panel" hidden={!filtersOpen}>
+          <div className="filter-bar">
+          {(hasBothDirections || result.totalCount > 1 || hasAnyExample) ? (
             <div className="filter-top-row">
               {hasBothDirections ? (
                 <div className="direction-tabs" role="tablist">
@@ -409,7 +439,7 @@ function DictionaryResultsInner({
                 </div>
               ) : null}
 
-              {result.totalCount > 6 ? (
+              {result.totalCount > 1 || hasAnyExample ? (
                 <div className="filter-inline-actions">
                   <input
                     type="search"
@@ -479,61 +509,38 @@ function DictionaryResultsInner({
               })}
             </div>
           ) : null}
-        </div>
+          </div>
+          </div>
+        </>
       ) : null}
 
-      {/* Minimalist Tabular Sections */}
-      {enToTrFiltered.length > 0 ? (
-        <MatrixSection
-          title="İngilizce → Türkçe"
-          badge="EN → TR"
-          rows={enToTrFiltered}
-          showExamples={showExamples}
-          copiedId={copiedId}
-          savedIds={savedIds}
-          onCopy={handleCopy}
-          onBookmark={handleBookmark}
-        />
-      ) : null}
+      {showRest && (
+        <>
+          {direct.length > 3 && (
+            <MatrixSection title="Diğer anlamlar" badge={hasEnglishHeadword ? "EN → TR" : "TR → EN"}
+              rows={direct.slice(3)} start={3} {...rowActions} />
+          )}
+          {compEnToTrFiltered.length > 0 && (
+            <MatrixSection title="İngilizce deyim ve birleşik ifadeler" badge="EN"
+              rows={compEnToTrFiltered} {...rowActions} />
+          )}
+          {compTrToEnFiltered.length > 0 && (
+            <MatrixSection title="Türkçe deyim ve birleşik ifadeler" badge="TR"
+              rows={compTrToEnFiltered} {...rowActions} />
+          )}
+        </>
+      )}
 
-      {trToEnFiltered.length > 0 ? (
-        <MatrixSection
-          title="Türkçe → İngilizce"
-          badge="TR → EN"
-          rows={trToEnFiltered}
-          showExamples={showExamples}
-          copiedId={copiedId}
-          savedIds={savedIds}
-          onCopy={handleCopy}
-          onBookmark={handleBookmark}
-        />
-      ) : null}
-
-      {compEnToTrFiltered.length > 0 ? (
-        <MatrixSection
-          title="İngilizce Deyim, Fiil Öbeği ve Bileşik Terimler"
-          badge="EN ÖBEK"
-          rows={compEnToTrFiltered}
-          showExamples={showExamples}
-          copiedId={copiedId}
-          savedIds={savedIds}
-          onCopy={handleCopy}
-          onBookmark={handleBookmark}
-        />
-      ) : null}
-
-      {compTrToEnFiltered.length > 0 ? (
-        <MatrixSection
-          title="Türkçe Deyim ve Bileşik İfadeler"
-          badge="TR ÖBEK"
-          rows={compTrToEnFiltered}
-          showExamples={showExamples}
-          copiedId={copiedId}
-          savedIds={savedIds}
-          onCopy={handleCopy}
-          onBookmark={handleBookmark}
-        />
-      ) : null}
+      {result.alternatives && result.alternatives.length > 0 && (
+        <nav className="spelling-options" aria-label="Diğer yazımlar ve diller">
+          <span>Diğer seçenekler</span>
+          {result.alternatives.map(({ term, lang, target }) => (
+            <Link key={lang + term} prefetch={false} href={termPath(term, lang)}>
+              <strong>{term}</strong> <small>{lang.toUpperCase()}</small> · {target}
+            </Link>
+          ))}
+        </nav>
+      )}
 
       {/* Filtered-to-zero inline notice when sense filter hides all rows */}
       {result.totalCount > 0 && visibleFilteredCount === 0 ? (
@@ -589,7 +596,7 @@ function DictionaryResultsInner({
                   <Link
                     key={sug}
                     href={`/cevir/${toTermSlug(sug)}`}
-                    prefetch={true}
+                    prefetch={false}
                     className="suggestion-pill"
                   >
                     {sug}
@@ -608,10 +615,10 @@ function DictionaryResultsInner({
       ) : null}
 
       {/* Hairline Related Terms Discovery Strip */}
-      {relatedTerms.length > 0 ? (
-        <section className="related-terms" aria-label="İlgili Terimler">
+      {relatedTerms.length > 0 && !showRest ? (
+        <section className="related-terms" aria-label="İçinde geçen ifadeler">
           <div className="related-terms-header">
-            <h2 className="section-label">İlgili Terimler</h2>
+            <h2 className="section-label">İçinde geçen ifadeler</h2>
             <span className="mono-meta tabular-nums">
               {relatedTerms.length} öneri
             </span>
@@ -619,12 +626,12 @@ function DictionaryResultsInner({
 
           <div className="related-terms-grid">
             {relatedTerms.map((item) => {
-              const targetSlug = toTermSlug(stripClarification(item.term));
+              const href = termPath(item.term, item.lang);
               return (
                 <Link
                   key={`${item.lang}-${item.term}`}
-                  href={`/cevir/${targetSlug}`}
-                  prefetch={true}
+                  href={href}
+                  prefetch={false}
                   className="related-term-chip"
                 >
                   <div className="related-term-top">
@@ -647,6 +654,8 @@ function DictionaryResultsInner({
 interface MatrixSectionProps {
   title: string;
   badge: string;
+  lead?: boolean;
+  start?: number;
   rows: TranslationRow[];
   showExamples: boolean;
   copiedId: string | null;
@@ -658,6 +667,8 @@ interface MatrixSectionProps {
 function MatrixSection({
   title,
   badge,
+  lead = false,
+  start = 0,
   rows,
   showExamples,
   copiedId,
@@ -666,8 +677,8 @@ function MatrixSection({
   onBookmark,
 }: MatrixSectionProps) {
   return (
-    <section className="dict-section" aria-label={title}>
-      <div className="dict-section-header">
+    <section className={lead ? "dict-section lead-senses" : "dict-section"} aria-label={title}>
+      {!lead && <div className="dict-section-header">
         <h2 className="dict-section-title">
           <span
             className={`lang-pill ${
@@ -681,7 +692,7 @@ function MatrixSection({
         <span className="dict-count">
           {String(rows.length).padStart(2, "0")} madde
         </span>
-      </div>
+      </div>}
 
       <div className="dict-table-wrap">
         <table className="dict-table">
@@ -695,7 +706,7 @@ function MatrixSection({
               return (
                 <tr key={row.id}>
                   <td className="col-rank">
-                    {String(index + 1).padStart(2, "0")}
+                    {String(start + index + 1).padStart(2, "0")}
                   </td>
 
                   <td className="col-cat">
@@ -709,27 +720,28 @@ function MatrixSection({
                     </span>
                   </td>
 
-                  <td className="col-term">
+                  {!lead && <td className="col-term col-source">
                     <Link
-                      href={`/cevir/${toTermSlug(stripClarification(row.sourceTerm))}`}
-                      prefetch={true}
+                      href={termPath(stripClarification(row.sourceTerm), row.sourceLang)}
+                      prefetch={false}
                       className="term-link"
                     >
                       {row.sourceTerm}
                     </Link>{" "}
                     <span className="pos-tag">{row.sourcePosAbbr}</span>
-                  </td>
+                  </td>}
 
-                  <td className="col-term">
+                  <td className="col-term col-target">
                     <div>
                       <Link
-                        href={`/cevir/${toTermSlug(stripClarification(row.targetTerm))}`}
-                        prefetch={true}
+                        href={termPath(stripClarification(row.targetTerm), row.targetLang)}
+                        prefetch={false}
                         className="target-link"
                       >
                         {row.targetTerm}
                       </Link>{" "}
                       <span className="pos-tag">{row.targetPosAbbr}</span>
+                      {row.targetIpa && <span className="target-ipa">{row.targetIpa}</span>}
                     </div>
 
                     {showExamples && row.exampleEn && row.exampleTr ? (
@@ -777,7 +789,8 @@ function MatrixSection({
                           ? "Kelime defterinden çıkar"
                           : "Kelime defterine kaydet"
                       }
-                      aria-label="Kelime defterine kaydet"
+                      aria-pressed={isSaved}
+                      aria-label={isSaved ? "Kelime defterinden çıkar" : "Kelime defterine kaydet"}
                     >
                       <Bookmark
                         size={14}

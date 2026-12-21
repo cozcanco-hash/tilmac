@@ -1,3 +1,4 @@
+import { REVIEWED_PAIRS } from "./reviewed";
 import { EXTENDED_SEED_PAIRS } from "./core-lexicon-ext";
 import { DOMAIN_SEED_PAIRS } from "./domain-lexicon-ext";
 import { MEGA_PRO_PAIRS } from "./mega-lexicon-pro";
@@ -6,7 +7,7 @@ import { MEGA_DAILY_PAIRS } from "./mega-lexicon-daily";
 
 export type LanguageCode = "tr" | "en";
 
-export type PosCode = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8;
+export type PosCode = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10;
 
 export interface CategoryDef {
   id: number;
@@ -31,6 +32,8 @@ export const POS_MAP: Record<PosCode, PosMeta> = {
   5: { code: 5, abbrTr: "f. öb.", abbrEn: "phr. v.", labelTr: "Fiil Öbeği" },
   6: { code: 6, abbrTr: "dey.", abbrEn: "idiom", labelTr: "Deyim" },
   7: { code: 7, abbrTr: "ifd.", abbrEn: "expr.", labelTr: "İfade" },
+  9: { code: 9, abbrTr: "zm.", abbrEn: "pron.", labelTr: "Zamir" },
+  10: { code: 10, abbrTr: "tan.", abbrEn: "art.", labelTr: "Tanımlık" },
   8: { code: 8, abbrTr: "ünl.", abbrEn: "interj.", labelTr: "Ünlem" },
 };
 
@@ -326,6 +329,7 @@ function deduplicateInflections(
  * Every pair is indexed bidirectionally (EN -> TR and TR -> EN).
  */
 export const SEED_PAIRS: SeedPair[] = deduplicatePairs([
+  REVIEWED_PAIRS,
   BASE_SEED_PAIRS,
   EXTENDED_SEED_PAIRS,
   DOMAIN_SEED_PAIRS,
@@ -335,6 +339,7 @@ export const SEED_PAIRS: SeedPair[] = deduplicatePairs([
 ]);
 
 const BASE_SEED_INFLECTIONS: SeedInflection[] = [
+  { form: "accomodation", lang: "en", lemma: "accommodation", note: "doğru yazım" },
   // --- English irregular verbs & irregular plurals ---
   { form: "went", lang: "en", lemma: "go", note: "past tense (geçmiş zaman)" },
   { form: "gone", lang: "en", lemma: "go", note: "past participle (3. hal)" },

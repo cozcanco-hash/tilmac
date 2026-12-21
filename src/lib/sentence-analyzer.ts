@@ -11,7 +11,7 @@ import {
   type PosCode,
 } from "@/data/seed-lexicon";
 import type { TranslationRow } from "./dictionary";
-import { foldTurkish, guessFoldedStems, toTurkishLower } from "./turkish";
+import { foldTurkish, guessFoldedStems, sameSpelling, toTurkishLower } from "./turkish";
 
 import {
   getCategoryDefById,
@@ -138,7 +138,7 @@ export function registerEmbeddedSentenceLookup(
 }
 
 function getPosAbbr(pos: number, lang: LanguageCode): string {
-  const code = (pos >= 1 && pos <= 8 ? pos : 1) as PosCode;
+  const code = (pos >= 1 && pos <= 10 ? pos : 1) as PosCode;
   return lang === "tr" ? POS_MAP[code].abbrTr : POS_MAP[code].abbrEn;
 }
 
@@ -402,15 +402,19 @@ function generateSpanCandidateFolds(
 function selectRowsForFold(
   foldKey: string,
   index: SentenceLookupIndex,
-  preferredLang: LanguageCode
+  preferredLang: LanguageCode,
+  surface: string,
+  domain?: string
 ): TranslationRow[] | null {
-  const enRows = index.byFoldEn.get(foldKey) ?? [];
-  const trRows = index.byFoldTr.get(foldKey) ?? [];
-  if (enRows.length === 0 && trRows.length === 0) return null;
-  if (enRows.length > 0 && trRows.length > 0) {
-    return preferredLang === "tr" ? trRows : enRows;
-  }
-  return trRows.length > 0 ? trRows : enRows;
+  const en = index.byFoldEn.get(foldKey) ?? [];
+  const tr = index.byFoldTr.get(foldKey) ?? [];
+  const ranked = preferredLang === "tr" ? [...tr, ...en] : [...en, ...tr];
+  if (!ranked.length) return null;
+  const primary = ranked.find(row => sameSpelling(surface, row.sourceTerm, row.sourceLang)) ?? ranked[0];
+  const matches = ranked.filter(row => row.sourceLang === primary.sourceLang &&
+    sameSpelling(primary.sourceTerm, row.sourceTerm, primary.sourceLang));
+  if (domain) matches.sort((a, b) => Number(b.categorySlug === domain) - Number(a.categorySlug === domain));
+  return matches;
 }
 
 function buildSentenceHit(
@@ -463,6 +467,7 @@ export function analyzeSentenceEmbedded(
 
   const lookup = index ?? getFallbackEmbeddedIndex();
   const preferredLang = detectPreferredLang(trimmed, tokens);
+  const domain = /\b(lawsuit|judge|ruling|stay of execution|attorney|mahkeme|dava)\b/i.test(trimmed) ? "law" : undefined;
   const hits: SentenceTermHit[] = [];
   const seenCanonicalKeys = new Set<string>();
 
@@ -483,13 +488,10 @@ export function analyzeSentenceEmbedded(
         lookup.inflectionsByFold
       );
 
+      const surfaceText = trimmed.slice(tokens[i].start, tokens[i + n - 1].end);
       for (const candFold of candidates) {
-        const rows = selectRowsForFold(candFold, lookup, preferredLang);
+        const rows = selectRowsForFold(candFold, lookup, preferredLang, surfaceText, domain);
         if (rows && rows.length > 0) {
-          const surfaceText = trimmed.slice(
-            tokens[i].start,
-            tokens[i + n - 1].end
-          );
           matchedHit = buildSentenceHit(surfaceText, n, rows);
           matchedSpan = n;
           break;
@@ -500,7 +502,7 @@ export function analyzeSentenceEmbedded(
     }
 
     if (matchedHit && matchedSpan > 0) {
-      const dedupKey = `${matchedHit.lang}:${foldTurkish(matchedHit.canonicalTerm)}`;
+      const dedupKey = `${matchedHit.lang}:${matchedHit.canonicalTerm}`;
       if (!seenCanonicalKeys.has(dedupKey)) {
         seenCanonicalKeys.add(dedupKey);
         hits.push(matchedHit);

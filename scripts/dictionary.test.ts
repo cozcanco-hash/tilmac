@@ -1,0 +1,114 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { autocompleteTerms, searchDictionary } from "../src/lib/dictionary";
+import { getCategoryCatalog, getCategoryDetails, getDailyPick } from "../src/lib/word-of-day";
+import { fromTermSlug, toTermSlug } from "../src/lib/turkish";
+import { getSqliteLexiconStats, sitemapPages, sitemapTerms, sqliteGetCategoryEntries } from "../src/lib/sqlite-lexicon";
+
+test("the reviewed archive is the serving dictionary", () => {
+  const stats = getSqliteLexiconStats();
+  assert.equal(stats?.version, "v5-reviewed");
+  assert.ok(stats.headwordsCount > 180000);
+  assert.equal(getCategoryCatalog().reduce((n,c) => n + c.count, 0), stats.pairsCount);
+});
+
+test("exact spellings keep their language, first sense and autocomplete preview", async () => {
+  const cases = [
+    ["su","water"], ["şu","that"], ["kar","snow"], ["kâr","profit"],
+    ["run","koşmak"], ["rün","rune"], ["iş","job"], ["is","olmak"],
+    ["sık","often"], ["şık","chic"], ["ev","house"], ["telefon","telephone"],
+    ["kitap","book"], ["elma","apple"], ["ekmek","bread"], ["yol","way"],
+    ["yardım","help"], ["lütfen","please"], ["çay","tea"], ["gül","rose"],
+    ["I","ben"], ["a","bir"], ["o","he"], ["İstanbul","Istanbul"],
+    ["machine learning","makine öğrenmesi"], ["makine öğrenmesi","machine learning"],
+    ["change of control","kontrol değişikliği"], ["water","su"], ["apple","elma"],
+  ];
+  for (const [q, target] of cases) {
+    assert.equal(fromTermSlug(toTermSlug(q)), q);
+    const r = await searchDictionary(q);
+    assert.equal(r.dataSource, "open-lexicon-sqlite");
+    assert.equal(r.canonicalDisplayTerm, q);
+    const direct = [...r.enToTr, ...r.trToEn];
+    assert.equal(direct[0].targetTerm, target, q);
+    assert.equal(r.primaryLang, direct[0].sourceLang);
+    assert.equal(r.diacriticCorrectedFrom, null);
+    assert.ok(direct.every(x => x.sourceLang === r.primaryLang));
+    if (r.primaryLang === "tr") assert.equal(r.primaryIpa, undefined);
+    const [ac] = await autocompleteTerms(q);
+    assert.equal(ac.term, q);
+    assert.equal(ac.lang, r.primaryLang);
+    assert.equal(ac.previewTarget, target, q);
+  }
+  for (const q of ["şu","kar","şık","sık","su"]) {
+    const rows = (await searchDictionary(q)).compoundsTrToEn;
+    assert.ok(rows.every(row => row.sourceTerm.toLocaleLowerCase("tr").includes(q)));
+  }
+  assert.equal((await searchDictionary("kitap")).trToEn[0].targetIpa, "/bʊk/");
+  assert.ok((await searchDictionary("su")).alternatives?.some(x => x.term === "şu"));
+  assert.equal((await searchDictionary("is","tr")).trToEn[0].targetTerm, "soot");
+  assert.equal((await searchDictionary("is","en")).enToTr[0].targetTerm, "olmak");
+});
+
+test("inflections, typo suggestions and accents survive exact matching", async () => {
+  for (const [q, term] of Object.entries({
+    "kitaplarımızdan":"kitap", "kitabı":"kitap", "kitabi":"kitabi", "gidiyor":"gitmek",
+    "cagrisim":"çağrışım", "took off":"take off", "went":"go", "ran":"run",
+    "accomodation":"accommodation", "dilmac":"tilmaç", "yapay zeka":"yapay zekâ",
+    "SU":"su","ŞU":"şu", "RUN":"run",
+  })) assert.equal((await searchDictionary(q)).canonicalDisplayTerm, term, q);
+  assert.equal((await searchDictionary("definately")).suggestions[0], "definitely");
+});
+
+test("unrelated contiguous translations and fragments stay out of both directions", async () => {
+  const result = await searchDictionary("contiguous");
+  const targets = result.enToTr.map(row => row.targetTerm);
+  assert.ok(targets.includes("bitişik") && targets.includes("komşu"));
+  for (const q of ["telefon", "kitap", "elma", "ekmek", "yol", "yardım", "lütfen"]) {
+    assert.ok(!targets.includes(q));
+    assert.ok((await searchDictionary(q)).trToEn.every(row => row.targetTerm !== "contiguous"));
+  }
+  assert.ok(!(await autocompleteTerms("kitap")).some(x => x.term === "(kitap"));
+});
+
+test("sample sentence and idioms use the appropriate senses", async () => {
+  const r = await searchDictionary("The court granted a stay of execution pending customs clearance");
+  assert.equal(r.sentenceBreakdown?.find(t => t.canonicalTerm === "court")?.topTargets[0], "mahkeme");
+  assert.ok(r.sentenceBreakdown?.some(t => t.canonicalTerm === "stay of execution"));
+  for (const day of ["2026-12-21","2026-10-12","2026-04-03"]) {
+    const { idiom } = getDailyPick(day);
+    assert.equal(idiom.categoryTr, "Deyim");
+    assert.ok(idiom.term.includes(" "));
+  }
+});
+
+test("category totals, sorting and pagination cover the whole alphabet", () => {
+  const catalog = getCategoryCatalog();
+  assert.equal(catalog.length, 18);
+  for (const { slug, count } of catalog) {
+    const details = getCategoryDetails(slug)!;
+    assert.equal(Object.values(details.category.letterCounts!).reduce((a,b) => a+b, 0), count);
+  }
+  const counts = getCategoryDetails("general")!.category.letterCounts!;
+  for (const letter of ["A","X","Z"]) {
+    const first = sqliteGetCategoryEntries("general",{letter,limit:80})!;
+    assert.equal(first.totalMatched, counts[letter]);
+    assert.ok(first.entries.length > 0);
+    assert.ok(first.entries.every(e => e.enFold.startsWith(letter.toLowerCase())));
+  }
+  for (const sort of ["popularity", "en", "tr"] as const) {
+    const rows = new Set<number>();
+    for (let offset=0; offset<counts.Z; offset+=80) {
+      const page = sqliteGetCategoryEntries("general",{letter:"Z",offset,limit:80,sort})!;
+      for (const row of page.entries) rows.add(row.id);
+    }
+    assert.equal(rows.size, counts.Z);
+  }
+});
+
+test("sitemaps have unique, reachable headwords in bounded chunks", () => {
+  const parts = sitemapPages().map(({id}) => sitemapTerms(id));
+  assert.ok(parts.every(chunk => chunk.length > 0 && chunk.length <= 50000));
+  const terms = new Set(parts.flat());
+  assert.equal(terms.size, getSqliteLexiconStats()?.sitemapCount);
+  for (const term of ["su","şu","kar","kâr","run","machine learning","I"]) assert.ok(terms.has(term), term);
+});

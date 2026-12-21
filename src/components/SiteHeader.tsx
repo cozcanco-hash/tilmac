@@ -22,7 +22,7 @@ import {
   Trash2,
   X,
 } from "lucide-react";
-import { foldTurkish, toTermSlug } from "@/lib/turkish";
+import { foldTurkish, termPath } from "@/lib/turkish";
 
 export interface SavedWordItem {
   id: string;
@@ -497,7 +497,7 @@ export function SiteHeader() {
                           }}
                         >
                           <Link
-                            href={`/cevir/${toTermSlug(cleanLookupTarget(item.sourceTerm))}`}
+                            href={termPath(cleanLookupTarget(item.sourceTerm), item.sourceLang)}
                             className="term-link"
                             onClick={() => setDrawerOpen(false)}
                           >
@@ -505,7 +505,7 @@ export function SiteHeader() {
                           </Link>
                           <span style={{ color: "var(--text-muted)" }}>→</span>
                           <Link
-                            href={`/cevir/${toTermSlug(cleanLookupTarget(item.targetTerm))}`}
+                            href={termPath(cleanLookupTarget(item.targetTerm), item.sourceLang === "tr" ? "en" : "tr")}
                             className="target-link"
                             onClick={() => setDrawerOpen(false)}
                           >
@@ -626,7 +626,7 @@ export function SiteHeader() {
                     </button>
 
                     <Link
-                      href={`/cevir/${toTermSlug(cleanLookupTarget(currentCard.sourceTerm))}`}
+                      href={termPath(cleanLookupTarget(currentCard.sourceTerm), currentCard.sourceLang)}
                       onClick={() => setDrawerOpen(false)}
                       className="mono-meta"
                       style={{

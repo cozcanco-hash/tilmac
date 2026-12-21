@@ -20,6 +20,7 @@ export async function GET() {
       openLexiconSqliteActive: isSqliteLexiconAvailable(),
     },
     corpus: {
+      version: sqliteStats?.version ?? "embedded",
       categoriesCount: CATEGORIES.length,
       curatedSeedPairsCount: SEED_PAIRS.length,
       pairsCount: sqliteStats?.pairsCount ?? SEED_PAIRS.length,

@@ -26,7 +26,8 @@ export async function GET(request: NextRequest) {
   }
 
   try {
-    const result = await searchDictionary(q);
+    const lang = request.nextUrl.searchParams.get("lang");
+    const result = await searchDictionary(q, lang === "en" || lang === "tr" ? lang : undefined);
     metric("dictionary.searches", 1, {
       outcome: "success",
       has_results: result.totalCount > 0 ? "true" : "false",

@@ -34,8 +34,8 @@ export async function GET(
   const sortParam = sp.get("sort");
   const sort: "popularity" | "en" | "tr" =
     sortParam === "en" || sortParam === "tr" ? sortParam : "popularity";
-  const limit = Math.min(200, Math.max(10, Number(sp.get("limit") ?? 100) || 100));
-  const offset = Math.max(0, Number(sp.get("offset") ?? 0) || 0);
+  const limit = Math.min(200, Math.max(10, parseInt(sp.get("limit") ?? "", 10) || 100));
+  const offset = Math.min(1_000_000, Math.max(0, parseInt(sp.get("offset") ?? "", 10) || 0));
 
   if (isSqliteLexiconAvailable()) {
     const sq = sqliteGetCategoryEntries(cleanSlug, {
@@ -97,6 +97,7 @@ export async function GET(
     return true;
   });
 
+  if (sort === "en" || sort === "tr") filtered.sort((a, b) => a[sort].localeCompare(b[sort], sort));
   metric("category.queries", 1, { outcome: "success", slug: cleanSlug });
   return NextResponse.json({
     category: fallback.category,

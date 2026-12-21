@@ -1,27 +1,19 @@
 import type { MetadataRoute } from "next";
 import { CATEGORIES } from "@/data/seed-lexicon";
-import { getAllIndexedHeadwords } from "@/lib/dictionary";
+import { sitemapPages, sitemapTerms } from "@/lib/sqlite-lexicon";
 import { toTermSlug } from "@/lib/turkish";
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://tilmac.vercel.app";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const headwords = getAllIndexedHeadwords();
-  const seenUrls = new Set<string>();
-  const headwordEntries: MetadataRoute.Sitemap = [];
+export async function generateSitemaps() {
+  return [{ id: "pages" }, ...sitemapPages()];
+}
 
-  for (const item of headwords) {
-    const slug = toTermSlug(item.term);
-    if (!slug) continue;
-    const url = `${SITE_URL}/cevir/${slug}`;
-    if (seenUrls.has(url)) continue;
-    seenUrls.add(url);
-    headwordEntries.push({
-      url,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    });
+export default async function sitemap({ id }: { id: Promise<string> }): Promise<MetadataRoute.Sitemap> {
+  const key = await id;
+  if (key !== "pages") {
+    return sitemapTerms(Number(key)).map(term => ({ url: `${SITE_URL}/cevir/${toTermSlug(term)}` }));
   }
 
   return [
@@ -50,6 +42,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.85,
     })),
-    ...headwordEntries,
   ];
 }

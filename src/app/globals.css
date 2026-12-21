@@ -2497,7 +2497,7 @@ select:focus-visible {
 
   .header-inner {
     flex-wrap: wrap;
-    padding: 0.55rem 0;
+    padding: 0.55rem 1.1rem;
     gap: 0.5rem 0.75rem;
   }
 
@@ -2560,3 +2560,123 @@ select:focus-visible {
     gap: 0.35rem;
   }
 }
+
+/* Search controls and first senses */
+.tr-char-key {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: .94rem;
+  color: var(--text-secondary);
+}
+.tr-char-bar { gap: .3rem; }
+.hero-compact .search-shell:not(:focus-within) .tr-char-bar { display: none; }
+.hero-compact .search-shell { max-width: 100%; }
+.search-shell .autocomplete-panel { max-height: min(52dvh, 30rem); overflow-y: auto; }
+.translation-direction {
+  font-size: .74rem;
+  font-weight: 650;
+  letter-spacing: .045em;
+  color: var(--emerald-ink);
+  text-transform: uppercase;
+}
+.dictionary-results .term-header-card { margin-bottom: 0; align-items: center; }
+.dictionary-results .term-headline-group { min-width: 0; max-width: 100%; }
+.dictionary-results .term-h1,
+.dict-table td, .spelling-options a { overflow-wrap: anywhere; }
+.dictionary-results .resolution-banner { margin: .8rem 0; }
+.dict-section.lead-senses { margin-bottom: 0; }
+.lead-senses .col-target { width: auto; }
+.lead-senses .target-link { font-size: 1.16rem; font-weight: 640; }
+.lead-senses tr:first-child .target-link { color: var(--emerald-ink); }
+.target-ipa {
+  margin-left: .5rem;
+  color: var(--text-secondary);
+  font-size: .82rem;
+}
+.lead-senses .example-block { padding: 0; border: 0; font-size: .92rem; }
+.lead-senses .example-en { color: var(--text-primary); }
+.lead-senses .example-tr { color: var(--text-secondary); }
+.sense-controls, .spelling-options {
+  display: flex;
+  gap: .6rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 1rem 0 1.6rem;
+}
+.sense-controls button {
+  min-height: 44px;
+  padding: .6rem 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  font-size: .88rem;
+  font-weight: 550;
+  border-radius: var(--radius-sm);
+}
+.more-senses { color: var(--bg-surface); background: var(--text-primary); border: 0; }
+.sense-filters { border: 1px solid var(--border-strong); color: var(--text-primary); background: var(--bg-surface); }
+.more-senses:hover { opacity: .86; }
+.sense-filters:hover, .sense-filters[aria-expanded=true] { background: var(--bg-subtle); }
+.spelling-options { font-size: .86rem; color: var(--text-secondary); }
+.spelling-options a { padding: .5rem .7rem; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); }
+.spelling-options strong { color: var(--emerald-ink); }
+.spelling-options a:hover { border-color: var(--border-strong); background: var(--bg-surface); }
+.spelling-options small { font-size: .7rem; color: var(--text-secondary); }
+.dictionary-results .dict-section:not(.lead-senses) { margin-top: 1.2rem; }
+.dictionary-results .filter-bar { padding: .8rem 0; border-bottom: 1px solid var(--border-subtle); }
+.dictionary-results .filter-inline-actions { flex-wrap: wrap; max-width: 100%; }
+.dictionary-results .filter-inline-input { min-width: 0; max-width: 100%; }
+
+@media (max-width: 680px) {
+  .hero-compact { padding: .75rem 0; }
+  .results-main { padding-top: 1rem; }
+  .tr-char-bar { justify-content: space-between; gap: .12rem; }
+  .tr-char-label { display: none; }
+  .dictionary-results .term-header-card { padding-bottom: .85rem; gap: .55rem; }
+  .dictionary-results .term-meta-line { display: none; }
+  .dictionary-results .accent-btn { padding: .42rem .5rem; min-height: 36px; }
+  .dictionary-results .accent-group { gap: .18rem; }
+  .dictionary-results .term-title-row { gap: .35rem; }
+  .dictionary-results .ipa-badge { font-size: .78rem; }
+  .sense-controls { margin: .85rem 0 1.15rem; }
+  .sense-controls button { flex: 1 1 auto; padding: .5rem; font-size: .82rem; }
+  .spelling-options { gap: .42rem; }
+  .spelling-options > span { width: 100%; }
+  .spelling-options a { min-height: 40px; }
+  .filter-inline-actions { width: 100%; }
+  .dictionary-results .filter-inline-input { flex: 1; width: auto; }
+  .dict-section-header { gap: .35rem; }
+  .dict-count { flex-shrink: 0; }
+  .dict-section .dict-table, .dict-section .dict-table tbody { display: block; width: 100%; }
+  .dict-section .dict-table thead { display: none; }
+  .dict-section .dict-table tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    border-bottom: 1px solid var(--border-subtle);
+    padding: .6rem 0 .85rem;
+    row-gap: .12rem;
+  }
+  .dict-section .dict-table td { min-width: 0; width: auto; padding: 0; border: 0; }
+  .dict-section .dict-table .col-actions { grid-area: 1 / 2; display: flex; align-items: center; }
+  .dict-section .dict-table .col-actions button { min-width: 38px; min-height: 38px; }
+  .dict-section .dict-table .col-cat { grid-area: 1 / 1; }
+  .dict-section .dict-table .col-source,
+  .dict-section .dict-table .col-target,
+  .dict-section .dict-table td:not([class]) { grid-column: 1 / -1; }
+  .dict-section .dict-table .col-source { margin-bottom: .18rem; }
+  .dict-section .dict-table .example-block { max-width: 100%; font-size: .9rem; }
+  .dict-section .dict-table .example-tr { color: var(--text-secondary); }
+  .lead-senses .dict-table tr { padding: .5rem 0 .75rem; }
+  .lead-senses .dict-table .col-cat { display: none; }
+  .lead-senses .dict-table .col-target { display: contents; }
+  .lead-senses .col-target > div:first-child { grid-area: 1 / 1; min-width: 0; }
+  .lead-senses .example-block { grid-column: 1 / -1; margin: .2rem 0 0; }
+  .lead-senses .target-link { font-size: 1.14rem; }
+  .lead-senses .example-en, .lead-senses .example-tr { line-height: 1.5; }
+}
+#category-results { scroll-margin-top: 7rem; }
+.category-pages { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; justify-content: center; margin: 1.25rem 0; font-size: .85rem; }
+.category-pages button { min-height: 40px; }
+.category-pages button:disabled { opacity: .48; cursor: default; }

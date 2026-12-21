@@ -56,7 +56,7 @@ export default async function HomePage() {
   ]);
 
   const scaleLabel = stats
-    ? `${stats.directionalSenses.toLocaleString("tr-TR")} yönlü anlam, ${stats.headwordsCount.toLocaleString("tr-TR")} madde başı ve 18 uzmanlık alanında arama yapın.`
+    ? `${stats.headwordsCount.toLocaleString("tr-TR")} madde başı · 18 kategori`
     : "Kelime, çekimli ifade, deyim veya tam cümle yazın; uzmanlık alanlarına göre tüm karşılıkları inceleyin.";
 
   return (
@@ -64,7 +64,7 @@ export default async function HomePage() {
       <div className="home-center">
         <header className="home-header">
           <h1 className="home-title">
-            Çok bağlamlı Türkçe ↔ İngilizce sözlük.
+            Türkçe ↔ İngilizce Sözlük
           </h1>
           <p className="home-subtitle">{scaleLabel}</p>
         </header>
@@ -79,7 +79,7 @@ export default async function HomePage() {
             <span className="daily-whisper-label">Günün kelimesi</span>
             <Link
               href={`/cevir/${toTermSlug(stripParenthetical(daily.word.term))}`}
-              prefetch={true}
+              prefetch={false}
               className="daily-whisper-link"
             >
               {daily.word.term}
@@ -97,7 +97,7 @@ export default async function HomePage() {
             <span className="daily-whisper-label">Günün deyimi</span>
             <Link
               href={`/cevir/${toTermSlug(stripParenthetical(daily.idiom.term))}`}
-              prefetch={true}
+              prefetch={false}
               className="daily-whisper-link"
             >
               {daily.idiom.term}
@@ -120,7 +120,7 @@ export default async function HomePage() {
                   key={word}
                   id={`quick-word-${toTermSlug(word)}`}
                   href={`/cevir/${toTermSlug(word)}`}
-                  prefetch={true}
+                  prefetch={false}
                   className="mini-tag"
                 >
                   {word}
@@ -137,7 +137,7 @@ export default async function HomePage() {
                   key={item.query}
                   id={`quick-analysis-${toTermSlug(item.query)}`}
                   href={`/cevir/${toTermSlug(item.query)}`}
-                  prefetch={true}
+                  prefetch={false}
                   className="mini-tag"
                 >
                   <span>{item.label}</span>
@@ -150,7 +150,7 @@ export default async function HomePage() {
               <Link
                 id="quick-sentence-sample"
                 href={`/cevir/${toTermSlug(SAMPLE_SENTENCE)}`}
-                prefetch={true}
+                prefetch={false}
                 className="mini-tag mini-tag-sentence"
               >
                 <span>&ldquo;{SAMPLE_SENTENCE}&rdquo;</span>
@@ -166,7 +166,7 @@ export default async function HomePage() {
               <Link
                 key={pathway.href}
                 href={pathway.href}
-                prefetch={true}
+                prefetch={false}
                 className="home-pathway-link"
               >
                 <span>{pathway.label}</span>

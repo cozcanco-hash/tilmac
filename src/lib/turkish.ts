@@ -51,13 +51,27 @@ export function foldTurkish(input: string): string {
     .replace(/\s+/g, " ");
 }
 
+export function spelling(term: string, lang: "tr" | "en"): string {
+  const clean = term.trim().normalize("NFC").replace(/\s+/g, " ");
+  return lang === "tr" ? toTurkishLower(clean) : clean.toLowerCase();
+}
+
+export function sameSpelling(a: string, b: string, lang: "tr" | "en"): boolean {
+  return spelling(a, lang) === spelling(b, lang);
+}
+
+export function termPath(term: string, lang?: "tr" | "en") {
+  return `/cevir/${toTermSlug(term)}${lang ? `?lang=${lang}` : ""}`;
+}
+
 export function toTermSlug(term: string): string {
-  return encodeURIComponent(toTurkishLower(term));
+  // Preserve case for English I, acronyms and dotted/dotless Turkish letters.
+  return encodeURIComponent(term.trim().normalize("NFC").replace(/\s+/g, " "));
 }
 
 export function fromTermSlug(slug: string): string {
   try {
-    return decodeURIComponent(slug).replace(/\+/g, " ").trim();
+    return decodeURIComponent(slug.replace(/\+/g, " ")).trim();
   } catch {
     return slug.trim();
   }

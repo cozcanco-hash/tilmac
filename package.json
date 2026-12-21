@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "lexicon": "tsx scripts/prepare-lexicon.mjs",
+    "predev": "npm run lexicon",
+    "prebuild": "npm run lexicon",
+    "pretest": "npm run lexicon",
+    "test": "tsx --test scripts/dictionary.test.ts",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

@@ -3,7 +3,7 @@ import os from "node:os";
 import path from "node:path";
 import zlib from "node:zlib";
 import { CATEGORIES, POS_MAP, type CategoryDef, type LanguageCode, type PosCode } from "@/data/seed-lexicon";
-import { foldTurkish } from "./turkish";
+import { foldTurkish, sameSpelling, spelling } from "./turkish";
 
 interface SqliteStatement {
   all(...params: unknown[]): Record<string, unknown>[];
@@ -46,6 +46,7 @@ export interface SqliteLexiconStats {
   pairsCount: number;
   directionalSenses: number;
   headwordsCount: number;
+  sitemapCount: number;
   compoundsCount: number;
   examplesCount: number;
   inflectionsCount: number;
@@ -85,7 +86,7 @@ let _stmts: {
   autocompleteP1: SqliteStatement;
   autocompleteP2: SqliteStatement;
   autocompleteP3: SqliteStatement;
-  autocompleteRange: SqliteStatement;
+  exactTerms: SqliteStatement;
   autocompleteContains: SqliteStatement;
   fuzzyPrefix2: SqliteStatement;
   fuzzyPrefix1: SqliteStatement;
@@ -99,15 +100,8 @@ let _stmts: {
 
 function resolveSqlitePath(): string | null {
   const cwd = process.cwd();
-  const directCandidates = [
-    path.join(cwd, "data", "tilmac-lexicon.sqlite"),
-    path.join(cwd, ".next", "server", "data", "tilmac-lexicon.sqlite"),
-  ];
-  for (const candidate of directCandidates) {
-    if (fs.existsSync(/*turbopackIgnore: true*/ candidate)) return candidate;
-  }
-
   const gzCandidates = [
+    path.join(cwd, "data", "tilmac-reviewed.sqlite.gz"),
     path.join(cwd, "data", "tilmac-lexicon.sqlite.gz"),
     path.join(cwd, ".next", "server", "data", "tilmac-lexicon.sqlite.gz"),
   ];
@@ -119,7 +113,7 @@ function resolveSqlitePath(): string | null {
   const stat = fs.statSync(/*turbopackIgnore: true*/ gzPath);
   const tmpTarget = path.join(
     os.tmpdir(),
-    `tilmac-lexicon-v4-${stat.size}.sqlite`
+    `tilmac-lexicon-v5-${stat.size}-${Math.trunc(stat.mtimeMs)}.sqlite`
   );
   if (fs.existsSync(/*turbopackIgnore: true*/ tmpTarget)) {
     return tmpTarget;
@@ -201,7 +195,7 @@ function getSqliteDb(): SqliteDatabase | null {
         FROM compound_tokens ct
         JOIN pairs p ON p.id = ct.pair_id
         WHERE ct.token_fold = ? AND ct.lang = ?
-        ORDER BY p.tier ASC, ct.popularity DESC
+        ORDER BY p.tier ASC, ct.popularity DESC, p.id ASC
         LIMIT ?
       `),
       inflectionAny: db.prepare(`
@@ -231,12 +225,9 @@ function getSqliteDb(): SqliteDatabase | null {
         ORDER BY popularity DESC
         LIMIT ?
       `),
-      autocompleteRange: db.prepare(`
+      exactTerms: db.prepare(`
         SELECT term, term_fold, lang, pos, preview_target, category_tr, popularity, is_compound
-        FROM headwords
-        WHERE term_fold >= ? AND term_fold < ?
-        ORDER BY popularity DESC, length(term) ASC
-        LIMIT ?
+        FROM headwords WHERE term_fold = ? ORDER BY popularity DESC
       `),
       autocompleteContains: db.prepare(`
         SELECT term, term_fold, lang, pos, preview_target, category_tr, popularity, is_compound
@@ -287,7 +278,7 @@ function getSqliteDb(): SqliteDatabase | null {
         SELECT p.id, p.en, p.en_fold, p.en_pos, p.en_ipa, p.tr, p.tr_clean, p.tr_fold, p.tr_pos,
                p.cat_id, p.sort_rank, p.popularity, p.tier, p.ex_en, p.ex_tr
         FROM pairs p
-        WHERE p.ex_en IS NOT NULL AND p.ex_tr IS NOT NULL AND p.cat_id NOT IN (3, 4) AND p.popularity >= 750
+        WHERE p.ex_en IS NOT NULL AND p.ex_tr IS NOT NULL AND p.tier = 1 AND p.cat_id NOT IN (3, 4) AND p.popularity >= 750
         ORDER BY p.tier ASC, p.popularity DESC, p.id ASC
         LIMIT 400
       `),
@@ -295,7 +286,7 @@ function getSqliteDb(): SqliteDatabase | null {
         SELECT p.id, p.en, p.en_fold, p.en_pos, p.en_ipa, p.tr, p.tr_clean, p.tr_fold, p.tr_pos,
                p.cat_id, p.sort_rank, p.popularity, p.tier, p.ex_en, p.ex_tr
         FROM pairs p
-        WHERE p.cat_id IN (3, 4) AND p.ex_en IS NOT NULL AND p.ex_tr IS NOT NULL
+        WHERE p.cat_id = 3 AND p.tier = 1 AND p.en_pos = 6 AND instr(p.en, ' ') > 0 AND p.ex_en IS NOT NULL AND p.ex_tr IS NOT NULL
         ORDER BY p.tier ASC, p.popularity DESC, p.id ASC
         LIMIT 250
       `),
@@ -369,6 +360,7 @@ export function getSqliteLexiconStats(): SqliteLexiconStats | null {
     pairsCount: Number(map.get("pairs_count") ?? 0),
     directionalSenses: Number(map.get("directional_senses") ?? 0),
     headwordsCount: Number(map.get("headwords_count") ?? 0),
+    sitemapCount: Number(map.get("sitemap_count") ?? 0),
     compoundsCount: Number(map.get("compounds_count") ?? 0),
     examplesCount: Number(map.get("examples_count") ?? 0),
     inflectionsCount: Number(map.get("inflections_count") ?? 0),
@@ -416,9 +408,10 @@ export function sqliteLookupInflection(
 }
 
 export function sqliteAutocomplete(
-  prefixFold: string,
+  query: string,
   limit = 8
 ): SqliteHeadwordRecord[] {
+  const prefixFold = foldTurkish(query);
   if (!getSqliteDb() || !_stmts || !prefixFold) return [];
 
   let exactPrefix: SqliteHeadwordRecord[];
@@ -433,17 +426,27 @@ export function sqliteAutocomplete(
       .map(mapHeadword);
   }
 
-  if (exactPrefix.length >= limit || prefixFold.length < 3) {
-    return exactPrefix;
+  const exact = _stmts.exactTerms.all(prefixFold).map(mapHeadword);
+  const priority = (item: SqliteHeadwordRecord) =>
+    (sameSpelling(query, item.term, item.lang) ? 4 : 0) +
+    (item.term === query ? 2 : 0) + (item.categoryTr === "Yaygın Kullanım" ? 1 : 0);
+  exact.sort((a, b) => priority(b) - priority(a));
+  const results: SqliteHeadwordRecord[] = [];
+  const seen = new Set<string>();
+  const append = (rows: SqliteHeadwordRecord[]) => {
+    for (const item of rows) {
+      const key = item.lang + ":" + spelling(item.term, item.lang);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      results.push(item);
+      if (results.length >= limit) break;
+    }
+  };
+  append([...exact, ...exactPrefix]);
+  if (results.length < limit && prefixFold.length >= 3) {
+    append(_stmts.autocompleteContains.all(`% ${prefixFold}%`, limit * 2).map(mapHeadword));
   }
-
-  const seen = new Set(exactPrefix.map((x) => `${x.lang}:${x.termFold}`));
-  const extra = _stmts.autocompleteContains
-    .all(`% ${prefixFold}%`, limit * 2)
-    .map(mapHeadword)
-    .filter((x) => !seen.has(`${x.lang}:${x.termFold}`));
-
-  return [...exactPrefix, ...extra].slice(0, limit);
+  return results;
 }
 
 export function sqliteFuzzyCandidates(
@@ -515,7 +518,7 @@ export function sqliteBatchMatchFolds(
 
   for (const r of enRows) {
     const list = byEn.get(r.enFold) ?? [];
-    if (list.length < 6) {
+    if (list.length < 50) {
       list.push(r);
       byEn.set(r.enFold, list);
     }
@@ -535,7 +538,7 @@ export function sqliteBatchMatchFolds(
 
   for (const r of trRows) {
     const list = byTr.get(r.trFold) ?? [];
-    if (list.length < 6) {
+    if (list.length < 50) {
       list.push(r);
       byTr.set(r.trFold, list);
     }
@@ -563,6 +566,15 @@ export function sqliteGetCategoryCatalog(): SqliteCategorySummary[] | null {
       sampleTerms,
     };
   });
+}
+
+export function sqliteCategoryLetters(id: number): Record<string, number> {
+  const db = getSqliteDb();
+  if (!db) return {};
+  const rows = getSqliteLexiconStats()?.version === "v5-reviewed"
+    ? db.prepare("SELECT letter, n FROM category_letters WHERE cat_id=?").all(id)
+    : db.prepare("SELECT upper(substr(en_fold,1,1)) letter, count(*) n FROM pairs WHERE cat_id=? GROUP BY letter").all(id);
+  return Object.fromEntries(rows.map(row => [String(row.letter), Number(row.n)]));
 }
 
 export function sqliteGetCategoryEntries(
@@ -628,7 +640,7 @@ export function sqliteGetCategoryEntries(
   const limit = Math.min(600, Math.max(10, options?.limit ?? 400));
   const offset = Math.max(0, options?.offset ?? 0);
 
-  const countRow = db
+  const countRow = params.length === 1 ? undefined : db
     .prepare(`SELECT COUNT(*) AS cnt FROM pairs WHERE ${whereSql}`)
     .get(...params);
   const totalMatched = Number(countRow?.cnt ?? category.count);
@@ -639,7 +651,7 @@ export function sqliteGetCategoryEntries(
               cat_id, sort_rank, popularity, tier, ex_en, ex_tr
        FROM pairs
        WHERE ${whereSql}
-       ORDER BY ${sortSql}
+       ORDER BY ${sortSql}, id ASC
        LIMIT ? OFFSET ?`
     )
     .all(...params, limit, offset)
@@ -704,6 +716,20 @@ export function getCategoryDefById(catId: number): CategoryDef {
 }
 
 export function getPosAbbrByCode(pos: number, lang: LanguageCode): string {
-  const code = (pos >= 1 && pos <= 8 ? pos : 1) as PosCode;
+  const code = (pos >= 1 && pos <= 10 ? pos : 1) as PosCode;
   return lang === "tr" ? POS_MAP[code].abbrTr : POS_MAP[code].abbrEn;
+}
+
+export const SITEMAP_SIZE = 25_000;
+
+export function sitemapPages() {
+  const count = getSqliteLexiconStats()?.sitemapCount ?? 0;
+  return Array.from({ length: Math.ceil(count / SITEMAP_SIZE) }, (_, id) => ({ id }));
+}
+
+export function sitemapTerms(id: number): string[] {
+  const db = getSqliteDb();
+  if (!db || !Number.isInteger(id) || id < 0 || id >= sitemapPages().length) return [];
+  return db.prepare("SELECT term FROM sitemap_terms ORDER BY rowid LIMIT ? OFFSET ?")
+    .all(SITEMAP_SIZE, id * SITEMAP_SIZE).map(row => String(row.term));
 }

@@ -1,44 +1,42 @@
-import { Suspense } from "react";
+import { cache, Suspense } from "react";
 import type { Metadata } from "next";
 import { SearchBar } from "@/components/SearchBar";
 import { DictionaryResultsClient } from "@/components/DictionaryResultsClient";
-import type { DictionarySearchResult } from "@/lib/dictionary";
 import {
   getCachedDictionaryResult,
   getCachedTopHeadwords,
 } from "@/lib/dictionary-cached";
 import { fromTermSlug, toTermSlug } from "@/lib/turkish";
-import { getRelatedTerms } from "@/lib/word-of-day";
+import type { RelatedTermItem } from "@/lib/word-of-day";
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://tilmac.vercel.app";
 
-type WithOptionalBreakdown = DictionarySearchResult & {
-  sentenceBreakdown?: Array<{
-    canonicalTerm: string;
-    categoryTr: string;
-    topTargets: string[];
-  }>;
+type TermProps = {
+  params: Promise<{ slug: string }>;
+  searchParams: Promise<{ lang?: string | string[] }>;
 };
+
+const loadTerm = cache(async (slug: string, language?: "en" | "tr") => {
+  const term = fromTermSlug(slug);
+  const result = await getCachedDictionaryResult(term, language);
+  return { term, result };
+});
+
+async function readTerm({ params, searchParams }: TermProps) {
+  const [{ slug }, { lang }] = await Promise.all([params, searchParams]);
+  return loadTerm(slug, lang === "en" || lang === "tr" ? lang : undefined);
+}
 
 export async function generateStaticParams() {
   const top = await getCachedTopHeadwords(36);
   return top.map((item) => ({
-    slug: toTermSlug(item.term),
+    slug: item.term,
   }));
 }
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}): Promise<Metadata> {
-  "use cache";
-  const { slug } = await params;
-  const rawTerm = fromTermSlug(slug);
-  const result = (await getCachedDictionaryResult(
-    rawTerm
-  )) as WithOptionalBreakdown;
+export async function generateMetadata(props: TermProps): Promise<Metadata> {
+  const { term: rawTerm, result } = await readTerm(props);
   const display = result.canonicalDisplayTerm || rawTerm;
 
   const topTargets = [
@@ -61,62 +59,61 @@ export async function generateMetadata({
         ? `"${display}" cümlesindeki terim ve deyim çözümlemesi: ${breakdownSummary}.`
         : `${display} Türkçe - İngilizce sözlük anlamı, sektörel terim karşılıkları ve sesli telaffuzu.`;
 
+  const direct = topTargets.length > 0;
+  const sameTitle = result.alternatives?.some(item => item.term === display);
+  const alternateLanguage = sameTitle &&
+    (await getCachedDictionaryResult(display)).primaryLang !== result.primaryLang;
+  const canonical = `${SITE_URL}/cevir/${toTermSlug(display)}` +
+    (alternateLanguage ? `?lang=${result.primaryLang}` : "");
   return {
+    robots: direct ? undefined : { index: false, follow: true },
     title: `${display} — Türkçe İngilizce Çeviri & Terim Karşılıkları`,
     description,
-    alternates: {
-      canonical: `${SITE_URL}/cevir/${toTermSlug(display)}`,
-    },
+    alternates: direct ? { canonical } : undefined,
     openGraph: {
       title: `${display} | Tilmaç Sözlük`,
       description,
-      url: `${SITE_URL}/cevir/${toTermSlug(display)}`,
+      url: direct ? canonical : undefined,
       type: "article",
     },
   };
 }
 
-async function TermResultsShell({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
-  const { slug } = await params;
-  const rawQuery = fromTermSlug(slug);
-  const result = (await getCachedDictionaryResult(
-    rawQuery
-  )) as WithOptionalBreakdown;
-  const relatedTerms = getRelatedTerms(
-    result.canonicalDisplayTerm || rawQuery,
-    8
-  );
+async function TermResultsShell(props: TermProps) {
+  const { term: rawQuery, result } = await readTerm(props);
+  const relatedTerms: RelatedTermItem[] = [];
+  const seen = new Set<string>();
+  for (const row of [...result.compoundsEnToTr, ...result.compoundsTrToEn]) {
+    if (seen.has(row.sourceTerm)) continue;
+    seen.add(row.sourceTerm);
+    relatedTerms.push({
+      term: row.sourceTerm,
+      lang: row.sourceLang,
+      previewTarget: row.targetTerm,
+      categoryTr: row.categoryTr,
+    });
+    if (relatedTerms.length === 4) break;
+  }
 
   const directDesc = [
     ...result.enToTr.slice(0, 5).map((r) => `${r.categoryTr}: ${r.targetTerm}`),
     ...result.trToEn.slice(0, 5).map((r) => `${r.categoryTr}: ${r.targetTerm}`),
   ];
 
-  const fallbackDesc =
-    directDesc.length === 0 && result.sentenceBreakdown?.length
-      ? result.sentenceBreakdown
-          .slice(0, 5)
-          .map((b) => `${b.canonicalTerm}: ${b.topTargets.join(", ")}`)
-      : [];
-
   const definedTermJsonLd = {
     "@context": "https://schema.org",
     "@type": "DefinedTerm",
     name: result.canonicalDisplayTerm || rawQuery,
-    description: [...directDesc, ...fallbackDesc].join("; "),
+    description: directDesc.join(", "),
     inDefinedTermSet: `${SITE_URL}/`,
   };
 
   return (
     <>
-      <script
+      {directDesc.length > 0 && <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(definedTermJsonLd) }}
-      />
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(definedTermJsonLd).replace(/</g, "\\u003c") }}
+      />}
 
       <section className="hero-compact">
         <div className="container">
@@ -189,15 +186,11 @@ function ResultsFallback() {
   );
 }
 
-export default function TermTranslationPage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+export default function TermTranslationPage(props: TermProps) {
   return (
     <main style={{ flex: 1, display: "flex", flexDirection: "column" }}>
       <Suspense fallback={<ResultsFallback />}>
-        <TermResultsShell params={params} />
+        <TermResultsShell {...props} />
       </Suspense>
     </main>
   );

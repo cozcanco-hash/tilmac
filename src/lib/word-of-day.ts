@@ -14,6 +14,7 @@ import {
   isSqliteLexiconAvailable,
   sqliteGetCategoryCatalog,
   sqliteGetCategoryEntries,
+  sqliteCategoryLetters,
   sqliteGetDailyPools,
   sqliteGetRelatedTerms,
   sqliteLookupByEnFold,
@@ -48,6 +49,7 @@ export interface CategorySummary {
   nameEn: string;
   count: number;
   sampleTerms: string[];
+  letterCounts?: Record<string, number>;
 }
 
 export interface CategoryEntry {
@@ -99,7 +101,7 @@ function cleanHeadword(term: string): string {
 }
 
 function getPosAbbr(pos: PosCode | number, lang: LanguageCode): string {
-  const safeCode = (pos >= 1 && pos <= 8 ? pos : 1) as PosCode;
+  const safeCode = (pos >= 1 && pos <= 10 ? pos : 1) as PosCode;
   return lang === "tr" ? POS_MAP[safeCode].abbrTr : POS_MAP[safeCode].abbrEn;
 }
 
@@ -185,10 +187,10 @@ function getCatalogCache(): CatalogCache {
     const hasExamples = Boolean(pair.exEn && pair.exTr);
 
     if (isIdiomOrPhrasal) {
-      if (hasExamples) {
-        richIdiomPool.push(pair);
+      if (pair.cat === "idiom" && pair.enPos === 6 && pair.en.includes(" ")) {
+        if (hasExamples) richIdiomPool.push(pair);
+        fallbackIdiomPool.push(pair);
       }
-      fallbackIdiomPool.push(pair);
     } else {
       if (hasExamples && pair.enIpa) {
         richWordPool.push(pair);
@@ -472,7 +474,7 @@ export function getCategoryDetails(
   if (!normalized) return null;
 
   if (isSqliteLexiconAvailable()) {
-    const sq = sqliteGetCategoryEntries(normalized, { limit: 400 });
+    const sq = sqliteGetCategoryEntries(normalized, { limit: 80 });
     if (sq) {
       return {
         category: {
@@ -482,6 +484,7 @@ export function getCategoryDetails(
           nameEn: sq.category.nameEn,
           count: sq.category.count,
           sampleTerms: sq.category.sampleTerms,
+          letterCounts: sqliteCategoryLetters(sq.category.id),
         },
         entries: sq.entries.map((p) => ({
           id: `sq-cat-${p.id}`,

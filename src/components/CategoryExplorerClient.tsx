@@ -4,7 +4,7 @@ import { useState, useMemo, useEffect, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { Bookmark, Check, Copy, Search, X } from "lucide-react";
 import type { CategoryEntry, CategorySummary } from "@/lib/word-of-day";
-import { foldTurkish, toTermSlug } from "@/lib/turkish";
+import { foldTurkish, termPath } from "@/lib/turkish";
 import { PronounceButton } from "./PronounceButton";
 import {
   readSavedWords,
@@ -97,51 +97,48 @@ function CategoryExplorerInner({
   const [selectedLetter, setSelectedLetter] = useState<string>("ALL");
   const [sortBy, setSortBy] = useState<SortMode>("popularity");
   const [showExamples, setShowExamples] = useState(true);
-  const [visibleLimit, setVisibleLimit] = useState(PAGE_STEP);
+  const [offset, setOffset] = useState(0);
   const [copiedId, setCopiedId] = useState<string | null>(null);
-  const [remoteEntries, setRemoteEntries] = useState<CategoryEntry[] | null>(null);
+  const [retry, setRetry] = useState(0);
+  const [page, setPage] = useState<{
+    url: string; entries: CategoryEntry[]; totalMatched: number; error?: boolean;
+  } | null>(null);
 
-  const isLargeCategory = category.count > entries.length;
-  const activeSearchOrLetter = Boolean(searchQuery.trim() || selectedLetter !== "ALL");
+  const params = new URLSearchParams({
+    sort: sortBy === "alpha-en" ? "en" : sortBy === "alpha-tr" ? "tr" : "popularity",
+    limit: String(PAGE_STEP),
+    offset: String(offset),
+  });
+  if (searchQuery.trim()) params.set("q", searchQuery.trim());
+  if (selectedLetter !== "ALL") params.set("letter", selectedLetter);
+  const initial = !offset && !searchQuery.trim() && selectedLetter === "ALL" && sortBy === "popularity";
+  const url = initial ? "" : `/api/category/${encodeURIComponent(category.slug)}?${params}`;
+  const current = page?.url === url ? page : null;
+  const loading = !!url && !current;
+  const visibleEntries = initial ? entries.slice(0, PAGE_STEP) : current?.entries ?? [];
+  const total = initial ? category.count : current?.totalMatched ?? 0;
+  const last = Math.max(0, (Math.ceil(total / PAGE_STEP) - 1) * PAGE_STEP);
 
   useEffect(() => {
-    if (!isLargeCategory || !activeSearchOrLetter) {
-      return;
-    }
-
+    if (!url) return;
     const controller = new AbortController();
     const timer = setTimeout(async () => {
       try {
-        const params = new URLSearchParams();
-        if (searchQuery.trim()) params.set("q", searchQuery.trim());
-        if (selectedLetter !== "ALL") params.set("letter", selectedLetter);
-        params.set(
-          "sort",
-          sortBy === "alpha-en" ? "en" : sortBy === "alpha-tr" ? "tr" : "popularity"
-        );
-        params.set("limit", "160");
-        const res = await fetch(
-          `/api/category/${encodeURIComponent(category.slug)}?${params.toString()}`,
-          { signal: controller.signal }
-        );
-        if (!res.ok) return;
-        const data = (await res.json()) as { entries?: CategoryEntry[] };
-        if (Array.isArray(data.entries)) {
-          setRemoteEntries(data.entries);
+        const response = await fetch(url, { signal: controller.signal });
+        if (!response.ok) throw new Error("Category request failed");
+        const data = await response.json();
+        if (!controller.signal.aborted) {
+          setPage({ url, entries: data.entries, totalMatched: data.totalMatched });
         }
       } catch {
-        // ignore abort
+        if (!controller.signal.aborted) setPage({ url, entries: [], totalMatched: 0, error: true });
       }
-    }, 150);
-
+    }, searchQuery && !offset ? 160 : 0);
     return () => {
       clearTimeout(timer);
       controller.abort();
     };
-  }, [isLargeCategory, activeSearchOrLetter, searchQuery, selectedLetter, sortBy, category.slug]);
-
-  const activeRemoteEntries =
-    isLargeCategory && activeSearchOrLetter ? remoteEntries : null;
+  }, [url, searchQuery, offset, retry]);
 
   const savedList = useSyncExternalStore(
     subscribeSavedWords,
@@ -155,6 +152,7 @@ function CategoryExplorerInner({
   );
 
   const letterCounts = useMemo(() => {
+    if (category.letterCounts) return new Map(Object.entries(category.letterCounts));
     const counts = new Map<string, number>();
     for (const entry of entries) {
       const letter = getInitialLetter(entry.en);
@@ -163,80 +161,35 @@ function CategoryExplorerInner({
       }
     }
     return counts;
-  }, [entries]);
+  }, [entries, category.letterCounts]);
 
-  const sourceList = activeRemoteEntries ?? entries;
-
-  const hasAnyExample = useMemo(
-    () => sourceList.some((entry) => Boolean(entry.exampleEn && entry.exampleTr)),
-    [sourceList]
-  );
-
-  const foldedQuery = useMemo(() => foldTurkish(searchQuery), [searchQuery]);
-
-  const filteredEntries = useMemo(() => {
-    if (activeRemoteEntries) {
-      return activeRemoteEntries;
-    }
-
-    let list = entries;
-
-    if (selectedLetter !== "ALL") {
-      list = list.filter(
-        (entry) => getInitialLetter(entry.en) === selectedLetter
-      );
-    }
-
-    if (foldedQuery) {
-      list = list.filter(
-        (entry) =>
-          foldTurkish(entry.en).includes(foldedQuery) ||
-          foldTurkish(entry.tr).includes(foldedQuery) ||
-          (entry.exampleEn &&
-            foldTurkish(entry.exampleEn).includes(foldedQuery)) ||
-          (entry.exampleTr &&
-            foldTurkish(entry.exampleTr).includes(foldedQuery))
-      );
-    }
-
-    const sorted = [...list];
-    if (sortBy === "alpha-en") {
-      sorted.sort((a, b) => a.en.localeCompare(b.en, "en"));
-    } else if (sortBy === "alpha-tr") {
-      sorted.sort((a, b) => a.tr.localeCompare(b.tr, "tr"));
-    } else {
-      sorted.sort(
-        (a, b) => b.popularity - a.popularity || a.en.localeCompare(b.en, "en")
-      );
-    }
-
-    return sorted;
-  }, [activeRemoteEntries, entries, selectedLetter, foldedQuery, sortBy]);
-
-  const visibleEntries = useMemo(
-    () => filteredEntries.slice(0, visibleLimit),
-    [filteredEntries, visibleLimit]
-  );
-
-  const hasMore = filteredEntries.length > visibleEntries.length;
+  const hasAnyExample = visibleEntries.some(entry => entry.exampleEn && entry.exampleTr);
+  const changeSort = (sort: SortMode) => {
+    setSortBy(sort);
+    setOffset(0);
+  };
+  const changePage = (next: number) => {
+    setOffset(next);
+    document.getElementById("category-results")?.scrollIntoView({ block: "start" });
+  };
 
   const handleSearchChange = (value: string) => {
     setSearchQuery(value);
-    setVisibleLimit(PAGE_STEP);
+    setOffset(0);
   };
 
   const handleSelectLetter = (letter: string) => {
     setSelectedLetter((current) =>
       current === letter && letter !== "ALL" ? "ALL" : letter
     );
-    setVisibleLimit(PAGE_STEP);
+    setOffset(0);
   };
 
   const handleResetFilters = () => {
     setSearchQuery("");
     setSelectedLetter("ALL");
-    setRemoteEntries(null);
-    setVisibleLimit(PAGE_STEP);
+    setPage(null);
+    setOffset(0);
   };
 
   const handleCopy = async (entry: CategoryEntry) => {
@@ -331,21 +284,21 @@ function CategoryExplorerInner({
               <button
                 type="button"
                 className={`dir-tab ${sortBy === "popularity" ? "dir-tab-active" : ""}`}
-                onClick={() => setSortBy("popularity")}
+                onClick={() => changeSort("popularity")}
               >
                 Popülerlik
               </button>
               <button
                 type="button"
                 className={`dir-tab ${sortBy === "alpha-en" ? "dir-tab-active" : ""}`}
-                onClick={() => setSortBy("alpha-en")}
+                onClick={() => changeSort("alpha-en")}
               >
                 A–Z (EN)
               </button>
               <button
                 type="button"
                 className={`dir-tab ${sortBy === "alpha-tr" ? "dir-tab-active" : ""}`}
-                onClick={() => setSortBy("alpha-tr")}
+                onClick={() => changeSort("alpha-tr")}
               >
                 A–Z (TR)
               </button>
@@ -407,7 +360,7 @@ function CategoryExplorerInner({
       </div>
 
       {/* Results Table */}
-      <section className="dict-section" aria-label={`${category.nameTr} maddeleri`}>
+      <section className="dict-section" id="category-results" aria-busy={loading} aria-label={`${category.nameTr} maddeleri`}>
         <div className="dict-section-header">
           <h2 className="dict-section-title">
             <span>{category.nameTr}</span>
@@ -415,14 +368,21 @@ function CategoryExplorerInner({
               <span className="cat-badge">{selectedLetter}</span>
             ) : null}
           </h2>
-          <span className="dict-count tabular-nums">
-            {filteredEntries.length === entries.length
-              ? `${entries.length} madde`
-              : `${filteredEntries.length} / ${entries.length} madde`}
+          <span className="dict-count tabular-nums" aria-live="polite">
+            {loading ? "Yükleniyor…" : current?.error ? "Yüklenemedi" : total
+              ? `${offset + 1}–${offset + visibleEntries.length} / ${total.toLocaleString("tr-TR")} madde`
+              : "0 madde"}
           </span>
         </div>
 
-        {filteredEntries.length === 0 ? (
+        {loading ? <div className="skeleton-row" /> : current?.error ? (
+          <div className="empty-card" role="alert">
+            Liste yüklenemedi.{" "}
+            <button type="button" className="icon-btn" onClick={() => { setPage(null); setRetry(retry + 1); }}>
+              Tekrar dene
+            </button>
+          </div>
+        ) : !visibleEntries.length ? (
           <div className="empty-card" style={{ marginTop: "1rem" }}>
             <p
               style={{
@@ -462,7 +422,7 @@ function CategoryExplorerInner({
                     return (
                       <tr key={entry.id}>
                         <td className="col-rank">
-                          {String(index + 1).padStart(2, "0")}
+                          {String(offset + index + 1).padStart(2, "0")}
                         </td>
                         <td className="col-term">
                           <div
@@ -474,8 +434,8 @@ function CategoryExplorerInner({
                             }}
                           >
                             <Link
-                              href={`/cevir/${toTermSlug(entry.en)}`}
-                              prefetch={true}
+                              href={termPath(entry.en, "en")}
+                              prefetch={false}
                               className="term-link"
                             >
                               {entry.en}
@@ -501,8 +461,8 @@ function CategoryExplorerInner({
                             }}
                           >
                             <Link
-                              href={`/cevir/${toTermSlug(trCleanTarget)}`}
-                              prefetch={true}
+                              href={termPath(trCleanTarget, "tr")}
+                              prefetch={false}
                               className="target-link"
                             >
                               {entry.tr}
@@ -570,34 +530,15 @@ function CategoryExplorerInner({
               </table>
             </div>
 
-            {hasMore ? (
-              <div
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: "0.55rem",
-                  marginTop: "1.15rem",
-                }}
-              >
-                <button
-                  type="button"
-                  className="icon-btn"
-                  onClick={() => setVisibleLimit((prev) => prev + PAGE_STEP)}
-                >
-                  Daha fazla göster (
-                  {Math.min(PAGE_STEP, filteredEntries.length - visibleEntries.length)}
-                  )
-                </button>
-                <button
-                  type="button"
-                  className="icon-btn"
-                  onClick={() => setVisibleLimit(filteredEntries.length)}
-                >
-                  Tümünü göster ({filteredEntries.length})
-                </button>
-              </div>
-            ) : null}
+            {total > PAGE_STEP && (
+              <nav className="category-pages" aria-label="Kategori sayfaları">
+                <button className="icon-btn" disabled={!offset} onClick={() => changePage(0)}>İlk</button>
+                <button className="icon-btn" disabled={!offset} onClick={() => changePage(offset - PAGE_STEP)}>Önceki</button>
+                <span>{offset / PAGE_STEP + 1} / {last / PAGE_STEP + 1}</span>
+                <button className="icon-btn" disabled={offset >= last} onClick={() => changePage(offset + PAGE_STEP)}>Sonraki</button>
+                <button className="icon-btn" disabled={offset >= last} onClick={() => changePage(last)}>Son</button>
+              </nav>
+            )}
           </>
         )}
       </section>
@@ -625,7 +566,7 @@ function CategoryExplorerInner({
                 <Link
                   key={cat.slug}
                   href={`/kategori/${cat.slug}`}
-                  prefetch={true}
+                  prefetch={false}
                   className={`cat-chip ${isCurrent ? "cat-chip-active" : ""}`}
                   aria-current={isCurrent ? "page" : undefined}
                 >
