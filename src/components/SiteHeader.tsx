@@ -1,6 +1,7 @@
 "use client";
 
 import {
+  Suspense,
   useState,
   useEffect,
   useMemo,
@@ -8,6 +9,7 @@ import {
   useCallback,
 } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   Bookmark,
   Check,
@@ -28,6 +30,64 @@ export interface SavedWordItem {
   sourceLang: "tr" | "en";
   targetTerm: string;
   categoryTr: string;
+}
+
+const PRIMARY_NAV_ITEMS = [
+  {
+    href: "/",
+    label: "Sözlük",
+    isActive: (pathname: string) =>
+      pathname === "/" || pathname.startsWith("/cevir"),
+  },
+  {
+    href: "/kategori",
+    label: "Kategoriler",
+    isActive: (pathname: string) => pathname.startsWith("/kategori"),
+  },
+  {
+    href: "/baglam",
+    label: "Bağlam",
+    isActive: (pathname: string) => pathname.startsWith("/baglam"),
+  },
+  {
+    href: "/alistirma",
+    label: "Alıştırma",
+    isActive: (pathname: string) => pathname.startsWith("/alistirma"),
+  },
+] as const;
+
+function HeaderNav() {
+  const pathname = usePathname() ?? "/";
+
+  return (
+    <nav className="header-nav" aria-label="Ana gezinme">
+      {PRIMARY_NAV_ITEMS.map((item) => {
+        const active = item.isActive(pathname);
+        return (
+          <Link
+            key={item.href}
+            href={item.href}
+            className={`nav-link ${active ? "nav-link-active" : ""}`}
+            aria-current={active ? "page" : undefined}
+          >
+            {item.label}
+          </Link>
+        );
+      })}
+    </nav>
+  );
+}
+
+function HeaderNavFallback() {
+  return (
+    <nav className="header-nav" aria-label="Ana gezinme">
+      {PRIMARY_NAV_ITEMS.map((item) => (
+        <Link key={item.href} href={item.href} className="nav-link">
+          {item.label}
+        </Link>
+      ))}
+    </nav>
+  );
 }
 
 export const WORDBOOK_STORAGE_KEY = "tilmac:wordbook:v1";
@@ -254,6 +314,10 @@ export function SiteHeader() {
             <span className="brand-wordmark">Tilmaç</span>
             <span className="brand-pair">TR ↔ EN</span>
           </Link>
+
+          <Suspense fallback={<HeaderNavFallback />}>
+            <HeaderNav />
+          </Suspense>
 
           <div className="header-actions">
             <button

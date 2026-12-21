@@ -1,5 +1,8 @@
 import { EXTENDED_SEED_PAIRS } from "./core-lexicon-ext";
 import { DOMAIN_SEED_PAIRS } from "./domain-lexicon-ext";
+import { MEGA_PRO_PAIRS } from "./mega-lexicon-pro";
+import { MEGA_IDIOM_PAIRS, MEGA_PRO_INFLECTIONS } from "./mega-idioms-phrasals";
+import { MEGA_DAILY_PAIRS } from "./mega-lexicon-daily";
 
 export type LanguageCode = "tr" | "en";
 
@@ -288,17 +291,50 @@ const BASE_SEED_PAIRS: SeedPair[] = [
   { en: "dragoman", enPos: 1, enIpa: "/ˈdræɡəmən/", tr: "tilmaç (diplomatik baştercüman)", trPos: 1, cat: "politics", rank: 3, popularity: 910 },
 ];
 
+function deduplicatePairs(lists: readonly (readonly SeedPair[])[]): SeedPair[] {
+  const seen = new Set<string>();
+  const merged: SeedPair[] = [];
+  for (const list of lists) {
+    for (const pair of list) {
+      const key = `${pair.en.toLowerCase()}|${pair.tr.toLowerCase()}|${pair.cat}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      merged.push(pair);
+    }
+  }
+  return merged;
+}
+
+function deduplicateInflections(
+  lists: readonly (readonly SeedInflection[])[]
+): SeedInflection[] {
+  const seen = new Set<string>();
+  const merged: SeedInflection[] = [];
+  for (const list of lists) {
+    for (const inf of list) {
+      const key = `${inf.lang}|${inf.form.toLowerCase()}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      merged.push(inf);
+    }
+  }
+  return merged;
+}
+
 /**
  * Curated multi-domain bilingual corpus (open-licensed lexical senses modeled after Wiktionary/WordNet/Tatoeba).
  * Every pair is indexed bidirectionally (EN -> TR and TR -> EN).
  */
-export const SEED_PAIRS: SeedPair[] = [
-  ...BASE_SEED_PAIRS,
-  ...EXTENDED_SEED_PAIRS,
-  ...DOMAIN_SEED_PAIRS,
-];
+export const SEED_PAIRS: SeedPair[] = deduplicatePairs([
+  BASE_SEED_PAIRS,
+  EXTENDED_SEED_PAIRS,
+  DOMAIN_SEED_PAIRS,
+  MEGA_PRO_PAIRS,
+  MEGA_IDIOM_PAIRS,
+  MEGA_DAILY_PAIRS,
+]);
 
-export const SEED_INFLECTIONS: SeedInflection[] = [
+const BASE_SEED_INFLECTIONS: SeedInflection[] = [
   // --- English irregular verbs & irregular plurals ---
   { form: "went", lang: "en", lemma: "go", note: "past tense (geçmiş zaman)" },
   { form: "gone", lang: "en", lemma: "go", note: "past participle (3. hal)" },
@@ -397,6 +433,11 @@ export const SEED_INFLECTIONS: SeedInflection[] = [
   { form: "hakkı", lang: "tr", lemma: "hak", note: "ünsüz türemesi + iyelik eki" },
   { form: "reddine", lang: "tr", lemma: "ret", note: "ünsüz yumuşaması ve türemesi" },
 ];
+
+export const SEED_INFLECTIONS: SeedInflection[] = deduplicateInflections([
+  BASE_SEED_INFLECTIONS,
+  MEGA_PRO_INFLECTIONS,
+]);
 
 export const FEATURED_SEARCHES = [
   { label: "tilmaç", hint: "Eski Türkçe · Akademik · Diplomasi" },

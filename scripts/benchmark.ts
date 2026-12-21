@@ -3,10 +3,27 @@ import {
   getAllIndexedHeadwords,
   searchDictionary,
 } from "../src/lib/dictionary";
-import { CATEGORIES, SEED_PAIRS } from "../src/data/seed-lexicon";
+import {
+  CATEGORIES,
+  SEED_INFLECTIONS,
+  SEED_PAIRS,
+} from "../src/data/seed-lexicon";
 import { foldTurkish } from "../src/lib/turkish";
+import {
+  getCategoryCatalog,
+  getDailyPick,
+  getRelatedTerms,
+} from "../src/lib/word-of-day";
+import {
+  mapWiktionaryTagToCategory,
+  parseWiktextractLine,
+} from "./etl-wiktionary";
 
+// ============================================================================
+// 1. MORPHOLOGY & LEMMATIZATION BENCHMARK (40 hard EN + TR cases)
+// ============================================================================
 const MORPHOLOGY_BENCHMARK: Array<{ query: string; expectedFold: string }> = [
+  // Turkish agglutination, consonant softening, narrowing & vowel drop
   { query: "kitaplarımızdan", expectedFold: "kitap" },
   { query: "kitabı", expectedFold: "kitap" },
   { query: "sözlüğü", expectedFold: "sozluk" },
@@ -25,16 +42,41 @@ const MORPHOLOGY_BENCHMARK: Array<{ query: string; expectedFold: string }> = [
   { query: "dilmac", expectedFold: "tilmac" },
   { query: "kurlar", expectedFold: "kur" },
   { query: "kurduğumuz", expectedFold: "kurmak" },
+  { query: "yapacağız", expectedFold: "yapmak" },
+  { query: "edebileceğiz", expectedFold: "etmek" },
+  { query: "hukukun", expectedFold: "hukuk" },
+  { query: "sürecin", expectedFold: "surec" },
+  { query: "kaynağın", expectedFold: "kaynak" },
+  { query: "kaybı", expectedFold: "kayip" },
+  { query: "feshine", expectedFold: "fesih" },
+  { query: "hükmü", expectedFold: "hukum" },
+  { query: "şehri", expectedFold: "sehir" },
+  { query: "aklı", expectedFold: "akil" },
+  { query: "ömrü", expectedFold: "omur" },
+  // English irregular verbs, phrasal verb inflections & Latin/Greek plurals
   { query: "went", expectedFold: "go" },
   { query: "ran", expectedFold: "run" },
+  { query: "brought", expectedFold: "bring" },
+  { query: "caught", expectedFold: "catch" },
+  { query: "withdrawn", expectedFold: "withdraw" },
   { query: "took off", expectedFold: "take off" },
   { query: "ran out of", expectedFold: "run out of" },
   { query: "breaking down", expectedFold: "break down" },
   { query: "called off", expectedFold: "call off" },
+  { query: "matrices", expectedFold: "matrix" },
+  { query: "analyses", expectedFold: "analysis" },
+  { query: "memoranda", expectedFold: "memorandum" },
+  { query: "phenomena", expectedFold: "phenomenon" },
+  { query: "indices", expectedFold: "index" },
+  { query: "diagnoses", expectedFold: "diagnosis" },
+  { query: "hypotheses", expectedFold: "hypothesis" },
   { query: "shipments", expectedFold: "shipment" },
   { query: "queries", expectedFold: "query" },
 ];
 
+// ============================================================================
+// 2. TURKISH DIACRITIC TOLERANCE BENCHMARK (20 ASCII-folded queries)
+// ============================================================================
 const DIACRITIC_BENCHMARK: Array<{ query: string; expectedTerm: string }> = [
   { query: "cagrisim", expectedTerm: "çağrışım" },
   { query: "tilmac", expectedTerm: "tilmaç" },
@@ -51,9 +93,18 @@ const DIACRITIC_BENCHMARK: Array<{ query: string; expectedTerm: string }> = [
   { query: "islem", expectedTerm: "işlem" },
   { query: "deger", expectedTerm: "değer" },
   { query: "sozluk", expectedTerm: "sözlük" },
+  { query: "toru", expectedTerm: "törü" },
+  { query: "yarlig", expectedTerm: "yarlıg" },
+  { query: "otag", expectedTerm: "otağ" },
+  { query: "celiski", expectedTerm: "çelişki" },
+  { query: "oruntu", expectedTerm: "örüntü" },
 ];
 
-const COMMON_VOCAB_BENCHMARK = [
+// ============================================================================
+// 3. CORE & MULTI-DOMAIN VOCABULARY BENCHMARK (112 terms across all sectors)
+// ============================================================================
+const MEGA_VOCAB_BENCHMARK = [
+  // Core TR & EN (24)
   "sözleşme",
   "fatura",
   "müşteri",
@@ -74,28 +125,117 @@ const COMMON_VOCAB_BENCHMARK = [
   "onay",
   "teklif",
   "talep",
+  "run",
+  "set",
+  "kur",
+  "açık",
+
+  // Law / Arbitration / Corporate (16)
   "contract",
+  "arbitration",
+  "jurisdiction",
+  "indemnity",
+  "force majeure",
+  "fiduciary",
+  "plaintiff",
+  "defendant",
+  "subpoena",
+  "injunction",
+  "escrow",
+  "insolvency",
+  "precedent",
+  "verdict",
+  "tahliye",
+  "icra takibi",
+
+  // Finance / Banking / Trade (16)
   "invoice",
-  "account",
-  "balance",
-  "order",
-  "policy",
-  "claim",
-  "settlement",
-  "release",
-  "margin",
-  "default",
-  "provision",
-  "feature",
-  "request",
-  "thread",
-  "handle",
-  "branch",
-  "scale",
-  "turn",
-  "hold",
+  "amortization",
+  "depreciation",
+  "accrual",
+  "liquidity",
+  "leverage",
+  "derivative",
+  "dividend",
+  "valuation",
+  "burn rate",
+  "EBITDA",
+  "working capital",
+  "letter of credit",
+  "collateral",
+  "mutabakat",
+  "teminat",
+
+  // SaaS / AI / Cloud / Security (16)
+  "embedding",
+  "inference",
+  "hallucination",
+  "tokenizer",
+  "webhook",
+  "middleware",
+  "idempotency",
+  "sharding",
+  "deadlock",
+  "encryption",
+  "observability",
+  "cold start",
+  "hydration",
+  "deployment",
+  "latency",
+  "concurrency",
+
+  // Maritime / Logistics / Customs (12)
+  "charterparty",
+  "laytime",
+  "stevedore",
+  "berth",
+  "ballast",
+  "bill of lading",
+  "demurrage",
+  "clearance",
+  "waybill",
+  "transshipment",
+  "cabotage",
+  "konşimento",
+
+  // Medical / Clinical (10)
+  "diagnosis",
+  "prognosis",
+  "symptom",
+  "biopsy",
+  "inflammation",
+  "thrombosis",
+  "hypertension",
+  "pathogen",
+  "triage",
+  "remission",
+
+  // Engineering / Aviation / Academic (8)
+  "torque",
+  "calibration",
+  "aerodynamics",
+  "fuselage",
+  "ubiquitous",
+  "empirical",
+  "paradigm",
+  "corroborate",
+
+  // Old Turkic & Öztürkçe Cultural Heritage (10)
+  "tilmaç",
+  "bitig",
+  "sav",
+  "törü",
+  "kurultay",
+  "kut",
+  "bilge",
+  "erdem",
+  "yarlıg",
+  "otağ",
 ];
 
+// ============================================================================
+// 4. TYPO RECOVERY BENCHMARK (6 queries)
+// ============================================================================
 const TYPO_BENCHMARK = [
   { query: "clearence", expectedFold: "clearance" },
   { query: "tahlye", expectedFold: "tahliye" },
@@ -105,16 +245,80 @@ const TYPO_BENCHMARK = [
   { query: "deploment", expectedFold: "deployment" },
 ];
 
+// ============================================================================
+// 5. MULTI-WORD SENTENCE ANALYSIS BENCHMARK (6 realistic domain sentences)
+// ============================================================================
 const SENTENCE_BENCHMARK = [
   "The court granted a stay of execution pending customs clearance",
   "İhale için banka teminat mektubu ve cari açık raporu istendi",
   "We ran out of memory during the preview deployment",
+  "Port of discharge and bill of lading must match before customs clearance",
+  "Arbitration jurisdiction and force majeure clauses apply under the contract",
+  "Edge caching reduces inference latency and eliminates cold start bottlenecks",
 ];
+
+// ============================================================================
+// 6. WIKTIONARY ETL VERIFICATION CASES
+// ============================================================================
+const ETL_TAG_TESTS: Array<{ tags: string[]; expectedCat: string }> = [
+  { tags: ["law", "contract-law"], expectedCat: "law" },
+  { tags: ["medicine", "clinical"], expectedCat: "med" },
+  { tags: ["computing", "databases"], expectedCat: "comp" },
+  { tags: ["nautical", "maritime"], expectedCat: "maritime" },
+  { tags: ["finance", "accounting"], expectedCat: "trade" },
+  { tags: ["aviation"], expectedCat: "aviation" },
+  { tags: ["military"], expectedCat: "military" },
+  { tags: ["idiomatic"], expectedCat: "idiom" },
+  { tags: ["slang"], expectedCat: "slang" },
+  { tags: ["linguistics"], expectedCat: "academic" },
+  { tags: ["engineering"], expectedCat: "eng" },
+  { tags: ["logistics", "customs"], expectedCat: "logistics" },
+];
+
+const SAMPLE_WIKTEXTRACT_EN_LINE = JSON.stringify({
+  word: "indemnity",
+  lang: "English",
+  lang_code: "en",
+  pos: "noun",
+  sounds: [{ ipa: "/ɪnˈdem.nɪ.ti/", tags: ["Received-Pronunciation"] }],
+  forms: [{ form: "indemnities", tags: ["plural"] }],
+  senses: [
+    {
+      topics: ["law", "insurance"],
+      glosses: ["Security or protection against a financial loss or legal liability."],
+      examples: [
+        {
+          text: "The contract includes a broad indemnity clause.",
+          translation: "Sözleşme geniş kapsamlı bir tazminat maddesi içerir.",
+        },
+      ],
+      translations: [
+        { lang: "Turkish", code: "tr", word: "tazminat" },
+        { lang: "Turkish", code: "tr", word: "zarar tazmini" },
+      ],
+    },
+  ],
+});
+
+const SAMPLE_WIKTEXTRACT_TR_LINE = JSON.stringify({
+  word: "konşimento",
+  lang: "Turkish",
+  lang_code: "tr",
+  pos: "noun",
+  senses: [
+    {
+      topics: ["nautical", "logistics"],
+      glosses: ["bill of lading"],
+    },
+  ],
+});
 
 async function runBenchmark() {
   const headwords = getAllIndexedHeadwords();
   const compoundsCount = SEED_PAIRS.filter(
-    (p) => p.en.includes(" ") || p.tr.replace(/\s*\([^)]*\)/g, "").trim().includes(" ")
+    (p) =>
+      p.en.includes(" ") ||
+      p.tr.replace(/\s*\([^)]*\)/g, "").trim().includes(" ")
   ).length;
   const examplesCount = SEED_PAIRS.filter((p) => p.exEn && p.exTr).length;
 
@@ -126,7 +330,9 @@ async function runBenchmark() {
     if (res.totalCount > 0 && res.normalizedFold === tc.expectedFold) {
       morphPass++;
     } else {
-      morphFailures.push(`${tc.query} (got: ${res.normalizedFold || "none"}, count=${res.totalCount})`);
+      morphFailures.push(
+        `${tc.query} (got: ${res.normalizedFold || "none"}, expected: ${tc.expectedFold}, count=${res.totalCount})`
+      );
     }
   }
 
@@ -141,14 +347,16 @@ async function runBenchmark() {
     ) {
       diacriticPass++;
     } else {
-      diacriticFailures.push(`${tc.query} -> expected ${tc.expectedTerm}`);
+      diacriticFailures.push(
+        `${tc.query} -> got ${res.canonicalDisplayTerm || "none"}, expected ${tc.expectedTerm}`
+      );
     }
   }
 
-  // 3. Common high-frequency vocab coverage
+  // 3. Mega core & domain vocabulary coverage (112 terms)
   let vocabHits = 0;
   const vocabMisses: string[] = [];
-  for (const word of COMMON_VOCAB_BENCHMARK) {
+  for (const word of MEGA_VOCAB_BENCHMARK) {
     const res = await searchDictionary(word);
     if (res.totalCount > 0) vocabHits++;
     else vocabMisses.push(word);
@@ -156,32 +364,76 @@ async function runBenchmark() {
 
   // 4. Typo recovery benchmark
   let typoPass = 0;
+  const typoMisses: string[] = [];
   for (const tc of TYPO_BENCHMARK) {
     const res = await searchDictionary(tc.query);
     const hit =
       res.totalCount > 0 ||
       res.suggestions.some((s) => foldTurkish(s) === tc.expectedFold);
     if (hit) typoPass++;
+    else typoMisses.push(tc.query);
   }
 
-  // 5. Sentence analysis benchmark
+  // 5. Multi-word sentence analysis benchmark
   let sentenceDetected = 0;
+  const sentenceMisses: string[] = [];
   for (const s of SENTENCE_BENCHMARK) {
     const res = await searchDictionary(s);
-    const sentenceTerms =
-      "sentenceBreakdown" in res &&
-      Array.isArray((res as unknown as { sentenceBreakdown?: unknown[] }).sentenceBreakdown)
-        ? ((res as unknown as { sentenceBreakdown: unknown[] }).sentenceBreakdown.length)
-        : 0;
+    const sentenceTerms = Array.isArray(res.sentenceBreakdown)
+      ? res.sentenceBreakdown.length
+      : 0;
     if (res.totalCount > 0 || sentenceTerms >= 2) {
       sentenceDetected++;
+    } else {
+      sentenceMisses.push(`${s} (terms=${sentenceTerms})`);
     }
   }
 
-  // 6. Latency benchmark (500 search + 500 autocomplete ops)
+  // 6. Wiktionary ETL unit verification
+  let etlTagPass = 0;
+  const etlTagFailures: string[] = [];
+  for (const tc of ETL_TAG_TESTS) {
+    const actual = mapWiktionaryTagToCategory(tc.tags);
+    if (actual === tc.expectedCat) {
+      etlTagPass++;
+    } else {
+      etlTagFailures.push(
+        `[${tc.tags.join(",")}] -> got "${actual}", expected "${tc.expectedCat}"`
+      );
+    }
+  }
+
+  const parsedEn = parseWiktextractLine(SAMPLE_WIKTEXTRACT_EN_LINE);
+  const parsedTr = parseWiktextractLine(SAMPLE_WIKTEXTRACT_TR_LINE);
+  const etlParseEnOk =
+    parsedEn.length >= 2 &&
+    parsedEn[0].cat === "law" &&
+    parsedEn[0].en === "indemnity" &&
+    Boolean(parsedEn[0].enIpa) &&
+    parsedEn[0].inflections.length >= 1 &&
+    parsedEn[0].examples.length >= 1;
+  const etlParseTrOk =
+    parsedTr.length >= 1 &&
+    parsedTr[0].cat === "maritime" &&
+    foldTurkish(parsedTr[0].tr) === "konsimento";
+  const etlParsePass = (etlParseEnOk ? 1 : 0) + (etlParseTrOk ? 1 : 0);
+
+  // 7. Explorer & Daily Pick platform verification
+  const catalog = getCategoryCatalog();
+  const nonEmptyCategories = catalog.filter((c) => c.count > 0).length;
+  const dailyPick = getDailyPick("2026-12-21");
+  const related = getRelatedTerms("clearance", 8);
+  const platformChecks = [
+    catalog.length === 18 && nonEmptyCategories === 18,
+    Boolean(dailyPick.word.term && dailyPick.idiom.term),
+    related.length >= 6,
+  ];
+  const platformPass = platformChecks.filter(Boolean).length;
+
+  // 8. Latency benchmark (1,000 search + 1,000 autocomplete ops)
   const searchTimes: number[] = [];
-  for (let i = 0; i < 500; i++) {
-    const q = COMMON_VOCAB_BENCHMARK[i % COMMON_VOCAB_BENCHMARK.length];
+  for (let i = 0; i < 1000; i++) {
+    const q = MEGA_VOCAB_BENCHMARK[i % MEGA_VOCAB_BENCHMARK.length];
     const t0 = performance.now();
     await searchDictionary(q);
     searchTimes.push(performance.now() - t0);
@@ -189,8 +441,25 @@ async function runBenchmark() {
   searchTimes.sort((a, b) => a - b);
 
   const acTimes: number[] = [];
-  const prefixes = ["ta", "ru", "cl", "so", "ko", "ca", "de", "in", "mu", "te"];
-  for (let i = 0; i < 500; i++) {
+  const prefixes = [
+    "ta",
+    "ru",
+    "cl",
+    "so",
+    "ko",
+    "ca",
+    "de",
+    "in",
+    "mu",
+    "te",
+    "ar",
+    "em",
+    "bi",
+    "ku",
+    "hy",
+    "pr",
+  ];
+  for (let i = 0; i < 1000; i++) {
     const p = prefixes[i % prefixes.length];
     const t0 = performance.now();
     await autocompleteTerms(p, 8);
@@ -201,24 +470,73 @@ async function runBenchmark() {
   const pct = (arr: number[], p: number) =>
     arr[Math.min(arr.length - 1, Math.floor(arr.length * p))].toFixed(3);
 
-  console.log("=== TILMAÇ CAPABILITY BENCHMARK ===");
-  console.log(`Corpus Pairs (Bidirectional x2): ${SEED_PAIRS.length} pairs (${SEED_PAIRS.length * 2} directional senses)`);
+  console.log("=== TILMAÇ MEGA v3 CAPABILITY BENCHMARK ===");
+  console.log(
+    `Corpus Pairs (Bidirectional x2): ${SEED_PAIRS.length} pairs (${SEED_PAIRS.length * 2} directional senses)`
+  );
   console.log(`Indexed Unique Headwords:        ${headwords.length}`);
+  console.log(`Morphological Inflections:       ${SEED_INFLECTIONS.length}`);
   console.log(`Compounds / Phrasal / Idioms:    ${compoundsCount}`);
   console.log(`Bilingual Example Sentences:     ${examplesCount}`);
-  console.log(`Active Categories:               ${CATEGORIES.length}`);
-  console.log(`-----------------------------------`);
-  console.log(`Morphology & Lemmatization:      ${morphPass}/${MORPHOLOGY_BENCHMARK.length} (${((morphPass / MORPHOLOGY_BENCHMARK.length) * 100).toFixed(1)}%)`);
+  console.log(
+    `Active Categories (Non-Empty):   ${nonEmptyCategories}/${CATEGORIES.length}`
+  );
+  console.log(`-------------------------------------------`);
+  console.log(
+    `Morphology & Lemmatization:      ${morphPass}/${MORPHOLOGY_BENCHMARK.length} (${((morphPass / MORPHOLOGY_BENCHMARK.length) * 100).toFixed(1)}%)`
+  );
   if (morphFailures.length) console.log(`  Misses: ${morphFailures.join(", ")}`);
-  console.log(`Turkish Diacritic Tolerance:     ${diacriticPass}/${DIACRITIC_BENCHMARK.length} (${((diacriticPass / DIACRITIC_BENCHMARK.length) * 100).toFixed(1)}%)`);
-  if (diacriticFailures.length) console.log(`  Misses: ${diacriticFailures.join(", ")}`);
-  console.log(`Core Business/Tech Vocab Hit:    ${vocabHits}/${COMMON_VOCAB_BENCHMARK.length} (${((vocabHits / COMMON_VOCAB_BENCHMARK.length) * 100).toFixed(1)}%)`);
+  console.log(
+    `Turkish Diacritic Tolerance:     ${diacriticPass}/${DIACRITIC_BENCHMARK.length} (${((diacriticPass / DIACRITIC_BENCHMARK.length) * 100).toFixed(1)}%)`
+  );
+  if (diacriticFailures.length)
+    console.log(`  Misses: ${diacriticFailures.join(", ")}`);
+  console.log(
+    `Mega Domain & Core Vocab Hit:    ${vocabHits}/${MEGA_VOCAB_BENCHMARK.length} (${((vocabHits / MEGA_VOCAB_BENCHMARK.length) * 100).toFixed(1)}%)`
+  );
   if (vocabMisses.length) console.log(`  Misses: ${vocabMisses.join(", ")}`);
-  console.log(`Fuzzy Typo Recovery:             ${typoPass}/${TYPO_BENCHMARK.length} (${((typoPass / TYPO_BENCHMARK.length) * 100).toFixed(1)}%)`);
-  console.log(`Multi-Word Sentence Analysis:    ${sentenceDetected}/${SENTENCE_BENCHMARK.length} (${((sentenceDetected / SENTENCE_BENCHMARK.length) * 100).toFixed(1)}%)`);
-  console.log(`-----------------------------------`);
-  console.log(`Search Latency (500 ops):        p50=${pct(searchTimes, 0.5)}ms | p95=${pct(searchTimes, 0.95)}ms | p99=${pct(searchTimes, 0.99)}ms`);
-  console.log(`Autocomplete Latency (500 ops):  p50=${pct(acTimes, 0.5)}ms | p95=${pct(acTimes, 0.95)}ms | p99=${pct(acTimes, 0.99)}ms`);
+  console.log(
+    `Fuzzy Typo Recovery:             ${typoPass}/${TYPO_BENCHMARK.length} (${((typoPass / TYPO_BENCHMARK.length) * 100).toFixed(1)}%)`
+  );
+  if (typoMisses.length) console.log(`  Misses: ${typoMisses.join(", ")}`);
+  console.log(
+    `Multi-Word Sentence Analysis:    ${sentenceDetected}/${SENTENCE_BENCHMARK.length} (${((sentenceDetected / SENTENCE_BENCHMARK.length) * 100).toFixed(1)}%)`
+  );
+  if (sentenceMisses.length)
+    console.log(`  Misses: ${sentenceMisses.join(", ")}`);
+  console.log(
+    `Wiktionary ETL Tag Mapping:      ${etlTagPass}/${ETL_TAG_TESTS.length} (${((etlTagPass / ETL_TAG_TESTS.length) * 100).toFixed(1)}%)`
+  );
+  if (etlTagFailures.length)
+    console.log(`  Misses: ${etlTagFailures.join(", ")}`);
+  console.log(
+    `Wiktionary ETL JSONL Parser:     ${etlParsePass}/2 (${((etlParsePass / 2) * 100).toFixed(1)}%)`
+  );
+  console.log(
+    `Explorer / Daily / Related QA:   ${platformPass}/${platformChecks.length} (${((platformPass / platformChecks.length) * 100).toFixed(1)}%)`
+  );
+  console.log(`-------------------------------------------`);
+  console.log(
+    `Search Latency (1000 ops):       p50=${pct(searchTimes, 0.5)}ms | p95=${pct(searchTimes, 0.95)}ms | p99=${pct(searchTimes, 0.99)}ms`
+  );
+  console.log(
+    `Autocomplete Latency (1000 ops): p50=${pct(acTimes, 0.5)}ms | p95=${pct(acTimes, 0.95)}ms | p99=${pct(acTimes, 0.99)}ms`
+  );
+
+  const allPassed =
+    morphPass === MORPHOLOGY_BENCHMARK.length &&
+    diacriticPass === DIACRITIC_BENCHMARK.length &&
+    vocabHits === MEGA_VOCAB_BENCHMARK.length &&
+    typoPass === TYPO_BENCHMARK.length &&
+    sentenceDetected === SENTENCE_BENCHMARK.length &&
+    etlTagPass === ETL_TAG_TESTS.length &&
+    etlParsePass === 2 &&
+    platformPass === platformChecks.length;
+
+  if (!allPassed) {
+    console.error("\n[BENCHMARK FAILED] One or more Mega v3 checks did not reach 100%.");
+    process.exit(1);
+  }
 }
 
 runBenchmark().catch((e) => {

@@ -5,6 +5,8 @@ import Link from "next/link";
 import { ArrowUpRight, Bookmark, Check, Copy } from "lucide-react";
 import type { DictionarySearchResult, TranslationRow } from "@/lib/dictionary";
 import { foldTurkish, toTermSlug } from "@/lib/turkish";
+import type { RelatedTermItem } from "@/lib/word-of-day";
+import { ContextAnalyzerPanel } from "./ContextAnalyzerPanel";
 import { PronounceButton } from "./PronounceButton";
 import {
   readSavedWords,
@@ -32,6 +34,7 @@ function getSavedServer(): SavedWordItem[] {
 
 interface DictionaryResultsClientProps {
   result: DictionarySearchResult;
+  relatedTerms?: RelatedTermItem[];
 }
 
 function stripClarification(term: string): string {
@@ -40,16 +43,21 @@ function stripClarification(term: string): string {
 
 export function DictionaryResultsClient({
   result,
+  relatedTerms = [],
 }: DictionaryResultsClientProps) {
   return (
     <DictionaryResultsInner
       key={`${result.normalizedFold}::${result.query}`}
       result={result}
+      relatedTerms={relatedTerms}
     />
   );
 }
 
-function DictionaryResultsInner({ result }: DictionaryResultsClientProps) {
+function DictionaryResultsInner({
+  result,
+  relatedTerms = [],
+}: DictionaryResultsClientProps) {
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [direction, setDirection] = useState<DirectionFilter>("all");
   const [senseQuery, setSenseQuery] = useState<string>("");
@@ -591,6 +599,46 @@ function DictionaryResultsInner({ result }: DictionaryResultsClientProps) {
             </div>
           ) : null}
         </div>
+      ) : null}
+
+      {/* Inline AI / Context Disambiguation Panel for multi-word sentences or 0-result queries */}
+      {result.totalCount === 0 ||
+      result.query.trim().split(/\s+/).filter(Boolean).length >= 2 ? (
+        <ContextAnalyzerPanel initialText={result.query} compact />
+      ) : null}
+
+      {/* Hairline Related Terms Discovery Strip */}
+      {relatedTerms.length > 0 ? (
+        <section className="related-terms" aria-label="İlgili Terimler">
+          <div className="related-terms-header">
+            <h2 className="section-label">İlgili Terimler</h2>
+            <span className="mono-meta tabular-nums">
+              {relatedTerms.length} öneri
+            </span>
+          </div>
+
+          <div className="related-terms-grid">
+            {relatedTerms.map((item) => {
+              const targetSlug = toTermSlug(stripClarification(item.term));
+              return (
+                <Link
+                  key={`${item.lang}-${item.term}`}
+                  href={`/cevir/${targetSlug}`}
+                  prefetch={true}
+                  className="related-term-chip"
+                >
+                  <div className="related-term-top">
+                    <span className="related-term-word">{item.term}</span>
+                    <span className="related-term-cat">{item.categoryTr}</span>
+                  </div>
+                  <span className="related-term-target">
+                    {item.previewTarget}
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
       ) : null}
     </div>
   );

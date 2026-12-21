@@ -1,6 +1,8 @@
 import Link from "next/link";
+import { cacheLife, cacheTag } from "next/cache";
 import { SearchBar } from "@/components/SearchBar";
 import { toTermSlug } from "@/lib/turkish";
+import { getDailyPick } from "@/lib/word-of-day";
 
 const POLYSEMOUS_WORDS = [
   "tilmaç",
@@ -22,7 +24,26 @@ const SMART_ANALYSIS_LINKS = [
 const SAMPLE_SENTENCE =
   "The court granted a stay of execution pending customs clearance";
 
-export default function HomePage() {
+const STUDIO_PATHWAYS = [
+  { href: "/kategori", label: "18 Uzmanlık Kategorisi" },
+  { href: "/baglam", label: "Bağlam Stüdyosu" },
+  { href: "/alistirma", label: "Alıştırma & SRS" },
+] as const;
+
+async function getCachedDailyPick() {
+  "use cache";
+  cacheLife("hours");
+  cacheTag("daily-pick");
+  return getDailyPick();
+}
+
+function stripParenthetical(term: string): string {
+  return term.replace(/\s*\([^)]*\)\s*/g, "").trim() || term.trim();
+}
+
+export default async function HomePage() {
+  const daily = await getCachedDailyPick();
+
   return (
     <main className="home-workspace">
       <div className="home-center">
@@ -37,6 +58,43 @@ export default function HomePage() {
         </header>
 
         <SearchBar autoFocus />
+
+        <aside
+          className="daily-whisper"
+          aria-label="Günün kelimesi ve günün deyimi"
+        >
+          <span className="daily-whisper-item">
+            <span className="daily-whisper-label">Günün kelimesi</span>
+            <Link
+              href={`/cevir/${toTermSlug(stripParenthetical(daily.word.term))}`}
+              prefetch={true}
+              className="daily-whisper-link"
+            >
+              {daily.word.term}
+            </Link>
+            <span className="daily-whisper-target">
+              {stripParenthetical(daily.word.targetTerm)}
+            </span>
+          </span>
+
+          <span className="daily-whisper-sep" aria-hidden="true">
+            ·
+          </span>
+
+          <span className="daily-whisper-item">
+            <span className="daily-whisper-label">Günün deyimi</span>
+            <Link
+              href={`/cevir/${toTermSlug(stripParenthetical(daily.idiom.term))}`}
+              prefetch={true}
+              className="daily-whisper-link"
+            >
+              {daily.idiom.term}
+            </Link>
+            <span className="daily-whisper-target">
+              {stripParenthetical(daily.idiom.targetTerm)}
+            </span>
+          </span>
+        </aside>
 
         <nav
           className="home-discovery"
@@ -89,6 +147,22 @@ export default function HomePage() {
                 </span>
               </Link>
             </div>
+          </div>
+
+          <div className="home-pathways" aria-label="Stüdyo ve atlas geçişleri">
+            {STUDIO_PATHWAYS.map((pathway) => (
+              <Link
+                key={pathway.href}
+                href={pathway.href}
+                prefetch={true}
+                className="home-pathway-link"
+              >
+                <span>{pathway.label}</span>
+                <span className="home-pathway-cue" aria-hidden="true">
+                  →
+                </span>
+              </Link>
+            ))}
           </div>
         </nav>
       </div>

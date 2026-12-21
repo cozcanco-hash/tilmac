@@ -8,6 +8,7 @@ import {
   getCachedTopHeadwords,
 } from "@/lib/dictionary-cached";
 import { fromTermSlug, toTermSlug } from "@/lib/turkish";
+import { getRelatedTerms } from "@/lib/word-of-day";
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://tilmac.vercel.app";
@@ -85,6 +86,10 @@ async function TermResultsShell({
   const result = (await getCachedDictionaryResult(
     rawQuery
   )) as WithOptionalBreakdown;
+  const relatedTerms = getRelatedTerms(
+    result.canonicalDisplayTerm || rawQuery,
+    8
+  );
 
   const directDesc = [
     ...result.enToTr.slice(0, 5).map((r) => `${r.categoryTr}: ${r.targetTerm}`),
@@ -121,7 +126,10 @@ async function TermResultsShell({
 
       <div className="results-main">
         <div className="container">
-          <DictionaryResultsClient result={result} />
+          <DictionaryResultsClient
+            result={result}
+            relatedTerms={relatedTerms}
+          />
         </div>
       </div>
     </>
