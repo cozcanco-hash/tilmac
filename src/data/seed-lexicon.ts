@@ -284,6 +284,9 @@ export const SEED_PAIRS: SeedPair[] = [
   { en: "ambiguous", enPos: 3, enIpa: "/æmˈbɪɡjuəs/", tr: "muğlak / çok anlamlı", trPos: 3, cat: "academic", rank: 1, popularity: 910 },
   { en: "context", enPos: 1, enIpa: "/ˈkɒntekst/", tr: "bağlam", trPos: 1, cat: "common", rank: 1, popularity: 975, exEn: "Meaning shifts dramatically depending on context.", exTr: "Anlam bağlama göre çarpıcı biçimde değişir." },
   { en: "out of context", enPos: 7, enIpa: "/aʊt əv ˈkɒntekst/", tr: "bağlamından koparılmış", trPos: 3, cat: "idiom", rank: 1, popularity: 920 },
+  { en: "interpreter", enPos: 1, enIpa: "/ɪnˈtɜːprɪtə(r)/", tr: "tilmaç (dilmaç / sözlü çevirmen)", trPos: 1, cat: "academic", rank: 1, popularity: 965, exEn: "In Old Turkic inscriptions, the tilmac bridged envoys across languages.", exTr: "Eski Türkçe yazıtlarda tilmaç, elçiler arasında diller arası köprü kurardı." },
+  { en: "translator", enPos: 1, enIpa: "/trænzˈleɪtə(r)/", tr: "tilmaç (çevirmen / tercüman)", trPos: 1, cat: "general", rank: 2, popularity: 955 },
+  { en: "dragoman", enPos: 1, enIpa: "/ˈdræɡəmən/", tr: "tilmaç (diplomatik baştercüman)", trPos: 1, cat: "politics", rank: 3, popularity: 910 },
 ];
 
 export const SEED_INFLECTIONS: SeedInflection[] = [
@@ -302,15 +305,16 @@ export const SEED_INFLECTIONS: SeedInflection[] = [
   { form: "cagrisimlar", lang: "tr", lemma: "çağrışım", note: "çoğul çekimi" },
   { form: "kurlar", lang: "tr", lemma: "kur", note: "çoğul çekimi" },
   { form: "kurdugumuz", lang: "tr", lemma: "kurmak", note: "sıfat-fiil çekimi" },
+  { form: "dilmac", lang: "tr", lemma: "tilmaç", note: "günümüz Türkçe ses değişimi (t > d)" },
 ];
 
 export const FEATURED_SEARCHES = [
+  { label: "tilmaç", hint: "Eski Türkçe · Akademik · Diplomasi" },
   { label: "tahliye", hint: "Hukuk · Denizcilik · Genel" },
   { label: "run", hint: "Bilişim · Ticaret · Fiil Öbeği" },
   { label: "clearance", hint: "Gümrük · Havacılık · Askeri" },
   { label: "kur", hint: "TR ↔ EN Çift Yönlü" },
   { label: "execution", hint: "Yazılım · Hukuk · Genel" },
   { label: "çağrışım", hint: "Türkçe Karakter Testi: cagrisim" },
-  { label: "pitch", hint: "Girişim · Havacılık · Mühendislik" },
   { label: "açık", hint: "Ekonomi · Güvenlik · Hukuk" },
 ];

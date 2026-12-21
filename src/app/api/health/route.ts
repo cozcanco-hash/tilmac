@@ -6,7 +6,7 @@ import { CATEGORIES, SEED_PAIRS } from "@/data/seed-lexicon";
 export async function GET() {
   return NextResponse.json({
     status: "ok",
-    app: "hepsi-bir-arada",
+    app: "tilmac",
     integrations: {
       neonPostgresConfigured: hasDatabaseConfigured(),
       upstashRedisConfigured: hasRedisConfigured(),

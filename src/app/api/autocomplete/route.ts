@@ -25,7 +25,7 @@ export async function GET(request: NextRequest) {
   }
 
   const prefixFold = foldTurkish(q).slice(0, 32);
-  const cacheKey = `hba:ac:v1:${prefixFold}`;
+  const cacheKey = `tilmac:ac:v1:${prefixFold}`;
   const redis = getRedis();
 
   try {

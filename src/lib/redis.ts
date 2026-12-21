@@ -28,7 +28,7 @@ export function getSearchRatelimit(): Ratelimit | null {
     _ratelimit = new Ratelimit({
       redis,
       limiter: Ratelimit.slidingWindow(60, "10 s"),
-      prefix: "hba:rl",
+      prefix: "tilmac:rl",
       analytics: false,
     });
   }

@@ -9,7 +9,7 @@ import {
 import { fromTermSlug, toTermSlug } from "@/lib/turkish";
 
 const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://hepsi-bir-arada.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://tilmac.vercel.app";
 
 export async function generateStaticParams() {
   const top = await getCachedTopHeadwords(36);
@@ -46,7 +46,7 @@ export async function generateMetadata({
       canonical: `${SITE_URL}/cevir/${toTermSlug(display)}`,
     },
     openGraph: {
-      title: `${display} | Hepsi Bir Arada Sözlük`,
+      title: `${display} | Tilmaç Sözlük`,
       description,
       url: `${SITE_URL}/cevir/${toTermSlug(display)}`,
       type: "article",

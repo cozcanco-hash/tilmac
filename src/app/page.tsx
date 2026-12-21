@@ -5,9 +5,10 @@ import { CATEGORIES, FEATURED_SEARCHES } from "@/data/seed-lexicon";
 import { toTermSlug } from "@/lib/turkish";
 
 const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://hepsi-bir-arada.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://tilmac.vercel.app";
 
 const MORPHOLOGY_EXAMPLES = [
+  { query: "tilmac", label: "tilmac → tilmaç (Eski Türkçe Köken)" },
   { query: "cagrisim", label: "cagrisim → çağrışım (Karakter Toleransı)" },
   { query: "tahliyesine", label: "tahliyesine → tahliye (Çekim Eki)" },
   { query: "kitaplarımızdan", label: "kitaplarımızdan → kitap (Kök Bulma)" },
@@ -18,7 +19,7 @@ export default function HomePage() {
   const websiteJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Hepsi Bir Arada Sözlük",
+    name: "Tilmaç Sözlük",
     url: SITE_URL,
     potentialAction: {
       "@type": "SearchAction",

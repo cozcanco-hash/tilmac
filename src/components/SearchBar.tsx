@@ -14,7 +14,7 @@ import type { AutocompleteItem } from "@/lib/dictionary";
 import { toTermSlug } from "@/lib/turkish";
 
 const TR_CHARS = ["ç", "ğ", "ı", "i", "ö", "ş", "ü"];
-const RECENT_STORAGE_KEY = "hba:recent-searches:v1";
+const RECENT_STORAGE_KEY = "tilmac:recent-searches:v1";
 
 interface SearchBarProps {
   initialQuery?: string;

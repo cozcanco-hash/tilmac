@@ -3,7 +3,7 @@ import { getAllIndexedHeadwords } from "@/lib/dictionary";
 import { toTermSlug } from "@/lib/turkish";
 
 const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://hepsi-bir-arada.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://tilmac.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const headwords = getAllIndexedHeadwords();

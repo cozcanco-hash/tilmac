@@ -13,8 +13,8 @@ export interface SavedWordItem {
   categoryTr: string;
 }
 
-export const WORDBOOK_STORAGE_KEY = "hba:wordbook:v1";
-export const WORDBOOK_EVENT = "hba:wordbook-updated";
+export const WORDBOOK_STORAGE_KEY = "tilmac:wordbook:v1";
+export const WORDBOOK_EVENT = "tilmac:wordbook-updated";
 
 export function readSavedWords(): SavedWordItem[] {
   if (typeof window === "undefined") return [];
@@ -55,7 +55,7 @@ export function SiteHeader() {
     window.addEventListener(WORDBOOK_EVENT, syncWords);
     window.addEventListener("storage", syncWords);
 
-    const storedTheme = localStorage.getItem("hba:theme");
+    const storedTheme = localStorage.getItem("tilmac:theme");
     if (storedTheme === "dark" || storedTheme === "light") {
       setTheme(storedTheme);
       document.documentElement.setAttribute("data-theme", storedTheme);
@@ -74,7 +74,7 @@ export function SiteHeader() {
     setTheme(next);
     document.documentElement.setAttribute("data-theme", next);
     try {
-      localStorage.setItem("hba:theme", next);
+      localStorage.setItem("tilmac:theme", next);
     } catch {
       // Ignore
     }
@@ -85,8 +85,8 @@ export function SiteHeader() {
       <header className="site-header">
         <div className="container header-inner">
           <Link href="/" className="brand-link" id="header-brand-link">
-            <span className="brand-mark">TR·EN</span>
-            <span>Hepsi Bir Arada</span>
+            <span className="brand-mark">T·M</span>
+            <span>Tilmaç</span>
             <span className="brand-sub">Çok Bağlamlı Sözlük</span>
           </Link>
 
