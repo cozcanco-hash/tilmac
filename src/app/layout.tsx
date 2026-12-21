@@ -75,6 +75,12 @@ export default function RootLayout({
               <span>
                 Eski Türkçe <em>tılmaç</em>
               </span>
+              <span className="footer-sep" aria-hidden="true">
+                ·
+              </span>
+              <span>
+                Açık kaynak derlem: Wiktionary (CC BY-SA 4.0), FreeDict, Tatoeba (CC BY 2.0)
+              </span>
             </span>
 
             <span className="footer-shortcuts" aria-label="Klavye kısayolları">

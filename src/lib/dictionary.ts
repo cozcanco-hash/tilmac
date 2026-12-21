@@ -20,10 +20,24 @@ import {
 import {
   analyzeSentence,
   analyzeSentenceEmbedded,
+  analyzeSentenceSqlite,
   countSentenceWords,
   registerEmbeddedSentenceLookup,
   type SentenceTermHit,
 } from "./sentence-analyzer";
+import {
+  getCategoryDefById,
+  getPosAbbrByCode,
+  isSqliteLexiconAvailable,
+  sqliteAutocomplete,
+  sqliteFuzzyCandidates,
+  sqliteGetTopHeadwords,
+  sqliteLookupByEnFold,
+  sqliteLookupByTrFold,
+  sqliteLookupCompounds,
+  sqliteLookupInflection,
+  type SqlitePairRecord,
+} from "./sqlite-lexicon";
 
 export type { SentenceTermHit };
 
@@ -76,7 +90,7 @@ export interface DictionarySearchResult {
   availableCategories: CategoryDef[];
   suggestions: string[];
   totalCount: number;
-  dataSource: "neon-postgres" | "embedded-corpus";
+  dataSource: "neon-postgres" | "open-lexicon-sqlite" | "embedded-corpus";
   sentenceBreakdown?: SentenceTermHit[];
 }
 
@@ -538,9 +552,294 @@ function searchEmbeddedCorpus(rawQuery: string): DictionarySearchResult {
   };
 }
 
+function mapSqlitePairToRow(
+  p: SqlitePairRecord,
+  dir: "en-tr" | "tr-en"
+): TranslationRow {
+  const cat = getCategoryDefById(p.catId);
+  if (dir === "en-tr") {
+    return {
+      id: `sq-en-${p.id}`,
+      categorySlug: cat.slug,
+      categoryTr: cat.nameTr,
+      categoryEn: cat.nameEn,
+      categoryOrder: cat.displayOrder,
+      sourceTerm: p.en,
+      sourceLang: "en",
+      sourcePosAbbr: getPosAbbrByCode(p.enPos, "en"),
+      sourceIpa: p.enIpa ?? undefined,
+      targetTerm: p.tr,
+      targetLang: "tr",
+      targetPosAbbr: getPosAbbrByCode(p.trPos, "tr"),
+      sortRank: p.sortRank,
+      exampleEn: p.exEn ?? undefined,
+      exampleTr: p.exTr ?? undefined,
+    };
+  }
+  return {
+    id: `sq-tr-${p.id}`,
+    categorySlug: cat.slug,
+    categoryTr: cat.nameTr,
+    categoryEn: cat.nameEn,
+    categoryOrder: cat.displayOrder,
+    sourceTerm: p.trClean,
+    sourceLang: "tr",
+    sourcePosAbbr: getPosAbbrByCode(p.trPos, "tr"),
+    targetTerm: p.en,
+    targetLang: "en",
+    targetPosAbbr: getPosAbbrByCode(p.enPos, "en"),
+    targetIpa: p.enIpa ?? undefined,
+    sortRank: p.sortRank,
+    exampleEn: p.exEn ?? undefined,
+    exampleTr: p.exTr ?? undefined,
+  };
+}
+
+const CURATED_INFLECTION_MAP = new Map<
+  string,
+  { lemma: string; lemmaFold: string; lang: LanguageCode; note: string; rawFormLower: string }
+>(
+  SEED_INFLECTIONS.map((inf) => [
+    foldTurkish(inf.form),
+    {
+      lemma: inf.lemma,
+      lemmaFold: foldTurkish(inf.lemma),
+      lang: inf.lang,
+      note: inf.note,
+      rawFormLower: toTurkishLower(inf.form),
+    },
+  ])
+);
+
+function searchSqliteLexicon(rawQuery: string): DictionarySearchResult {
+  const trimmed = rawQuery.trim();
+  const qFold = foldTurkish(trimmed);
+  const qLowerTr = toTurkishLower(trimmed);
+
+  let effectiveFold = qFold;
+  let resolvedLemma: ResolvedLemmaInfo | null = null;
+
+  let enRaw = sqliteLookupByEnFold(effectiveFold, 50);
+  let trRaw = sqliteLookupByTrFold(effectiveFold, 50);
+
+  const hasTier1Exact =
+    enRaw.some((p) => p.tier === 1) || trRaw.some((p) => p.tier === 1);
+  const hasExactTurkishDiacritic =
+    trRaw.some((p) => toTurkishLower(p.trClean) === qLowerTr) ||
+    enRaw.some((p) => toTurkishLower(p.en) === qLowerTr);
+
+  // Check curated inflections (e.g. went->go, ran->run, kitabı->kitap, şehri->şehir, aklı->akıl, dilmac->tilmaç)
+  // when there is no Tier-1 curated direct entry for the inflected surface form itself.
+  const curatedInf = CURATED_INFLECTION_MAP.get(qFold);
+  const shouldUseCuratedInf =
+    Boolean(curatedInf) &&
+    !hasTier1Exact &&
+    (!hasExactTurkishDiacritic ||
+      curatedInf!.lang === "en" ||
+      curatedInf!.rawFormLower === qLowerTr);
+
+  if (shouldUseCuratedInf && curatedInf) {
+    const hitEn = sqliteLookupByEnFold(curatedInf.lemmaFold, 50);
+    const hitTr = sqliteLookupByTrFold(curatedInf.lemmaFold, 50);
+    if (hitEn.length > 0 || hitTr.length > 0) {
+      effectiveFold = curatedInf.lemmaFold;
+      enRaw = hitEn;
+      trRaw = hitTr;
+      resolvedLemma = {
+        originalQuery: trimmed,
+        lemma: curatedInf.lemma,
+        lang: curatedInf.lang,
+        note: curatedInf.note,
+      };
+    }
+  } else if (
+    // Also disambiguate explicit Turkish diacritic forms like "kitabı" (book-ACC) vs "kitabi" (bookish)
+    // when the user typed exact Turkish letters that do NOT match the folded homograph!
+    (enRaw.length > 0 || trRaw.length > 0) &&
+    !hasTier1Exact &&
+    !hasExactTurkishDiacritic &&
+    /[çğıöşü]/.test(qLowerTr) &&
+    qFold.length >= 4
+  ) {
+    const stemCandidates = guessFoldedStems(trimmed);
+    for (const cand of stemCandidates) {
+      const hitTr = sqliteLookupByTrFold(cand, 50);
+      if (hitTr.length > 0 && hitTr.some((p) => p.tier <= 2 || p.popularity >= 750)) {
+        effectiveFold = cand;
+        enRaw = sqliteLookupByEnFold(cand, 50);
+        trRaw = hitTr;
+        resolvedLemma = {
+          originalQuery: trimmed,
+          lemma: hitTr[0].trClean,
+          lang: "tr",
+          note: "çekimli kelimenin sözlük kökü",
+        };
+        break;
+      }
+    }
+  }
+
+  // Tier 3: Check indexed Wiktionary inflections table, then heuristic stemmer when direct lookup is empty
+  if (enRaw.length === 0 && trRaw.length === 0 && qFold.length >= 3) {
+    const infHits = sqliteLookupInflection(qFold);
+    for (const inf of infHits) {
+      const hitEn = sqliteLookupByEnFold(inf.lemmaFold, 50);
+      const hitTr = sqliteLookupByTrFold(inf.lemmaFold, 50);
+      if (hitEn.length > 0 || hitTr.length > 0) {
+        effectiveFold = inf.lemmaFold;
+        enRaw = hitEn;
+        trRaw = hitTr;
+        resolvedLemma = {
+          originalQuery: trimmed,
+          lemma: inf.lemmaTerm,
+          lang: inf.lang,
+          note: inf.note,
+        };
+        break;
+      }
+    }
+
+    if (enRaw.length === 0 && trRaw.length === 0) {
+      const stemCandidates = guessFoldedStems(trimmed);
+      for (const cand of stemCandidates) {
+        const hitEn = sqliteLookupByEnFold(cand, 50);
+        const hitTr = sqliteLookupByTrFold(cand, 50);
+        if (hitEn.length > 0 || hitTr.length > 0) {
+          effectiveFold = cand;
+          enRaw = hitEn;
+          trRaw = hitTr;
+          const matchedHeadword =
+            hitTr[0]?.trClean ?? hitEn[0]?.en ?? cand;
+          resolvedLemma = {
+            originalQuery: trimmed,
+            lemma: matchedHeadword,
+            lang: hitTr.length > 0 ? "tr" : "en",
+            note: "çekimli kelimenin sözlük kökü",
+          };
+          break;
+        }
+      }
+    }
+  }
+
+  const enToTr = enRaw.map((p) => mapSqlitePairToRow(p, "en-tr"));
+  const trToEn = trRaw.map((p) => mapSqlitePairToRow(p, "tr-en"));
+
+  // Tier 4: O(1) SQLite inverted compound_tokens lookup
+  const directIds = new Set<number>([
+    ...enRaw.map((p) => p.id),
+    ...trRaw.map((p) => p.id),
+  ]);
+  const qTokens = effectiveFold.split(/[\s-]+/).filter((t) => t.length >= 2);
+
+  let compoundsEnToTr: TranslationRow[] = [];
+  let compoundsTrToEn: TranslationRow[] = [];
+
+  if (qTokens.length === 1) {
+    compoundsEnToTr = sqliteLookupCompounds(qTokens[0], "en", 24)
+      .filter((p) => !directIds.has(p.id) && p.enFold !== effectiveFold)
+      .map((p) => mapSqlitePairToRow(p, "en-tr"));
+
+    compoundsTrToEn = sqliteLookupCompounds(qTokens[0], "tr", 24)
+      .filter((p) => !directIds.has(p.id) && p.trFold !== effectiveFold)
+      .map((p) => mapSqlitePairToRow(p, "tr-en"));
+  } else if (qTokens.length > 1 && qTokens.length <= 4) {
+    const anchor = qTokens.reduce((a, b) => (b.length > a.length ? b : a), qTokens[0]);
+    compoundsEnToTr = sqliteLookupCompounds(anchor, "en", 32)
+      .filter((p) => {
+        if (directIds.has(p.id) || p.enFold === effectiveFold) return false;
+        const toks = p.enFold.split(/[\s-]+/);
+        return qTokens.every((t) => toks.includes(t));
+      })
+      .slice(0, 20)
+      .map((p) => mapSqlitePairToRow(p, "en-tr"));
+
+    compoundsTrToEn = sqliteLookupCompounds(anchor, "tr", 32)
+      .filter((p) => {
+        if (directIds.has(p.id) || p.trFold === effectiveFold) return false;
+        const toks = p.trFold.split(/[\s-]+/);
+        return qTokens.every((t) => toks.includes(t));
+      })
+      .slice(0, 20)
+      .map((p) => mapSqlitePairToRow(p, "tr-en"));
+  }
+
+  const allMatched = [
+    ...enToTr,
+    ...trToEn,
+    ...compoundsEnToTr,
+    ...compoundsTrToEn,
+  ];
+
+  // Tier 5: Multi-word sentence & expression breakdown across full open-source lexicon
+  const isMultiWord = countSentenceWords(trimmed) >= 2;
+  const sentenceBreakdown = isMultiWord
+    ? analyzeSentenceSqlite(trimmed)
+    : undefined;
+
+  const primaryHeadword =
+    trToEn[0]?.sourceTerm ?? enToTr[0]?.sourceTerm ?? trimmed;
+  const diacriticCorrectedFrom =
+    !resolvedLemma &&
+    (trToEn.length > 0 || enToTr.length > 0) &&
+    toTurkishLower(primaryHeadword) !== qLowerTr
+      ? trimmed
+      : null;
+
+  const primaryIpa =
+    enToTr.find((r) => r.sourceIpa)?.sourceIpa ??
+    trToEn.find((r) => r.targetIpa)?.targetIpa;
+
+  // Fuzzy "Did you mean?" suggestions using indexed prefix candidate pool
+  const suggestions: string[] = [];
+  if (
+    allMatched.length === 0 &&
+    (!sentenceBreakdown || sentenceBreakdown.length === 0) &&
+    qFold.length >= 2
+  ) {
+    const candidates = sqliteFuzzyCandidates(qFold);
+    const scored = candidates
+      .map((item) => ({
+        term: item.term,
+        score: stringSimilarity(qFold, item.fold),
+        popularity: item.popularity,
+      }))
+      .filter((x) => x.score >= 0.56)
+      .sort((a, b) => b.score - a.score || b.popularity - a.popularity);
+
+    const seenSug = new Set<string>();
+    for (const s of scored) {
+      const k = s.term.toLowerCase();
+      if (!seenSug.has(k)) {
+        seenSug.add(k);
+        suggestions.push(s.term);
+        if (suggestions.length >= 6) break;
+      }
+    }
+  }
+
+  return {
+    query: trimmed,
+    normalizedFold: effectiveFold,
+    canonicalDisplayTerm: primaryHeadword,
+    primaryIpa,
+    resolvedLemma,
+    diacriticCorrectedFrom,
+    enToTr,
+    trToEn,
+    compoundsEnToTr,
+    compoundsTrToEn,
+    availableCategories: collectCategories(allMatched),
+    suggestions,
+    totalCount: allMatched.length,
+    dataSource: "open-lexicon-sqlite",
+    ...(sentenceBreakdown !== undefined ? { sentenceBreakdown } : {}),
+  };
+}
+
 /**
  * Queries Neon Serverless Postgres when DATABASE_URL is configured;
- * seamlessly falls back to the embedded corpus when unconfigured or empty.
+ * uses the compiled open-source SQLite lexicon when present, and falls back to the embedded corpus.
  */
 export async function searchDictionary(
   rawQuery: string
@@ -560,12 +859,19 @@ export async function searchDictionary(
       availableCategories: [],
       suggestions: [],
       totalCount: 0,
-      dataSource: getDb() ? "neon-postgres" : "embedded-corpus",
+      dataSource: getDb()
+        ? "neon-postgres"
+        : isSqliteLexiconAvailable()
+          ? "open-lexicon-sqlite"
+          : "embedded-corpus",
     };
   }
 
   const db = getDb();
   if (!db) {
+    if (isSqliteLexiconAvailable()) {
+      return searchSqliteLexicon(trimmed);
+    }
     return searchEmbeddedCorpus(trimmed);
   }
 
@@ -854,7 +1160,6 @@ export async function autocompleteTerms(
   const prefixFold = foldTurkish(rawPrefix);
   if (!prefixFold) return [];
 
-  const corpus = buildEmbeddedCorpus();
   const db = getDb();
 
   if (db) {
@@ -907,9 +1212,25 @@ export async function autocompleteTerms(
           .slice(0, limit);
       }
     } catch {
-      // Fall through to embedded O(1) prefix buckets
+      // Fall through to SQLite or embedded buckets
     }
   }
+
+  if (isSqliteLexiconAvailable()) {
+    const sqItems = sqliteAutocomplete(prefixFold, limit);
+    if (sqItems.length > 0) {
+      return sqItems.map((item) => ({
+        term: item.term,
+        lang: item.lang,
+        posAbbr: getPosAbbrByCode(item.pos, item.lang),
+        previewTarget: item.previewTarget,
+        categoryTr: item.categoryTr,
+        popularity: item.popularity,
+      }));
+    }
+  }
+
+  const corpus = buildEmbeddedCorpus();
 
   // O(1) 1-char & 2-char prefix bucket fast path
   if (prefixFold.length === 1) {
@@ -962,13 +1283,24 @@ export async function autocompleteTerms(
 /**
  * Returns top headwords for static build-time prerendering (generateStaticParams) and sitemap.xml.
  */
-export function getAllIndexedHeadwords(): Array<{
+export function getAllIndexedHeadwords(limit = 10000): Array<{
   term: string;
   lang: LanguageCode;
   popularity: number;
 }> {
+  if (isSqliteLexiconAvailable()) {
+    const top = sqliteGetTopHeadwords(limit);
+    if (top && top.length > 0) {
+      return top.map((h) => ({
+        term: h.term,
+        lang: h.lang,
+        popularity: h.popularity,
+      }));
+    }
+  }
   const corpus = buildEmbeddedCorpus();
   return corpus.uniqueTerms
     .slice()
-    .sort((a, b) => b.popularity - a.popularity);
+    .sort((a, b) => b.popularity - a.popularity)
+    .slice(0, limit);
 }

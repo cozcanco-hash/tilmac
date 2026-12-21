@@ -14,6 +14,7 @@ import {
   getDailyPick,
   getRelatedTerms,
 } from "../src/lib/word-of-day";
+import { getSqliteLexiconStats } from "../src/lib/sqlite-lexicon";
 import {
   mapWiktionaryTagToCategory,
   parseWiktextractLine,
@@ -313,14 +314,30 @@ const SAMPLE_WIKTEXTRACT_TR_LINE = JSON.stringify({
   ],
 });
 
+const OPEN_WORLD_BENCHMARK = [
+  "photosynthesis", "serendipity", "müteahhit", "anayasa", "yargıtay", "kütüphane",
+  "archaeology", "catamaran", "elektrik", "deprem", "özgürlük", "adalet",
+  "butterfly", "earthquake", "umbrella", "lighthouse", "telescope", "parliament",
+  "constitution", "democracy", "philosophy", "chemistry", "whisper", "shadow",
+  "horizon", "avalanche", "chameleon", "labyrinth", "nostalgia", "symphony",
+  "peninsula", "volcano", "glacier", "quarantine", "pencere", "ekmek", "uçak",
+  "kalp", "gözden düşmek", "take care of", "get along with", "make up one's mind",
+  "piece of cake", "once in a blue moon", "under the weather", "break a leg",
+  "burokrasi", "ozgurluk", "kutuphane", "muteahhit",
+];
+
 async function runBenchmark() {
+  const sqStats = getSqliteLexiconStats();
   const headwords = getAllIndexedHeadwords();
-  const compoundsCount = SEED_PAIRS.filter(
-    (p) =>
-      p.en.includes(" ") ||
-      p.tr.replace(/\s*\([^)]*\)/g, "").trim().includes(" ")
-  ).length;
-  const examplesCount = SEED_PAIRS.filter((p) => p.exEn && p.exTr).length;
+  const compoundsCount =
+    sqStats?.compoundsCount ??
+    SEED_PAIRS.filter(
+      (p) =>
+        p.en.includes(" ") ||
+        p.tr.replace(/\s*\([^)]*\)/g, "").trim().includes(" ")
+    ).length;
+  const examplesCount =
+    sqStats?.examplesCount ?? SEED_PAIRS.filter((p) => p.exEn && p.exTr).length;
 
   // 1. Morphology benchmark
   let morphPass = 0;
@@ -360,6 +377,15 @@ async function runBenchmark() {
     const res = await searchDictionary(word);
     if (res.totalCount > 0) vocabHits++;
     else vocabMisses.push(word);
+  }
+
+  // 3b. Open-world general dictionary benchmark (50 non-curated TR/EN words, idioms & phrasals)
+  let openWorldHits = 0;
+  const openWorldMisses: string[] = [];
+  for (const word of OPEN_WORLD_BENCHMARK) {
+    const res = await searchDictionary(word);
+    if (res.totalCount > 0) openWorldHits++;
+    else openWorldMisses.push(word);
   }
 
   // 4. Typo recovery benchmark
@@ -470,14 +496,19 @@ async function runBenchmark() {
   const pct = (arr: number[], p: number) =>
     arr[Math.min(arr.length - 1, Math.floor(arr.length * p))].toFixed(3);
 
-  console.log("=== TILMAÇ MEGA v3 CAPABILITY BENCHMARK ===");
+  const totalPairs = sqStats?.pairsCount ?? SEED_PAIRS.length;
+  const totalSenses = sqStats?.directionalSenses ?? SEED_PAIRS.length * 2;
+  const totalHeadwords = sqStats?.headwordsCount ?? headwords.length;
+  const totalInflections = sqStats?.inflectionsCount ?? SEED_INFLECTIONS.length;
+
+  console.log("=== TILMAÇ v4 OPEN-SOURCE LEXICON BENCHMARK ===");
   console.log(
-    `Corpus Pairs (Bidirectional x2): ${SEED_PAIRS.length} pairs (${SEED_PAIRS.length * 2} directional senses)`
+    `Corpus Pairs (Bidirectional x2): ${totalPairs.toLocaleString()} pairs (${totalSenses.toLocaleString()} directional senses)`
   );
-  console.log(`Indexed Unique Headwords:        ${headwords.length}`);
-  console.log(`Morphological Inflections:       ${SEED_INFLECTIONS.length}`);
-  console.log(`Compounds / Phrasal / Idioms:    ${compoundsCount}`);
-  console.log(`Bilingual Example Sentences:     ${examplesCount}`);
+  console.log(`Indexed Unique Headwords:        ${totalHeadwords.toLocaleString()}`);
+  console.log(`Morphological Inflections:       ${totalInflections.toLocaleString()}`);
+  console.log(`Compounds / Phrasal / Idioms:    ${compoundsCount.toLocaleString()}`);
+  console.log(`Bilingual Example Sentences:     ${examplesCount.toLocaleString()}`);
   console.log(
     `Active Categories (Non-Empty):   ${nonEmptyCategories}/${CATEGORIES.length}`
   );
@@ -495,6 +526,11 @@ async function runBenchmark() {
     `Mega Domain & Core Vocab Hit:    ${vocabHits}/${MEGA_VOCAB_BENCHMARK.length} (${((vocabHits / MEGA_VOCAB_BENCHMARK.length) * 100).toFixed(1)}%)`
   );
   if (vocabMisses.length) console.log(`  Misses: ${vocabMisses.join(", ")}`);
+  console.log(
+    `Open-World 50-Term TR/EN Hit:    ${openWorldHits}/${OPEN_WORLD_BENCHMARK.length} (${((openWorldHits / OPEN_WORLD_BENCHMARK.length) * 100).toFixed(1)}%)`
+  );
+  if (openWorldMisses.length)
+    console.log(`  Misses: ${openWorldMisses.join(", ")}`);
   console.log(
     `Fuzzy Typo Recovery:             ${typoPass}/${TYPO_BENCHMARK.length} (${((typoPass / TYPO_BENCHMARK.length) * 100).toFixed(1)}%)`
   );
@@ -527,6 +563,7 @@ async function runBenchmark() {
     morphPass === MORPHOLOGY_BENCHMARK.length &&
     diacriticPass === DIACRITIC_BENCHMARK.length &&
     vocabHits === MEGA_VOCAB_BENCHMARK.length &&
+    openWorldHits === OPEN_WORLD_BENCHMARK.length &&
     typoPass === TYPO_BENCHMARK.length &&
     sentenceDetected === SENTENCE_BENCHMARK.length &&
     etlTagPass === ETL_TAG_TESTS.length &&
@@ -534,7 +571,7 @@ async function runBenchmark() {
     platformPass === platformChecks.length;
 
   if (!allPassed) {
-    console.error("\n[BENCHMARK FAILED] One or more Mega v3 checks did not reach 100%.");
+    console.error("\n[BENCHMARK FAILED] One or more v4 checks did not reach 100%.");
     process.exit(1);
   }
 }

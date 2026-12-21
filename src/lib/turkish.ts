@@ -321,6 +321,16 @@ export function guessFoldedStems(rawQuery: string): string[] {
       for (const s of firstStems) {
         candidates.add(`${s} ${rest}`);
       }
+      // 3-word phrasal verb fallback: "get along with" -> "get along"
+      if (
+        parts.length === 3 &&
+        (parts[2] === "with" || parts[2] === "to" || parts[2] === "of" || parts[2] === "for")
+      ) {
+        candidates.add(`${parts[0]} ${parts[1]}`);
+        for (const s of firstStems) {
+          candidates.add(`${s} ${parts[1]}`);
+        }
+      }
       // Also support Turkish compound verb inflections: "kur yapiyor" -> "kur yapmak"
       const last = parts[parts.length - 1];
       const prefix = parts.slice(0, -1).join(" ");

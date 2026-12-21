@@ -13,6 +13,14 @@ import {
 import type { TranslationRow } from "./dictionary";
 import { foldTurkish, guessFoldedStems, toTurkishLower } from "./turkish";
 
+import {
+  getCategoryDefById,
+  getPosAbbrByCode,
+  isSqliteLexiconAvailable,
+  sqliteBatchMatchFolds,
+  sqliteLookupInflection,
+} from "./sqlite-lexicon";
+
 export interface SentenceTermHit {
   matchedText: string;
   canonicalTerm: string;
@@ -35,7 +43,7 @@ export interface SentenceLookupIndex {
 export interface SentenceAnalysisResult {
   query: string;
   wordCount: number;
-  dataSource: "neon-postgres" | "embedded-corpus";
+  dataSource: "neon-postgres" | "open-lexicon-sqlite" | "embedded-corpus";
   sentenceBreakdown: SentenceTermHit[];
 }
 
@@ -507,8 +515,113 @@ export function analyzeSentenceEmbedded(
 }
 
 /**
- * Full multi-word sentence & expression analyzer supporting both Neon Postgres
- * (batched non-N+1 lookup) and the pre-indexed embedded corpus fallback.
+ * Multi-word sentence analyzer backed by the full open-source SQLite lexicon via a single batched lookup.
+ */
+export function analyzeSentenceSqlite(rawSentence: string): SentenceTermHit[] {
+  const trimmed = rawSentence.trim();
+  const tokens = trimmed ? tokenizeSentence(trimmed) : [];
+  if (tokens.length < 2) return [];
+
+  const candidateFolds = new Set<string>();
+  const inflectionsByFold = new Map<
+    string,
+    { lemma: string; lang: LanguageCode; note: string }
+  >();
+
+  for (let i = 0; i < tokens.length; i++) {
+    const maxN = Math.min(4, tokens.length - i);
+    for (let n = maxN; n >= 1; n--) {
+      if (n >= 2 && !isContiguousPhraseSpan(trimmed, tokens, i, n)) {
+        continue;
+      }
+      const spanTokens = tokens.slice(i, i + n);
+      for (const cand of generateSpanCandidateFolds(spanTokens)) {
+        candidateFolds.add(cand);
+        if (candidateFolds.size >= 110) break;
+      }
+      if (n === 1 && !spanTokens[0].isStopword && spanTokens[0].fold.length >= 2) {
+        const infs = sqliteLookupInflection(spanTokens[0].fold);
+        if (infs[0]) {
+          inflectionsByFold.set(spanTokens[0].fold, {
+            lemma: infs[0].lemmaTerm,
+            lang: infs[0].lang,
+            note: infs[0].note,
+          });
+          candidateFolds.add(infs[0].lemmaFold);
+        }
+      }
+    }
+    if (candidateFolds.size >= 110) break;
+  }
+
+  if (candidateFolds.size === 0) return [];
+
+  const { byEn, byTr } = sqliteBatchMatchFolds(Array.from(candidateFolds));
+  const byFoldEn = new Map<string, TranslationRow[]>();
+  const byFoldTr = new Map<string, TranslationRow[]>();
+
+  for (const [foldKey, rows] of byEn.entries()) {
+    byFoldEn.set(
+      foldKey,
+      rows.map((p) => {
+        const cat = getCategoryDefById(p.catId);
+        return {
+          id: `sq-en-${p.id}`,
+          categorySlug: cat.slug,
+          categoryTr: cat.nameTr,
+          categoryEn: cat.nameEn,
+          categoryOrder: cat.displayOrder,
+          sourceTerm: p.en,
+          sourceLang: "en",
+          sourcePosAbbr: getPosAbbrByCode(p.enPos, "en"),
+          sourceIpa: p.enIpa ?? undefined,
+          targetTerm: p.tr,
+          targetLang: "tr",
+          targetPosAbbr: getPosAbbrByCode(p.trPos, "tr"),
+          sortRank: p.sortRank,
+          exampleEn: p.exEn ?? undefined,
+          exampleTr: p.exTr ?? undefined,
+        };
+      })
+    );
+  }
+
+  for (const [foldKey, rows] of byTr.entries()) {
+    byFoldTr.set(
+      foldKey,
+      rows.map((p) => {
+        const cat = getCategoryDefById(p.catId);
+        return {
+          id: `sq-tr-${p.id}`,
+          categorySlug: cat.slug,
+          categoryTr: cat.nameTr,
+          categoryEn: cat.nameEn,
+          categoryOrder: cat.displayOrder,
+          sourceTerm: p.trClean,
+          sourceLang: "tr",
+          sourcePosAbbr: getPosAbbrByCode(p.trPos, "tr"),
+          targetTerm: p.en,
+          targetLang: "en",
+          targetPosAbbr: getPosAbbrByCode(p.enPos, "en"),
+          targetIpa: p.enIpa ?? undefined,
+          sortRank: p.sortRank,
+          exampleEn: p.exEn ?? undefined,
+          exampleTr: p.exTr ?? undefined,
+        };
+      })
+    );
+  }
+
+  return analyzeSentenceEmbedded(trimmed, {
+    byFoldEn,
+    byFoldTr,
+    inflectionsByFold,
+  });
+}
+
+/**
+ * Full multi-word sentence & expression analyzer supporting Neon Postgres,
+ * the compiled open-source SQLite lexicon, and the embedded corpus fallback.
  */
 export async function analyzeSentence(
   rawSentence: string,
@@ -522,14 +635,25 @@ export async function analyzeSentence(
     return {
       query: trimmed,
       wordCount: tokens.length,
-      dataSource: db ? "neon-postgres" : "embedded-corpus",
+      dataSource: db
+        ? "neon-postgres"
+        : isSqliteLexiconAvailable()
+          ? "open-lexicon-sqlite"
+          : "embedded-corpus",
       sentenceBreakdown: [],
     };
   }
 
-  const fallbackLookup = embeddedIndex ?? getFallbackEmbeddedIndex();
-
   if (!db) {
+    if (isSqliteLexiconAvailable()) {
+      return {
+        query: trimmed,
+        wordCount: tokens.length,
+        dataSource: "open-lexicon-sqlite",
+        sentenceBreakdown: analyzeSentenceSqlite(trimmed),
+      };
+    }
+    const fallbackLookup = embeddedIndex ?? getFallbackEmbeddedIndex();
     return {
       query: trimmed,
       wordCount: tokens.length,
@@ -537,6 +661,8 @@ export async function analyzeSentence(
       sentenceBreakdown: analyzeSentenceEmbedded(trimmed, fallbackLookup),
     };
   }
+
+  const fallbackLookup = embeddedIndex ?? getFallbackEmbeddedIndex();
 
   try {
     // Collect all candidate n-gram and morphological stem folds in a single set for 1-roundtrip Neon querying

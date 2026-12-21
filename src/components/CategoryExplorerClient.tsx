@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useSyncExternalStore } from "react";
+import { useState, useMemo, useEffect, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { Bookmark, Check, Copy, Search, X } from "lucide-react";
 import type { CategoryEntry, CategorySummary } from "@/lib/word-of-day";
@@ -99,6 +99,49 @@ function CategoryExplorerInner({
   const [showExamples, setShowExamples] = useState(true);
   const [visibleLimit, setVisibleLimit] = useState(PAGE_STEP);
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [remoteEntries, setRemoteEntries] = useState<CategoryEntry[] | null>(null);
+
+  const isLargeCategory = category.count > entries.length;
+  const activeSearchOrLetter = Boolean(searchQuery.trim() || selectedLetter !== "ALL");
+
+  useEffect(() => {
+    if (!isLargeCategory || !activeSearchOrLetter) {
+      return;
+    }
+
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
+      try {
+        const params = new URLSearchParams();
+        if (searchQuery.trim()) params.set("q", searchQuery.trim());
+        if (selectedLetter !== "ALL") params.set("letter", selectedLetter);
+        params.set(
+          "sort",
+          sortBy === "alpha-en" ? "en" : sortBy === "alpha-tr" ? "tr" : "popularity"
+        );
+        params.set("limit", "160");
+        const res = await fetch(
+          `/api/category/${encodeURIComponent(category.slug)}?${params.toString()}`,
+          { signal: controller.signal }
+        );
+        if (!res.ok) return;
+        const data = (await res.json()) as { entries?: CategoryEntry[] };
+        if (Array.isArray(data.entries)) {
+          setRemoteEntries(data.entries);
+        }
+      } catch {
+        // ignore abort
+      }
+    }, 150);
+
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [isLargeCategory, activeSearchOrLetter, searchQuery, selectedLetter, sortBy, category.slug]);
+
+  const activeRemoteEntries =
+    isLargeCategory && activeSearchOrLetter ? remoteEntries : null;
 
   const savedList = useSyncExternalStore(
     subscribeSavedWords,
@@ -122,14 +165,20 @@ function CategoryExplorerInner({
     return counts;
   }, [entries]);
 
+  const sourceList = activeRemoteEntries ?? entries;
+
   const hasAnyExample = useMemo(
-    () => entries.some((entry) => Boolean(entry.exampleEn && entry.exampleTr)),
-    [entries]
+    () => sourceList.some((entry) => Boolean(entry.exampleEn && entry.exampleTr)),
+    [sourceList]
   );
 
   const foldedQuery = useMemo(() => foldTurkish(searchQuery), [searchQuery]);
 
   const filteredEntries = useMemo(() => {
+    if (activeRemoteEntries) {
+      return activeRemoteEntries;
+    }
+
     let list = entries;
 
     if (selectedLetter !== "ALL") {
@@ -162,7 +211,7 @@ function CategoryExplorerInner({
     }
 
     return sorted;
-  }, [entries, selectedLetter, foldedQuery, sortBy]);
+  }, [activeRemoteEntries, entries, selectedLetter, foldedQuery, sortBy]);
 
   const visibleEntries = useMemo(
     () => filteredEntries.slice(0, visibleLimit),
@@ -186,6 +235,7 @@ function CategoryExplorerInner({
   const handleResetFilters = () => {
     setSearchQuery("");
     setSelectedLetter("ALL");
+    setRemoteEntries(null);
     setVisibleLimit(PAGE_STEP);
   };
 

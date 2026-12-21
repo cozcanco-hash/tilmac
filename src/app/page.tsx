@@ -3,6 +3,7 @@ import { cacheLife, cacheTag } from "next/cache";
 import { SearchBar } from "@/components/SearchBar";
 import { toTermSlug } from "@/lib/turkish";
 import { getDailyPick } from "@/lib/word-of-day";
+import { getSqliteLexiconStats } from "@/lib/sqlite-lexicon";
 
 const POLYSEMOUS_WORDS = [
   "tilmaç",
@@ -37,12 +38,26 @@ async function getCachedDailyPick() {
   return getDailyPick();
 }
 
+async function getCachedCorpusStats() {
+  "use cache";
+  cacheLife("days");
+  cacheTag("dictionary");
+  return getSqliteLexiconStats();
+}
+
 function stripParenthetical(term: string): string {
   return term.replace(/\s*\([^)]*\)\s*/g, "").trim() || term.trim();
 }
 
 export default async function HomePage() {
-  const daily = await getCachedDailyPick();
+  const [daily, stats] = await Promise.all([
+    getCachedDailyPick(),
+    getCachedCorpusStats(),
+  ]);
+
+  const scaleLabel = stats
+    ? `${stats.directionalSenses.toLocaleString("tr-TR")} yönlü anlam, ${stats.headwordsCount.toLocaleString("tr-TR")} madde başı ve 18 uzmanlık alanında arama yapın.`
+    : "Kelime, çekimli ifade, deyim veya tam cümle yazın; uzmanlık alanlarına göre tüm karşılıkları inceleyin.";
 
   return (
     <main className="home-workspace">
@@ -51,10 +66,7 @@ export default async function HomePage() {
           <h1 className="home-title">
             Çok bağlamlı Türkçe ↔ İngilizce sözlük.
           </h1>
-          <p className="home-subtitle">
-            Kelime, çekimli ifade, deyim veya tam cümle yazın; uzmanlık
-            alanlarına göre tüm karşılıkları inceleyin.
-          </p>
+          <p className="home-subtitle">{scaleLabel}</p>
         </header>
 
         <SearchBar autoFocus />

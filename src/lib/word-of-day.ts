@@ -8,6 +8,17 @@ import {
   type SeedPair,
 } from "@/data/seed-lexicon";
 import { foldTurkish, guessFoldedStems, stringSimilarity } from "./turkish";
+import {
+  getCategoryDefById,
+  getPosAbbrByCode,
+  isSqliteLexiconAvailable,
+  sqliteGetCategoryCatalog,
+  sqliteGetCategoryEntries,
+  sqliteGetDailyPools,
+  sqliteGetRelatedTerms,
+  sqliteLookupByEnFold,
+  sqliteLookupByTrFold,
+} from "./sqlite-lexicon";
 
 export interface DailyPick {
   dateKey: string;
@@ -346,13 +357,51 @@ export function getDailyPick(
   date?: Date | string,
   dateKey?: string
 ): DailyPick {
-  const cache = getCatalogCache();
-
   const resolvedDateKey =
     dateKey?.trim() ||
     (typeof date === "string" && date.trim()
       ? date.trim()
       : getIstanbulDateKey(date instanceof Date ? date : new Date()));
+
+  if (isSqliteLexiconAvailable()) {
+    const pools = sqliteGetDailyPools();
+    if (pools && pools.words.length > 0 && pools.idioms.length > 0) {
+      const wIdx = fnv1a32(`tilmac:daily-word:${resolvedDateKey}`) % pools.words.length;
+      const w = pools.words[wIdx];
+      const wCat = getCategoryDefById(w.catId);
+
+      let iIdx = fnv1a32(`tilmac:daily-idiom:${resolvedDateKey}`) % pools.idioms.length;
+      let idm = pools.idioms[iIdx];
+      if (pools.idioms.length > 1 && idm.enFold === w.enFold) {
+        iIdx = (iIdx + 1) % pools.idioms.length;
+        idm = pools.idioms[iIdx];
+      }
+      const iCat = getCategoryDefById(idm.catId);
+
+      return {
+        dateKey: resolvedDateKey,
+        word: {
+          term: w.en,
+          lang: "en",
+          ipa: w.enIpa ?? undefined,
+          posAbbr: getPosAbbrByCode(w.enPos, "en"),
+          categoryTr: wCat.nameTr,
+          targetTerm: w.tr,
+          exampleEn: w.exEn ?? undefined,
+          exampleTr: w.exTr ?? undefined,
+        },
+        idiom: {
+          term: idm.en,
+          targetTerm: idm.tr,
+          categoryTr: iCat.nameTr,
+          exampleEn: idm.exEn ?? undefined,
+          exampleTr: idm.exTr ?? undefined,
+        },
+      };
+    }
+  }
+
+  const cache = getCatalogCache();
 
   const wordIdx = fnv1a32(`tilmac:daily-word:${resolvedDateKey}`) % cache.wordPool.length;
   const wordPair = cache.wordPool[wordIdx];
@@ -397,17 +446,57 @@ export function getDailyPick(
  * Returns all 18 specialized categories with real pair counts and 4 top sample terms.
  */
 export function getCategoryCatalog(): CategorySummary[] {
+  if (isSqliteLexiconAvailable()) {
+    const sqCat = sqliteGetCategoryCatalog();
+    if (sqCat && sqCat.length > 0) {
+      return sqCat.map((c) => ({
+        id: c.id,
+        slug: c.slug,
+        nameTr: c.nameTr,
+        nameEn: c.nameEn,
+        count: c.count,
+        sampleTerms: c.sampleTerms,
+      }));
+    }
+  }
   return getCatalogCache().catalog;
 }
 
 /**
- * Returns category metadata and all entries belonging to the given category slug.
+ * Returns category metadata and top entries belonging to the given category slug.
  */
 export function getCategoryDetails(
   slug: string
 ): { category: CategorySummary; entries: CategoryEntry[] } | null {
   const normalized = slug.trim().toLowerCase();
   if (!normalized) return null;
+
+  if (isSqliteLexiconAvailable()) {
+    const sq = sqliteGetCategoryEntries(normalized, { limit: 400 });
+    if (sq) {
+      return {
+        category: {
+          id: sq.category.id,
+          slug: sq.category.slug,
+          nameTr: sq.category.nameTr,
+          nameEn: sq.category.nameEn,
+          count: sq.category.count,
+          sampleTerms: sq.category.sampleTerms,
+        },
+        entries: sq.entries.map((p) => ({
+          id: `sq-cat-${p.id}`,
+          en: p.en,
+          enPosAbbr: getPosAbbrByCode(p.enPos, "en"),
+          enIpa: p.enIpa ?? undefined,
+          tr: p.tr,
+          trPosAbbr: getPosAbbrByCode(p.trPos, "tr"),
+          popularity: p.popularity,
+          exampleEn: p.exEn ?? undefined,
+          exampleTr: p.exTr ?? undefined,
+        })),
+      };
+    }
+  }
 
   const cache = getCatalogCache();
   const category = cache.catalog.find((c) => c.slug === normalized);
@@ -425,9 +514,24 @@ export function getRelatedTerms(
   limit = 8
 ): RelatedTermItem[] {
   const safeLimit = Math.max(1, Math.min(limit, 24));
-  const cache = getCatalogCache();
   const trimmed = rawQuery.trim();
   const qFold = foldTurkish(trimmed);
+
+  if (qFold && isSqliteLexiconAvailable()) {
+    const enHits = sqliteLookupByEnFold(qFold, 12);
+    const trHits = sqliteLookupByTrFold(qFold, 12);
+    const catIds = Array.from(
+      new Set([...enHits, ...trHits].map((p) => p.catId))
+    ).sort((a, b) => (a <= 2 ? 1 : 0) - (b <= 2 ? 1 : 0));
+    if (catIds.length > 0) {
+      const sqRelated = sqliteGetRelatedTerms(qFold, catIds, safeLimit);
+      if (sqRelated.length > 0) {
+        return sqRelated;
+      }
+    }
+  }
+
+  const cache = getCatalogCache();
 
   if (!qFold) {
     return cache.uniqueTerms.slice(0, safeLimit).map((item) => ({
