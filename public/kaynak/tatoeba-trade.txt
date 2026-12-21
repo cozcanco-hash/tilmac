@@ -1,0 +1,1651 @@
+en	tr	category	en_sentence_id	en_author	tr_sentence_id	tr_author
+All the bank robbers were wearing masks	Bütün banka soyguncuları maske takıyorlardı	trade	2640918	CK	3453043	deyta
+All these methods work	Bütün bu yöntemler işe yarıyor	trade	4502954	CK	4522748	duran
+All these things cost money	Bütün bu işler paraya mal olur	trade	804350	Source_VOA	1156677	duran
+All we want is information	Bütün istediğimiz bilgi	trade	3823556	CK	3878146	duran
+Am I still in charge here	Burada hâlâ sorumlu muyum	trade	3434437	CK	4734227	duran
+Are there any security updates	Herhangi bir güvenlik güncellemesi var mı	trade	6788819	CK	6789391	deyta
+Are these all the same price	Bunların hepsinin fiyatı aynı mı	trade	4487177	CK	4487368	tornado
+Are you from the bank	Bankadan mısınız	trade	2646650	CK	4911913	dursun
+Are you going back to the office	Ofise geri mi dönüyorsun	trade	3360507	CK	3360510	maydoo
+Are you going back to work	İşe geri gidiyor musun	trade	3818458	CK	3976305	duran
+Are you going to attend the meeting	Toplantıya katılacak mısın	trade	22524	CK	1664670	duran
+Are you going to the bank tomorrow	Yarın bankaya gidiyor musun	trade	6347488	CK	6399327	duran
+Are you going to the meeting	Toplantıya gidiyor musun	trade	2877888	CK	3059854	duran
+Are you going to the post office	Postaneye gidiyor musun	trade	3737749	CK	3746706	duran
+Are you in charge here	Burada sorumlu sen misin	trade	1886337	CK	2147135	duran
+Are you interested in the job	İşle ilgileniyor musun	trade	2342028	Hybrid	2491438	duran
+Are you looking for a job	Bir iş arıyor musunuz	trade	681248	Source_VOA	1303873	duran
+Are you looking for a new job	Yeni bir iş mi arıyorsun	trade	6048991	CK	6051238	duran
+Are you looking for work	İş arıyor musun	trade	1959341	Flargus	3671784	duran
+Are you offering me a job	Bana bir iş mi teklif ediyorsun	trade	3354464	CK	4187947	duran
+Are you ready for today's meeting	Bugünkü toplantı için hazır mısın	trade	3822458	CK	3888396	duran
+Are you ready to order now	Şu anda sipariş vermeye hazır mısınız	trade	54371	CK	1035369	duran
+Are you ready to work	Çalışmaya hazır mısın	trade	5008851	CK	5009016	duran
+Are you really leaving work early today	Gerçekten bugün işten erken mi ayrılıyorsun	trade	1886323	CK	4753131	deyta
+Are you still looking for a job	Hâlâ iş arıyor musun	trade	6349937	CK	8093846	tulin
+Are you still the person in charge	Hâlâ sorumlu kişi siz misiniz	trade	6347470	CK	6399343	duran
+Are you sure it'll work	Bunun işe yarayacağından emin misin	trade	3343210	CK	1646903	duran
+Are you sure that'll work	Onun işe yarayacağına emin misin	trade	6040365	CK	6040870	duran
+Are you sure that's going to work	Bunun işe yarayacağına emin misin	trade	4011864	CK	4620705	tulin
+Are you sure this information is reliable	Bu bilginin güvenilir olduğundan emin misin	trade	4013561	CK	4079539	duran
+Are you sure this plan will work	Bu planın işe yarayacağından emin misin	trade	6071383	CK	6064430	deyta
+Are you talking about work	İş hakkında mı konuşuyorsunuz	trade	8768577	Ergulis	3437732	yavuz
+Are you the manager	Müdür siz misiniz	trade	1886297	CK	2055685	duran
+Are you thinking about getting a job	Bir iş bulmayı düşünüyor musun	trade	680046	Source_VOA	1691861	duran
+Are you writing a letter	Bir mektup yazıyor musunuz	trade	16010	Swift	1449934	duran
+Aren't you going to attend the meeting	Toplantıya katılmayacak mısın	trade	6097626	CK	8368911	soliloquist
+Aren't you going to the meeting	Toplantıya gitmiyor musun	trade	6099754	CK	6100533	duran
+Aren't you going to work today	Bugün çalışmayacak mısın	trade	4012470	CK	4303697	duran
+Aren't you interested in the job	İşle ilgilenmiyor musun	trade	6099591	CK	6284467	duran
+Aren't you looking for a job	Bir iş aramıyor musun	trade	6102468	CK	6103040	duran
+Aren't you looking for work	İş aramıyor musun	trade	6102546	CK	6102841	duran
+Aren't you ready to work	Çalışmaya hazır değil misin	trade	6094407	CK	6095004	duran
+Aren't you still at the office	Hâlâ büroda değil misin	trade	6099804	CK	6100340	duran
+Aren't you supposed to be at work	İş yerinde olman gerekmiyor mu	trade	4011881	CK	4306188	duran
+Be sure to mail this letter	Bu mektubu mutlaka postala	trade	318229	CK	1335084	duran
+Call me at my office	Beni ofisimde ara	trade	2984001	AlanF_US	5103834	duran
+Call me at the office	Beni ofiste arayın	trade	22364	CK	1268966	duran
+Call me at the office tomorrow morning	Yarın sabah beni ofiste ara	trade	323199	CK	1214129	duran
+Can I borrow cash with this card	Bu kartla nakit ödünç alabilir miyim	trade	61258	CM	5318193	deyta
+Can I come to your office now	Şimdi ofisinize gelebilir miyim	trade	241654	CK	1514115	duran
+Can I get back to work	İşe geri dönebilir miyim	trade	3327761	CK	4209144	duran
+Can I get your name and address	Adını ve adresini alabilir miyim	trade	3329771	CK	4203800	duran
+Can I go to work	İşe gidebilir miyim	trade	268596	CK	1254426	duran
+Can I make a reservation	Bir rezervasyon yapabilir miyim	trade	324746	CK	1289051	duran
+Can I make a reservation for golf	Golf için bir rezervasyon yapabilir miyim	trade	56358	CK	1626179	duran
+Can I order now	Şimdi sipariş edebilir miyim	trade	3327451	CK	4206848	deyta
+Can I see you in my office	Seni ofisimde görebilir miyim	trade	2158902	Hybrid	3191349	duran
+Can I speak to the manager	Müdürle konuşabilir miyim	trade	3329679	CK	3333196	deyta
+Can I speak to your manager	Yöneticinle konuşabilir miyim	trade	3183453	CK	4180859	deyta
+Can I talk to the manager	Yöneticiyle konuşabilir miyim	trade	3181458	CK	4335533	duran
+Can I work here	Burada çalışabilir miyim	trade	3038200	CK	1253559	duran
+Can long distance relationships really work	Uzun mesafe ilişkileri gerçekten işe yarayabilir mi	trade	5131322	CK	5131674	duran
+Can long distance relationships work	Uzun mesafe ilişkileri işe yarayabilir mi	trade	5131972	CK	5132332	duran
+Can the price be discounted	Fiyat indirimli olabilir mi	trade	1167766	soj4l	5524094	duran
+Can the report be true	Rapor doğru olabilir mi	trade	27527	CK	1489384	duran
+Can this possibly be the right address	Bu muhtemelen doğru adres olabilir mi	trade	3731620	CM	5670692	duran
+Can we do some work now	Şimdi biraz iş yapabilir miyiz	trade	3328148	CK	4208864	duran
+Can we work on that now	Şimdi bu konuda çalışabilir miyiz	trade	3327786	CK	4209096	duran
+Can you arrange these flowers for me	Bu çiçekleri benim için düzenler misin	trade	60048	CM	5710519	duran
+Can you come to the meeting tomorrow	Yarın toplantıya gelebilir misin	trade	323396	CK	1148683	duran
+Can you come to the meeting tonight	Bu gece toplantıya gelebilir misin	trade	6074431	CK	6074867	duran
+Can you come work for me	Benim için işe gelebilir misin	trade	6013568	CK	6014503	deyta
+Can you come work for us	Gelip bizim için çalışabilir misin	trade	5195290	CK	5197637	Gulo_Luscus
+Can you do the job or not	İşi yapabilir misin yoksa yapamaz mısın	trade	3328505	CK	4208243	duran
+Can you find me a job	Bana bir iş bulabilir misin	trade	6049331	CK	6050083	deyta
+Can you get off work tomorrow	Yarın işten çıkabilir misin	trade	2986077	CK	2986200	duran
+Can you get the job done	İşi yaptırabilir misin	trade	2217604	Hybrid	4332437	duran
+Can you get the job done today	Bugün işi halledebilir misin	trade	6064300	CK	6064423	deyta
+Can you give me a better price	Bana daha iyi bir fiyat verir misin	trade	30475	CK	1371401	duran
+Can you give me some information	Bana biraz bilgi verebilir misin	trade	5726554	CM	4785650	deyta
+Can you guess the price	Fiyatı tahmin edebilir misiniz	trade	276974	CK	1280963	duran
+Can you help me find a job	Bir iş bulmama yardım edebilir misin	trade	3114078	CK	3969810	duran
+Can you lower the price	Fiyatı düşürebilir misiniz	trade	434416	lukaszpp	5148077	deyta
+Can you mail these letters for me	Benim için bu mektupları postalayabilir misin	trade	58644	CK	947501	duran
+Can you mail this letter for me	Benim için bu mektubu postalayabilir misiniz	trade	838759	Scott	1041233	duran
+Can you meet me after work	İşten sonra benimle görüşebilir misin	trade	3329530	CK	3790741	duran
+Can you pay half the bill	Faturanın yarısını ödeyebilir misin	trade	3185836	CK	4335791	duran
+Can you really do the job	İşi gerçekten yapabilir misin	trade	6802890	CK	6807599	duran
+Can you sign this	Bunu imzalayabilir misin	trade	6931184	Eccles17	6934275	soliloquist
+Can you suggest anyone for the job	İş için birini önerebilir misin	trade	3127881	CK	4435840	duran
+Can you take me to this address	Beni bu adrese götürebilir misiniz	trade	3766666	tanay	4271187	Gulo_Luscus
+Can you tell me about your project	Bana projenden bahsedebilir misin	trade	5195246	CK	5199345	duran
+Can you translate these documents for me	Bu belgeleri benim için çevirebilir misiniz	trade	3329665	CK	4204736	duran
+Can you translate those documents for me	Şu belgeleri benim için çevirebilir misin	trade	3329666	CK	3466290	deyta
+Can't you give me a lower price	Bana daha düşük bir fiyatla veremez misin	trade	395306	Eldad	5062060	duran
+Can't you see we're trying to work	Çalışmaya çalıştığımızı göremiyor musun	trade	4011862	CK	5309755	duran
+Can't you work any faster than that	Ondan daha hızlı çalışamaz mısın	trade	3071818	sharptoothed	5607761	duran
+Come and see me after work	İşten sonra beni görmeye gel	trade	5023539	CK	4733726	maydoo
+Come to my office any time	Herhangi bir zamanda ofisimi ziyaret edin	trade	2785986	CK	3097341	duran
+Come to the meeting	Toplantıya gel	trade	2647721	CK	4275214	duran
+Come to work early tomorrow	Yarın erkenden çalışmaya gel	trade	7952337	CK	7952733	deyta
+Could I make a reservation	Bir rezervasyon yaptırabilir miyim	trade	324737	CK	1321584	duran
+Could we order now	Şimdi sipariş edebilir miyiz	trade	3393222	CK	4275239	duran
+Could you come to tomorrow's meeting	Yarınki toplantıya gelir misin	trade	1307454	CK	4583126	duran
+Could you download a file for me	Benim için bir dosya indirir misin	trade	1096521	CK	1207212	duran
+Could you give me a better price	Bana daha iyi bir fiyat verebilir misiniz	trade	31287	CK	1588003	duran
+Could you give me a discount	Bana bir indirim yapar mısın	trade	276951	CK	1308082	duran
+Could you make a reservation for me	Benim için bir rezervasyon yapar mısın	trade	61857	CK	1665397	duran
+Could you please copy this report	Lütfen bu raporu kopyalar mısınız	trade	680584	Source_VOA	1626523	duran
+Could you reduce the price a little	Fiyatı biraz düşürür müsün	trade	30470	CK	1665398	duran
+Could you send it to this address	Onu bu adrese gönderir misin	trade	60298	CK	1626529	duran
+Could you sign my book	Kitabımı imzalayabilir misiniz	trade	7435970	Hybrid	8284959	tulin
+Could you tell me your present address	Bana şimdiki adresini söyler misin	trade	70721	CM	4901016	duran
+Did the meeting go well	Toplantı iyi geçti mi	trade	2852119	CK	2854168	Gulo_Luscus
+Did you ask the price	Fiyatı sordun mu	trade	276975	CK	1270332	duran
+Did you find any interesting information	İlginç bir bilgi buldun mu	trade	1358600	CK	1772027	duran
+Did you get any work done	Herhangi bir iş yaptırdın mı	trade	4016290	CK	5857342	duran
+Did you get the information you needed	İhtiyacın olan bilgiyi aldın mı	trade	4014216	CK	4295744	duran
+Did you get the job	İşi aldın mı	trade	2877246	CK	3059891	duran
+Did you have a reservation	Rezervasyonunuz var mıydı	trade	12321045	CK	12321530	deyta
+Did you have to work today	Bugün çalışmak zorunda mıydın	trade	12064725	CK	12067345	deyta
+Did you make a reservation	Rezervasyon yaptınız mı	trade	6439547	CK	6445719	duran
+Did you order any food	Herhangi bir yiyecek sipariş ettin mi	trade	3636305	CK	3679500	duran
+Did you order something	Bir şey sipariş ettin mi	trade	2064655	CK	4542274	duran
+Did you order the book	Kitabı sipariş ettin mi	trade	43880	CK	1273177	duran
+Did you order this	Bunu sipariş ettin mi	trade	3393183	CK	4172113	duran
+Did you pay the rent this month	Bu ayın kirasını ödedin mi	trade	4883560	meirad	4883563	maydoo
+Did you pay the water bill	Su faturasını ödedin mi	trade	12579608	CK	12653480	omerfarukckmk
+Did you read the whole report	Tüm raporu okudun mu	trade	6788781	CK	6789473	deyta
+Did you sign a contract	Bir anlaşma imzaladın mı	trade	4496905	CK	4738043	duran
+Did you sign the contract	Sözleşmeyi imzaladın mı	trade	3334032	CK	4197218	duran
+Did you sign the document	Belgeyi imzaladın mı	trade	7993985	CK	8278854	soliloquist
+Did you sign the papers	Evrakları imzaladın mı	trade	9029237	soliloquist	9029238	soliloquist
+Did you sign this	Bunu imzaladın mı	trade	3393016	CK	4173071	duran
+Did you work last night	Dün gece çalıştın mı	trade	2612084	CK	3643342	vvv123
+Did you work yesterday	Dün çalıştınız mı	trade	244334	CK	1274266	duran
+Do I have to write a letter	Mektup yazmak zorunda mıyım	trade	258461	CK	2911102	Gulo_Luscus
+Do I need a reservation	Bir rezervasyona ihtiyacım var mı	trade	3710663	trieuho	4785270	deyta
+Do I need to sign something	Bir şey imzalamam gerekiyor mu	trade	2064730	CK	4245500	duran
+Do all those people work for you	Bütün bu insanlar sizin için mi çalışıyor	trade	4011620	CK	4307542	duran
+Do we have a meeting this afternoon	Bu öğleden sonra toplantımız var mı	trade	6790255	CK	6790314	duran
+Do you do any volunteer work	Hiç gönüllü iş yapar mısın	trade	3515324	CK	4088505	duran
+Do you ever actually do any work	Gerçekten hiç iş yapıyor musun	trade	1082005	CM	5542165	duran
+Do you find the work too hard	İşi çok zor buluyor musun	trade	1886108	CK	4587117	duran
+Do you have a bank account	Bir banka hesabın var mı	trade	3898288	AlanF_US	4267107	duran
+Do you have a business plan	Bir iş planın var mı	trade	6026628	Hybrid	6026682	deyta
+Do you have a meeting scheduled	Planlanmış bir toplantın var mı	trade	2642488	CK	4417242	duran
+Do you have a reservation	Bir rezervasyonunuz var mı	trade	54308	CK	1295595	duran
+Do you have an address	Bir adresin var mı	trade	241079	CM	923150	maydoo
+Do you have to work today	Bugün çalışmak zorunda mısın	trade	3819521	CK	3932683	duran
+Do you have to work tomorrow	Yarın çalışmak zorunda mısın	trade	6793247	CK	6793617	duran
+Do you have to work tonight	Bu gece çalışmak zorunda mısın	trade	1839453	CK	5263445	duran
+Do you have work experience	İş tecrübeniz var mı	trade	508311	CM	1032464	duran
+Do you like going to work	İşe gitmeyi sever misin	trade	4109864	patgfisher	4126472	duran
+Do you plan to attend today's meeting	Bugünkü toplantıya katılmayı planlıyor musun	trade	5851844	CK	5855624	deyta
+Do you really have to work	Gerçekten çalışmak zorunda mısın	trade	3818460	CK	3976313	duran
+Do you really think it'll work	Bunun işe yarayacağını gerçekten düşünüyor musun	trade	5507160	CK	3976317	duran
+Do you still work here	Hâla burada çalışıyor musun	trade	3636349	CK	3679481	duran
+Do you think it'll work	Bunun işe yarayacağını düşünüyor musun	trade	716108	papabear	2953413	duran
+Do you think that'll work	Onun işe yarayacağını düşünüyor musun	trade	3348176	CK	1035753	duran
+Do you think this can work	Bunun işe yarayabileceğini düşünüyor musun	trade	3350139	CK	4187632	duran
+Do you think this idea will work	Bu fikrin işe yarayacağını düşünüyor musun	trade	3403129	CK	4162996	duran
+Do you think this strategy will work	Bu stratejinin işe yarayacağını düşünüyor musunuz	trade	6098701	CK	6099850	duran
+Do you think this will work	Sizce bu işe yarayacak mı	trade	6785840	CK	6787366	deyta
+Do you update your website often	İnternet siteni sık sık günceller misin	trade	3821809	CK	3891514	duran
+Do you want a job	Bir iş istiyor musunuz	trade	1886041	CK	2025768	duran
+Do you want a little company	Küçük bir şirket ister misin	trade	3183584	CK	3606777	deyta
+Do you want the job	İşi istiyor musun	trade	2548428	CK	4592209	duran
+Do you want the job or not	İşi istiyor musun istemiyor musun	trade	2012615	CK	4174434	deyta
+Do you want this job	Bu işi istiyor musun	trade	3511762	CK	3521222	ConqueRRoR
+Do you want this job or not	Bu işi ister misin yoksa istemez misin	trade	2012907	CK	4595195	duran
+Do you want to cancel the meeting	Toplantıyı iptal etmek ister misin	trade	2016588	CK	4593755	duran
+Do you want to work for us	Bizim için çalışmak ister misin	trade	6040297	CK	6040958	duran
+Do you want to work here	Burada çalışmak ister misin	trade	6014230	zumley	3747621	vvv123
+Do you wear a uniform at work	İş yerinde üniforma giyiyor musun	trade	5915795	CK	5922285	duran
+Do you wear a uniform to work	Çalışmak için üniforma giyiyor musun	trade	5915793	CK	5922289	duran
+Do you work	Çalışıyor musun	trade	2800694	CM	1254146	duran
+Do you work alone	Yalnız mı çalışıyorsun	trade	5388728	aym	5531447	deyta
+Do you work at all	Hiç çalışıyor musun	trade	2260646	Amastan	5630757	duran
+Do you work at night	Gece çalışıyor musun	trade	6532248	CK	6535394	duran
+Do you work downtown	Şehir merkezinde mi çalışıyorsun	trade	3825079	CK	3859606	duran
+Do you work here	Burada mı çalışıyorsun	trade	1543661	CK	2018014	duran
+Do you work near here	Buraya yakın mı çalışıyorsun	trade	6080817	CK	6081706	duran
+Do you work together	Birlikte çalışır mısınız	trade	3819483	CK	3933039	duran
+Does acupuncture really work	Akupunktur gerçekten işe yarıyor mu	trade	6329234	Hybrid	7011368	tulin
+Does it work	İşe yarıyor mu	trade	1122837	Scott	1474394	duran
+Does the price include breakfast	Fiyata kahvaltı dahil mi	trade	5270225	Jesse	7423493	duran
+Does this air conditioner work	Bu klima çalışıyor mu	trade	5915654	CK	5922630	duran
+Does this really work	Bu gerçekten çalışıyor mu	trade	3402607	CK	4163021	duran
+Does this still work	Bu hâlâ çalışıyor mu	trade	3738102	CK	3745363	duran
+Does this thing actually work	Bu şey gerçekten işe yarıyor mu	trade	3401940	Hybrid	5891321	deyta
+Does this thing work	Bu şey çalışıyor mu	trade	3402610	CK	4163031	duran
+Does your job pay well	İşiniz iyi para veriyor mu	trade	6691690	CK	6691732	duran
+Doesn't it work	Çalışmıyor mu	trade	2245292	CK	2574831	duran
+Don't forget to mail the letter	Mektubu postalamayı unutma	trade	1458993	CK	1460326	duran
+Don't forget to mail this letter	Bu mektubu postalamayı unutma	trade	321128	CK	1041717	duran
+Don't forget to pay the phone bill	Telefon faturasını ödemeyi unutma	trade	2951814	CK	2960166	duran
+Don't forget to pay the rent	Kirayı ödemeyi unutma	trade	3736695	CK	3751118	duran
+Don't forget to send the letter	Mektubu göndermeyi unutma	trade	578784	langulo	474893	duran
+Don't forget to sign the contract	Sözleşmeyi imzalamayı unutmayın	trade	2288931	CK	2667950	Gulo_Luscus
+Don't forget to sign your name	Adını imzalamayı unutma	trade	321149	CK	1401978	duran
+Don't worry about your work	İşiniz hakkında endişelenmeyin	trade	245345	CM	6116847	deyta
+Don't you have a meeting	Senin toplantın yok mu	trade	2275384	CK	4886098	dursun
+Don't you want a job	Bir iş istemiyor musunuz	trade	6091978	CK	6092881	duran
+Don't you want the job	İşi istemiyor musun	trade	6093953	CK	6095235	duran
+Don't you want this job	Bu işi istemiyor musun	trade	6094023	CK	6095114	duran
+Don't you want to work here	Burada çalışmak istemiyor musun	trade	6066937	CK	6069209	deyta
+Don't you work alone	Yalnız çalışmıyor musun	trade	6079224	CK	6079745	deyta
+Don't you work in the cafeteria	Kafeteryada çalışmıyor musun	trade	1885987	CK	4080845	vvv123
+Everything has a price	Her şeyin bir fiyatı vardır	trade	3368372	Hybrid	4785407	deyta
+Everything seemed to work	Her şey işe yarıyor gibi görünüyordu	trade	4501994	CK	5529691	duran
+Everything was arranged	Her şey düzenlendi	trade	3732302	CK	3782712	deyta
+Exactly how does this work	Bu tam olarak nasıl çalışır	trade	3192798	CK	4155525	duran
+Give me a job	Bana bir iş ver	trade	3151542	CK	4559668	duran
+Give me some credit	Bana biraz kredi verin	trade	268872	CK	1261103	duran
+Give me the file	Bana dosyayı ver	trade	3151478	CK	4280221	duran
+Give me the report	Bana raporu ver	trade	3151469	CK	4282131	duran
+Has the work started	İş başladı mı	trade	5753448	CM	5775846	duran
+Have a good day at work	İş yerinde iyi günler	trade	5639877	Hybrid	7149442	duran
+Have you already signed the contract	Sözleşmeyi daha önce imzaladın mı	trade	2737383	CK	3110318	duran
+Have you ever applied for a job	Hiç iş başvurusu yaptın mı	trade	666052	bluepie88	3876229	duran
+Have you ever argued with your manager	Hiç yöneticinle tartıştın mı	trade	1717404	Amastan	3935776	duran
+Have you ever come to our meetings	Hiç toplantılarımıza geldin mi	trade	1717558	Amastan	3935784	duran
+Have you ever complained to the manager	Hiç yöneticiye şikayet ettin mi	trade	1717566	Amastan	3935787	duran
+Have you ever done any volunteer work	Hiç gönüllü iş yaptın mı	trade	953294	CK	1460591	duran
+Have you ever managed a company	Hiç şirket yönettiniz mi	trade	1719213	Amastan	2678896	Gulo_Luscus
+Have you ever signed a contract	Hiç sözleşme imzaladın mı	trade	1725048	Amastan	3876108	duran
+Have you filled out the forms yet	Formları doldurdun mu	trade	4011765	CK	4306458	soliloquist
+Have you finished reading the report	Raporu okumayı bitirdin mi	trade	5591235	CK	5591257	duran
+Have you finished the job	İşi bitirdin mi	trade	3337971	Ricardo14	1048799	soliloquist
+Have you found a job	Bir iş buldun mu	trade	3333973	CK	3055933	duran
+Have you found a job yet	Henüz bir iş bulamadın mı	trade	5851860	CK	7477172	soliloquist
+Have you paid the electric bill	Elektrik faturasını ödedin mi	trade	4016943	CK	4246340	duran
+Have you paid your phone bill	Telefon faturanı ödedin mi	trade	3185866	CK	3442910	deyta
+Have you paid your phone bill yet	Telefon faturanı henüz ödemedin mi	trade	6529834	CK	6550581	soliloquist
+Have you paid your taxes	Vergilerini ödedin mi	trade	3185829	CK	5280578	deyta
+Have you read the report	Raporu okudun mu	trade	6787787	CK	3782882	vodka
+Have you read the whole document	Bütün belgeyi okudun mu	trade	6111039	CK	6111692	duran
+Have you read this report	Bu raporu okudun mu	trade	3343218	CK	4196017	duran
+Have you seen this file	Bu dosyayı gördün mü	trade	3096244	CK	4224357	Gulo_Luscus
+Have you signed the contract	Sözleşmeyi imzaladınız mı	trade	5938101	CK	5940878	deyta
+Have you signed the contract already	Sözleşmeyi zaten imzaladın mı	trade	5937111	CK	5943409	duran
+Have you written your report	Raporunu yazdın mı	trade	4198376	CK	4209855	duran
+Here's a letter for you	İşte sizin için bir mektup	trade	5780545	CK	5780956	duran
+Here's my account number	İşte benim hesap numaram	trade	240566	CK	1284587	duran
+Here's the file	İşte dosya	trade	2245562	CK	2573196	duran
+Here's the report	İşte rapor	trade	4501755	CK	4759630	deyta
+Here's today's report	İşte bugünün raporu	trade	4501752	CK	4759632	deyta
+How big a discount did you get	Ne kadar büyük bir indirim aldın	trade	3315167	CK	4210879	duran
+How can I update this software	Bu yazılımı nasıl güncelleştirebilirim	trade	4187426	Eldad	4239159	duran
+How can this work	Bu nasıl işe yarayabilir	trade	5758009	CM	5759878	duran
+How can you be sure it'll work	Bunun işe yarayacağından nasıl emin olabilirsin	trade	4011874	CK	4306175	duran
+How did the meeting go	Toplantı nasıl geçti	trade	3428592	CK	2080458	duran
+How did this company get started	Bu şirket nasıl başladı	trade	5849331	CK	5873706	deyta
+How did this project get started	Bu proje nasıl başladı	trade	5849339	CK	5873124	deyta
+How did you come by this information	Bu bilgiyle nasıl geldin	trade	3096342	CK	5283580	duran
+How did you get our address	Adresimizi nasıl aldın	trade	2891300	CK	3055005	duran
+How did you get this job	Bu işi nasıl aldın	trade	2891305	CK	3055012	duran
+How do these things work	Bu şeyler nasıl çalışıyor	trade	3592189	CK	3609982	vvv123
+How do you go to work	İşe nasıl gidersin	trade	3818456	CK	3976299	duran
+How does a computer work	Bir bilgisayar nasıl çalışır	trade	2630487	meerkat	5042856	duran
+How does this camera work	Bu kamera nasıl çalışır	trade	461164	jeanne	4775762	duran
+How does this device work	Bu cihaz nasıl çalışıyor	trade	7323426	MessDjaaf	10591497	soliloquist
+How does this thing work	Bu şey nasıl çalışır	trade	4011870	CK	4032477	deyta
+How does this work	Bu nasıl çalışır	trade	715034	jakov	2041322	duran
+How long did you work today	Bugün ne kadar süre çalıştın	trade	6698705	CK	6783591	deyta
+How long have you had this job	Ne kadar süredir bu işe sahipsin	trade	4014936	CK	4291206	duran
+How long was the meeting	Toplantı ne kadar sürdü	trade	6793220	CK	6041408	duran
+How many hours do you normally work	Normalde günde kaç saat çalışıyorsun	trade	1553488	CK	2120745	freefighter
+How many people attended the meeting	Toplantıya kaç kişi katıldı	trade	680292	Source_VOA	1700297	duran
+How many people work for you	Sizin için kaç kişi çalışıyor	trade	2912515	CK	2949589	duran
+How many people work here	Burada kaç kişi çalışıyor	trade	1495812	CK	2065832	freefighter
+How many people work there	Orada kaç kişi çalışıyor	trade	5068211	CK	5068409	maydoo
+How much did that cost us	Onun bize maliyeti ne kadardı	trade	5834681	CK	5834747	deyta
+How much did your computer cost	Bilgisayarınızın maliyeti ne kadar oldu	trade	6918952	CK	6931639	duran
+How much do eggs cost	Yumurtaların maliyeti nedir	trade	5531644	CK	5531705	duran
+How much do these cost	Bunların maliyeti nedir	trade	4496962	CK	4733547	duran
+How much does a taxi driver make	Bir taksi şoförü ne kadar para kazanır	trade	6111047	CK	6111663	duran
+How much does that mountain bike cost	Bu dağ bisikletinin fiyatı ne kadar	trade	3460362	hantol01	6008621	duran
+How much does that software cost	Bu yazılımın maliyeti nedir	trade	5849613	CK	5854590	duran
+How much does the house cost	Evin fiyatı ne kadardır	trade	6035818	mailohilohi	6036386	deyta
+How much does the job pay	İş ne kadar ödüyor	trade	1841714	CK	6980169	duran
+How much does this computer cost	Bu bilgisayarın fiyatı nedir	trade	6029474	mailohilohi	6030822	duran
+How much does this laptop cost	Bu dizüstü bilgisayarın fiyatı nedir	trade	6029472	mailohilohi	6030820	duran
+How much does this phone cost	Bu telefonun fiyatı nedir	trade	6029473	mailohilohi	6030821	duran
+How much does this tie cost	Bu kravatın fiyatı ne kadar	trade	2967107	_undertoad	5571293	duran
+How much is the annual membership fee	Yıllık üyelik ücreti ne kadar	trade	282189	CM	3586370	deyta
+How much is the entrance fee	Giriş ücreti ne kadardır	trade	281941	CK	1358413	duran
+How much is the room charge	Oda ücreti ne kadardır	trade	319622	CM	3332244	deyta
+How much is your monthly gas bill	Aylık gaz faturan ne kadar	trade	322354	CK	1632893	duran
+How much will it cost to build	İnşaatın maliyeti ne kadar olacak	trade	2912657	CK	2949514	duran
+How much will this cost us	Bunun bize maliyeti ne kadar olacak	trade	6793241	CK	6793679	duran
+How much will this project cost	Bu projenin maliyeti ne kadardır	trade	5849221	CK	5873899	deyta
+How often do you work here	Ne sıklıkta burada çalışıyorsun	trade	4270210	CK	4361654	duran
+How reliable is this information	Bu bilgi ne kadar güvenilir	trade	5849669	CK	5854341	duran
+How secure is my job	İşim ne kadar güvende	trade	5753433	CM	5775830	duran
+How soon will the meeting begin	Toplantı ne kadar yakında başlayacak	trade	37546	CK	1413907	duran
+How tough is your job	İşiniz ne kadar zor	trade	5822631	CK	5822753	duran
+How was the meeting	Toplantı nasıldı	trade	2548424	CK	2725548	Gulo_Luscus
+How was the meeting yesterday	Dün toplantı nasıldı	trade	3818333	CK	3976556	duran
+How was work today	Bugün iş nasıldı	trade	5103521	CK	5108858	duran
+How will it work	Bu nasıl işe yarayacak	trade	3818451	CK	3976332	duran
+How will you manage without a job	Bir iş olmadan nasıl geçineceksin	trade	245324	CK	1632904	duran
+How would you do the job	İşi nasıl yapardın	trade	5830233	CK	5830382	deyta
+How's everything at work	İş yerinde her şey nasıl	trade	3738105	CK	5235084	duran
+How's the new job	Yeni iş nasıl	trade	3264675	CK	3275580	duran
+How's the new job going	Yeni iş nasıl gidiyor	trade	7114588	CK	7114963	tulin
+How's the project going	Proje nasıl gidiyor	trade	4790068	CK	4790221	duran
+How's work going	İş nasıl gidiyor	trade	4134997	CK	3745551	duran
+How's your job	İşiniz nasıl	trade	245318	CK	1252191	duran
+I am going to write a letter	Bir mektup yazacağım	trade	258463	CK	1356974	duran
+I am not writing a letter	Bir mektup yazmıyorum	trade	258460	CK	483256	duran
+I am proud to work with you	Sizinle çalışmaktan gurur duyuyorum	trade	255690	CK	1329847	duran
+I am writing a letter now	Şimdi bir mektup yazıyorum	trade	257507	CK	1298694	duran
+I appreciate the updates	Güncellemeleri takdir ediyorum	trade	4495696	CK	6763719	duran
+I can give you some useful information	Size biraz yararlı bilgi verebilirim	trade	2300738	CK	4599707	duran
+I can help you find a job	Bir iş bulmanıza yardımcı olabilirim	trade	7740180	CK	7744852	deyta
+I can make a reservation	Bir rezervasyon yapabilirim	trade	3725702	CM	4698949	duran
+I can make it work	Onu çalıştırabilirim	trade	2301269	CK	2494688	duran
+I can pay this bill tomorrow	Bu faturayı yarın ödeyebilirim	trade	7859189	CK	8320092	soliloquist
+I can still work	Hala çalışabilirim	trade	5221367	CK	5222660	deyta
+I can walk to work from here	Buradan işe yürüyerek gidebilirim	trade	2301419	CK	4377584	duran
+I can work anywhere I want	İstediğim herhangi bir yerde çalışabilirim	trade	2301423	CK	4338140	duran
+I can work from anywhere	Her yerden çalışabilirim	trade	3723287	CM	5564968	Gulo_Luscus
+I can work with anyone	Herkesle çalışabilirim	trade	4979557	CK	4981174	duran
+I can write you a letter	Sana bir mektup yazabilirim	trade	2429299	Dorothea	4001851	deyta
+I can't come to the office today	Bugün ofise gelemem	trade	6663525	CK	6855255	deyta
+I can't come to work today	Bugün işe gelemem	trade	6665950	CK	6840726	deyta
+I can't do the job by myself	İşi kendim yapamam	trade	6665383	CK	6743399	duran
+I can't do this job	Bu işi yapamam	trade	3823287	CK	3882148	duran
+I can't find a good job	İyi bir iş bulamıyorum	trade	6666578	CK	6836833	deyta
+I can't find a job	Bir iş bulamıyorum	trade	5221351	CK	5222678	deyta
+I can't find a job I like	Beğendiğim bir işi bulamıyorum	trade	5218650	CK	5219205	deyta
+I can't finish this job today	Bugün bu işi bitiremem	trade	6665085	CK	6844707	deyta
+I can't go to work	İşe gidemiyorum	trade	3818475	CK	3892418	Gulo_Luscus
+I can't go to work today	Bugün işe gidemem	trade	1951739	CK	4583816	duran
+I can't pay my rent	Kiramı ödeyemem	trade	2548421	CK	3379946	deyta
+I can't pay my rent this month	Bu ay kiramı ödeyemem	trade	6664589	CK	6848316	deyta
+I can't pay my rent today	Bugün kiramı ödeyemem	trade	6784105	CK	6785101	deyta
+I can't pay the rent	Kirayı ödeyemiyorum	trade	1991946	Spamster	5173635	duran
+I can't take any more work	Daha fazla iş alamam	trade	54892	CK	1310816	duran
+I can't work any more	Artık çalışamıyorum	trade	2547409	CK	4232653	duran
+I can't work for you	Sizin için çalışamam	trade	1955137	CK	2080704	duran
+I can't work here	Burada çalışamam	trade	6532386	CK	6534594	duran
+I can't work this evening	Bu akşam çalışamayacağım	trade	6268313	CK	6308174	duran
+I can't work today	Bugün çalışamam	trade	5829245	CK	5829585	deyta
+I can't work tomorrow	Yarın çalışamam	trade	5916898	CK	5917343	duran
+I can't work tonight	Bu gece çalışamam	trade	5958239	CK	5961257	duran
+I can't work under these conditions	Bu koşullar altında çalışamam	trade	12581628	Danika_Dakika	12556331	Iye_Tete
+I can't work with you	Seninle birlikte çalışamam	trade	3903050	CK	3967063	duran
+I can't work with you standing there	Orada durarak seninle çalışamam	trade	18011	CK	4881395	duran
+I don't know anything about this project	Bu proje hakkında hiçbir şey bilmiyorum	trade	1236628	Eldad	2145884	muatik
+I don't know what to order	Ne sipariş vereceğimi bilmiyorum	trade	436519	lukaszpp	5282682	duran
+I don't know why it didn't work	Bunun neden işe yaramadığını bilmiyorum	trade	5660792	CK	5661832	duran
+I have a business partner	Bir iş ortağım var	trade	2358671	CK	4609860	duran
+I have a confirmed reservation	Benim doğrulanmış bir rezervasyonum var	trade	324741	CK	1404904	duran
+I have a delivery for you	Sizin için bir teslimatım var	trade	2358691	CK	4779302	duran
+I have a different job now	Şimdi farklı bir işim var	trade	2358695	CK	4179165	deyta
+I have a discount coupon	Bir indirim kuponum var	trade	6710751	CK	6741487	deyta
+I have a fairly good job	Benim oldukça iyi bir işim var	trade	6666296	CK	6839093	deyta
+I have a good job	Benim iyi bir işim var	trade	2266986	_undertoad	4182464	deyta
+I have a good job now	Artık iyi işim var	trade	6666828	CK	6674077	duran
+I have a job	Bir işim var	trade	2358740	CK	2489366	duran
+I have a job for you	Senin için bir işim var	trade	237724	CK	1265592	duran
+I have a job interview tomorrow afternoon	Yarın öğleden sonra bir iş görüşmem var	trade	3619347	CK	3694092	duran
+I have a job interview tomorrow morning	Yarın sabah bir iş görüşmem var	trade	2857951	mervert1	3678603	deyta
+I have a job that pays well	İyi ödeyen bir işim var	trade	5213798	CK	5218596	duran
+I have a job to do	Yapacak bir işim var	trade	2358738	CK	2489367	duran
+I have a lot of work here	Burada çok işim var	trade	5640185	CK	5641330	duran
+I have a meeting in fifteen minutes	On beş dakika içinde bir toplantım var	trade	5639204	Hybrid	5644629	duran
+I have a meeting to attend	Katılacak bir toplantım var	trade	2358755	CK	4348576	duran
+I have a meeting to go to	Gidecek bir toplantım var	trade	6666068	CK	4159650	duran
+I have a meeting today	Bugün bir toplantım var	trade	1495843	CK	4560222	tulin
+I have a new job	Benim yeni bir işim var	trade	5852710	CK	5855485	deyta
+I have a permanent contract	Kalıcı bir sözleşmem var	trade	5737254	CM	6012374	deyta
+I have a project to do	Yapacak bir projem var	trade	628665	ulyssemc1	1489532	duran
+I have a report to write	Yazacak bir raporum var	trade	2545620	CK	4579793	duran
+I have a report to write tonight	Bu gece yazacak bir raporum var	trade	3619918	CK	3690268	duran
+I have a reservation for today	Bugün için bir rezervasyonum var	trade	436643	lukaszpp	4711604	duran
+I have a reservation for tonight	Bu gece için rezervasyonum var	trade	243328	CK	1606788	duran
+I have a reservation for two nights	İki gecelik bir rezervasyonum var	trade	72791	CK	1672453	duran
+I have a stressful job	Stresli bir işim var	trade	6666677	CK	6836535	deyta
+I have a tough job	Zor bir işim var	trade	5858178	CK	5867189	duran
+I have a very stressful job	Çok stresli bir işim var	trade	6665565	CK	6844072	deyta
+I have a wonderful job	Harika bir işim var	trade	2358848	CK	2490867	duran
+I have an easy job	Kolay bir işim var	trade	6667056	CK	6670671	duran
+I have an extremely important meeting tomorrow	Yarın son derece önemli bir toplantım var	trade	2952125	CK	3009663	duran
+I have an important meeting	Benim önemli bir toplantım var	trade	3667547	Hybrid	4627485	duran
+I have an office in this building	Bu binada bir ofisim var	trade	6662688	CK	6689113	duran
+I have another job now	Şimdi başka bir işim var	trade	3636235	CK	3675200	duran
+I have another meeting scheduled	Planlanmış başka bir toplantım var	trade	2359010	CK	3966204	duran
+I have bills to pay	Ödeyecek faturalarım var	trade	2359359	CK	2489447	duran
+I have company	Şirketim var	trade	5852089	CK	5857336	deyta
+I have important work to do	Yapacak önemli işim var	trade	2359877	CK	2929617	duran
+I have more work to do	Yapacak daha çok işim var	trade	2359972	CK	4443439	duran
+I have people who work with me	Benimle çalışan insanlara sahibim	trade	5730975	CM	6027564	deyta
+I have some appointments this afternoon	Bu öğleden sonra bazı randevularım var	trade	2360316	CK	2925067	duran
+I have some other appointments	Başka randevularım da var	trade	1553470	CK	2102260	freefighter
+I have some work to do	Yapacak biraz işim var	trade	2360346	CK	2924915	duran
+I have the information you wanted	İstediğin bilgiye sahibim	trade	2360390	CK	2921540	duran
+I have thirteen employees	On üç tane çalışanım var	trade	6784124	CK	6785118	deyta
+I have three hundred dollars in cash	Nakit üç yüz dolarım var	trade	2360414	CK	2921532	duran
+I have three meetings tomorrow	Yarın üç toplantım var	trade	10081495	CK	10242713	tulin
+I have to attend a meeting	Bir toplantıya katılmam gerekiyor	trade	2360435	CK	2921528	duran
+I have to attend the meeting	Toplantıya katılmak zorundayım	trade	8811798	CK	8811834	soliloquist
+I have to concentrate on my work	İşim üzerine yoğunlaşmak zorundayım	trade	6104459	mailohilohi	6105518	deyta
+I have to file a report	Bir rapor dosyalamalıyım	trade	2360456	CK	2925043	duran
+I have to find a new job	Yeni bir bir iş bulmak zorundayım	trade	2952175	CK	3009602	duran
+I have to find another job	Başka bir iş bulmak zorundayım	trade	2544436	CK	4587102	duran
+I have to get back to work	İşe geri dönmek zorundayım	trade	3396920	CK	2909432	duran
+I have to get changed for work	İş için değişime uğramak zorundayım	trade	2360476	CK	4388737	duran
+I have to go to a meeting	Bir toplantıya gitmem gerekiyor	trade	2360522	CK	2921457	duran
+I have to go to my office	Ofisime gitmek zorundayım	trade	2360525	CK	2921450	duran
+I have to go to the bank	Bankaya gitmek zorundayım	trade	256981	CK	1285358	duran
+I have to go to work	İşe gitmek zorundayım	trade	953483	CK	1267669	duran
+I have to go to work now	Şimdi işe gitmeliyim	trade	1887383	CK	3791714	maydoo
+I have to pay the bill	Faturayı ödemek zorundayım	trade	1744911	Amastan	4697856	duran
+I have to pay this bill today	Bugün bu faturayı ödemek zorundayım	trade	2952189	CK	3009549	duran
+I have to report this	Bunu rapor etmeliyim	trade	2360560	CK	2475299	User20656
+I have to send these letters	Bu mektupları göndermek zorundayım	trade	1744766	Amastan	3388854	deyta
+I have to work	Çalışmak zorundayım	trade	1744807	Amastan	1130719	duran
+I have to work late today	Bugün geç saatlerde çalışmak zorundayım	trade	6842749	CK	6950638	duran
+I have to work late tonight	Bu gece geç saatlere kadar çalışmak zorundayım	trade	2360611	CK	2921432	duran
+I have to work now	Şimdi çalışmam gerekiyor	trade	2360612	CK	2489051	duran
+I have to work this afternoon	Bu öğleden sonra çalışmam gerekiyor	trade	2360613	CK	2921423	duran
+I have to work today	Bugün çalışmak zorundayım	trade	3819563	CK	2424492	duran
+I have to work tomorrow	Yarın çalışmak zorundayım	trade	2185169	Hybrid	3213067	duran
+I have to work tonight	Bu gece çalışmam gerekiyor	trade	2360615	CK	2924885	duran
+I have to work until midnight	Gece yarısına kadar çalışmak zorundayım	trade	3360475	CK	3943713	duran
+I have to write a report tonight	Bu gece bir rapor yazmalıyım	trade	6910059	CK	6911412	duran
+I have trouble staying awake during meetings	Toplantılar sırasında uyanık kalma sorunum var	trade	6527482	CK	6576227	duran
+I have work for you	Sizin için işim var	trade	3916979	CK	5010538	duran
+I have work to do now	Şimdi yapacak işim var	trade	2360684	CK	2927407	duran
+I have work tomorrow	Yarın işim var	trade	4999946	CK	5003052	duran
+I hope that it'll work	Onun işe yarayacağını umuyorum	trade	5220159	CK	5220634	duran
+I hope the meeting goes well	Umarım toplantı iyi gider	trade	4498995	CK	5181527	duran
+I hope the meeting went well	Toplantının iyi gittiğini umuyorum	trade	4498994	CK	5341118	duran
+I hope this is going to work	Umarım bu çalışacak	trade	2360895	CK	2834875	User20656
+I hope you like the job	İşi sevdiğini umuyorum	trade	2360980	CK	4575587	duran
+I hope you'll find this office satisfactory	Umarım bu ofisi tatmin edici bulacaksın	trade	3730164	CM	4817426	duran
+I look forward to our next meeting	Bir sonraki toplantımızı dört gözle bekliyorum	trade	2380177	CK	2898605	duran
+I need a better job	Daha iyi bir işe ihtiyacım var	trade	4980055	CK	4986590	duran
+I need a bigger office	Daha büyük bir ofise ihtiyacım var	trade	8043587	CK	8094071	tulin
+I need a good job	İyi bir işe ihtiyacım var	trade	5902891	CK	5903572	duran
+I need a job	Bir işe ihtiyacım var	trade	436821	lukaszpp	1997357	duran
+I need a job now	Şimdi bir işe ihtiyacım var	trade	6196134	CK	6196628	duran
+I need a little company	Küçük bir şirkete ihtiyacım var	trade	2387447	CK	2927249	duran
+I need a new job	Yeni bir işe ihtiyacım var	trade	6128517	mailohilohi	6130388	deyta
+I need another job	Başka işe ihtiyacım var	trade	2387480	CK	2888491	duran
+I need information	Bilgiye ihtiyacım var	trade	2246007	CK	2569789	duran
+I need more information	Daha fazla bilgiye ihtiyacım var	trade	2387499	CK	2888470	duran
+I need more information on this matter	Bu konuda daha fazla bilgiye ihtiyacım var	trade	2267050	_undertoad	4577406	User20656
+I need my car for my job	İşim için arabama ihtiyacım var	trade	5205192	CK	5206146	deyta
+I need some information	Biraz bilgiye ihtiyacım var	trade	2387523	CK	2886411	duran
+I need some information from you	Senden biraz bilgiye ihtiyacım var	trade	2387522	CK	2888447	duran
+I need that information now	Şimdi o bilgiye ihtiyacım var	trade	3390716	CK	4174290	duran
+I need this job	Bu işe ihtiyacım var	trade	2387549	CK	2888433	duran
+I need those documents	Benim o belgelere ihtiyacım var	trade	3017316	AlanF_US	4559528	duran
+I need to find a job	Bir iş bulmam gerekiyor	trade	2387596	CK	2893017	duran
+I need to find a new job	Yeni bir iş bulmam gerekiyor	trade	7729276	CK	7730958	deyta
+I need to focus on work	Benim işe odaklanmam lazım	trade	3724488	CM	3971096	maydoo
+I need to get a job	Bir iş bulmam gerek	trade	1887583	CK	2058217	duran
+I need to get back to work	İşe geri dönmem gerekiyor	trade	5259295	CK	5263338	duran
+I need to get to work	İşe gitmeliyim	trade	2387632	CK	2142073	Gulo_Luscus
+I need to go to the bank	Bankaya gitmem gerekiyor	trade	6269342	CK	2929709	duran
+I need to go to work	İşe gitmem gerek	trade	1140166	CK	2142076	Gulo_Luscus
+I need to make an appointment	Bir randevu almam gerekiyor	trade	5597984	CK	5598648	duran
+I need to pay my rent	Kiramı ödemem gerekiyor	trade	1839503	CK	2121260	duran
+I need to pay my rent today	Kiramı bugün ödemem gerek	trade	6264638	CK	7105786	tulin
+I need to pay some bills	Bazı faturaları ödemem gerek	trade	4499743	CK	4761036	deyta
+I need to pay the rent	Kirayı ödemem gerekiyor	trade	2361657	CK	4452658	deyta
+I need to reread this report	Bu raporu yeniden okumam gerekiyor	trade	2952376	CK	3008650	duran
+I need to send a fax	Bir faks göndermem gerekiyor	trade	2631685	Joseph	2631687	deyta
+I need to send some letters	Bazı mektuplar göndermem gerekiyor	trade	4499673	CK	4572695	duran
+I need to update my website	Web sitemi güncellemem gerekiyor	trade	7112949	CM	7724923	deyta
+I need to work	Çalışmam gerek	trade	1786251	Amastan	2004385	duran
+I need to work on that	Bu konuda çalışmam gerekiyor	trade	5175099	CK	5176881	duran
+I need to write a book report	Bir kitap raporu yazmam gerekiyor	trade	3672934	Hybrid	4934149	duran
+I need you to sign these papers	Bu kâğıtları imzalamanı istiyorum	trade	2387820	CK	2880228	duran
+I prefer to work alone	Yalnız çalışmayı tercih ediyorum	trade	2208420	CK	4788422	deyta
+I prefer to work at night	Geceleri çalışmayı tercih ederim	trade	5175088	CK	5176867	duran
+I promise I'll find you a job	Sana bir iş bulacağıma söz veriyorum	trade	6699366	AlanF_US	6780303	deyta
+I promise to read the report carefully	Raporu dikkatle okumak için söz veriyorum	trade	3737348	CK	3748554	duran
+I promise to work hard	Çok çalışmak için söz veriyorum	trade	3824148	CK	3870855	duran
+I received a good job offer	İyi bir iş teklifi aldım	trade	256706	CK	1329880	duran
+I received a job offer	İş teklifi aldım	trade	6777226	CK	6777840	deyta
+I received a letter three months later	Üç ay sonra bir mektup aldım	trade	252548	CK	1740126	duran
+I sent you a letter	Sana bir mektup gönderdim	trade	1123307	CK	1483418	duran
+I sent you an email	Sana bir elektronik posta gönderdim	trade	1431957	Eldad	2058277	duran
+I suggest you find a job	Bir iş bulmanı öneriyorum	trade	3128015	CK	4587112	duran
+I suggest you get back to work	Senin işe dönmeni öneriyorum	trade	3122894	CK	4965431	duran
+I suppose it might work	Sanırım işe yarayabilir	trade	2406879	CK	2441402	duran
+I think I can arrange that	Sanırım onu düzenleyebilirim	trade	2407732	CK	2440147	duran
+I think I do good work	Sanırım iyi iş yapıyorum	trade	5850816	CK	5866226	deyta
+I think I might've found a job	Sanırım bir iş bulmuş olabilirim	trade	2541115	CK	7068379	duran
+I think I'll get back to work	Sanırım çalışmak için geri döneceğim	trade	2407870	CK	2439337	duran
+I think I'm a good manager	Sanırım iyi bir yöneticiyim	trade	5916077	CK	5920823	duran
+I think it won't work	Bence işe yaramayacak	trade	6783892	CK	6784836	deyta
+I think it would work	Sanırım işe yarayacaktı	trade	5751976	CM	5777208	duran
+I think it's a good project	Bunun iyi bir proje olduğunu düşünüyorum	trade	5247038	CK	5255543	duran
+I think it's worth the price	Sanırım bu fiyata değer	trade	3147984	CK	4376973	duran
+I think my job is pointless	Sanırım işim anlamsız	trade	1664289	Spamster	2761278	User20656
+I think that that won't work	Onun işe yaramayacağını sanıyorum	trade	5852730	CK	5855440	deyta
+I think this is going to work	Sanırım bu işe yarayacak	trade	2408207	CK	2438742	duran
+I think this'll work	Bunun işe yarayacağını düşünüyorum	trade	3183952	CK	4177650	duran
+I think we can do business together	İşi birlikte yapabileceğimizi düşünüyorum	trade	2294048	CK	4436347	duran
+I think we need more information	Sanırım daha çok bilgiye ihtiyacımız var	trade	2408440	CK	2437592	duran
+I think we should lower the price	Sanırım fiyatı düşürmeliyiz	trade	1887774	CK	4797701	duran
+I think we should reduce the price	Sanırım fiyatı azaltmalıyız	trade	1887777	CK	4708753	duran
+I think we're doing a good job	Sanırım iyi iş çıkarıyoruz	trade	5651654	CK	5652201	duran
+I think we've done a great job	Bence harika bir iş çıkardık	trade	5651660	CK	5652203	duran
+I think you did a good job	Sanırım iyi bir iş yaptın	trade	2396132	CK	2449130	duran
+I think you did an excellent job	Bence mükemmel bir iş yaptın	trade	2408528	CK	2437189	duran
+I think you should take the job	Sanırım işi almalısın	trade	3618503	CK	3703474	duran
+I think you're doing a great job	Sanırım harika bir iş yapıyorsun	trade	2458573	CK	3966275	duran
+I think you've done a wonderful job	Sanırım harika bir iş yaptın	trade	3721344	CM	3979513	duran
+I want a good job	İyi bir iş istiyorum	trade	6274682	CK	6275704	duran
+I want a job	Bir iş istiyorum	trade	2011274	CK	3247772	deyta
+I want a new contract	Yeni bir sözleşme istiyorum	trade	4666930	CK	4719990	duran
+I want all the information you have	Sahip olduğun tüm bilgiyi istiyorum	trade	2952548	CK	3006713	duran
+I want more information	Daha fazla bilgi istiyorum	trade	2011892	CK	4546619	duran
+I want new business cards	Yeni iş kartları istiyorum	trade	2012451	CK	4636639	duran
+I want some information	Biraz bilgi istiyorum	trade	1683804	Spamster	3459478	deyta
+I want to be the manager	Müdür olmak istiyorum	trade	6269210	CK	6304013	duran
+I want to change my reservation	Rezervasyonumu değiştirmek istiyorum	trade	2014686	CK	1635092	duran
+I want to find a good job	İyi bir iş bulmak istiyorum	trade	5193573	CK	5193848	duran
+I want to get a real job	Gerçek bir iş edinmek istiyorum	trade	2545577	CK	4593869	duran
+I want to make you an offer	Sana bir teklif yapmak istiyorum	trade	2012987	CK	4953994	duran
+I want to pay in cash	Nakit olarak ödemek istiyorum	trade	6272577	CK	1278239	duran
+I want to sign the contracts	Sözleşmeleri imzalamak istiyorum	trade	2013588	CK	3362619	deyta
+I want to speak to your manager	Yöneticinizle konuşmak istiyorum	trade	2222306	Hybrid	4615558	duran
+I want to talk to your manager	Yöneticinle konuşmak istiyorum	trade	2807561	Hybrid	3087684	duran
+I want to work again	Tekrar çalışmak istiyorum	trade	8043272	CK	8099922	tulin
+I want to work here	Burada çalışmak istiyorum	trade	2011499	CK	4591957	duran
+I want to work with you	Seninle çalışmak istiyorum	trade	2396150	CK	2449109	duran
+I want to work with your company	Senin şirketinle çalışmak istiyorum	trade	437077	lukaszpp	1056809	duran
+I want to write a letter	Bir mektup yazmak istiyorum	trade	5193577	CK	5193844	duran
+I want you out of my office	Ofisimden dışarı çıkmanı istiyorum	trade	2013005	CK	5343174	deyta
+I want you to be my manager	Benim yöneticim olmanı istiyorum	trade	2033397	CK	4593814	duran
+I want you to work for me	Benim için çalışmanı istiyorum	trade	2012487	CK	4454128	deyta
+I want you to work harder	Daha sıkı çalışmanı istiyorum	trade	17493	CK	4454132	deyta
+I want you to work with me	Benimle çalışmanı istiyorum	trade	2012701	CK	5319308	duran
+I was about to go to work	İşe gitmek üzereydim	trade	8883797	k8brady	4104127	vvv123
+I was asked to rewrite the report	Raporu yeniden yazmam istendi	trade	3325884	CK	4209566	duran
+I was at a conference last week	Geçen hafta bir konferanstaydım	trade	2541518	CK	4176072	deyta
+I was at a job interview	Bir iş görüşmesindeydim	trade	3823524	CK	3878998	duran
+I was called into the office first	Ofise ilk olarak ben çağrıldım	trade	246780	CK	1651832	duran
+I was considering canceling tomorrow's meeting	Yarınki toplantıyı iptal etmeyi düşünüyordum	trade	12052682	CK	12055392	deyta
+I was disappointed with the new product	Yeni ürün beni hayal kırıklığına uğrattı	trade	269312	CK	1727712	freefighter
+I was fortunate to get the job	İşi almak için şanslıydım	trade	5657441	CK	5658417	duran
+I was given a ten percent discount	Bana yüzde on indirim verildi	trade	4917412	CK	4920632	duran
+I was in my office all day	Bütün gün ofisimdeydim	trade	6353793	CK	6388204	duran
+I was late for the meeting	Toplantıya geç kaldım	trade	6531494	CK	6540124	duran
+I was late for work this morning	Bu sabah işe geç kaldım	trade	6530095	CK	6549178	duran
+I was late for work yesterday	Dün işe geç kaldım	trade	6530860	CK	6542947	duran
+I was lucky to get this job	Bu işi aldığım için şanslıydım	trade	2543765	CK	5128129	duran
+I was offered a new job	Bana yeni bir iş teklif edildi	trade	2952614	CK	3005063	duran
+I was on my way to work	İşe gidiyordum	trade	5484530	CK	5484711	duran
+I was told to report to you	Sana rapor vermem söylendi	trade	2543755	CK	2606786	Gulo_Luscus
+I wish I didn't have to work	Keşke çalışmak zorunda olmasam	trade	245417	CK	1353083	duran
+I wish I had a higher salary	Keşke daha yüksek bir maaşım olsaydı	trade	6090251	CK	6090422	deyta
+I wish I had a job	Keşke bir işim olsaydı	trade	7860535	CK	8573322	soliloquist
+I wish I had more information	Keşke daha fazla bilgim olsa	trade	5168439	CK	5177672	duran
+I wonder who wrote this report	Bu raporu kimin yazdığını merak ediyorum	trade	5211709	CK	5212948	duran
+I work all day	Bütün gün çalışıyorum	trade	5682372	Toutanmemtan	5696442	duran
+I work all day long	Bütün gün boyunca çalışırım	trade	1648216	Spamster	2058605	duran
+I work as a consultant	Bir danışman olarak çalışıyorum	trade	1595366	CM	4610950	duran
+I work as a museum attendant	Bir müze görevlisi olarak çalışıyorum	trade	250938	CK	1353286	duran
+I work as a salesman	Bir satıcı olarak çalışıyorum	trade	1663416	CK	2084715	duran
+I work as a teacher	Öğretmen olarak çalışıyorum	trade	1546061	CM	2058608	duran
+I work as an air traffic controller	Hava trafik kontrolörü olarak çalışıyorum	trade	3008789	CK	3011916	duran
+I work as much as you	Senin kadar çok çalışıyorum	trade	1079590	CM	2121824	duran
+I work at a language school	Bir dil okulunda çalışıyorum	trade	3667392	_undertoad	4862725	tulin
+I work at an embassy	Bir elçilikte çalışıyorum	trade	1761753	Tereza	2084720	duran
+I work at the airport	Havaalanında çalışıyorum	trade	2547330	CK	2725379	Gulo_Luscus
+I work at the post office	Postanede çalışıyorum	trade	2544912	CK	2593571	meinung44
+I work at this company	Bu şirkette çalışırım	trade	253566	CK	1274336	duran
+I work different hours every day	Her gün farklı saatler çalışırım	trade	1439695	CK	1612027	duran
+I work eight hours a day	Günde sekiz saat çalışıyorum	trade	5850196	CK	5870219	deyta
+I work fast	Hızlı çalışıyorum	trade	5828969	CK	5829132	deyta
+I work faster alone	Yalnız daha hızlı çalışırım	trade	2208380	CK	2635627	duran
+I work five days a week	Haftada beş gün çalışırım	trade	6024775	CK	6025398	duran
+I work for a large company	Büyük bir şirket için çalışıyorum	trade	13165145	rul	13165641	deyta
+I work for a newspaper	Bir gazete için çalışıyorum	trade	6356295	CK	6369629	duran
+I work for a university	Bir üniversite için çalışıyorum	trade	6355781	CK	6371756	duran
+I work for an insurance company	Bir sigorta şirketinde çalışıyorum	trade	6256790	CK	8269793	tulin
+I work hard	Çok çalışırım	trade	2247638	CK	2566367	duran
+I work hard and play hard	Sıkı çalışır ve sıkı oynarım	trade	257908	CM	4271621	User20656
+I work hard in the garden	Bahçede sıkı çalışırım	trade	259567	CK	4642338	maydoo
+I work here	Burada çalışıyorum	trade	730034	CK	1995348	duran
+I work here now	Şimdi burada çalışıyorum	trade	3416359	Scott	4561222	duran
+I work in a bank	Bir bankada çalışıyorum	trade	663084	CM	2021376	duran
+I work in a hotel	Bir otelde çalışıyorum	trade	11754821	ddnktr	11755245	deyta
+I work in a travel agency	Bir seyahat acentesinde çalışıyorum	trade	4753790	garborg	4754337	deyta
+I work in marketing	Pazarlamada çalışıyorum	trade	5966447	mailohilohi	5969027	duran
+I work indoors	İç mekanda çalışıyorum	trade	5851363	CK	5863656	deyta
+I work long hours	Uzun saatler çalışırım	trade	4500060	CK	4680156	duran
+I work nights	Geceleri çalışırım	trade	3888109	eeyinn	4622248	violetanka
+I work out to stay in shape	Formda kalmak için egzersiz yaparım	trade	4401043	CK	4943216	duran
+I work too much	Çok fazla çalışırım	trade	1553441	CK	2012001	duran
+I work two jobs	İki işte çalışıyorum	trade	4401042	CK	4569106	duran
+I work under challenging conditions	Zor koşullar altında çalışıyorum	trade	5725656	CM	6057332	deyta
+I work until very late	Geç saatlere kadar çalışıyorum	trade	2546750	CK	3651503	deyta
+I would like to address two questions	İki soru yöneltmek istiyorum	trade	265042	CK	1727261	freefighter
+I would like to increase the price	Fiyatı arttırmak isterim	trade	5725801	CM	6041900	deyta
+I would like to order a sandwich	Bir sandviç sipariş etmek istiyorum	trade	479012	CK	479014	deyta
+I'd like more detailed information	Daha detaylı bilgi istiyorum	trade	706885	papabear	1454564	duran
+I'd like some information on motels	Moteller hakkında biraz bilgi istiyorum	trade	31125	CK	1672803	duran
+I'd like to apply for a job	Bir iş için başvurmak istiyorum	trade	1936566	CK	4575816	duran
+I'd like to apply for a visa	Bir vize için başvurmak istiyorum	trade	1936565	CK	4575815	duran
+I'd like to call a meeting	Toplantıya çağırmak istiyorum	trade	32297	CK	1308198	duran
+I'd like to cancel my reservation	Rezervasyonumu iptal ettirmek istiyorum	trade	2016678	CK	4461788	duran
+I'd like to cancel tomorrow's meeting	Yarınki toplantıyı iptal etmek istiyorum	trade	953768	CK	1725025	duran
+I'd like to close my account	Hesabımı kapatmak istiyorum	trade	5735788	CM	1311659	duran
+I'd like to get back to work	İşe geri gitmek istiyorum	trade	1936482	CK	4575806	duran
+I'd like to get the meeting started	Toplantıyı başlatmak istiyorum	trade	1936478	CK	4575805	duran
+I'd like to make a reservation	Bir rezervasyon yaptırmak istiyorum	trade	324725	CK	1404902	duran
+I'd like to offer you a job	Sana bir iş teklif etmek istiyorum	trade	1936397	CK	4750590	duran
+I'd like to open a bank account	Bir banka hesabı açmak istiyorum	trade	2459475	sharptoothed	4075740	deyta
+I'd like to open an account	Bir hesap açmak istiyorum	trade	240564	CK	1327845	duran
+I'd like to order a pizza	Bir pizza sipariş etmek istiyorum	trade	3596765	CK	3703605	duran
+I'd like to rent a compact car	Küçük bir araba kiralamak istiyorum	trade	267594	CK	1089007	duran
+I'd like to send a fax	Bir faks göndermek istiyorum	trade	5588693	CK	5588954	duran
+I'd like to speak to the manager	Müdürle konuşmak istiyorum	trade	3596771	CK	3703612	duran
+I'd like to speak to your manager	Müdürünle konuşmak istiyorum	trade	2016683	CK	4701897	duran
+I'd like to work at the cafeteria	Kafeteryada çalışmak istiyorum	trade	63578	CK	1635113	duran
+I'd like to work with you	Seninle birlikte çalışmak istiyorum	trade	3903031	CK	3964217	duran
+I'll arrange everything	Her şeyi düzenleyeceğim	trade	3733784	CK	4049886	duran
+I'll arrange it	Onu düzenleyeceğim	trade	2247660	CK	2566357	duran
+I'll attend the meeting	Toplantıya katılacağım	trade	256570	CK	1280357	duran
+I'll attend the next meeting	Sonraki toplantıya katılacağım	trade	242299	CK	1352910	duran
+I'll be at today's meeting	Bugünkü toplantıda olacağım	trade	6665797	CK	6768094	duran
+I'll be back in my office	Ofisime döneceğim	trade	2544887	CK	4310411	duran
+I'll be happy to work with you	Sizinle çalışmaktan mutlu olacağım	trade	681133	Source_VOA	1406915	duran
+I'll be home right after work	İşten hemen sonra evde olacağım	trade	2542534	CK	3793572	duran
+I'll be in my office	Ofisimde olacağım	trade	1890870	CK	2084759	duran
+I'll be in my office all afternoon	Öğleden sonra ofisimde olacağım	trade	6347074	CK	6401498	duran
+I'll be in my office all morning	Bütün sabah ofisimde olacağım	trade	2541014	CK	4858335	dursun
+I'll be late to work	İşe geç kalacağım	trade	1648637	Spamster	2084762	duran
+I'll bring it to your office	Onu senin ofisine getireceğim	trade	2543108	CK	2702249	Gulo_Luscus
+I'll bring you the bill immediately	Size faturayı hemen getireceğim	trade	2420	contour	2591541	duran
+I'll call when I've finished the work	İşi bitirdiğimde ararım	trade	3459874	AlanF_US	4271181	duran
+I'll call you later from the office	Seni daha sonra ofisten arayacağım	trade	2539810	CK	4841064	duran
+I'll call you right after the meeting	Toplantıdan hemen sonra seni arayacağım	trade	2539236	CK	4889665	deyta
+I'll come into the office early tomorrow	Yarın ofise erken geleceğim	trade	1890887	CK	4641903	duran
+I'll come work for you	Senin için çalışmaya geleceğim	trade	1544936	CM	4697852	duran
+I'll continue being the manager	Müdür olmaya devam edeceğim	trade	4664844	CK	5279668	duran
+I'll continue to offer advice	Tavsiye teklif etmeye devam edeceğim	trade	2542524	CK	4824801	duran
+I'll do as you request	Talep ettiğiniz şekilde yapacağım	trade	2546705	CK	2685676	Gulo_Luscus
+I'll do the work tomorrow	İşi yarın yapacağım	trade	875689	CK	4069967	duran
+I'll fax you the application form	Size başvuru formunu fakslayacağım	trade	6899351	CK	6899391	duran
+I'll find another job	Başka bir iş bulacağım	trade	2799006	Hybrid	3113877	duran
+I'll find out when the meeting is	Toplantının ne zaman olduğunu öğreneceğim	trade	2540575	CK	3962796	duran
+I'll get a second job	İkinci bir iş bulacağım	trade	2547280	CK	4279407	duran
+I'll get all the credit	Bütün krediyi alacağım	trade	1129664	CK	5506085	duran
+I'll get another job	Bir iş daha alacağım	trade	2547843	CK	4833969	duran
+I'll give you a fair price	Sana adil bir fiyat vereceğim	trade	3147978	CK	4343181	duran
+I'll give you a good price	Sana iyi bir fiyat vereceğim	trade	2544278	CK	4184664	deyta
+I'll go back to work tomorrow	Yarın işe geri gideceğim	trade	2542511	CK	4583879	duran
+I'll go get the proper forms	Uygun formları almaya gideceğim	trade	1890909	CK	5770809	duran
+I'll leave this work to you	Bu işi sana bırakacağım	trade	59141	CK	1450313	duran
+I'll let you get back to work	İşe geri dönmene izin vereceğim	trade	2542502	CK	2690395	duran
+I'll let you go back to work	İşe dönmene izin vereceğim	trade	2543086	CK	4582202	duran
+I'll mail this letter for you	Bu mektubu sizin için postalayacağım	trade	6899041	CK	6901115	duran
+I'll mail this letter today	Bugün bu mektubu postalayacağım	trade	242443	CK	863445	duran
+I'll make a reservation	Bir rezervasyon yapacağım	trade	2546063	CK	4597866	duran
+I'll make all the arrangements	Bütün düzenlemeleri ben yapacağım	trade	2541947	CK	5246896	duran
+I'll meet you after work	İşten sonra seninle görüşeceğim	trade	3329923	CK	3790743	duran
+I'll meet you at my office	Seni ofisimde görüşeceğim	trade	2544261	CK	4724756	duran
+I'll order food	Yiyecek sipariş edeceğim	trade	2247795	CK	2564517	duran
+I'll pay my bill	Hesabımı ödeyeceğim	trade	2549344	CK	2726114	Gulo_Luscus
+I'll pay the bill	Hesabı ben ödeyeceğim	trade	321308	CK	1148666	duran
+I'll pay whatever it costs	Maliyeti ne olursa olsun ödeyeceğim	trade	3736044	CK	4046349	duran
+I'll pick you up after work	İşten sonra seni alacağım	trade	2543644	CK	3793441	duran
+I'll ride my bike to work	İşe bisikletimle gideceğim	trade	5216327	CK	5217037	duran
+I'll send you a bill	Sana bir fatura göndereceğim	trade	2547813	CK	4279142	duran
+I'll send you a progress report	Sana bir ilerleme raporu göndereceğim	trade	2541438	CK	3967010	duran
+I'll send you a refund	Size bir geri ödeme göndereceğim	trade	6898487	CK	6906236	duran
+I'll send you the bill	Hesabı sana göndereceğim	trade	2546656	CK	2685630	Gulo_Luscus
+I'll show you where I work	Sana nerede çalıştığımı göstereceğim	trade	8339380	CK	8339530	soliloquist
+I'll sign for it	Bunun için imzalayacağım	trade	2549341	CK	4724530	duran
+I'll sign it	Onu imzalayacağım	trade	2247808	CK	2564455	duran
+I'll sign it tomorrow	Yarın onu imzalayacağım	trade	3329984	CK	4069147	duran
+I'll take charge now	Şimdi sorumluluğu üstüme alacağım	trade	2547810	CK	5103781	duran
+I'll text you the address	Adresi sana mesajla göndereceğim	trade	2544823	CK	4960919	duran
+I'll try to pay this bill tomorrow	Bu faturayı yarın ödemeye çalışacağım	trade	7582308	CK	7714254	soliloquist
+I'll try to write you a letter	Sana bir mektup yazmaya çalışacağım	trade	3944966	CK	5263371	duran
+I'll update it soon	Onu yakında güncelleyeceğim	trade	1481212	CM	2059168	duran
+I'll update you later	Seni daha sonra güncelleyeceğim	trade	6770354	CK	6771727	deyta
+I'll visit you at your office tomorrow	Yarın seni büronda ziyaret edeceğim	trade	1223654	CK	1741839	duran
+I'll work alone	Yalnız çalışacağım	trade	2247879	CK	2564368	duran
+I'll work as long as I live	Yaşadığım kadar çalışacağım	trade	258983	CK	1329926	duran
+I'll work hard	Sıkı çalışacağım	trade	4603859	CK	4618223	maydoo
+I'll work with you	Seninle çalışacağım	trade	2548744	CK	2725573	Gulo_Luscus
+I'll write you a letter	Sana bir mektup yazacağım	trade	3823060	CK	2420318	Gulo_Luscus
+I'm afraid I'm not very good company	Maalesef ben çok iyi bir şirket değilim	trade	2539495	CK	4824985	duran
+I'm afraid your plan won't work	Korkarım ki planınız işe yaramayacak	trade	6487350	CK	1458881	duran
+I'm looking for the post office	Postaneyi arıyorum	trade	5607341	CK	5607407	duran
+Is everything all right at the office	Ofiste her şey yolunda mı	trade	5272641	Hybrid	3891211	duran
+Is it really worth the price	Fiyatını hak ediyor mu gerçekten	trade	8994872	CM	8995022	soliloquist
+Is lunch included in this price	Öğle yemeği bu fiyata dahil midir	trade	56511	CK	1414696	duran
+Is the bank far from here	Banka buradan uzak mı	trade	48625	CK	1040913	duran
+Is the bank open	Banka açık mı	trade	18432	CK	1253314	duran
+Is the bank still open	Banka hâlâ açık mı	trade	4013960	CK	4296641	duran
+Is the customer always right	Her zaman müşteri mi haklıdır	trade	3252081	patgfisher	12031229	enebi
+Is the job too much for you	İş senin için çok fazla mıdır	trade	59139	CK	1450316	duran
+Is the meeting today or tomorrow	Toplantı bugün mü yoksa yarın mı	trade	2396225	CK	2448916	duran
+Is the report genuine	Rapor gerçek mi	trade	5748388	CM	5856934	duran
+Is the work hard	İş zor mu	trade	4254541	negativeclock	4574649	maydoo
+Is the work too hard for you	İş senin için çok mu zor	trade	1477957	CK	1510444	duran
+Is there a bank around here	Buralarda bir banka var mı	trade	3622883	karloelkebekio	4320057	duran
+Is there a bank near here	Buraya yakın bir banka var mı	trade	57186	CK	1295656	duran
+Is there a bank near the station	İstasyonun yakınında bir banka var mı	trade	26057	CK	1057528	duran
+Is there a bank near your house	Evinizin yanında bir banka var mı	trade	6713304	CK	6732955	deyta
+Is there a discount for students	Öğrenciler için indirim var mı	trade	5500019	tanay	5501621	deyta
+Is there a letter for me	Benim için mektup var mı	trade	1137873	jdonnarumma	1284742	duran
+Is there a post office near here	Buraya yakın bir postane var mı	trade	59625	CK	1612462	duran
+Is there a problem at the office	Ofiste bir sorun var mı	trade	2663237	CK	3268133	duran
+Is there a student discount	Öğrenci indirimi var mı	trade	1866535	Spamster	3166428	deyta
+Is there any bank nearby	Yakınlarda herhangi bir banka var mı	trade	3239804	teruguw	5260787	deyta
+Is there any tax on this	Bununla ilgili herhangi bir vergi var mı	trade	57423	CK	1284331	duran
+Is this a letter	Bu bir mektup mu	trade	1759935	CK	1759934	Gulo_Luscus
+Is this information credible	Bu bilgi güvenilir mi	trade	11642217	CK	11643920	deyta
+Is this information right	Bu bilgi doğru mu	trade	58401	CK	1295679	duran
+Is this place far from the bank	Bu yer bankadan uzak mı	trade	455072	CM	5314998	deyta
+Is this report correct	Bu rapor doğru mu	trade	4496949	CK	4738040	duran
+Is this your office	Bu senin ofisin mi	trade	2647666	CK	4552108	duran
+Isn't that your job	İşiniz bu değil mi	trade	5429436	CK	5429902	duran
+It doesn't work for everyone	Herkeste işe yaramıyor	trade	9041022	CK	9041458	soliloquist
+It doesn't work like that	Bu öyle çalışmaz	trade	2276524	CK	4575544	duran
+It doesn't work that way for me	Bende o şekilde işe yaramıyor	trade	9038308	CK	9038782	soliloquist
+It doesn't work yet	Bu henüz işe yaramıyor	trade	1627322	Spamster	3875651	duran
+It was a long letter	Bu uzun bir mektuptu	trade	42224	CK	1264141	duran
+It was a very long meeting	Bu çok uzun bir toplantıydı	trade	42680	Eldad	5087774	duran
+It's a big job	Bu büyük bir iş	trade	6440623	CK	6440861	duran
+It's a free service	Bu ücretsiz bir hizmettir	trade	5754556	CM	5755217	duran
+It's a lot of work	Bu bir sürü iş	trade	1855102	Spamster	5524703	duran
+It's a package deal	Bu bir paket anlaşma	trade	5754546	CM	5771799	duran
+It's a simple job	Bu basit bir iş	trade	3365414	CK	4181293	duran
+It's a small price to pay	Bu ödemek için küçük bir bedel	trade	2221067	Hybrid	5269013	duran
+It's a tiring job	Bu yorucu bir iş	trade	7784009	shayan	8473839	soliloquist
+It's a very tiring job	Bu çok yorucu bir iş	trade	2258990	_undertoad	5607744	duran
+It's a very tough job	Bu çok zor bir iş	trade	5006436	CK	5022887	soliloquist
+It's all in the report	Her şey raporda	trade	2891549	CK	5567953	Gulo_Luscus
+It's difficult to find work	İş bulmak zordur	trade	4908426	CK	4906612	duran
+It's for my science project	Bu benim bilim projem için	trade	2275634	Hybrid	5271419	duran
+It's free of charge	Bu ücretsiz	trade	42067	CK	1260298	duran
+It's getting harder to find good employees	İyi çalışanlar bulmak zorlaşıyor	trade	5801510	CK	5801543	duran
+It's going to be a long meeting	Uzun bir toplantı olacak	trade	3822462	CK	3888399	duran
+It's going to cost around thirty dollars	Bu yaklaşık otuz dolara mal olacak	trade	6434719	CK	5497256	duran
+It's going to cost you thirty dollars	Bu sana otuz dolara mal olacak	trade	6435725	CK	5494010	duran
+It's going to work for sure	Kesinlikle işe yarayacak	trade	6531281	CK	6540563	duran
+It's got to work this time	Bu defa çalışmak zorunda	trade	4012518	CK	4303688	duran
+It's my job	Bu benim işim	trade	433521	CK	1250024	duran
+It's my job to convince you	Seni ikna etmek benim işim	trade	3157463	CK	4350465	duran
+It's my job to help people	İnsanlara yardım etmek benim işim	trade	5485266	CK	5485726	duran
+It's not an easy job	Bu kolay bir iş değil	trade	5006423	CK	5023949	duran
+It's not going to work	Bu işe yaramayacak	trade	2891612	CK	3035523	duran
+It's not my job	Bu benim işim değil	trade	2648997	CK	509997	duran
+It's not my job to do that	Onu yapmak benim işim değil	trade	3563094	CK	3563301	duran
+It's not the job	İş bu değil	trade	3024093	CK	3031173	duran
+It's starting to work	Çalışmaya başlıyor	trade	5748301	CM	5748690	duran
+It's tax season	Bu vergi sezonu	trade	2249303	CK	2531935	duran
+It's time to get back to work	İşe geri dönme zamanı	trade	4011869	CK	4306171	duran
+It's time to get to work	İşe gitme zamanı geldi	trade	467422	CK	1088396	duran
+It's time to go to work	İşe gitme zamanı	trade	2645487	CK	4581199	duran
+It's time to set up a meeting	Bir toplantıyı kurma zamanı geldi	trade	4014530	CK	5160766	duran
+It's worth ten times my yearly salary	Bu benim yıllık maaşımın on katı değer	trade	3859335	CK	5124742	duran
+It's your duty to finish the job	İşi bitirmek sizin göreviniz	trade	1451602	CK	1613489	duran
+It's your responsibility to finish this job	Bu işi bitirmek sizin sorumluluğunuz	trade	3598242	karloelkebekio	1832338	duran
+Just do the job	Sadece işi yap	trade	2648993	CK	4378106	duran
+Just get back to work	Sadece işe geri dön	trade	1860693	CK	2126401	duran
+Just sign here	Sadece burayı imzalayın	trade	61820	CK	2004943	duran
+Just sign this	Sadece bunu imzala	trade	2249455	CK	2531082	duran
+Just work hard	Sadece çok çalış	trade	2249497	CK	2531032	duran
+Keep these documents in a safe place	Bu belgeleri güvenli bir yerde saklayın	trade	6529009	CK	6554890	duran
+Leave the documents in my office	Belgeleri ofisimde bırakın	trade	5828395	OsoHombre	5829073	duran
+Let me do my job	İşimi yapmama izin ver	trade	1844175	CK	2023423	duran
+Let me do my work in peace	İşimi barış içinde yapmama izin verin	trade	272064	CK	1315878	duran
+Let me help you find a job	Bir iş bulmanıza yardımcı olayım	trade	3732209	CK	3783574	duran
+Let me know your new address	Yeni adresinizi bana bildirin	trade	70543	CK	1100541	duran
+Let us do our job	İşimizi yapmamıza izin verin	trade	1844173	CK	2023426	duran
+Let us do the work	İşi yapmamıza izin verin	trade	23492	CK	1481193	duran
+Let's all get back to work	Hepimiz işe geri dönelim	trade	3392701	CK	4173739	duran
+Let's all work together	Hep birlikte çalışalım	trade	5178441	CK	5178514	duran
+Let's contribute to this project	Bu projeye katkıda bulunalım	trade	433397	kazuya00	5318310	deyta
+Let's discuss that in my office	Onu ofisimde tartışalım	trade	6078600	CK	6079097	duran
+Let's do the work	İşi yapalım	trade	47597	CK	1255202	duran
+Let's finish this job tonight	Bu işi bu gece bitirelim	trade	2253032	_undertoad	5346190	deyta
+Let's get the meeting started	Toplantıya başlayalım	trade	6664679	CK	6847877	deyta
+Let's get this meeting started	Bu toplantıyı başlatalım	trade	2007372	CK	4409631	duran
+Let's get to work now	Artık çalışmaya başlayalım	trade	5409510	CK	5410090	duran
+Let's go in my office	Benim ofisime girelim	trade	2852203	CK	3063465	duran
+Let's go to my office	Ofisime gidelim	trade	1894540	CK	2126558	duran
+Let's go to your office	Ofisine gidelim	trade	2007588	CK	4580540	duran
+Let's just get to work	Sadece işe başlayalım	trade	2007622	CK	4283874	duran
+Let's just go to my office	Sadece benim ofisime gidelim	trade	2007469	CK	4345875	duran
+Let's meet at my office	Ofisimde buluşalım	trade	6824110	CK	6824703	deyta
+Let's not do the work	İşi yapmayalım	trade	47599	CK	1269198	duran
+Let's not talk about work	İş hakkında konuşmayalım	trade	3181446	CK	4798811	deyta
+Let's order a couple of large pizzas	Bir çift büyük pizza sipariş edelim	trade	5181092	CK	5184165	duran
+Let's order a pizza	Bir pizza sipariş edelim	trade	5178402	CK	5178713	duran
+Let's schedule a meeting	Bir toplantı planlayalım	trade	2953183	CK	3001734	duran
+Let's set up a meeting	Bir toplantı düzenleyelim	trade	2007610	CK	4284351	duran
+Let's start the meeting now	Toplantıya şimdi başlayalım	trade	2007430	CK	4611581	duran
+Let's talk about work	İş hakkında konuşalım	trade	2007644	CK	4580136	duran
+Let's talk in my office	Benim ofisimde konuşalım	trade	2007568	CK	4703809	duran
+Let's try to arrange something	Bir şey düzenlemeye çalışalım	trade	24920	CK	4724286	duran
+Let's work together	Birlikte çalışalım	trade	2007724	CK	4040032	vvv123
+Let's work together here	Burada birlikte çalışalım	trade	3733337	CK	4051851	duran
+Let's work together on this	Bu konuda birlikte çalışalım	trade	5087400	CK	5088314	duran
+Look at the contract carefully	Sözleşmeye dikkatlice bak	trade	2047672	CK	4621636	duran
+Look at the price	Fiyata bak	trade	3924621	robbieheslop	5269627	deyta
+Look at the price tag	Fiyat etiketine bak	trade	3147960	CK	3901673	vodka
+May I ask where you work	Nerede çalıştığını sorabilir miyim	trade	347371	sysko	1106037	duran
+May I have your name and address	Adınızı ve adresinizi alabilir miyim	trade	993115	CK	1443855	duran
+May I visit your office tomorrow morning	Yarın sabah ofisini ziyaret edebilir miyim	trade	2510235	shadyray601	4725648	duran
+Might I ask your name and address	Adınızı ve adresinizi rica edebilir miyim	trade	63922	CK	1637998	duran
+More information is available on our website	Bizim sitemizde daha fazla bilgi mevcuttur	trade	5494249	CK	5494610	duran
+More work is required	Daha fazla çalışmak gereklidir	trade	4501769	CK	4759625	deyta
+No further information is available	Daha fazla bilgi mevcut değildir	trade	5389461	CK	5389859	deyta
+No one could work	Hiç kimse çalışamazdı	trade	4497071	CK	4764445	deyta
+No one else came to the meeting	Başka hiç kimse toplantıya gelmedi	trade	266450	CK	1419715	duran
+No one was present at the meeting	Kimse toplantıda bulunmadı	trade	276585	CK	1638389	duran
+No service is planned	Hiçbir hizmet planlanmıyor	trade	5748250	CM	5748517	duran
+Our boss approved our plan	Bizim patron planımızı onayladı	trade	4931716	AlanF_US	4932723	duran
+Our company has branches in many cities	Şirketimizin birçok şehirde şubeleri var	trade	279962	CK	1763867	duran
+Our company has thirty employees	Şirketimizde otuz çalışan var	trade	4902781	CK	4902944	tulin
+Our company isn't very big	Şirketimiz çok büyük değil	trade	6353616	CK	6391990	duran
+Our electric heater did not work well	Elektrikli ısıtıcımız iyi çalışmadı	trade	247661	CK	1726151	duran
+Our electric heater does not work well	Elektrikli ısıtıcımız iyi çalışmıyor	trade	279146	CK	640506	deyta
+Our meeting has been canceled	Toplantımız iptal edildi	trade	12126859	CK	12127243	deyta
+Our offer still stands if you're interested	Eğer ilgileniyorsanız teklifimiz hâlâ duruyor	trade	3001536	CK	3014488	duran
+Our office helps students with personal problems	Ofisimiz kişisel problemleri olan öğrencilere yardımcı olur	trade	2662699	CK	6206992	duran
+Our original plan will work	Orijinal planımız işe yarayacak	trade	5736602	CM	6016662	deyta
+Our plan didn't work	Bizim planımız işe yaramadı	trade	2322960	erikspen	5399991	deyta
+Our project failed	Projemiz başarısız oldu	trade	675348	saeb	2050188	duran
+Our sales are decreasing	Satışlarımız azalıyor	trade	262629	CK	1285629	duran
+Our sales doubled this year	Bu yıl satışlarımız ikiye katlandı	trade	2985577	sharptoothed	5564755	Gulo_Luscus
+Our work begins today	Çalışmamız bugün başlıyor	trade	5748243	CM	5748509	duran
+Our work starts now	Çalışmamız şimdi başlıyor	trade	5754484	CM	5772473	duran
+Please add up the bill	Lütfen fatura ekleyiniz	trade	21099	CK	1272535	duran
+Please advise me of the cost	Lütfen bana maliyeti bildir	trade	44367	CM	2404226	duran
+Please allow me to work	Lütfen çalışmama izin verin	trade	5746221	CM	5986627	deyta
+Please allow us to do the work	Lütfen işi yapmak için bize izin verin	trade	1257292	CK	8291575	deyta
+Please ask at the information desk	Lütfen bilgi masasında sor	trade	266195	CK	912143	duran
+Please bill me	Lütfen bana fatura et	trade	456603	lukaszpp	5634767	duran
+Please bill us separately	Lütfen bize ayrı ayrı fatura çıkar	trade	320321	CM	5932241	duran
+Please bring me my bill	Lütfen bana faturamı getirin	trade	435202	CK	1116106	duran
+Please cancel our order	Lütfen siparişimizi iptal edin	trade	1879720	Asma	4542111	duran
+Please check the attached file	Lütfen ekteki dosyayı kontrol edin	trade	1577693	rbbrbb	4826195	deyta
+Please come to my office	Lütfen ofisime gel	trade	2700616	Hybrid	4637454	duran
+Please come to our office any time	Lütfen istediğin zaman bizim ofise gel	trade	5255800	CK	5255840	duran
+Please contact me by letter	Lütfen bana mektupla ulaşın	trade	265969	CK	1330995	duran
+Please contact me by mail	Lütfen benimle posta yoluyla irtibata geçiniz	trade	965526	CK	1078182	duran
+Please delete this file	Lütfen bu dosyayı silin	trade	60593	CK	1279365	duran
+Please deposit the money in a bank	Lütfen parayı bir bankaya yatır	trade	18447	CK	1653637	duran
+Please do that after work	Lütfen bunu işten sonra yapın	trade	6354291	CK	6384095	duran
+Please don't forget to mail the letters	Lütfen mektupları postalamayı unutma	trade	1439812	CK	753662	duran
+Please don't forget to mail this letter	Lütfen bu mektubu postalamayı unutma	trade	1243488	CK	1041726	duran
+Please don't forget to write the letter	Lütfen mektup yazmayı unutma	trade	1421725	CK	1763936	duran
+Please don't sign the contract	Lütfen sözleşmeyi imzalama	trade	3825580	CK	3857020	duran
+Please fill in this form	Lütfen bu formu doldurun	trade	2665970	CK	1295639	duran
+Please fill out these forms	Lütfen bu formları doldurun	trade	4015853	CK	4251506	duran
+Please fill out this application form	Lütfen bu başvuru formunu doldurun	trade	4638944	corbinjurgens	5093998	duran
+Please find someone else for the job	Lütfen iş için başka birini bul	trade	2996990	CK	4679296	duran
+Please forward my mail to this address	Lütfen postamı bu adrese gönderin	trade	252045	CK	1745259	duran
+Please get out of my office immediately	Lütfen derhal ofisimden çıkın	trade	1976147	CK	5207045	duran
+Please get to work	Lütfen işe git	trade	2877907	CK	4437154	duran
+Please go to the bank	Lütfen bankaya git	trade	18441	CK	640520	duran
+Please help me fill out this form	Lütfen bu formu doldurmama yardımcı olun	trade	59061	CK	1638843	duran
+Please help me find a job	Lütfen bir iş bulmama yardımcı ol	trade	3162060	CK	4178193	deyta
+Please help me translate this document	Lütfen bu belgeyi çevirmeme yardım et	trade	5797655	Eccles17	5804889	duran
+Please keep us updated	Lütfen bizi güncellenmiş tutun	trade	4500385	CK	5559870	duran
+Please let me know your new address	Lütfen bana yeni adresini bildir	trade	269183	CK	1676853	duran
+Please mail this letter	Lütfen bu mektubu postala	trade	6355649	CK	6373790	duran
+Please mail this letter for me	Lütfen bu mektubu benim için postala	trade	58643	CK	1383418	duran
+Please make your payment in dollars	Lütfen ödemenizi dolar olarak yapın	trade	8134896	DostKaplan	8346436	Gulo_Luscus
+Please open an account at our bank	Lütfen bizim bankada bir hesap açın	trade	1866992	CK	4743917	duran
+Please pay the tax	Lütfen vergi ödeyin	trade	272090	CK	1481221	duran
+Please remember to mail the letter	Lütfen mektubu postalamayı unutmayın	trade	38819	CK	1653681	duran
+Please report to the briefing room	Lütfen brifing odasına rapor verin	trade	5725769	CM	6048046	deyta
+Please send it to me by fax	Lütfen faksla onu bana gönder	trade	41824	CK	1326057	duran
+Please send me a letter	Lütfen bana bir mektup gönder	trade	542518	CK	1282272	duran
+Please send us more information	Lütfen bize daha fazla bilgi gönderin	trade	269168	CK	1420897	duran
+Please show me your price list	Lütfen bana fiyat listeni göster	trade	3147955	CK	4617292	duran
+Please sign here	Lütfen burayı imzalayın	trade	476416	minshirui	355965	Denizar
+Please sign these	Lütfen bunları imzala	trade	2249807	CK	2530218	duran
+Please sign your name on the contract	Lütfen sözleşmede adınızı imzalayın	trade	237917	CK	1034557	duran
+Please take me to this address	Lütfen beni bu adrese götürün	trade	58566	CK	2915233	duran
+Please take the job	Lütfen işi alın	trade	2891812	CK	3037973	duran
+Please take this back to the office	Lütfen bunu ofise geri götür	trade	3413095	CK	4151424	duran
+Please tell me about your company	Lütfen bana şirketinden bahset	trade	3201860	CK	4241292	duran
+Please tell me the bank's number	Lütfen bana bankanın numarasını söyle	trade	2063852	CM	5627719	duran
+Please tell me your present address	Lütfen bana şu andaki adresini söyle	trade	70722	CK	1676899	duran
+Please visit us in our new office	Lütfen bizi yeni ofisimizde ziyaret edin	trade	269172	CK	1638871	duran
+Please write a letter to me	Lütfen bana bir mektup yaz	trade	250126	CK	1329641	duran
+Please write down your contact address here	Lütfen buraya iletişim adresinizi yazınız	trade	326318	CK	1465296	duran
+Please write down your home address	Lütfen ev adresinizi yazın	trade	64663	CK	1676907	duran
+Please write your contact address here	Lütfen irtibat adresini buraya yaz	trade	1391126	CK	1745419	duran
+Please write your name and address	Lütfen adınızı ve adresinizi yazınız	trade	6346987	CK	6401692	duran
+Remember to mail this letter tomorrow morning	Yarın sabah bu mektubu postalamayı ihmal etme	trade	323172	CK	1214059	duran
+Send the package to this address	Paketi bu adrese gönder	trade	2264344	sharptoothed	3599396	deyta
+Send us a letter	Bize bir mektup gönder	trade	4502054	CK	4572692	duran
+Shall I come to your office	Ofisine gelebilir miyim	trade	70622	CM	4437470	deyta
+Shall we start the meeting now	Toplantıyı şimdi başlatalım mı	trade	39351	CM	480573	duran
+Should I fill in this form now	Bu formu şimdi mi doldurmam gerekiyor	trade	65921	CK	4126599	deyta
+Should I order you some food	Sana biraz yiyecek sipariş etmem gerekiyor mu	trade	4015906	CK	4287710	duran
+Should I write a letter	Bir mektup yazmalı mıyım	trade	6270185	CK	6297985	duran
+Shouldn't we report this	Bunu rapor etmemiz gerekmiyor mu	trade	3819764	CK	3931346	duran
+Shouldn't you be getting ready for work	İş için hazır olman gerekmiyor mu	trade	5042271	Hybrid	5046338	duran
+Something has to work	Bir şey çalışmak zorunda	trade	4502958	CK	4522752	duran
+Sorry I'm late for the meeting	Toplantıya geç kaldığım için üzgünüm	trade	22523	CK	4107023	deyta
+Take a look at this report	Bu rapora bir göz atın	trade	1860587	CK	4622582	duran
+Take this chair to the meeting room	Bu sandalyeyi toplantı odasına götür	trade	1650548	Amastan	1981527	duran
+Tell me your price	Bana fiyatını söyle	trade	3147949	CK	4437160	duran
+Thank you for all of your work	Tüm işiniz için teşekkür ederim	trade	2891892	CK	3036771	duran
+Thank you for attending this meeting	Bu toplantıya katıldığın için teşekkürler	trade	1716445	Amastan	4780744	deyta
+Thank you for completing this form	Bu formu doldurduğunuz için teşekkür ederim	trade	924963	CK	1080670	duran
+Thank you for the information	Bilgi için teşekkür ederim	trade	19143	CK	1369737	duran
+Thank you for this report	Bu rapor için sana teşekkürler	trade	4501748	CK	4759634	deyta
+Thank you for your purchase	Satın almanız için teşekkür ederim	trade	4765792	cairnhead	4776607	duran
+Thank you for your report	Raporunuz için teşekkürler	trade	6824032	CK	6824778	deyta
+Thank you for your service	Hizmetin için teşekkürler	trade	2644070	CK	2726307	Gulo_Luscus
+Thank you for your work	İşiniz için teşekkür ederiz	trade	2645464	CK	4284951	duran
+Thank you so much for this information	Bu bilgi için çok teşekkür ederim	trade	5448694	CK	5448718	deyta
+Thanks for all your hard work	Tüm sıkı çalışmanız için teşekkürler	trade	2448482	CK	2485437	duran
+Thanks for keeping me updated	Beni güncellenmiş tuttuğun için teşekkürler	trade	5134409	CK	5134424	duran
+Thanks for keeping us updated	Bizi güncellenmiş tuttuğun için teşekkürler	trade	5134408	CK	5134425	duran
+Thanks for the company	Şirket için teşekkürler	trade	2646004	CK	4548052	duran
+Thanks for the hard work	Ağır iş için teşekkürler	trade	1487356	marshmallowcat	4574913	duran
+Thanks for the update	Güncelleme için teşekkürler	trade	2646530	CK	3437614	deyta
+Thanks for the updates	Güncellemeler için teşekkürler	trade	2428962	CM	5390245	deyta
+Thanks for this useful information	Bu yararlı bilgi için teşekkürler	trade	3734959	CK	3766536	duran
+Thanks for your hard work	Sıkı çalışman için teşekkürler	trade	690489	notrwanda	4856130	deyta
+Thanks for your report	Raporun için teşekkürler	trade	4501751	CK	4704841	duran
+That's a generous offer	Bu cömert bir teklif	trade	3594024	CK	3594339	vvv123
+That's a huge cost savings	Bu bir büyük maliyet tasarrufu	trade	4666005	CK	5091924	duran
+That's a pretty risky job	Bu oldukça riskli bir iş	trade	7821193	CK	8325598	soliloquist
+That's a tough offer to refuse	Bu reddetmek için zor bir teklif	trade	4013564	CK	4299025	duran
+That's a very generous offer	Bu çok cömert bir teklif	trade	4014026	CK	4025562	deyta
+That's a very interesting offer	Bu çok ilginç bir teklif	trade	9958014	CK	9958491	SSibelty
+That's a very useful piece of information	Bu çok yararlı bir bilgi	trade	7422952	CK	9370220	soliloquist
+That's my final offer	Bu benim son teklifim	trade	3374716	CK	2138260	duran
+That's my signature	Bu benim imzam	trade	2251100	CK	2525817	duran
+That's not a good business strategy	Bu iyi iş stratejisi değil	trade	4493894	CK	4636867	duran
+That's not a job	Bu bir iş değil	trade	5158700	CK	5159259	duran
+That's not my signature	Bu benim imzam değil	trade	2713480	CK	2820504	Gulo_Luscus
+That's not really my job	Bu gerçekten benim işim değil	trade	4984302	CK	4984681	duran
+That's really hard work	Bu gerçekten zor bir iş	trade	5088059	CK	5088295	duran
+That's something I need to work on	Bu üzerinde çalışmam gereken bir şey	trade	9475368	CK	9475387	soliloquist
+That's something we have to work on	Bu üzerinde çalışmamız gereken bir şey	trade	9041301	CK	9041486	soliloquist
+That's the new manager	Bu yeni müdür	trade	3735510	CK	3755531	duran
+That's the only way it'll work	İşe yaramasının tek yolu bu	trade	9049502	CK	9049577	soliloquist
+That's where I work	Çalıştığım yer bu	trade	3593979	CK	4075086	duran
+The bank doesn't open for another hour	Banka bir saat daha açılmayacak	trade	3396616	CK	4168060	duran
+The bank is closed	Banka kapalı	trade	3422326	CK	3633015	duran
+The bank is open	Banka açık	trade	4501291	CK	4707410	duran
+The bank robbers were wearing masks	Banka soyguncuları maske takıyorlardı	trade	2539684	CK	3453044	deyta
+The bank vetoed my student loan application	Banka öğrenci kredi talebimi veto etti	trade	682318	Source_VOA	1088628	duran
+The bank was run by private citizens	Banka özel vatandaşlar tarafından çalıştırıldı	trade	807299	Source_VOA	5571364	duran
+The biggest concern is cost	En büyük endişe maliyet	trade	4665731	CK	4850355	dursun
+The boss canceled the meeting	Patron toplantıyı iptal etti	trade	8086772	CK	8139812	soliloquist
+The company abandoned that project	Şirket o projeden vazgeçti	trade	22393	CK	1657416	duran
+The company cancelled the meeting	Şirket toplantıyı iptal etti	trade	680468	Source_VOA	1641157	duran
+The company continued to grow	Şirket büyümeye devam etti	trade	4665278	CK	4747275	deyta
+The company deals in various goods	Şirket çeşitli malların ticaretini yapar	trade	59991	CK	1657418	duran
+The company has changed hands three times	Şirket üç kez el değiştirdi	trade	49087	CK	1810981	duran
+The company is in financial trouble	Şirket mali sıkıntıda	trade	682244	Source_VOA	1680538	duran
+The company is losing money	Şirket para kaybediyor	trade	68507	CK	1327537	duran
+The company manufactures electrical goods	Şirket elektrikli eşya üretiyor	trade	49046	CM	3586286	deyta
+The company published a new magazine	Şirket yeni bir dergi yayınladı	trade	49063	CK	4179511	vvv123
+The company stopped losing money	Şirket para kaybetmeyi durdurdu	trade	68506	CK	1619029	duran
+The company's failed	Şirket başarısız oldu	trade	2268064	_undertoad	5724524	duran
+The conference ended two hours ago	Konferans iki saat önce bitti	trade	1430998	Eldad	4836478	deyta
+The conference ended yesterday	Konferans dün sona erdi	trade	5448584	mailohilohi	5446191	deyta
+The conference ends tomorrow	Konferans yarın sona eriyor	trade	5358578	CK	5358980	deyta
+The conference is going to end today	Konferans bugün sona erecek	trade	5448582	mailohilohi	5498129	duran
+The conference room was silent	Konferans odası sessizdi	trade	5729872	CM	6028713	deyta
+The conference takes place annually	Konferans yıllık olarak gerçekleşir	trade	49165	CK	1680545	duran
+The conference was not a complete success	Konferans tam bir başarı değildi	trade	807455	Source_VOA	1810982	duran
+The conference will end tomorrow	Konferans yarın sona erecek	trade	405731	CM	4639799	duran
+The contract lasts three years	Sözleşme üç yıl sürüyor	trade	5729871	CM	6028714	deyta
+The contract was signed	Sözleşme imzalandı	trade	2047559	halfb1t	4553529	duran
+The contract will expire soon	Sözleşme yakında sona erecek	trade	2442561	jgauthier	5389318	deyta
+The cost of car ownership is increasing	Araba sahibi olmanın maliyeti artıyor	trade	10162275	ddnktr	10162658	soliloquist
+The cost of living has risen	Yaşamanın maliyeti yükseldi	trade	442110	CK	1364380	duran
+The cost of living here is astronomical	Burada yaşam maliyeti astronomiktir	trade	6040483	mailohilohi	6042372	deyta
+The cost of living is rising	Yaşamanın maliyeti artıyor	trade	2492880	sharptoothed	2694576	duran
+The customer is not always right	Müşteri her zaman haklı değil	trade	5516595	Akenaseryan	5519280	duran
+The customer service is excellent	Müşteri servisi mükemmel	trade	5410385	CK	5410991	deyta
+The customers are complaining about the service	Müşteriler hizmet hakkında şikayet ediyorlar	trade	1395460	CM	5302192	deyta
+The customers are happy	Müşteriler mutlu	trade	4121198	Hybrid	4123370	duran
+The door of the office is yellow	Büronun kapısı sarı renklidir	trade	397029	CM	8248235	deyta
+The employees are all unionized	Tüm çalışanlar sendikalıdırlar	trade	3559022	Hybrid	5252804	deyta
+The farmer employed five new workers	Çiftçi beş yeni işçiyi işe aldı	trade	44529	CK	1710654	duran
+The file cabinet drawers are open	Dosya dolabı çekmeceleri açıktır	trade	34420	CK	1456613	duran
+The front brakes don't work	Ön frenler çalışmıyor	trade	2276879	CK	4697546	duran
+The government makes us pay tax	Hükümet bize vergi ödetir	trade	271476	CK	1421163	duran
+The hard work begins now	Zor iş şimdi başlıyor	trade	4666438	CK	4858257	deyta
+The information is very important to us	Bu bilgi bizim için çok önemlidir	trade	46186	CM	3246803	deyta
+The initial report was wrong	İlk rapor yanlıştı	trade	5735000	CM	6022613	deyta
+The job is half done	İş yarım yapıldı	trade	245360	CK	1265639	duran
+The job offer still stands	İş teklifi hâlâ duruyor	trade	68356	CK	1311206	duran
+The job was really tough	İş gerçekten zordu	trade	4494258	CK	4767279	deyta
+The job will be completed before tomorrow	İş yarından önce tamamlanacak	trade	2765441	arnxy20	5368893	deyta
+The letter is for me	Mektup benim için	trade	46758	CK	1264310	duran
+The letter was addressed to me	Mektup bana yazılmıştı	trade	2268371	_undertoad	5615108	deyta
+The letter was wrongly addressed	Mektuba yanlış adres yazılmıştı	trade	46761	CK	1619302	duran
+The letter will be mailed tomorrow	Mektup yarın postalanacak	trade	46752	CK	1657468	duran
+The manager approved our plan	Yönetici planımızı onayladı	trade	246288	CK	1537715	duran
+The manager of the team quit suddenly	Takım yöneticisi aniden istifa etti	trade	50263	CK	1728126	duran
+The manager stood at the door	Yönetici kapıda durdu	trade	246289	CK	1538298	duran
+The meeting begins at three	Toplantı üçte başlar	trade	22443	CK	1324931	duran
+The meeting continued late into the night	Toplantı gece geç saatlere kadar sürdü	trade	2841060	CK	2841104	duran
+The meeting didn't last long	Toplantı uzun sürmedi	trade	4889946	CK	4890224	tulin
+The meeting ended earlier than usual	Toplantı her zamankinden daha erken sona erdi	trade	22503	CK	1710763	duran
+The meeting ended on an optimistic note	Toplantı iyimser bir notla sona erdi	trade	22496	CK	1765914	duran
+The meeting ended thirty minutes ago	Toplantı otuz dakika önce bitti	trade	6823650	CK	6825471	deyta
+The meeting ended three hours ago	Toplantı üç saat önce sona erdi	trade	6844917	CK	6847275	duran
+The meeting finished at nine	Toplantı saat dokuzda bitti	trade	22571	sacredceltic	3167049	deyta
+The meeting has been postponed	Toplantı ertelendi	trade	4501016	CK	5320464	deyta
+The meeting has been postponed until tomorrow	Toplantı yarına kadar ertelendi	trade	3455731	CK	3625688	duran
+The meeting hasn't started yet	Toplantı henüz başlamadı	trade	3636173	CK	3677778	duran
+The meeting is about to start	Toplantı başlamak üzere	trade	6812354	CK	3035843	duran
+The meeting is almost over	Toplantı neredeyse bitmek üzere	trade	3752309	cromwellt	3533326	vvv123
+The meeting is held annually	Toplantı yıllık olarak düzenlenmektedir	trade	49176	CK	4928715	duran
+The meeting is held twice a month	Toplantı ayda iki kez yapılır	trade	22437	CK	1641199	duran
+The meeting is obviously over	Toplantı açıkça bitti	trade	5732015	CM	6024048	deyta
+The meeting is over	Toplantı bitti	trade	2647596	CK	1278398	duran
+The meeting isn't going to be rescheduled	Toplantı yeniden planlanmayacak	trade	2877886	CK	3059853	duran
+The meeting isn't over	Toplantı bitmedi	trade	5355709	CK	5356626	duran
+The meeting lasted about three hours	Toplantı yaklaşık üç saat sürdü	trade	5070079	CK	5070228	duran
+The meeting lasted thirty minutes	Toplantı otuz dakika sürdü	trade	5409508	CK	5410136	duran
+The meeting lasted two hours	Toplantı iki saat sürdü	trade	22445	CK	1344240	duran
+The meeting quickly became heated	Toplantı hızla ısındı	trade	5725934	CM	6039944	deyta
+The meeting room is downstairs	Toplantı odası alt katta	trade	22470	CK	4591379	duran
+The meeting started over an hour ago	Toplantı bir saat önce başladı	trade	4017299	CK	4245365	duran
+The meeting started thirty minutes ago	Toplantı otuz dakika önce başladı	trade	5374935	CK	5375286	duran
+The meeting took place last month	Toplantı geçen ay yapıldı	trade	7060986	AlanF_US	4122269	duran
+The meeting took place last week	Toplantı geçen hafta yapıldı	trade	49145	CK	1620107	duran
+The meeting took place yesterday	Toplantı dün yapıldı	trade	22567	CK	1620109	duran
+The meeting was almost over	Toplantı neredeyse bitmişti	trade	1492030	CK	2083279	freefighter
+The meeting was awfully long	Toplantı son derece uzundu	trade	5825348	CK	3884070	duran
+The meeting was cancelled	Toplantı iptal edildi	trade	3272363	CM	1282836	duran
+The meeting was closed	Toplantı kapatıldı	trade	320195	CK	1276283	duran
+The meeting was held here	Toplantı burada yapıldı	trade	22502	CK	1293248	duran
+The meeting was long today	Toplantı bugün uzundu	trade	4500734	CK	4761424	deyta
+The meeting was this afternoon	Toplantı bu öğleden sonraydı	trade	3826929	CK	3839780	duran
+The meeting was three hours	Toplantı üç saat sürdü	trade	6352866	CK	6398503	duran
+The meeting was very long	Toplantı çok uzundu	trade	5825349	CK	5831364	duran
+The meeting was well attended	Toplantıya katılım iyiydi	trade	22574	CK	1538306	duran
+The meeting went pretty well	Toplantı oldukça iyi gitti	trade	5734986	CK	6022624	deyta
+The meeting went really well	Toplantı gerçekten iyi gitti	trade	5734973	CM	6022626	deyta
+The meeting went well	Toplantı iyi gitti	trade	4499030	CK	4713564	duran
+The meeting will be held next month	Toplantı gelecek ay düzenlenecek	trade	22476	CK	5880150	duran
+The meeting will be held tomorrow	Toplantı yarın yapılacak	trade	22479	CK	1641201	duran
+The meeting will end tomorrow	Toplantı yarın bitecek	trade	1137006	soj4l	4068930	duran
+The meeting will take place tomorrow	Toplantı yarın olacak	trade	49150	CK	3577636	maydoo
+The meeting won't last very long	Toplantı çok uzun sürmeyecek	trade	7123517	CK	7124635	tulin
+The meeting's going to start soon	Toplantı yakında başlayacak	trade	6698841	CK	6783491	deyta
+The meetings are over	Toplantılar bitti	trade	5748153	CM	5959461	deyta
+The money belongs to the company	Para şirkete aittir	trade	48644	CK	1427580	duran
+The movie industry became a big business	Film sanayi büyük bir iş haline geldi	trade	807429	Source_VOA	1783685	duran
+The new product's sales exceeded expectations	Yeni ürünün satışları beklentileri aştı	trade	3773367	Hybrid	4464249	duran
+The office is dark	Ofis karanlık	trade	3424189	CK	3632925	duran
+The office seems very busy today	Büro bugün çok yoğun gibi görünüyor	trade	2046849	CK	3535719	deyta
+The package was delivered on time	Paket zamanında teslim edildi	trade	12065575	ddnktr	12066601	deyta
+The package was delivered yesterday	Paket dün teslim edildi	trade	44048	CK	1680730	duran
+The pay is based on sales	Maaş satışlara dayanmaktadır	trade	2658395	WestofEden	4481983	duran
+The peace treaty will be signed tomorrow	Barış antlaşması yarın imzalanacak	trade	1488187	arnxy20	4448353	duran
+The phone doesn't work right now	Telefon şu anda çalışmıyor	trade	453202	CM	5314834	deyta
+The plan won't work	Plan işe yaramayacak	trade	2280418	CK	2497700	duran
+The post office is down the street	Postane caddenin aşağısındadır	trade	324545	CK	1219763	duran
+The post office is within walking distance	Postane yürüme mesafesindedir	trade	6527788	CK	6569494	duran
+The post office isn't far from here	Postane buradan uzak değil	trade	6436388	CK	6459792	duran
+The price depends on the size	Fiyat boyuta bağlıdır	trade	276969	Wolf	5227956	duran
+The price hasn't changed in years	Fiyat yıllardır değişmedi	trade	4664472	CK	4749076	deyta
+The price includes tax	Vergi fiyata dahildir	trade	45249	CK	1273232	duran
+The price includes the consumption tax	Fiyata tüketim vergisi dahil	trade	276957	CK	1749530	duran
+The price is going up	Fiyat yükseliyor	trade	1349965	sacredceltic	2137474	duran
+The price is high	Fiyat yüksek	trade	3538197	Hybrid	4707441	duran
+The price is right	Fiyat doğru	trade	1520825	Spamster	2050882	duran
+The price is too high	Fiyat çok yüksek	trade	462882	lukaszpp	2137475	duran
+The price is up to you	Fiyat sana kalmış	trade	276961	CK	1274608	duran
+The price is very high	Fiyatı çok yüksek	trade	3147933	CK	3376551	User20656
+The price isn't important	Fiyat önemli değil	trade	664046	bluepie88	4627963	duran
+The price of coffee went down	Kahvenin fiyatı düştü	trade	2199377	ellasevia	3926703	duran
+The price of eggs is going up	Yumurtaların fiyatı yükseliyor	trade	325217	CK	1453031	duran
+The price of everything increased	Her şeyin fiyatı arttı	trade	807197	Source_VOA	1641232	duran
+The price of gas is rising	Benzin fiyatı yükseliyor	trade	620115	ulyssemc1	3052350	User20656
+The price of gold fluctuates daily	Altın fiyatı günlük olarak dalgalanır	trade	18609	CK	1657521	duran
+The price of oil is going up	Petrol fiyatı yükseliyor	trade	272247	CK	1511815	duran
+The price of oil went down	Petrol fiyatı düştü	trade	5346496	Hybrid	5355622	duran
+The price of oil went up	Petrol fiyatı yükseldi	trade	5346495	Hybrid	5355628	duran
+The price of these supplies quickly increased	Bu malzemelerin fiyatı hızla arttı	trade	804287	Source_VOA	1156580	duran
+The price of this camera is exorbitant	Bu kameranın fiyatı çok fazla	trade	1124678	kedge	5875409	duran
+The price reflects the demand	Fiyat talebi yansıtır	trade	24420	CK	4956951	duran
+The price rose	Fiyat yükseldi	trade	319908	CM	1475267	duran
+The price tag is high	Fiyat etiketi yüksek	trade	5748147	CM	5889559	duran
+The price will increase	Fiyat artacak	trade	11098378	ddnktr	11100171	janTuki
+The product carries a high price tag	Ürün yüksek bir fiyat etiketi taşımaktadır	trade	45895	CK	1710820	duran
+The project is now in progress	Proje şimdi devam ediyor	trade	49943	CK	1383161	duran
+The project is still ongoing	Proje hala devam ediyor	trade	5734960	CM	6022642	deyta
+The project is taking shape	Proje şekil alıyor	trade	48526	CK	2889214	Gulo_Luscus
+The project isn't going well	Proje iyi gitmiyor	trade	3734345	CK	3035828	duran
+The project was a great success	Proje büyük bir başarıydı	trade	809211	CM	3971830	duran
+The purchase was perfectly legal	Satın alma mükemmel bir şekilde yasaldı	trade	5726211	CM	5877570	duran
+The radio doesn't work	Radyo çalışmıyor	trade	29785	CK	1272615	duran
+The report cannot be true	Rapor doğru olamaz	trade	44039	CM	5353516	deyta
+The report has been rewritten	Raporda yeniden yazıldı	trade	3325879	CK	4192293	deyta
+The report has not been confirmed yet	Rapor henüz doğrulanmadı	trade	44031	CK	1728801	duran
+The report is not quite finished	Rapor tamamen bitmiş değil	trade	3732309	CK	3782679	duran
+The report may be exaggerated	Rapor abartılmış olabilir	trade	3721704	CM	5547306	deyta
+The report on the meeting is ready	Toplantı ile ilgili rapor hazır	trade	2163171	Source_VOA	3991916	duran
+The report turned out to be false	Raporun yanlış olduğu ortaya çıktı	trade	44044	CM	5547654	duran
+The service is excellent in this hotel	Bu oteldeki hizmet mükemmeldir	trade	3260128	CM	3278331	deyta
+The store opens for business tomorrow	Mağaza yarın iş için açılıyor	trade	44857	CM	4674833	duran
+The telephone doesn't work	Telefon çalışmıyor	trade	279250	CK	1316406	duran
+The television doesn't work	Televizyon çalışmıyor	trade	39262	CK	1260167	duran
+The treaty was signed	Antlaşma imzalandı	trade	805467	Source_VOA	1053763	duran
+The two companies plan to unite	İki şirket birleşmeyi planlıyor	trade	72860	CK	1067523	duran
+The two sides signed a peace treaty	Iki taraf bir barış antlaşması imzaladı	trade	805472	Source_VOA	1053769	duran
+The windows were replaced in our house	Bizim evimizin pencereleri yenisiyle değiştirildi	trade	9945576	ddnktr	9945627	SSibelty
+The work begins to get more difficult	İş gittikçe zorlaşmaya başlar	trade	245291	CM	1729118	duran
+The work is done	İş yapılmıştır	trade	47629	CK	1253503	duran
+The work must be completed by tomorrow	İş yarına kadar tamamlanmalı	trade	374490	CK	2424236	duran
+The workers tried to form a union	İşçiler bir sendika kurmaya çalıştı	trade	8130965	Hybrid	8431925	soliloquist
+There is a meeting tomorrow	Yarın bir toplantı var	trade	4505825	Joseph	4639861	duran
+There's a bank across from the hotel	Otelin karşısında bir banka var	trade	2322932	erikspen	4528541	duran
+There's a bank opposite the station	İstasyonun karşısında bir banka var	trade	5967740	JanoInstruisto	5967907	duran
+There's a letter for you	Senin için bir mektup var	trade	5815864	Hybrid	5816129	deyta
+There's a lot of work to do	Yapacak çok iş var	trade	2454254	Hybrid	3349836	deyta
+There's a lot work to do today	Bugün yapılacak çok iş var	trade	3737167	CK	3748819	duran
+There's a party after work	İşten sonra bir parti var	trade	680102	Source_VOA	1323195	duran
+There's a small price to pay	Ödenecek küçük bir fiyat var	trade	3729605	CM	5413943	deyta
+There's an extra charge for breakfast	Kahvaltı için ekstra bir ücret var	trade	2268722	_undertoad	5976084	duran
+There's just one problem with this arrangement	Bu düzenlemede sadece bir sorun var	trade	2662743	CK	6955611	duran
+There's no entrance fee	Giriş ücreti yok	trade	4902826	CK	4676233	duran
+There's no new information yet	Henüz yeni bilgi yok	trade	3264740	CK	3274948	duran
+There's no student discount	Öğrenci indirimi yok	trade	5092316	CK	5094686	duran
+There's not a chance that that'll work	Onun işe yarayacağı konusunda bir ihtimal yok	trade	4011871	CK	5449244	duran
+There's nothing new to report	Rapor edecek yeni bir şey yok	trade	3736758	CK	3751034	duran
+There's only one copy of this document	Bu belgenin yalnızca bir kopyası var	trade	4084379	CK	4101431	duran
+There's plenty of work there	Orada bol miktarda iş var	trade	5734721	CM	5734885	duran
+There's still work to be done	Hâlâ yapılacak iş var	trade	4016301	CK	4249525	duran
+There's work to be done here	Burada yapılması gereken bir iş var	trade	9035836	CK	9036713	soliloquist
+There's work to do	Yapılacak iş var	trade	6667048	CK	4249524	duran
+There's work to do here	Burada yapılacak iş var	trade	4015483	CK	4289067	duran
+This is a big company	Bu büyük bir şirket	trade	12069211	CK	12069266	deyta
+This is a big project	Bu büyük bir proje	trade	5009672	CK	5010055	duran
+This is a company car	Bu bir şirket arabası	trade	3183594	CK	4487666	maydoo
+This is a company town	Bu bir şirket kentidir	trade	3183595	CK	5421116	deyta
+This is a good job	Bu güzel bir iş	trade	3393034	CK	4172173	duran
+This is a government project	Bu bir devlet projesi	trade	4921435	CK	4927847	duran
+This is a hard job	Bu zor bir iş	trade	5471364	CK	5056224	duran
+This is a really important job	Bu gerçekten önemli bir iş	trade	10800203	Danika_Dakika	3503695	maydoo
+This is a rental car	Bu bir kiralık araba	trade	1229249	Eldad	2100661	duran
+This is a very important meeting	Bu çok önemli bir toplantıdır	trade	55874	CK	1621471	duran
+This is an important letter	Bu önemli bir mektuptur	trade	55533	CK	1326459	duran
+This is an old letter	Bu eski bir mektup	trade	3694330	CK	3783808	duran
+This is my business address	Bu benim iş adresim	trade	56209	CK	684303	deyta
+This is my dream job	Bu benim hayalimdeki iş	trade	1664291	Spamster	2102435	duran
+This is my favorite project	Bu benim en sevdiğim proje	trade	433393	kazuya00	4978074	duran
+This is my last project	Bu benim son projem	trade	3821344	CK	3895304	duran
+This is my office	Bu benim ofisim	trade	430158	witbrock	2036861	duran
+This is my project	Bu benim projem	trade	2648005	CK	2791046	Gulo_Luscus
+This is the last order	Bu son sipariş	trade	54370	CM	1035368	duran
+This is useful information	Bu yararlı bir bilgidir	trade	4747565	CK	4747936	deyta
+This is where I work	Bu çalıştığım yer	trade	2647049	CK	4587748	duran
+This is why I quit the job	İşi bırakmamın nedeni budur	trade	62363	CK	1310913	duran
+Try to work together	Birlikte çalışmaya çalış	trade	3819501	CK	3932999	duran
+Wait for me in my office	Beni büromda bekleyin	trade	5836303	OsoHombre	5836540	deyta
+Wait for me in the meeting room	Beni toplantı odasında bekle	trade	1650570	Amastan	1981531	duran
+Wait in my office	Ofisimde bekle	trade	2648275	CK	2791089	Gulo_Luscus
+Was my letter sent	Benim mektup gönderildi mi	trade	5146800	CarpeLanam	5148011	duran
+Was the bank closed	Banka kapalı mıydı	trade	3825701	CK	3856665	duran
+We all have a price	Hepimizin bir fiyatı var	trade	3722129	CM	4366347	duran
+We all have to pay taxes	Hepimiz vergi ödemek zorundayız	trade	3820378	CK	3901006	duran
+We all know it won't work	Onun işe yaramayacağını hepimiz biliyoruz	trade	5462198	CK	5462236	duran
+We all made preparation for the meeting	Hepimiz toplantı için hazırlandık	trade	248335	CM	1768409	duran
+We all missed the meeting	Hepimiz toplantıyı kaçırdık	trade	2544500	CK	4333914	duran
+We all need to work together	Hepimizin birlikte çalışması gerekir	trade	1617186	Spamster	4825357	deyta
+We all work	Hepimiz çalışıyoruz	trade	2241014	CK	2591208	duran
+We appreciate your hard work	Senin sıkı çalışmanı takdir ediyoruz	trade	262637	CK	1357772	duran
+We are doing business with many countries	Birçok ülke ile iş yapıyoruz	trade	249611	CK	1705227	freefighter
+We are having a meeting	Bir toplantı yapıyoruz	trade	22424	CK	1277204	duran
+We both have to go to work	İkimizin de işe gitmesi gerekiyor	trade	4398491	CK	4400807	Gulo_Luscus
+We can make this work	Bu işi yapabiliriz	trade	3109587	CK	4279179	duran
+We can order a pizza	Bir pizza sipariş edebiliriz	trade	3312859	CK	4214908	duran
+We can pay cash	Nakit ödeyebiliriz	trade	4397517	CK	4400798	Gulo_Luscus
+We can work on it	Onun üzerinde çalışabiliriz	trade	4999992	CK	5002931	duran
+We can work on it at lunch	Öğle yemeğinde onun üzerinde çalışabiliriz	trade	3724152	CM	6168476	duran
+We can't offer you a higher salary	Sana daha yüksek bir maaş öneremeyiz	trade	1954659	CK	4111288	deyta
+We can't offer you any money	Size herhangi bir para teklif edemeyiz	trade	1954660	CK	4912741	duran
+We can't work under these conditions	Bu şartlarda çalışamayız	trade	1955140	CK	3153131	deyta
+We can't work without electricity	Elektrik olmadan çalışamayız	trade	4131049	dan1ruusianspanish	4181408	duran
+We closed the office early today	Bugün ofisi erken kapattık	trade	4664527	CK	4749044	deyta
+We continued negotiations with the company	Şirket ile görüşmelere devam ettik	trade	248072	CK	1842559	duran
+We could order a pizza or something	Bir pizza falan sipariş edebiliriz	trade	5675343	Hybrid	5678823	duran
+We delayed the meeting for a week	Toplantıyı bir haftalığına erteledik	trade	248493	CK	1645126	duran
+We didn't have any customers today	Bugün hiç müşterimiz yoktu	trade	4108358	CK	4108913	tornado
+We don't have a reservation	Bizim bir rezervasyonumuz yok	trade	3256329	CM	5260937	deyta
+We don't have enough information	Yeterli bilgimiz yok	trade	4890818	CK	4892430	tornado
+We finished the work	İşi bitirdik	trade	2269074	_undertoad	3567762	maydoo
+We got a good price for that	Bizim bunun için iyi bir fiyatımız var	trade	42450	CK	1344877	duran
+We got an interesting piece of information	İlginç bir bilgiye sahibiz	trade	23041	CK	1842580	duran
+We had to make other arrangements	Diğer düzenlemeleri yapmak zorunda kaldık	trade	3109472	CK	3962441	duran
+We have a contract	Bizim bir sözleşmemiz var	trade	2548512	CK	4547018	duran
+We have a meeting	Bir toplantımız var	trade	2548941	CK	4467316	deyta
+We have a meeting this afternoon	Bu öğleden sonra bir toplantımız var	trade	6823888	CK	6825260	deyta
+We have a meeting to get to	Gidecek bir toplantımız var	trade	3312406	CK	4216643	duran
+We have a meeting today	Bugün bir toplantımız var	trade	6824085	CK	6824679	deyta
+We have a meeting tomorrow	Yarın bir toplantı yapacağız	trade	6265713	CK	6332270	duran
+We have a really loyal customer base	Gerçekten sadık bir müşteri tabanımız var	trade	5725502	CM	6057637	deyta
+We have a reservation	Bir rezervasyonumuz var	trade	2546908	CK	4539647	duran
+We have a right to work here	Burada çalışma hakkına sahibiz	trade	5518718	CK	5518992	duran
+We have a signed agreement	İmzalı bir anlaşmamız var	trade	2543923	CK	4815581	duran
+We have a tremendous cash flow problem	Müthiş bir nakit akışı problemimiz var	trade	5725369	CM	6061627	deyta
+We have all the information we need	İhtiyacımız olan tüm bilgiye sahibiz	trade	2641411	CK	4730960	duran
+We have equipped our office with computers	Ofisimizi bilgisayarlarla donattık	trade	245463	CK	1842592	duran
+We have finished the work for today	Bugün için işi bitirdik	trade	242567	CK	1688449	duran
+We have more information now	Artık daha fazla bilgiye sahibiz	trade	5734625	CM	5735454	duran
+We have no alternative but to work	Çalışmaktan başka alternatifimiz yok	trade	280196	CK	1662242	duran
+We have no more information	Daha fazla bilgimiz yok	trade	2643478	CK	4706030	duran
+We have thirty employees	Bizim otuz tane çalışanımız var	trade	2545079	CK	4176015	deyta
+We have three documents in the file	Dosyada üç belgemiz var	trade	680731	Source_VOA	1688455	duran
+We have to do a better job	Daha iyi bir iş yapmak zorundayız	trade	5509424	CK	5509526	duran
+We have to find rules that work	İşe yarayan kuralları bulmak zorundayız	trade	1534665	Dejo	5522400	duran
+We have to get back to work	İşe geri dönmek zorundayız	trade	3818479	CK	3976253	duran
+We have to get to work	İşe gitmek zorundayız	trade	3818474	CK	3976290	duran
+We have to pay taxes	Vergileri ödemek zorundayız	trade	5008978	CK	4482451	duran
+We have to work faster	Daha hızlı çalışmak zorundayız	trade	1979907	CM	4465136	deyta
+We have to work now	Şimdi çalışmak zorundayız	trade	3178403	CK	3459468	deyta
+We haven't yet done the work	Henüz işi yapmadık	trade	5734612	CM	5735471	duran
+We hope to do a good job	İyi bir iş yapmayı umuyoruz	trade	5786081	CK	5786630	duran
+We knew we had to work hard	Çok çalışmak zorunda olduğumuzu biliyorduk	trade	5514126	CK	5514162	duran
+We may have a meeting tomorrow afternoon	Yarın öğleden sonra bir toplantımız olabilir	trade	3171048	CK	4675590	duran
+We may have to work late today	Bugün geç saatlere kadar çalışmak zorunda kalabiliriz	trade	3171047	CK	4388795	duran
+We must finish this job tonight	Bu gece bu işi bitirmeliyiz	trade	2649750	sharptoothed	2693112	Gulo_Luscus
+We must keep the customers satisfied	Müşterileri hoşnut tutmalıyız	trade	64673	CK	1716280	duran
+We must learn to work together	Birlikte çalışmayı öğrenmeliyiz	trade	2982776	Hybrid	3070610	duran
+We must pay the tax	Vergiyi ödemeliyiz	trade	248959	CK	476705	deyta
+We must work together	Birlikte çalışmalıyız	trade	3178397	CK	3315937	deyta
+We need a bigger office	Daha büyük bir ofise ihtiyacımız var	trade	8043589	CK	8226029	tulin
+We need accurate information	Doğru bilgiye ihtiyacımız var	trade	2953714	CK	2997663	duran
+We need information	Bilgiye ihtiyacımız var	trade	2241416	CK	2590465	duran
+We need more information	Daha fazla bilgiye ihtiyacımız var	trade	2644732	CK	2726506	Gulo_Luscus
+We need people to work with us	İnsanların bizimle çalışmasına ihtiyacımız var	trade	5539027	CK	5539071	duran
+We need some more information	Bizim biraz daha bilgiye ihtiyacımız var	trade	5531617	CK	5531707	duran
+We need that report by tomorrow	Yarına kadar o rapora ihtiyacımız var	trade	1564428	CM	4070026	duran
+We need this report by tomorrow	Yarına kadar bu rapora ihtiyacımız var	trade	680462	Source_VOA	862022	duran
+We need to cancel the meeting	Toplantıyı iptal etmemiz gerekiyor	trade	4707808	AlanF_US	4708007	tornado
+We need to do a better job	Daha iyi bir iş yapmamız gerekiyor	trade	5510728	CK	5510808	duran
+We need to do this report again	Bu raporu yeniden yapmalıyız	trade	680108	Source_VOA	1586117	duran
+We need to finish the job	İşi bitirmemiz gerek	trade	1474835	Spamster	4518721	deyta
+We need to go to the bank	Bankaya gitmemiz gerekiyor	trade	2953728	CK	2959717	Gulo_Luscus
+We need to keep taxes low	Vergileri düşük tutmamız gerek	trade	5738711	CM	6003293	deyta
+We need to learn to work together	Birlikte çalışmayı öğrenmemiz gerek	trade	2060534	CK	4706536	duran
+We need to pay our bill	Faturamızı ödemeliyiz	trade	9999637	CK	10007408	SSibelty
+We need to start making arrangements	Düzenlemeler yapmaya başlamalıyız	trade	5725493	CM	5978638	duran
+We need to take this into account	Bunu hesaba katmamız lazım	trade	3731420	CM	8104885	soliloquist
+We need to work as a team	Bir takım olarak çalışmamız gerekiyor	trade	4121160	Hybrid	4123417	duran
+We need to work now	Artık çalışmamız gerekiyor	trade	3178402	CK	4818644	duran
+We need to work together	Birlikte çalışmamız gerek	trade	2915186	Hybrid	2916042	deyta
+We need you back in the office	Ofiste yine sana ihtiyacımız var	trade	5539110	CK	5539431	duran
+We needed information	Bizim bilgiye ihtiyacımız var	trade	2241428	CK	4519268	duran
+We only had three customers today	Bugün sadece üç müşterimiz vardı	trade	6347674	CK	6390425	duran
+We paid a fair price for it	Bunu için makul bir fiyat ödedik	trade	3147891	CK	4364546	duran
+We pay a lot of bills	Bir sürü fatura ödüyoruz	trade	5747937	CM	5863198	duran
+We should all work together	Hepimiz birlikte çalışmalıyız	trade	4846673	CK	4851377	duran
+We should collaborate on the project	Proje üzerinde işbirliği yapmalıyız	trade	1488323	marco87	4632736	duran
+We should get back to work	İşe geri dönmeliyiz	trade	3312598	CK	3942652	duran
+We should get more information	Biraz daha bilgi almalıyız	trade	3312995	CK	4212233	duran
+We should get ready for work	İş için hazırlanmalıyız	trade	1893733	CK	4632781	duran
+We should order a pizza	Bir pizza sipariş etmemiz gerekir	trade	6035800	mailohilohi	6036438	deyta
+We should work faster	Daha hızlı çalışmalıyız	trade	1979799	AryKiss	4632354	duran
+We still have some unfinished business	Hâlâ biraz bitirilmemiş işimiz var	trade	4016818	CK	4247028	duran
+We still have unfinished business	Bizim hâlâ bitmemiş işimiz var	trade	4905032	CK	4906659	duran
+We succeeded in finishing the project	Projeyi bitirmeyi başardık	trade	682101	Source_VOA	1732595	duran
+We think this will work well	Bunun iyi çalışacağını düşünüyoruz	trade	5521405	CK	5521629	duran
+We thought we did a good job	İyi bir iş yaptığımızı düşündük	trade	5521407	CK	5521626	duran
+We value our customers	Müşterilerimize değer veriyoruz	trade	1519111	Spamster	1519112	animyrch
+We want information	Bilgi istiyoruz	trade	2241469	CK	2589108	duran
+We want to offer you the job	Size iş teklif etmek istiyoruz	trade	5521444	CK	5521613	duran
+We were all in that meeting together	Hepimiz o toplantıda beraberdik	trade	3726493	CM	4760968	maydoo
+We were all present at the meeting	Hepimiz toplantıda mevcuttuk	trade	248313	CK	1662395	duran
+We were working hard on the project	Bu proje üzerinde çok çalışıyorduk	trade	2797204	CM	4760960	maydoo
+We weren't given much information	Bize çok bilgi verilmedi	trade	3153832	CK	3962402	duran
+We work from dawn until dusk	Sabahtan akşama kadar çalışırız	trade	1633227	GeeZ	3943409	duran
+We work in a factory	Bir fabrikada çalışırız	trade	2650907	CK	2652366	Gulo_Luscus
+We work to earn money	Para kazanmak için çalışırız	trade	1454083	LittleBoy	2143784	duran
+We work together	Birlikte çalışıyoruz	trade	1893672	CK	2024295	duran
+We work well together	Birlikte iyi çalışırız	trade	1893671	CK	2143786	duran
+We work with what we have	Sahip olduğumuz şeyle çalışıyoruz	trade	5738576	CM	6003387	deyta
+We wrote the report together	Birlikte raporu yazdık	trade	3819489	CK	3933007	duran
+We'll all work together	Hepimiz birlikte çalışacağız	trade	3312013	CK	4218503	duran
+We'll continue to work on that	Bunun üzerinde çalışmaya devam edeceğiz	trade	5849710	CK	5849916	duran
+We'll debate this subject at the meeting	Bu konuyu toplantıda tartışacağız	trade	7791882	CK	1704921	freefighter
+We'll get the job done	İşi yaptıracağız	trade	3312232	CK	4217101	duran
+We'll have to postpone the meeting	Toplantıyı ertelemek zorunda kalacağız	trade	4921914	CK	4926724	duran
+We'll have to work hard on that	Onun üzerinde çok çalışmak zorunda kalacağız	trade	5726682	CM	6036620	deyta
+We'll have to work on that	Onun üzerinde çalışmak zorunda kalacağız	trade	3312041	CK	4218428	duran
+We'll have to work together on that	Bu konuda birlikte çalışmamız gerekecek	trade	9466955	Nylez	9467343	soliloquist
+We'll order a pizza	Bir pizza sipariş edeceğiz	trade	3312080	CK	4217960	duran
+We'll reconfirm your reservation for you	Sizin için rezervasyonunuzu yeniden onaylayacağız	trade	1225406	CK	1790310	duran
+We'll set up a meeting	Bir toplantı düzenleyeceğiz	trade	3312124	CK	4217342	duran
+We'll talk business later	İşi daha sonra konuşacağız	trade	3181396	CK	4609929	duran
+We'll talk in my office	Büromda konuşalım	trade	3181228	CK	3430530	deyta
+We'll work hard	Çok çalışacağız	trade	2241642	CK	2588890	duran
+We'll work on that	Onun üzerinde çalışacağız	trade	2548498	CK	2030181	duran
+We'll work on that first	Önce onun üzerinde çalışacağız	trade	2545076	CK	4331928	duran
+We'll work on this tomorrow	Yarın bunun üzerinde çalışırız	trade	2543295	CK	3624834	deyta
+We'll work the problem out	Sorunu çözeceğiz	trade	2663447	CK	3247111	duran
+We'll work together	Birlikte çalışacağız	trade	2241643	CK	2588889	duran
+We'll work tomorrow	Yarın çalışacağız	trade	2241644	CK	2588887	duran
+Welcome to our new office	Yeni ofisimize hoş geldin	trade	12063952	CK	12067653	deyta
+Welcome to the office	Ofise hoş geldiniz	trade	12091537	CK	12092307	deyta
+Welcome to the project	Projeye hoş geldiniz	trade	12086090	CK	12087890	deyta
+Were my letters sent	Mektuplarım gönderildi mi	trade	5146799	CarpeLanam	5147418	duran
+Were there any customers	Herhangi bir müşteri var mıydı	trade	5744188	CM	5772679	duran
+Were there any other customers	Herhangi başka müşteriler var mıydı	trade	5729616	CM	5819455	deyta
+Were you on time for work today	Bugün işe zamanında vardın mı	trade	242410	CK	1416281	duran
+What are the company's strengths and weaknesses	Şirketin güçlü yanları ve zayıf yanları nelerdir	trade	4502370	CK	4528170	duran
+What are you doing after work	İşten sonra ne yapıyorsun	trade	4011883	CK	4032467	deyta
+What are you doing in my office	Büromda ne yapıyorsun	trade	4822646	CK	4823041	deyta
+What brought the price down	Ne fiyatı aşağıya indirdi	trade	4665598	CK	5074606	duran
+What company do you represent	Hangi şirketi temsil ediyorsun	trade	2488854	sharptoothed	4036388	deyta
+What company do you work for	Hangi şirket için çalışıyorsun	trade	4015827	CK	4251986	duran
+What did the company do	Şirket ne yaptı	trade	4889768	CK	4893306	duran
+What did you order	Ne sipariş ettin	trade	2647817	CK	2785535	Gulo_Luscus
+What do you charge for guitar lessons	Gitar dersleri için ne kadar ücret istiyorsun	trade	4014774	CK	4291994	duran
+What do you do for work	İş için ne yapıyorsunuz	trade	5577230	CK	5578832	duran
+What do you usually wear to work	Çalışmak için genellikle ne giyersiniz	trade	682393	Source_VOA	1624084	duran
+What does it cost	Bunun maliyeti nedir	trade	3738769	CK	3980173	duran
+What does that cost	Onun maliyeti nedir	trade	2647330	CK	2116369	duran
+What does this pen cost	Bu kalemin maliyeti nedir	trade	60538	CK	1279359	duran
+What does this program cost	Bu programın maliyeti nedir	trade	5736139	CM	6019154	deyta
+What does this report cover	Bu rapor ne içeriyor	trade	4846668	CK	4851388	duran
+What happened in the meeting	Toplantıda ne oldu	trade	4937873	CK	4940716	deyta
+What happened to our order	Bizim siparişe ne oldu	trade	247644	CK	1312947	duran
+What have you been telling your customers	Müşterilerine ne söylüyorsun	trade	3204197	CK	4233871	duran
+What information do you require	Hangi bilgiye ihtiyaç duyuyorsun	trade	4013544	CK	4027569	deyta
+What information do you want	Ne bilgi istiyorsun	trade	4012063	CK	5174241	duran
+What is the price	Fiyatı nedir	trade	24426	CK	1255052	duran
+What is the price of this cap	Bu şapkanın fiyatı nedir	trade	57128	CK	2716628	deyta
+What is the price of this watch	Bu saatin fiyatı nedir	trade	58916	CK	1414744	duran
+What is this letter	Bu mektup nedir	trade	519696	blay_paul	1485325	duran
+What is your greatest project	En büyük projen nedir	trade	1513559	davjd	1672530	duran
+What kind of information do you need	Ne tür bilgiye ihtiyacın var	trade	4014211	CK	4295736	duran
+What kind of job do you want	Ne tür iş istiyorsun	trade	3393048	CK	4172168	duran
+What kind of taxes are there	Kaç tür vergi var	trade	272085	CM	4132154	duran
+What kind of work do you do	Ne tür iş yapıyorsunuz	trade	954567	CK	1340310	duran
+What kind of work will you do	Ne tür iş yapacaksın	trade	36647	CK	1453067	duran
+What language do you use at work	İş yerinde hangi dili kullanırsın	trade	4806947	CK	4852048	duran
+What makes this project different	Bu projeyi farklı kılan nedir	trade	5725847	CM	6041748	deyta
+What newspaper do you work for	Hangi gazete için çalışıyorsun	trade	4015830	CK	4252018	duran
+What payment options are available	Hangi ödeme seçenekleri mevcut	trade	37575	CK	1663515	duran
+What projects are you working on now	Şimdi hangi projeler üzerinde çalışıyorsunuz	trade	4014084	CK	4296073	duran
+What sort of work do you do	Ne tür iş yapıyorsun	trade	36649	CK	1325585	duran
+What time did the meeting end	Toplantı ne zaman sona erdi	trade	2270143	_undertoad	4719891	duran
+What time did you leave work yesterday	Dün işten ne zaman ayrıldın	trade	3561844	DebbieT	5330908	deyta
+What time do we start work	Ne zaman çalışmaya başlıyoruz	trade	6105402	almer	6105468	deyta
+What time do you start work	İşe ne zaman başlıyorsun	trade	1696807	Amastan	4147837	deyta
+What time does the meeting start	Toplantı ne zaman başlar	trade	4013223	CK	4299966	duran
+What time's our meeting tomorrow	Toplantımız yarın saat kaçta	trade	3738851	CK	3740131	duran
+What were the meetings like	Toplantılar nasıldı	trade	5094801	CK	5106108	duran
+What would you like to order	Ne sipariş etmek istiyorsunuz	trade	3316425	oyd11	3872277	duran
+What would you suggest I order	Ne sipariş etmemi önerirsin	trade	3127934	CK	4830632	duran
+What's going on at work	İş yerinde ne oluyor	trade	2878181	CK	4285155	duran
+What's the actual cost	Gerçek maliyet nedir	trade	2264470	sharptoothed	4715255	duran
+What's the admission fee	Giriş ücreti nedir	trade	281942	CK	1286561	duran
+What's the asking price	İsteyen fiyat nedir	trade	5851951	CK	5857792	deyta
+What's the daily fee	Günlük ücret nedir	trade	1479240	weihaiping	2109812	duran
+What's the job	İş nedir	trade	2234113	CK	2626103	duran
+What's the job this time	Bu sefer iş nedir	trade	3730557	CM	5430979	duran
+What's the meeting about	Toplantı ne hakkında	trade	4017429	CK	4244866	duran
+What's the meeting going to be about	Toplantı ne hakkında olacak	trade	4017444	CK	4244859	duran
+What's the name of your insurance company	Sigorta şirketinin adı nedir	trade	320471	CK	1818544	duran
+What's the price of this radio	Bu radyonun fiyatı nedir	trade	7784954	CK	1414768	duran
+What's the price of this umbrella	Bu şemsiyenin ücreti nedir	trade	3847215	CK	3973447	duran
+What's the retail price of eggs	Yumurtaların perakende fiyatı nedir	trade	2985315	sharptoothed	4803496	deyta
+What's the total amount of the bill	Hesabın toplam tutarı nedir	trade	3071386	sharptoothed	4802243	deyta
+What's your asking price	İstediğin fiyat nedir	trade	2912105	CK	3010374	duran
+What's your best price	En iyi fiyatın nedir	trade	1009686	cruzedu73	4714667	duran
+What's your home address	Ev adresin nedir	trade	20134	CK	1282823	duran
+What's your job	Sizin işiniz nedir	trade	36809	CK	1252566	duran
+What's your manager's name	Yöneticinizin adı ne	trade	5296950	CK	5297155	deyta
+What's your new address	Yeni adresin nedir	trade	6956570	CK	6997360	tulin
+What's your price	Senin fiyatın nedir	trade	2234180	CK	2626022	duran
+When are you going back to work	Ne zaman işe geri gidiyorsun	trade	5553843	CK	5554083	duran
+When are you going to work	Ne zaman çalışacaksın	trade	6146098	sundown	4320312	duran
+When did the meeting start	Toplantı ne zaman başladı	trade	2643822	CK	4611534	duran
+When did you finish writing the report	Ne zaman raporu yazmayı bitirdin	trade	70205	CK	1753249	duran
+When did you go to work	Ne zaman çalışmaya gittin	trade	2402194	CK	2445879	duran
+When did you read the report	Raporu ne zaman okudun	trade	6788758	CK	6789497	deyta
+When do we hand in the report	Raporu ne zaman teslim ederiz	trade	66044	CM	1554907	duran
+When do you finish work	Ne zaman çalışmanı bitirirsin	trade	8314184	Amastan	8556302	cartals
+When do you go to work	İşe ne zaman gidersin	trade	3818457	CK	3976303	duran
+When do you start work	Ne zaman işe başlıyorsunuz	trade	4061557	CK	4062014	maydoo
+When do you work	Ne zaman çalışırsın	trade	65981	CK	1252807	duran
+When does the bank close	Banka ne zaman kapanır	trade	3825706	CK	3856672	duran
+When does the bank open	Banka ne zaman açılıyor	trade	4053875	CK	4054697	tornado
+When does the conference start	Konferans ne zaman başlıyor	trade	9493446	sundown	13498748	vowelharmony
+When will you have the report ready	Raporu ne zaman hazırlatacaksın	trade	2591112	CK	4913488	duran
+When's the next meeting	Bir sonraki toplantı ne zaman	trade	5938841	CK	5939460	duran
+When's your next meeting	Bir sonraki toplantınız ne zaman	trade	3822457	CK	3888395	duran
+Where can I find the post office	Postaneyi nerede bulabilirim	trade	324547	CK	1219767	duran
+Where did you get all this information	Bütün bu bilgiyi nereden aldın	trade	2892787	CK	3022939	duran
+Where did you get that document	Bu belgeyi nereden aldın	trade	2892789	CK	3022891	duran
+Where did you get this information	Bu bilgiyi nereden aldın	trade	2892800	CK	3022874	duran
+Where did you work before this	Bundan önce nerede çalıştın	trade	4012703	CK	4303171	duran
+Where did you work last year	Geçen yıl nerede çalıştın	trade	8091428	CK	8091743	deyta
+Where do I sign	Nereye imza atacağım	trade	3326790	CK	4209525	duran
+Where do you hold your meetings	Toplantılarını nerede yaparsın	trade	1650495	Amastan	4770030	duran
+Where do you want to work	Nerede çalışmak istersin	trade	3818454	CK	3872580	duran
+Where do you work now	Şimdi nerede çalışıyorsun	trade	3821899	CK	3890982	duran
+Where exactly is your office	Ofisin tam olarak nerede	trade	1886610	CK	4155464	duran
+Where is my office	Ofisim nerede	trade	687766	lukaszpp	949646	duran
+Where is the meeting room	Toplantı odası nerededir	trade	1650488	Amastan	4869285	deyta
+Where is the nearest bank	En yakın banka nerede	trade	27259	CK	642698	deyta
+Where is the ticket office	Bilet ofisi nerede	trade	272494	CK	1063820	duran
+Where should I sign	Nereyi imzalamalıyım	trade	3820827	CK	3898815	duran
+Where should I sign my name	Adımı nereye imzalamam gerekiyor	trade	3822125	CK	3889821	duran
+Where was the meeting	Toplantı neredeydi	trade	4014523	CK	4025048	deyta
+Where will the meeting be	Toplantı nerede olacak	trade	3826354	CK	3974106	duran
+Where's the nearest post office	En yakın postane nerede	trade	3737750	CK	3746707	duran
+Which company do you work for	Hangi şirkette çalışıyorsunuz	trade	37964	CK	11099961	janTuki
+Which information are you talking about	Hangi bilgiden bahsediyorsun	trade	1123809	CM	5930184	duran
+Which is the correct file	Hangisi doğru dosya	trade	1187330	Eldad	4652460	maydoo
+Which newspaper do you work for	Hangi gazete için çalışıyorsunuz	trade	37956	CK	1103540	duran
+Which one is the correct file	Doğru dosya hangisi	trade	1187325	FiRez	3487652	deyta
+Who attended the meeting	Toplantıya kimler katıldı	trade	276301	CK	1205726	duran
+Who could resist an offer like that	Kim böyle bir teklif karşı koyabilir ki	trade	3067434	CK	4802562	deyta
+Who do I report to	Kime rapor edeceğim	trade	687722	lukaszpp	2054144	duran
+Who do you really work for	Gerçekten kim için çalışıyorsun	trade	4015826	CK	4252083	duran
+Who doesn't want to work	Kim çalışmak istemiyor	trade	5744127	CM	5956131	duran
+Who else was at the meeting	Toplantıda başka kim vardı	trade	3325662	CK	4209584	duran
+Who gave you this information	Bu bilgiyi sana kim verdi	trade	3152516	CK	4652977	duran
+Who is funding your project	Projenizi kim finanse ediyor	trade	10573276	sundown	10573393	deyta
+Who is in charge of this building	Bu binanın sorumlusu kimdir	trade	276193	CK	1030612	duran
+Who is the chairperson of the meeting	Toplantının başkanı kim	trade	680488	Source_VOA	1732772	duran
+Who is this letter from	Bu mektup kimden	trade	58655	CK	1279334	duran
+Who organized the meeting	Toplantıyı kim düzenledi	trade	5266192	CK	5266388	duran
+Who picked you for this job	Bu iş için seni kim seçti	trade	3730300	CM	5531646	deyta
+Who sent this letter	Bu mektubu kim gönderdi	trade	4133574	CK	4140843	duran
+Who told you where my office was	Ofisimin nerede olduğunu sana kim söyledi	trade	3201604	CK	4244585	duran
+Who wants this job	Bu işi kim istiyor	trade	5756694	CM	5771640	duran
+Who was at the meeting	Kim toplantıdaydı	trade	2645623	CK	4786930	deyta
+Who was in charge of today's party	Bugünkü partinin sorumlusu kimdi	trade	242495	CK	1663634	duran
+Who was the letter written to	Mektup kime yazıldı	trade	46764	CK	1555095	duran
+Who would refuse such a generous offer	Kim böyle cömert bir teklifi reddederdi	trade	5363981	mailohilohi	5413952	deyta
+Who wrote this report	Bu raporu kim yazdı	trade	3573727	CK	4082890	duran
+Who'll pay the rent	Kirayı kim ödeyecek	trade	3821199	CK	3896150	duran
+Who'll write the report	Kim raporu yazacak	trade	9528873	CK	4755117	duran
+Who's chairing the meeting today	Bugün toplantıya kim başkanlık ediyor	trade	4998924	CK	4999168	duran
+Who's funding the project	Projeyi kim finanse ediyor	trade	6096960	mailohilohi	6984148	duran
+Who's going to pay this bill	Bu faturayı kim ödeyecek	trade	10654760	CK	10656286	janTuki
+Who's in charge of doing that	Kim onu yapmaktan sorumlu	trade	5915690	CK	5922477	duran
+Who's in charge of the sales section	Satış bölümünün sorumlusu kim	trade	276294	CK	1205717	duran
+Who's in charge of this matter	Bu konunun sorumlusu kim	trade	2270553	_undertoad	8309756	soliloquist
+Who's speaking at the meeting tonight	Bu gece toplantıda kim konuşuyor	trade	3045575	sharptoothed	5686732	duran
+Who's the best person for the job	İş için en iyi kişi kim	trade	3369948	CK	4180276	duran
+Who's the boss of this company	Bu şirketin patronu kim	trade	7856241	CK	1414758	duran
+Who's this letter for	Bu mektup kime	trade	10201618	CK	10230402	tulin
+Whose office is this	Bu kimin ofisi	trade	1886556	CK	2110386	duran
+Why are you canceling the meeting	Toplantıyı neden iptal ediyorsunuz	trade	12090685	CK	12090967	deyta
+Why are you in my office	Neden benim ofisimdesin	trade	5836264	OsoHombre	5837366	deyta
+Why are you looking for a job	Neden bir iş arıyorsun	trade	4014947	CK	4023831	deyta
+Why aren't you at your office	Neden ofisinde değilsin	trade	2892911	CK	3019352	duran
+Why aren't you going to work today	Bugün niye işe gitmiyorsun	trade	8001942	lorenzocabrini	8428336	soliloquist
+Why aren't you in your office	Neden büronda değilsin	trade	2642813	CK	3445852	deyta
+Why can't we work together	Niçin birlikte çalışamıyoruz	trade	3563506	CK	3563603	duran
+Why did you choose this company	Neden bu şirketi seçtin	trade	2455448	CM	3467433	deyta
+Why did you leave the meeting early	Toplantıdan neden erken ayrıldın	trade	8075177	CK	10495174	soliloquist
+Why did you sign the confession	Neden itirafı imzaladın	trade	4016591	CK	4248862	duran
+Why did you take this job	Bu işi neden aldın	trade	2892920	CK	3019326	duran
+Why didn't it work	Niçin işe yaramadı	trade	1549697	Spamster	2054189	duran
+Why do I have to work	Neden çalışmak zorundayım	trade	3403125	CK	4162990	duran
+Why do we have to pay taxes	Neden vergi ödemek zorundayız	trade	3738461	CK	3984656	duran
+Why do you have to work late	Niçin geç saatlere kadar çalışmak zorundasın	trade	36379	CK	1212083	duran
+Why do you want this information	Neden bu bilgiyi istiyorsun	trade	3823555	CK	3878145	duran
+Why do you want this job	Neden bu işi istiyorsun	trade	4135457	CK	4136279	duran
+Why do you want to work here	Neden burada çalışmak istiyorsun	trade	2013690	CK	4592639	duran
+Why do you work	Neden çalışıyorsun	trade	6196161	CK	6196600	duran
+Why do you work here	Neden burada çalışıyorsunuz	trade	36464	CK	1090728	duran
+Why does it work	Bu neden çalışıyor	trade	4498089	CK	4707393	duran
+Why don't we just cancel the meeting	Neden şimdi toplantıyı iptal etmiyoruz	trade	4663929	CK	4749253	deyta
+Why don't we just order a pizza	Neden sadece bir pizza sipariş etmiyoruz	trade	3821495	CK	3893661	duran
+Why don't we order a pizza	Neden bir pizza sipariş etmiyoruz	trade	6439319	CK	6446713	duran
+Why don't we order pizza	Neden pizza sipariş etmiyoruz	trade	34785	CK	1282973	duran
+Why don't we work on that today	Neden bugün bunun üzerinde çalışmıyoruz	trade	9947464	CK	9947567	SSibelty
+Why don't we work together	Neden birlikte çalışmıyoruz	trade	9947463	CK	9947563	SSibelty
+Why don't we work together on this	Neden buna birlikte çalışmıyoruz	trade	9947467	CK	9947640	SSibelty
+Why don't you get a job	Neden bir iş bulmuyorsun	trade	3476774	Hybrid	3019284	duran
+Why don't you get a real job	Neden gerçek bir işe girmiyorsun	trade	2210629	CK	3459429	deyta
+Why don't you look for a job	Neden bir iş aramıyorsun	trade	1897853	Spamster	4023833	deyta
+Why don't you open a savings account	Neden bir tasarruf hesabı açmıyorsun	trade	1866994	CK	3963484	duran
+Why don't you update your website	Neden internet siteni güncellemiyorsun	trade	3818654	CK	3943839	duran
+Why don't you work	Neden iş yapmıyorsun	trade	3839187	Eldad	4783587	deyta
+Why don't you work harder	Neden daha çok çalışmıyorsun	trade	2281889	CK	4752168	duran
+Why should I work hard	Neden sıkı çalışmalıyım	trade	3824143	CK	3870842	duran
+Why weren't you at today's meeting	Neden bugün toplantıda değildin	trade	6436469	CK	6459613	duran
+Will that really work	Bu gerçekten işe yarayacak mı	trade	5412623	CK	3976310	duran
+Will the plan work	Plan işe yarayacak mı	trade	4501441	CK	4710558	duran
+Will the price keep going up	Fiyat artmaya devam edecek mi	trade	6049005	CK	6051259	duran
+Will the work be finished by tomorrow	İş yarına kadar bitirilecek mi	trade	47616	CK	1732811	duran
+Will this work	Bu işe yarayacak mı	trade	5504585	CK	5504640	duran
+Will you give me a job	Bana bir iş verir misin	trade	2546263	CK	4599575	duran
+Will you glance through this report	Bu rapora bir göz atar mısın	trade	57169	CK	1459097	duran
+Will you mail this letter for me	Bu mektubu benim için postalar mısın	trade	58634	CK	1041720	duran
+Will you sign it for me	Onu benim için imzalar mısın	trade	54155	CK	1278546	duran
+Will you take the job	İşi alacak mısın	trade	1886434	CK	2145081	duran
+Would you give me a discount	Bana bir indirim yapar mısınız	trade	267719	CK	1358077	duran
+Would you like a job	Bir iş ister misin	trade	3123321	CK	3871800	duran
+Would you please fill out this form	Lütfen bu formu doldurur musun	trade	56537	CK	1688790	duran
+Would you please look over my report	Lütfen raporuma bir göz atar mısınız	trade	776354	CK	1716660	duran
+Would you please sign our petition	Lütfen dilekçemizi imzalar mısınız	trade	4664227	CK	4749149	deyta
+Would you please sign this document	Lütfen bu belgeyi imzalar mısın	trade	5749975	Theocracy	5750218	duran
+Would you take part in the project	Projeye katılacak mısın	trade	48551	CK	5350096	deyta
+You all did good work	Hepiniz iyi iş yaptınız	trade	2733654	CK	1039286	duran
+You almost didn't get offered the job	İş neredeyse sana teklif edilmiyordu	trade	3561297	CK	4085061	duran
+You and I should work together	Senin ve benim birlikte çalışmamız gerek	trade	6799591	CK	6800189	deyta
+You can always quit the job	İşi her zaman terk edebilirsin	trade	66210	CK	1326580	duran
+You can easily find the bank	Bankayı kolayca bulabilirsiniz	trade	48624	CK	1040909	duran
+You can go back to work now	Şimdi işe geri gidebilirsin	trade	3360294	CK	4182098	duran
+You can order anything you want	İstediğin her şeyi sipariş edebilirsin	trade	6671407	Eccles17	6834629	deyta
+You can take a taxi	Bir taksi çevirebilirsin	trade	4563337	robbieheslop	4564394	duran
+You can take that to the bank	Onu bankaya götürebilirsin	trade	3724416	CM	4895632	duran
+You can use my office	Ofisimi kullanabilirsin	trade	3345295	CK	4195741	duran
+You can work around that	Onun çevresinde çalışabilirsin	trade	3727871	CM	5547501	duran
+You can't cancel the meeting	Toplantıyı iptal edemezsin	trade	1951384	CK	2838050	duran
+You can't establish a company without people	İnsanlar olmadan bir şirket kuramazsınız	trade	680840	Source_VOA	1922581	duran
+You can't finish this project	Bu projeyi bitiremezsin	trade	4441429	CK	4769816	deyta
+You can't have the job	İşi sen alamazsın	trade	1951817	CK	4883264	dursun
+You can't just not go to work	Sadece işe gidemezsin	trade	5652353	CK	5652823	duran
+You did a good job	İyi bir iş yaptın	trade	707269	CM	2054257	duran
+You did a good job today	Bugün iyi bir iş yaptın	trade	3373019	CK	4179660	duran
+You did a great job	Harika bir iş yaptın	trade	2647252	CK	4182077	duran
+You did a lot of work today	Bugün çok iş yaptın	trade	8073100	CK	8092112	tulin
+You did a splendid job	Muhteşem bir iş yaptın	trade	2954465	CK	2995148	duran
+You did a very good job	Çok iyi bir iş yaptın	trade	3356376	CK	1558297	duran
+You did an excellent job	Mükemmel bir iş yaptın	trade	16171	Swift	1292024	duran
+You did an incredible job	İnanılmaz bir iş yaptın	trade	3358355	CK	4185489	duran
+You did good work	İyi iş çıkardın	trade	3348040	CK	2054278	duran
+You did good work today	Bugün iyi iş yaptın	trade	3360323	CK	4182026	duran
+You didn't finish filling out this form	Bu formu doldurmayı bitirmedin	trade	2253181	_undertoad	5344649	deyta
+You didn't miss the meeting	Toplantıyı kaçırmadınız	trade	2283629	CK	2678654	Gulo_Luscus
+You didn't sign all the documents	Tüm evrakları imzalamadın	trade	6997769	CK	6998885	evka
+You do a good job	İyi iş yaparsın	trade	2954466	CK	2995150	duran
+You do a great job	Harika bir iş yapıyorsunuz	trade	1661681	wallebot	2054264	duran
+You don't have all the information	Tüm bilgiye sahip değilsin	trade	3436787	CK	3437431	yavuz
+You don't have to pay in cash	Nakit ödemenize gerek yok	trade	239531	CK	1558293	duran
+You don't have to work so hard	Bu kadar çok çalışmak zorunda değilsiniz	trade	69914	CK	1048677	duran
+You don't have to work today	Bugün çalışmak zorunda değilsin	trade	69411	CK	863584	duran
+You don't need to apply in advance	Önceden başvuru yapmanıza gerek yok	trade	7910565	CM	7969031	soliloquist
+You don't need to work today	Bugün çalışman gerekmiyor	trade	5038788	CK	5039796	duran
+You don't work for me	Benim için çalışmıyorsun	trade	3347370	CK	4195383	duran
+You don't work here	Burada çalışmazsın	trade	2274019	CK	2499296	duran
+You have all the information you need	İhtiyacın olan bütün bilgiye sahipsin	trade	3822106	CK	3889847	duran
+You have information that I need	İhtiyacım olan bilgiye sahipsin	trade	9499382	CK	9499499	deyta
+You have to fill out this form	Bu formu doldurmak zorundasınız	trade	5346227	Hybrid	5346298	deyta
+You have to go to the meeting	Toplantıya gitmelisin	trade	2954560	CK	2994646	duran
+You have to pay in cash	Nakit ödeme yapmanız gerekiyor	trade	6922481	CK	6936199	duran
+You have to pay taxes	Vergileri ödemek zorundasın	trade	954755	CK	1271753	duran
+You have to work	Çalışmak zorundasın	trade	4502982	CK	4522735	duran
+You have to work faster	Daha hızlı çalışmak zorundasın	trade	3178288	CK	4175269	deyta
+You have to work hard	Sıkı çalışmak zorundasın	trade	69682	CK	1269657	duran
+You have to work together	Beraber çalışmak zorundasın	trade	6787837	CK	6788701	duran
+You have today to finish your report	Bugün raporunu bitirmek zorundasın	trade	2288175	CK	4474404	deyta
+You know where I work	Nerede çalıştığımı biliyorsun	trade	3347161	CK	3365084	deyta
+You must go to work	İşe gitmen gerekiyor	trade	2954608	CK	2994570	duran
+You must work together	Birlikte çalışmalısınız	trade	3178284	CK	3588453	deyta
+You need a job	Bir işe ihtiyacınız var	trade	4401007	CK	4569056	duran
+You need an appointment	Bir randevuya ihtiyacın var	trade	4529987	CK	4756642	deyta
+You need to do a better job	Daha iyi bir iş yapmaya ihtiyacın var	trade	2954623	CK	2994563	duran
+You need to get a real job	Gerçek bir işe girmelisin	trade	2438589	Hybrid	2485514	duran
+You need to sell more product	Daha fazla ürün satmanız gerekir	trade	3728050	CM	5254765	deyta
+You need to sign that	Bunu imzalaman gerekiyor	trade	3347150	CK	4195398	duran
+You need to work	Çalışman gerekir	trade	13641893	rul	13641981	deyta
+You need to work fast	Çabuk çalışman gerekiyor	trade	2223754	Hybrid	4713060	duran
+You need to work faster	Daha hızlı çalışman gerekiyor	trade	3178287	CK	4175298	deyta
+You need to work together	Birlikte çalışmanız gerekiyor	trade	3178285	CK	5330728	deyta
+You need to work very hard	Çok sıkı çalışmalısın	trade	69680	CK	1311273	duran
+You really did a good job	Gerçekten iyi bir iş yaptın	trade	322181	CK	1303255	duran
+You said you had a contract	Bir sözleşmen olduğunu söyledin	trade	2643431	CK	4365517	duran
+You seem perfect for the job	İş için mükemmel görünüyorsun	trade	2954703	CK	2994468	duran
+You should attend the meeting yourself	Toplantıya kendiniz katılmalısınız	trade	237715	CK	1754279	duran
+You should cancel the meeting	Toplantıyı iptal etmelisin	trade	3415273	CK	4149544	duran
+You should come and work for me	Benim için gelip çalışman gerekir	trade	6007484	Joutsentaika	6008046	deyta
+You should come work for me	Benim için işe gelmelisin	trade	3360256	CK	4182234	duran
+You should find a job	Bir iş bulmalısın	trade	5517468	Mar1L	5517976	duran
+You should find another job	Başka bir iş bulmalısın	trade	2543273	CK	4586628	duran
+You should finish the work	İşi bitirmelisin	trade	874913	CM	875007	duran
+You should get back to work	İşe geri dönmelisin	trade	3360255	CK	4182228	duran
+You should go to work	İşe gitmelisin	trade	2954757	CK	2994413	duran
+You should have attended the meeting	Toplantıya katılmalıydın	trade	16240	CK	1716738	duran
+You should have attended today's meeting	Bugünkü toplantıya katılmalıydın	trade	1495732	CK	4633656	duran
+You should report it	Onu rapor etmen gerekir	trade	6786211	CK	6786865	deyta
+You should work harder	Daha sıkı çalışman gerekir	trade	3342853	CK	4156768	deyta
+You should work more	Daha fazla iş yapman gerekir	trade	4646745	pinkmpnster	4752215	deyta
+You shouldn't cancel the meeting	Toplantıyı iptal etmemelisin	trade	3415274	CK	4149545	duran
+You shouldn't have signed a confession	Bir itiraf imzalamamalıydın	trade	3825596	CK	3857016	duran
+You signed a confession	Bir itiraf imzaladın	trade	3825595	CK	3857015	duran
+You were late for work	İşe geç kaldınız	trade	16104	Swift	1490625	duran
+You will find the job easy	İşi kolay bulacaksın	trade	47641	CK	1309823	duran
+You will have to join the project	Projeye katılmak zorunda kalacaksın	trade	63239	CK	1646800	duran
+You won't believe the price	Fiyata inanmayacaksın	trade	5736085	CM	6019233	deyta
+You won't finish this project	Bu projeyi bitirmeyeceksin	trade	4441430	CK	4769815	deyta
+You work fast	Hızlı çalışıyorsun	trade	6196223	CK	6196521	duran
+You work for me now	Şimdi benim için çalışıyorsun	trade	12063227	CK	12067726	deyta
+You work harder than anyone here	Buradaki herkesten daha sıkı çalışıyorsun	trade	2092610	CK	2660757	Gulo_Luscus
+You work too much	Çok fazla çalışıyorsun	trade	454444	CM	2039052	duran
+You'd be perfect for this job	Bu iş için mükemmel olurdun	trade	2892994	CK	3010433	duran
+You'll be late for work	İşe geç kalacaksın	trade	2545661	CK	2725217	Gulo_Luscus
+You'll find a job	Bir iş bulacaksın	trade	3331038	CK	3595041	vvv123
+You'll have to work a lot	Çok çalışmak zorunda kalacaksın	trade	6482275	CK	5314972	deyta
+You'll have to work late today	Bugün geç çalışman gerekecek	trade	6115610	CK	6115652	turkinsani
+You'll soon get accustomed to the work	Yakında işe alışacaksın	trade	47688	CK	1022189	duran
+You're a pleasure to work for	Sizin için çalışmak bir zevk	trade	3360499	CK	4181733	duran
+You're difficult to work with	Sizinle çalışmak zor	trade	3360484	CK	4181775	duran
+You're doing a good job	İyi bir iş yapıyorsun	trade	3354143	CK	3365036	deyta
+You're doing a good job so far	Şu ana kadar iyi bir iş yapıyorsun	trade	2717563	CK	3119233	duran
+You're doing a great job	Harika bir iş yapıyorsun	trade	3354917	CK	3450619	deyta
+You're doing a great job here	Burada harika bir iş yapıyorsun	trade	3434391	CK	4111626	duran
+You're doing good work here	Burada iyi iş yapıyorsun	trade	3360495	CK	4181773	duran
+You're doing good work there	Orada iyi iş çıkarıyorsun	trade	328799	fcbond	5705102	Gulo_Luscus
+You're doing great work	Harika iş yapıyorsun	trade	3360319	CK	3588042	deyta
+You're doing wonderful work here	Burada harika iş yapıyorsun	trade	3360496	CK	3978873	duran
+You're late for work	İşe geç kalıyorsun	trade	5752164	CM	5777791	duran
+You're not too old for this job	Bu iş için çok yaşlı değilsin	trade	3331037	CK	3336261	deyta
+You're perfect for the job	İş için mükemmelsin	trade	2893008	CK	3010424	duran
+You're the best candidate for this job	Bu iş için en iyi aday sensin	trade	2955019	CK	2992441	duran
+You're the best man for the job	Bu iş için en iyi adamsın	trade	17693	CK	1168125	duran
+You've done a good job here	Burada iyi bir iş yaptın	trade	3360231	CK	4183094	duran
+You've done a good job so far	Şimdiye kadar iyi bir iş yaptın	trade	4015968	CK	4020189	deyta
+You've done a terrific job	Müthiş bir iş yaptın	trade	3390622	CK	4174913	duran
+You've done a wonderful job	Harika bir iş başardın	trade	9681668	CK	1213022	duran
+You've got to go to work	İşe gitmek zorundasın	trade	3346374	CK	2994568	duran
+You've got to sign your name	Adını imzalamak zorundasın	trade	3360197	CK	3960687	duran
+You've got to work really hard	Gerçekten çok çalışmak zorundasın	trade	5144259	CK	5145868	duran
+You've got to work together	Birlikte çalışmak zorundasınız	trade	4172124	Hybrid	4173845	deyta
+Your approval is important to me	Senin onayın benim için önemli	trade	3415472	CK	5276340	deyta
+Your book is in my office	Senin kitabın benim büromda	trade	5603253	marcj794	5604538	deyta
+Your job isn't easy	Sizin işiniz kolay değil	trade	1228326	CK	1262389	duran
+Your office is on the way home	Sizin ofisiniz ev yolunda	trade	3831418	CK	3836739	duran
+Your office isn't as large as mine	Ofisiniz benimki kadar büyük değil	trade	6877447	CK	6991561	duran
+Your plan won't work	Planınız işe yaramayacak	trade	4530112	CK	4531026	deyta
+Your tripod is in my office	Senin tripodun benim ofisimde	trade	6116857	nickyeow	6116903	deyta
+Your work is not altogether satisfactory	İşiniz tamamen tatmin edici değil	trade	70635	CK	1791132	duran

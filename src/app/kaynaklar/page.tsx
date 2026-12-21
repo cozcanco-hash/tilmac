@@ -17,7 +17,7 @@ export default function SourcesPage() {
         Alan terimlerini seçerken aşağıdaki kurumların yayınlarından da yararlanıyoruz.</p>
 
       <section>
-        <h2>Günlük İngilizce</h2>
+        <h2>Günlük İngilizce ve iş yazışmaları</h2>
         <p>Konuşma kalıpları ve örnek cümleler arasında <a href="https://tatoeba.org/">Tatoeba</a> katkıcılarının
           metinleri yer alıyor. Yeni seçkiyi <a href="https://www.manythings.org/anki/">ManyThings</a> üzerinden
           aldık. İfadeleri madde başına dönüştürürken sondaki noktalama işaretlerini kaldırdık.</p>
@@ -26,7 +26,29 @@ export default function SourcesPage() {
         <ul>
           <li><a href="/kaynak/tatoeba-talk.txt">Konuşma kalıpları ve katkıcılar</a></li>
           <li><a href="/kaynak/tatoeba-examples.txt">Örnek cümleler ve katkıcılar</a></li>
+          <li><a href="/kaynak/tatoeba-daily.txt">Günlük ifadeler ve katkıcılar</a></li>
+          <li><a href="/kaynak/tatoeba-trade.txt">İş hayatında kullanılan ifadeler ve katkıcılar</a></li>
         </ul>
+        <p>Son iki listede özgün cümlelerin numaraları ve yazarları yer alıyor.
+          Bir cümleyi açmak için <a href="https://tatoeba.org/en/sentences/show/505870">bu örnek bağlantının</a> sonundaki
+          sayıyı ilgili dilin cümle numarasıyla değiştirin.</p>
+        <p>Tilmaç için ayrıca öbek fiiller, deyimler, e-posta kalıpları ve çift dilli kullanım örnekleri hazırladık.
+          Öbek fiillerdeki kelime sıralaması için British Council’ın
+          <a href="https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs" lang="en"> Word order in phrasal verbs</a> dersinden yararlandık.</p>
+      </section>
+
+      <section>
+        <h2>Mesleki terimler</h2>
+        <p>Bilişim ve iş süreçleriyle ilgili terimleri <a href="https://learn.microsoft.com/en-us/globalization/reference/microsoft-terminology">Microsoft Terminology Collection</a> içinden seçtik.
+          Bir terimin farklı sektörlerde başka karşılıkları olabilir.
+          <a href="https://github.com/cozcanco-hash/tilmac/blob/main/data/professional/microsoft.tsv"> Terim listesi</a> özgün kayıt numaralarını içerir.
+          Bu seçki için <a href="/kaynak/ms-pl.txt" lang="en">Microsoft Public License</a> geçerlidir.</p>
+        <p>Bilim, mühendislik, hukuk ve diğer alanlarda aynı <a href="https://www.wikidata.org/">Vikiveri</a> kavramına bağlı Türkçe ve İngilizce başlıkları
+          <a href="https://dumps.wikimedia.org/trwiki/"> Wikimedia verilerinden</a> eşleştirdik.
+          <a href="https://github.com/cozcanco-hash/tilmac/blob/main/data/professional/wikidata.tsv"> Kavram listesi</a> her kaydın
+          <a href="https://www.wikidata.org/wiki/Wikidata:Licensing"> CC0</a> kapsamındaki Vikiveri kimliğini içerir.</p>
+        <p>Eşleştirmeleri yazım ve anlam yakınlığına göre otomatik olarak süzdük. Her terim uzman incelemesinden geçmedi.
+          Hukuki ve tıbbi kullanımlarda ilgili kurumun güncel metnini kontrol edin.</p>
       </section>
 
       <section>

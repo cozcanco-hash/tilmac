@@ -83,9 +83,8 @@ let _stmts: {
   byTrFold: SqliteStatement;
   compounds: SqliteStatement;
   inflectionAny: SqliteStatement;
-  autocompleteP1: SqliteStatement;
-  autocompleteP2: SqliteStatement;
-  autocompleteP3: SqliteStatement;
+  autocompleteShort: SqliteStatement | null;
+  autocompleteRange: SqliteStatement;
   exactTerms: SqliteStatement;
   autocompleteContains: SqliteStatement;
   fuzzyPrefix2: SqliteStatement;
@@ -101,6 +100,7 @@ let _stmts: {
 function resolveSqlitePath(): string | null {
   const cwd = process.cwd();
   const gzCandidates = [
+    path.join(cwd, "data", "tilmac-reviewed.sqlite.pack"),
     path.join(cwd, "data", "tilmac-reviewed.sqlite.gz"),
     path.join(cwd, "data", "tilmac-lexicon.sqlite.gz"),
     path.join(cwd, ".next", "server", "data", "tilmac-lexicon.sqlite.gz"),
@@ -113,7 +113,7 @@ function resolveSqlitePath(): string | null {
   const stat = fs.statSync(/*turbopackIgnore: true*/ gzPath);
   const tmpTarget = path.join(
     os.tmpdir(),
-    `tilmac-lexicon-v6-${stat.size}-${Math.trunc(stat.mtimeMs)}.sqlite`
+    `tilmac-lexicon-v7-${stat.size}-${Math.trunc(stat.mtimeMs)}.sqlite`
   );
   if (fs.existsSync(/*turbopackIgnore: true*/ tmpTarget)) {
     return tmpTarget;
@@ -123,7 +123,11 @@ function resolveSqlitePath(): string | null {
   const tmpStaging = `${tmpTarget}.${process.pid}.${Date.now()}.tmp`;
   try {
     const compressed = fs.readFileSync(/*turbopackIgnore: true*/ gzPath);
-    const raw = zlib.gunzipSync(compressed);
+    // The build and runtime use the same Node version. Older releases and
+    // original archives use gzip. Node 22.15+ can use the smaller Zstd copy.
+    const raw = compressed[0] === 0x1f
+      ? zlib.gunzipSync(compressed)
+      : (zlib as typeof zlib & { zstdDecompressSync: (input: Buffer) => Buffer }).zstdDecompressSync(compressed);
     fs.writeFileSync(/*turbopackIgnore: true*/ tmpStaging, raw);
     fs.renameSync(/*turbopackIgnore: true*/ tmpStaging, tmpTarget);
     return tmpTarget;
@@ -168,6 +172,7 @@ function getSqliteDb(): SqliteDatabase | null {
 
     const db = new sqliteMod.DatabaseSync(dbPath, { readOnly: true });
     _db = db;
+    const indexed = db.prepare("SELECT 1 FROM sqlite_schema WHERE name='short_prefixes'").get();
 
     _stmts = {
       metaAll: db.prepare("SELECT key, value FROM meta"),
@@ -195,7 +200,7 @@ function getSqliteDb(): SqliteDatabase | null {
         FROM compound_tokens ct
         JOIN pairs p ON p.id = ct.pair_id
         WHERE ct.token_fold = ? AND ct.lang = ?
-        ORDER BY p.tier ASC, ct.popularity DESC, p.id ASC
+        ORDER BY ${indexed ? "ct.tier, ct.popularity DESC, ct.pair_id" : "p.tier, ct.popularity DESC, p.id"}
         LIMIT ?
       `),
       inflectionAny: db.prepare(`
@@ -204,25 +209,17 @@ function getSqliteDb(): SqliteDatabase | null {
         WHERE inflected_fold = ?
         LIMIT 2
       `),
-      autocompleteP1: db.prepare(`
-        SELECT term, term_fold, lang, pos, preview_target, category_tr, popularity, is_compound
-        FROM headwords
-        WHERE substr(term_fold, 1, 1) = ?
-        ORDER BY popularity DESC
+      autocompleteShort: indexed ? db.prepare(`
+        SELECT h.* FROM short_prefixes s JOIN headwords h ON h.id = s.id
+        WHERE s.prefix = ?
+        ORDER BY s.popularity DESC, s.id
         LIMIT ?
-      `),
-      autocompleteP2: db.prepare(`
+      `) : null,
+      autocompleteRange: db.prepare(`
         SELECT term, term_fold, lang, pos, preview_target, category_tr, popularity, is_compound
         FROM headwords
-        WHERE substr(term_fold, 1, 2) = ?
-        ORDER BY popularity DESC
-        LIMIT ?
-      `),
-      autocompleteP3: db.prepare(`
-        SELECT term, term_fold, lang, pos, preview_target, category_tr, popularity, is_compound
-        FROM headwords
-        WHERE substr(term_fold, 1, 3) = ? AND term_fold >= ? AND term_fold < ?
-        ORDER BY popularity DESC
+        WHERE term_fold >= ? AND term_fold < ?
+        ORDER BY popularity DESC, id
         LIMIT ?
       `),
       exactTerms: db.prepare(`
@@ -414,17 +411,9 @@ export function sqliteAutocomplete(
   const prefixFold = foldTurkish(query);
   if (!getSqliteDb() || !_stmts || !prefixFold) return [];
 
-  let exactPrefix: SqliteHeadwordRecord[];
-  if (prefixFold.length === 1) {
-    exactPrefix = _stmts.autocompleteP1.all(prefixFold, limit).map(mapHeadword);
-  } else if (prefixFold.length === 2) {
-    exactPrefix = _stmts.autocompleteP2.all(prefixFold, limit).map(mapHeadword);
-  } else {
-    const upper = nextPrefixBound(prefixFold);
-    exactPrefix = _stmts.autocompleteP3
-      .all(prefixFold.slice(0, 3), prefixFold, upper, limit)
-      .map(mapHeadword);
-  }
+  const exactPrefix = prefixFold.length <= 2 && limit <= 16 && _stmts.autocompleteShort
+    ? _stmts.autocompleteShort.all(prefixFold, limit).map(mapHeadword)
+    : _stmts.autocompleteRange.all(prefixFold, nextPrefixBound(prefixFold), limit).map(mapHeadword);
 
   const exact = _stmts.exactTerms.all(prefixFold).map(mapHeadword);
   const priority = (item: SqliteHeadwordRecord) =>

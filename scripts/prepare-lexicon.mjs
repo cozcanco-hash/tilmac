@@ -2,18 +2,19 @@
 // so rejected fragments can be checked against the source before reinstatement.
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync, writeFileSync, mkdtempSync, rmSync, renameSync } from "node:fs";
-import { gunzipSync, gzipSync } from "node:zlib";
+import zlib from "node:zlib";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { CATEGORIES } from "../src/data/seed-lexicon.ts";
 import { REVIEWED_PAIRS } from "../src/data/reviewed.ts";
 import { foldTurkish, spelling, sameSpelling } from "../src/lib/turkish.ts";
 import { readDomainData } from "./domain-data.ts";
+import { readProfessionalData } from "./professional-data.ts";
 
 const { pairs: domains, supplements } = readDomainData();
 const dir = mkdtempSync(join(tmpdir(), "tilmac-build-"));
 const path = join(dir, "lexicon.sqlite");
-const output = "data/tilmac-reviewed.sqlite.gz";
+const output = "data/tilmac-reviewed.sqlite.pack";
 const exclude = [
   ["contiguous", ["telefon", "kitap", "elma", "ekmek", "yol", "yardım", "lütfen"]],
   ["is", ["satırsa", "yok", "olduğu gibi", "island"]], ["them", ["şu"]],
@@ -21,8 +22,11 @@ const exclude = [
   ["revenue", ["kâr"]], ["renting", ["kâr"]], ["hire", ["kâr"]],
   ["benefit", ["kar"]], ["interest", ["kar"]], ["ie", ["iş"]], ["overrun", ["run"]],
   ["remedy", ["tıp"]], ["assets", ["(çog)"]],
+  ["once in a blue moon", ["Hiçbir zaman", "kırkyılda bir", "kırkyılın başı"]],
+  ["put up with", ["döymek", "taşımak"]], ["menstruate", ["ana vatan kan ağlamak"]],
+  ["give up", ["atmak"]], ["look up", ["müracaat"]], ["call off", ["iptal"]],
 ];
-const dbFile = gunzipSync(readFileSync("data/tilmac-lexicon.sqlite.gz"));
+const dbFile = zlib.gunzipSync(readFileSync("data/tilmac-lexicon.sqlite.gz"));
 writeFileSync(path, dbFile);
 const db = new DatabaseSync(path);
 try {
@@ -63,7 +67,7 @@ try {
     WHERE en_fold=? AND tr_fold=? ORDER BY tier, cat_id, sort_rank, popularity DESC, id`);
   const findPair = (en, tr) => candidates.all(foldTurkish(en), foldTurkish(tr))
     .find(row => sameSpelling(row.en, en, "en") && sameSpelling(row.tr_clean, tr, "tr"));
-  function writePair(pair, domain = false) {
+  function writePair(pair, domain = false, tier = 1) {
     const { en, tr, enPos, trPos, cat, rank, popularity, exEn, exTr } = pair;
     const enFold = foldTurkish(en), trFold = foldTurkish(tr);
     const old = domain ? findPair(en, tr) : candidates.all(enFold, trFold)
@@ -71,12 +75,13 @@ try {
     const category = CATEGORIES.find(c => c.slug === cat);
     if (!category || !enFold || !trFold) throw new Error("Invalid reviewed entry: " + en);
     if (domain && old && !exEn) throw new Error("Duplicate domain pair: " + en + " / " + tr);
+    if (pair.origin && old?.ex_en) throw new Error("Would overwrite example for " + en);
     // Keep established editorial glosses, IDs and pronunciation when adding context.
     const keep = domain && old?.tier === 1;
     const score = keep ? old.popularity : popularity;
     const { lastInsertRowid: id } = save.run(old?.id ?? null, en, enFold, keep ? old.en_pos : enPos, old?.en_ipa ?? null,
       keep ? old.tr : tr, tr, trFold, keep ? old.tr_pos : trPos, keep ? old.cat_id : category.id,
-      keep ? old.sort_rank : rank, score, 1, exEn ?? null, exTr ?? null);
+      keep ? old.sort_rank : rank, score, tier, exEn ?? null, exTr ?? null);
     if (old) clearTokens.run(id);
     for (const [lang, text] of [["en", enFold], ["tr", trFold]]) {
       if (!/[ -]/.test(text)) continue;
@@ -101,9 +106,28 @@ try {
   }
   console.log("New domain pairs:", added, "existing pairs enriched:", domains.length - added + supplements.length);
 
+  // Keep established senses first. Treat imported phrases as expressions, not
+  // example sentences or extra meanings of each individual word.
+  const batch = readProfessionalData();
+  for (const pair of batch) writePair(pair, true, pair.origin === "editorial" ? 1 : 5);
+  const newCount = db.prepare("SELECT COUNT(*) n FROM pairs").get().n - initial - added;
+  console.log("New professional terms and expressions:", newCount, "enriched:", batch.length - newCount);
+
   db.exec(`
     DROP INDEX idx_token_pair;
     DELETE FROM compound_tokens WHERE pair_id NOT IN (SELECT id FROM pairs);
+    CREATE TABLE ordered_tokens (
+      token_fold TEXT, lang TEXT, tier INTEGER, popularity INTEGER, pair_id INTEGER,
+      PRIMARY KEY(token_fold, lang, tier, popularity DESC, pair_id)
+    ) WITHOUT ROWID;
+    INSERT INTO ordered_tokens
+      SELECT t.token_fold, t.lang, p.tier, t.popularity, p.id
+      FROM compound_tokens t JOIN pairs p ON p.id=t.pair_id;
+    DROP TABLE compound_tokens;
+    ALTER TABLE ordered_tokens RENAME TO compound_tokens;
+    DROP INDEX idx_headwords_p1_pop;
+    DROP INDEX idx_headwords_p2_pop;
+    DROP INDEX idx_headwords_p3_pop;
     DELETE FROM headwords;
     CREATE TABLE sitemap_terms (term TEXT UNIQUE);
     CREATE TABLE category_letters AS SELECT cat_id, upper(substr(en_fold,1,1)) letter, count(*) n
@@ -138,8 +162,19 @@ try {
   }
   db.exec(`
     INSERT OR REPLACE INTO meta VALUES('sitemap_count',(SELECT count(*) FROM sitemap_terms));
-    UPDATE meta SET value='v6-domains' WHERE key='version';
-    UPDATE meta SET value=value || ' + Tilmaç alan terimleri + Unicode CLDR 48 (Unicode-3.0) + Tatoeba / ManyThings (CC BY 2.0 FR)' WHERE key='sources';
+    CREATE TABLE short_prefixes (
+      prefix TEXT, popularity INTEGER, id INTEGER,
+      PRIMARY KEY(prefix, popularity DESC, id)
+    ) WITHOUT ROWID;
+    INSERT INTO short_prefixes
+      SELECT prefix, popularity, id FROM (
+        SELECT substr(term_fold,1,n) AS prefix, popularity, id,
+          row_number() OVER (PARTITION BY substr(term_fold,1,n) ORDER BY popularity DESC, id) AS rn
+        FROM headwords CROSS JOIN (SELECT 1 AS n UNION ALL SELECT 2)
+        WHERE length(term_fold)>=n
+      ) WHERE rn<=16;
+    UPDATE meta SET value='v7-expressions' WHERE key='version';
+    UPDATE meta SET value=value || ' + Tilmaç alan terimleri ve kalıplar + Unicode CLDR 48 (Unicode-3.0) + Tatoeba / ManyThings (CC BY 2.0 FR) + Microsoft Terminology + Wikidata (CC0)' WHERE key='sources';
     UPDATE meta SET value=(SELECT count(*) FROM pairs) WHERE key='pairs_count';
     UPDATE meta SET value=(SELECT count(*) * 2 FROM pairs) WHERE key='directional_senses';
     UPDATE meta SET value=(SELECT count(*) FROM headwords) WHERE key='headwords_count';
@@ -154,7 +189,11 @@ try {
   }
   console.log("Reviewed lexicon:", counts.headwords_count, "headwords,", counts.pairs_count, "pairs,", counts.examples_count, "examples");
   db.close();
-  writeFileSync(output + ".tmp", gzipSync(readFileSync(path), { level: 7 }));
+  const raw = readFileSync(path);
+  const packed = zlib.zstdCompressSync
+    ? zlib.zstdCompressSync(raw, { params: { [zlib.constants.ZSTD_c_compressionLevel]: 12 } })
+    : zlib.gzipSync(raw, { level: 7 });
+  writeFileSync(output + ".tmp", packed);
   renameSync(output + ".tmp", output);
 } finally {
   rmSync(dir, { recursive: true, force: true });

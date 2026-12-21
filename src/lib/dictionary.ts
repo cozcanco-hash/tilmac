@@ -65,6 +65,7 @@ export interface TranslationRow {
 
 export interface AutocompleteItem {
   term: string;
+  matchedForm?: string;
   lang: LanguageCode;
   posAbbr: string;
   previewTarget: string;
@@ -673,6 +674,29 @@ const CURATED_INFLECTION_MAP = new Map<
   ])
 );
 
+// Only allow particles that can be separated from the verb. Removing a
+// pronoun indiscriminately changes the meaning of expressions like "get it over".
+const separableVerbs = new Set([
+  "back up", "break down", "bring back", "bring forward", "bring up", "call back",
+  "call off", "carry out", "check out", "check over", "clean up", "cross off",
+  "cut off", "drop off", "figure out", "fill in", "fill out", "find out",
+  "give away", "give back", "hand in", "hand out", "hand over", "hold up",
+  "jot down", "leave out", "look over", "look up", "narrow down", "pass on",
+  "pay back", "pay off", "pick up", "point out", "print out", "put away",
+  "put off", "put on", "put out", "put through", "put together", "rule out",
+  "send back", "send out", "set aside", "set up", "sort out", "sum up",
+  "switch off", "switch on", "take apart", "take back", "take off", "take over",
+  "think over", "throw away", "try out", "turn down", "turn off", "turn on",
+  "turn up", "use up", "work out", "wrap up", "write down", "write off",
+]);
+
+function separatedVerb(folded: string) {
+  const match = /^([a-z]+) (?:it|me|you|him|her|us|them) ([a-z]+)$/.exec(folded);
+  if (!match) return;
+  const joined = match[1] + " " + match[2];
+  return [joined, ...guessFoldedStems(joined)].find(form => separableVerbs.has(form));
+}
+
 function searchSqliteLexicon(rawQuery: string, language?: LanguageCode): DictionarySearchResult {
   const trimmed = rawQuery.trim();
   const qFold = foldTurkish(trimmed);
@@ -729,6 +753,16 @@ function searchSqliteLexicon(rawQuery: string, language?: LanguageCode): Diction
   }
 
   // Tier 3: Check indexed Wiktionary inflections table, then heuristic stemmer when direct lookup is empty
+  if (enRaw.length === 0 && trRaw.length === 0 && qFold.length >= 3) {
+    const verb = language !== "tr" && separatedVerb(qFold);
+    if (verb) {
+      enRaw = sqliteLookupByEnFold(verb, 50);
+      if (enRaw.length) {
+        effectiveFold = verb;
+        resolvedLemma = { originalQuery: trimmed, lemma: verb, lang: "en", note: "zamirle ayrılmış fiil öbeği" };
+      }
+    }
+  }
   if (enRaw.length === 0 && trRaw.length === 0 && qFold.length >= 3) {
     const infHits = sqliteLookupInflection(qFold);
     for (const inf of infHits) {
@@ -1226,10 +1260,14 @@ export async function autocompleteTerms(
   }
 
   if (isSqliteLexiconAvailable()) {
-    const sqItems = sqliteAutocomplete(rawPrefix, limit);
+    const verb = separatedVerb(prefixFold);
+    const useLemma = verb && !sqliteLookupByEnFold(prefixFold, 1).length &&
+      !sqliteLookupByTrFold(prefixFold, 1).length && sqliteLookupByEnFold(verb, 1).length > 0;
+    const sqItems = sqliteAutocomplete(useLemma ? verb : rawPrefix, limit);
     if (sqItems.length > 0) {
       return sqItems.map((item) => ({
         term: item.term,
+        matchedForm: useLemma && item.term === verb ? rawPrefix : undefined,
         lang: item.lang,
         posAbbr: getPosAbbrByCode(item.pos, item.lang),
         previewTarget: item.previewTarget,

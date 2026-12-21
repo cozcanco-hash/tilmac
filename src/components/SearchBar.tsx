@@ -226,7 +226,7 @@ function SearchBarInner({
     [trimmedQuery]
   );
   const isSentenceMode = wordCount >= 3 && !items.some(
-    item => sameSpelling(item.term, lookupText(trimmedQuery), item.lang)
+    item => sameSpelling(item.matchedForm ?? item.term, lookupText(trimmedQuery), item.lang)
   );
 
   const dropdownOptions = useMemo<DropdownOption[]>(() => {

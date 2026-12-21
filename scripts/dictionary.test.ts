@@ -5,11 +5,12 @@ import { getCategoryCatalog, getCategoryDetails, getDailyPick } from "../src/lib
 import { fromTermSlug, toTermSlug } from "../src/lib/turkish";
 import { getSqliteLexiconStats, sitemapPages, sitemapTerms, sqliteGetCategoryEntries } from "../src/lib/sqlite-lexicon";
 import { readDomainData } from "./domain-data";
+import { readProfessionalData } from "./professional-data";
 
 test("the reviewed archive is the serving dictionary", () => {
   const stats = getSqliteLexiconStats();
-  assert.equal(stats?.version, "v6-domains");
-  assert.ok(stats.headwordsCount > 180000);
+  assert.equal(stats?.version, "v7-expressions");
+  assert.ok(stats.pairsCount >= 250000 && stats.headwordsCount >= 270000);
   assert.equal(getCategoryCatalog().reduce((n,c) => n + c.count, 0), stats.pairsCount);
 });
 
@@ -114,12 +115,12 @@ test("sitemaps have unique, reachable headwords in bounded chunks", () => {
   for (const term of ["su","şu","kar","kâr","run","machine learning","I"]) assert.ok(terms.has(term), term);
 });
 
-test("each domain pair is searchable in both directions, with the right examples", async () => {
+test("new pairs are searchable in both directions, with the right examples", async () => {
   const { pairs, supplements } = readDomainData();
   const stats = getSqliteLexiconStats()!;
   assert.ok(stats.pairsCount >= 210279 && stats.examplesCount >= 17720 && stats.headwordsCount >= 194417);
   const errors: string[] = [];
-  for (const { en, tr, exEn, exTr } of [...pairs, ...supplements]) {
+  for (const { en, tr, exEn, exTr } of [...pairs, ...supplements, ...readProfessionalData()]) {
     const forward = await searchDictionary(en, "en");
     const reverse = await searchDictionary(tr, "tr");
     // Match the exact sense ID even when a display gloss adds explanatory text.
@@ -154,5 +155,43 @@ test("mobile punctuation, abbreviations, and domain phrases resolve directly", a
   for (const [slug, q] of [["daily","I’m on my way"], ["law","right to a fair trial"],
     ["trade","cash flow statement"], ["comp","root cause analysis"], ["eng","predictive maintenance"]]) {
     assert.ok(sqliteGetCategoryEntries(slug, {query:q})!.totalMatched >= 1, q);
+  }
+});
+test("separated verbs resolve in search and suggestions without rewriting whole sentences", async () => {
+  for (const [query, lemma] of [
+    ["called it off", "call off"], ["turned it down", "turn down"],
+    ["looking it up", "look up"], ["handed it in", "hand in"],
+    ["pick me up", "pick up"], ["bringing it up", "bring up"],
+    ["put them off", "put off"], ["wrote it down", "write down"],
+  ]) {
+    const r = await searchDictionary(query);
+    assert.equal(r.resolvedLemma?.lemma, lemma, query);
+    assert.equal(r.canonicalDisplayTerm, lemma);
+    assert.equal(r.sentenceBreakdown, undefined);
+    const [tip] = await autocompleteTerms(query);
+    assert.equal(tip.term, lemma);
+    assert.equal(tip.matchedForm, query);
+  }
+  for (const q of ["We called it off yesterday", "give it a shot", "get it over", "call it a day", "look it after"]) {
+    assert.equal((await searchDictionary(q)).resolvedLemma, null, q);
+  }
+  assert.equal((await searchDictionary("once in a blue moon")).enToTr.length, 1);
+  const turn = (await searchDictionary("turn down")).enToTr;
+  assert.ok(turn.some(t => t.targetTerm.includes("geri çevirmek") && t.exampleEn?.includes("offer")));
+  assert.ok(turn.some(t => t.targetTerm.includes("sesi kısmak") && t.exampleEn?.includes("radio")));
+});
+
+test("terms, idioms and business messages have direct mobile search results", async () => {
+  for (const [q, target] of [
+    ["the ball is in your court", "top sende"],
+    ["bring forward", "öne almak"],
+    ["Please find attached our quotation.", "Fiyat teklifimiz ektedir"],
+    ["I hope this email finds you well", "Umarım iyisinizdir"],
+    ["network address translation", "ağ adresi çevirisi"],
+    ["shared memory", "paylaşılan bellek"],
+    ["the last straw", "bardağı taşıran son damla"],
+  ]) {
+    assert.equal((await searchDictionary(q)).enToTr[0].targetTerm, target, q);
+    assert.equal((await autocompleteTerms(q))[0].previewTarget, target, q);
   }
 });
