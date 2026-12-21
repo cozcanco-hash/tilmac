@@ -317,7 +317,7 @@ function SearchBarInner({
         if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false);
       }}
     >
-      <div style={{ position: "relative" }}>
+      <div className="search-field">
         <form
           onSubmit={handleSubmit}
           className={`search-form ${isPending ? "search-form-pending" : ""}`}

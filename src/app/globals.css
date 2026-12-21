@@ -557,7 +557,7 @@ select:focus-visible {
   outline: none;
   background: transparent;
   padding: 0.82rem 0.7rem;
-  font-size: 0.98rem;
+  font-size: 1rem;
   font-weight: 450;
   letter-spacing: -0.008em;
 }
@@ -2571,7 +2571,10 @@ select:focus-visible {
 .tr-char-bar { gap: .3rem; }
 .hero-compact .search-shell:not(:focus-within) .tr-char-bar { display: none; }
 .hero-compact .search-shell { max-width: 100%; }
+/* Position relative to the whole shell, below the Turkish keys. */
 .search-shell .autocomplete-panel { max-height: min(52dvh, 30rem); overflow-y: auto; }
+.ac-item .ac-left, .ac-item .ac-right { min-width: 0; }
+.ac-item .ac-term, .ac-item .ac-right > span:first-child { overflow-wrap: anywhere; }
 .translation-direction {
   font-size: .74rem;
   font-weight: 650;
@@ -2629,6 +2632,22 @@ select:focus-visible {
 .dictionary-results .filter-inline-input { min-width: 0; max-width: 100%; }
 
 @media (max-width: 680px) {
+  .home-title { font-size: clamp(1.3rem, 6.4vw, 1.6rem); }
+  .header-nav { justify-content: space-between; gap: .1rem; }
+  .header-nav .nav-link { padding: 0 clamp(.32rem, 1.7vw, .65rem); }
+  .daily-whisper-sep { display: none; }
+  .daily-whisper-item { width: 100%; }
+  .daily-whisper-item + .daily-whisper-sep + .daily-whisper-item {
+    border-top: 1px solid var(--border-subtle);
+    padding-top: .45rem;
+  }
+  .daily-whisper-target { color: var(--text-secondary); }
+  .ac-right .cat-badge { display: none; }
+  .ac-item { min-height: 46px; padding: .6rem .7rem; }
+  .ac-item .ac-left { flex: 1 1 55%; }
+  .ac-term { overflow-wrap: anywhere; }
+  .ac-right { max-width: 46%; white-space: normal; overflow-wrap: anywhere; text-align: right; }
+  .ac-item .pos-tag { display: none; }
   .hero-compact { padding: .75rem 0; }
   .results-main { padding-top: 1rem; }
   .tr-char-bar { justify-content: space-between; gap: .12rem; }
