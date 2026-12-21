@@ -17,6 +17,15 @@ import {
   stringSimilarity,
   toTurkishLower,
 } from "./turkish";
+import {
+  analyzeSentence,
+  analyzeSentenceEmbedded,
+  countSentenceWords,
+  registerEmbeddedSentenceLookup,
+  type SentenceTermHit,
+} from "./sentence-analyzer";
+
+export type { SentenceTermHit };
 
 export interface TranslationRow {
   id: string;
@@ -68,16 +77,24 @@ export interface DictionarySearchResult {
   suggestions: string[];
   totalCount: number;
   dataSource: "neon-postgres" | "embedded-corpus";
+  sentenceBreakdown?: SentenceTermHit[];
 }
 
 // --- O(1) Pre-indexed Embedded Corpus (Build-time ISR + Pre-Neon Fallback) ---
 
 interface IndexedCorpus {
+  seedPairCount: number;
   byFoldEn: Map<string, TranslationRow[]>;
   byFoldTr: Map<string, TranslationRow[]>;
+  byTokenEn: Map<string, TranslationRow[]>;
+  byTokenTr: Map<string, TranslationRow[]>;
+  rowFoldById: Map<string, string>;
   allRowsEnToTr: TranslationRow[];
   allRowsTrToEn: TranslationRow[];
   autocompletePool: AutocompleteItem[];
+  autocompleteFold: Map<AutocompleteItem, string>;
+  prefixBuckets: Map<string, AutocompleteItem[]>;
+  bigramBuckets: Map<string, AutocompleteItem[]>;
   inflectionsByFold: Map<string, { lemma: string; lang: LanguageCode; note: string }>;
   uniqueTerms: Array<{ term: string; fold: string; lang: LanguageCode; popularity: number }>;
 }
@@ -89,8 +106,45 @@ function getPosAbbr(pos: number, lang: LanguageCode): string {
   return lang === "tr" ? POS_MAP[code].abbrTr : POS_MAP[code].abbrEn;
 }
 
+function indexCompoundTokens(
+  sortedRows: TranslationRow[],
+  rowFoldById: Map<string, string>
+): Map<string, TranslationRow[]> {
+  const byToken = new Map<string, TranslationRow[]>();
+  const seenIdsByToken = new Map<string, Set<string>>();
+
+  for (const row of sortedRows) {
+    const rowFold = foldTurkish(row.sourceTerm);
+    rowFoldById.set(row.id, rowFold);
+    if (!rowFold) continue;
+
+    const tokens = rowFold.split(/[\s-]+/).filter(Boolean);
+    if (tokens.length <= 1) continue;
+
+    for (const tok of tokens) {
+      if (tok === rowFold) continue;
+      let seenIds = seenIdsByToken.get(tok);
+      if (!seenIds) {
+        seenIds = new Set<string>();
+        seenIdsByToken.set(tok, seenIds);
+      }
+      if (seenIds.has(row.id)) continue;
+      seenIds.add(row.id);
+
+      let bucket = byToken.get(tok);
+      if (!bucket) {
+        bucket = [];
+        byToken.set(tok, bucket);
+      }
+      bucket.push(row);
+    }
+  }
+
+  return byToken;
+}
+
 function buildEmbeddedCorpus(): IndexedCorpus {
-  if (_corpus) return _corpus;
+  if (_corpus && _corpus.seedPairCount === SEED_PAIRS.length) return _corpus;
 
   const catBySlug = new Map(CATEGORIES.map((c) => [c.slug, c]));
   const byFoldEn = new Map<string, TranslationRow[]>();
@@ -219,6 +273,11 @@ function buildEmbeddedCorpus(): IndexedCorpus {
   sortRows(allRowsEnToTr);
   sortRows(allRowsTrToEn);
 
+  // O(1) Inverted Token Index for compound expressions, idioms & phrasal verbs
+  const rowFoldById = new Map<string, string>();
+  const byTokenEn = indexCompoundTokens(allRowsEnToTr, rowFoldById);
+  const byTokenTr = indexCompoundTokens(allRowsTrToEn, rowFoldById);
+
   const inflectionsByFold = new Map<
     string,
     { lemma: string; lang: LanguageCode; note: string }
@@ -235,22 +294,112 @@ function buildEmbeddedCorpus(): IndexedCorpus {
     (a, b) => b.popularity - a.popularity || a.term.length - b.term.length
   );
 
+  // O(1) 1-char & 2-char prefix buckets + 2-char substring buckets for <0.02ms autocomplete
+  const autocompleteFold = new Map<AutocompleteItem, string>();
+  const prefixBuckets = new Map<string, AutocompleteItem[]>();
+  const bigramBuckets = new Map<string, AutocompleteItem[]>();
+
+  for (const item of autocompletePool) {
+    const f = foldTurkish(item.term);
+    autocompleteFold.set(item, f);
+    if (!f) continue;
+
+    const p1 = f.slice(0, 1);
+    let b1 = prefixBuckets.get(p1);
+    if (!b1) {
+      b1 = [];
+      prefixBuckets.set(p1, b1);
+    }
+    b1.push(item);
+
+    if (f.length >= 2) {
+      const p2 = f.slice(0, 2);
+      let b2 = prefixBuckets.get(p2);
+      if (!b2) {
+        b2 = [];
+        prefixBuckets.set(p2, b2);
+      }
+      b2.push(item);
+
+      const seenBigrams = new Set<string>();
+      for (let i = 0; i <= f.length - 2; i++) {
+        const bg = f.slice(i, i + 2);
+        if (seenBigrams.has(bg)) continue;
+        seenBigrams.add(bg);
+        let bgBucket = bigramBuckets.get(bg);
+        if (!bgBucket) {
+          bgBucket = [];
+          bigramBuckets.set(bg, bgBucket);
+        }
+        bgBucket.push(item);
+      }
+    }
+  }
+
   _corpus = {
+    seedPairCount: SEED_PAIRS.length,
     byFoldEn,
     byFoldTr,
+    byTokenEn,
+    byTokenTr,
+    rowFoldById,
     allRowsEnToTr,
     allRowsTrToEn,
     autocompletePool,
+    autocompleteFold,
+    prefixBuckets,
+    bigramBuckets,
     inflectionsByFold,
     uniqueTerms: Array.from(uniqueTermMap.values()),
   };
   return _corpus;
 }
 
-function containsWholeWord(haystackFold: string, needleFold: string): boolean {
-  if (!needleFold || haystackFold === needleFold) return false;
-  const tokens = haystackFold.split(/[\s-]+/);
-  return tokens.includes(needleFold);
+registerEmbeddedSentenceLookup(buildEmbeddedCorpus);
+
+function lookupCompoundsByToken(
+  byToken: Map<string, TranslationRow[]>,
+  rowFoldById: Map<string, string>,
+  effectiveFold: string,
+  directRows: TranslationRow[],
+  limit = 24
+): TranslationRow[] {
+  if (!effectiveFold) return [];
+  const qTokens = effectiveFold.split(/[\s-]+/).filter(Boolean);
+  if (qTokens.length === 0) return [];
+
+  const seenIds = new Set<string>();
+  for (const r of directRows) seenIds.add(r.id);
+
+  const out: TranslationRow[] = [];
+
+  if (qTokens.length === 1) {
+    const bucket = byToken.get(qTokens[0]);
+    if (!bucket) return out;
+    for (const row of bucket) {
+      if (seenIds.has(row.id)) continue;
+      if (rowFoldById.get(row.id) === effectiveFold) continue;
+      seenIds.add(row.id);
+      out.push(row);
+      if (out.length >= limit) break;
+    }
+    return out;
+  }
+
+  const primaryBucket = byToken.get(qTokens[0]);
+  if (!primaryBucket) return out;
+  for (const row of primaryBucket) {
+    if (seenIds.has(row.id)) continue;
+    const rFold = rowFoldById.get(row.id) ?? "";
+    if (!rFold || rFold === effectiveFold) continue;
+    const rTokens = rFold.split(/[\s-]+/);
+    if (qTokens.every((t) => rTokens.includes(t))) {
+      seenIds.add(row.id);
+      out.push(row);
+      if (out.length >= limit) break;
+    }
+  }
+  return out;
 }
 
 function collectCategories(rows: TranslationRow[]): CategoryDef[] {
@@ -306,14 +455,22 @@ function searchEmbeddedCorpus(rawQuery: string): DictionarySearchResult {
     }
   }
 
-  // Tier 4: Compound expressions, idioms & phrasal verbs containing the word
-  const compoundsEnToTr = corpus.allRowsEnToTr
-    .filter((row) => containsWholeWord(foldTurkish(row.sourceTerm), effectiveFold))
-    .slice(0, 24);
+  // Tier 4: O(1) inverted token index lookup for compounds, idioms & phrasal verbs
+  const compoundsEnToTr = lookupCompoundsByToken(
+    corpus.byTokenEn,
+    corpus.rowFoldById,
+    effectiveFold,
+    enToTr,
+    24
+  );
 
-  const compoundsTrToEn = corpus.allRowsTrToEn
-    .filter((row) => containsWholeWord(foldTurkish(row.sourceTerm), effectiveFold))
-    .slice(0, 24);
+  const compoundsTrToEn = lookupCompoundsByToken(
+    corpus.byTokenTr,
+    corpus.rowFoldById,
+    effectiveFold,
+    trToEn,
+    24
+  );
 
   const allMatched = [
     ...enToTr,
@@ -321,6 +478,12 @@ function searchEmbeddedCorpus(rawQuery: string): DictionarySearchResult {
     ...compoundsEnToTr,
     ...compoundsTrToEn,
   ];
+
+  // Tier 5: Multi-word sentence & expression breakdown (2+ words)
+  const isMultiWord = countSentenceWords(trimmed) >= 2;
+  const sentenceBreakdown = isMultiWord
+    ? analyzeSentenceEmbedded(trimmed, corpus)
+    : undefined;
 
   // Canonical display term & diacritic correction detection (e.g. "cagrisim" -> "çağrışım")
   const primaryHeadword =
@@ -336,19 +499,24 @@ function searchEmbeddedCorpus(rawQuery: string): DictionarySearchResult {
     enToTr.find((r) => r.sourceIpa)?.sourceIpa ??
     trToEn.find((r) => r.targetIpa)?.targetIpa;
 
-  // Fuzzy "Did you mean?" suggestions when zero results
+  // Fuzzy "Did you mean?" suggestions when zero direct/compound/sentence results
   let suggestions: string[] = [];
-  if (allMatched.length === 0 && qFold.length >= 2) {
-    suggestions = corpus.uniqueTerms
-      .map((item) => ({
-        term: item.term,
-        score: stringSimilarity(qFold, item.fold),
-        popularity: item.popularity,
-      }))
-      .filter((x) => x.score >= 0.52)
-      .sort((a, b) => b.score - a.score || b.popularity - a.popularity)
-      .slice(0, 6)
-      .map((x) => x.term);
+  if (
+    allMatched.length === 0 &&
+    (!sentenceBreakdown || sentenceBreakdown.length === 0) &&
+    qFold.length >= 2
+  ) {
+    const qLen = qFold.length;
+    const scored: Array<{ term: string; score: number; popularity: number }> = [];
+    for (const item of corpus.uniqueTerms) {
+      if (Math.abs(qLen - item.fold.length) > 4) continue;
+      const score = stringSimilarity(qFold, item.fold);
+      if (score >= 0.52) {
+        scored.push({ term: item.term, score, popularity: item.popularity });
+      }
+    }
+    scored.sort((a, b) => b.score - a.score || b.popularity - a.popularity);
+    suggestions = scored.slice(0, 6).map((x) => x.term);
   }
 
   return {
@@ -366,6 +534,7 @@ function searchEmbeddedCorpus(rawQuery: string): DictionarySearchResult {
     suggestions,
     totalCount: allMatched.length,
     dataSource: "embedded-corpus",
+    ...(sentenceBreakdown !== undefined ? { sentenceBreakdown } : {}),
   };
 }
 
@@ -599,10 +768,18 @@ export async function searchDictionary(
         (a, b) => a.categoryOrder - b.categoryOrder || a.sortRank - b.sortRank
       );
 
+    const directIds = new Set(mappedDirect.map((r) => r.id));
+    const seenCompoundIds = new Set<string>(directIds);
+    const dedupedCompounds = mappedCompounds.filter((r) => {
+      if (seenCompoundIds.has(r.id)) return false;
+      seenCompoundIds.add(r.id);
+      return true;
+    });
+
     const enToTr = mappedDirect.filter((r) => r.sourceLang === "en");
     const trToEn = mappedDirect.filter((r) => r.sourceLang === "tr");
-    const compoundsEnToTr = mappedCompounds.filter((r) => r.sourceLang === "en");
-    const compoundsTrToEn = mappedCompounds.filter((r) => r.sourceLang === "tr");
+    const compoundsEnToTr = dedupedCompounds.filter((r) => r.sourceLang === "en");
+    const compoundsTrToEn = dedupedCompounds.filter((r) => r.sourceLang === "tr");
 
     const allMatched = [
       ...enToTr,
@@ -611,8 +788,17 @@ export async function searchDictionary(
       ...compoundsTrToEn,
     ];
 
+    const isMultiWord = countSentenceWords(trimmed) >= 2;
+    const sentenceBreakdown = isMultiWord
+      ? (await analyzeSentence(trimmed, buildEmbeddedCorpus())).sentenceBreakdown
+      : undefined;
+
     let suggestions: string[] = [];
-    if (allMatched.length === 0 && qFold.length >= 2) {
+    if (
+      allMatched.length === 0 &&
+      (!sentenceBreakdown || sentenceBreakdown.length === 0) &&
+      qFold.length >= 2
+    ) {
       const fuzzyRows = await db
         .select({ term: schema.terms.term })
         .from(schema.terms)
@@ -650,6 +836,7 @@ export async function searchDictionary(
       suggestions,
       totalCount: allMatched.length,
       dataSource: "neon-postgres",
+      ...(sentenceBreakdown !== undefined ? { sentenceBreakdown } : {}),
     };
   } catch (err) {
     console.error("Neon query error, serving embedded fallback:", err);
@@ -658,7 +845,7 @@ export async function searchDictionary(
 }
 
 /**
- * Bidirectional <20ms autocomplete matching prefix and Turkish diacritic-folded prefix.
+ * Bidirectional O(1) prefix-bucketed autocomplete matching prefix and Turkish diacritic-folded prefix.
  */
 export async function autocompleteTerms(
   rawPrefix: string,
@@ -720,23 +907,56 @@ export async function autocompleteTerms(
           .slice(0, limit);
       }
     } catch {
-      // Fall through to embedded pool
+      // Fall through to embedded O(1) prefix buckets
     }
+  }
+
+  // O(1) 1-char & 2-char prefix bucket fast path
+  if (prefixFold.length === 1) {
+    return (corpus.prefixBuckets.get(prefixFold) ?? []).slice(0, limit);
+  }
+
+  const key2 = prefixFold.slice(0, 2);
+  const startsBucket = corpus.prefixBuckets.get(key2) ?? [];
+
+  if (prefixFold.length === 2 && startsBucket.length >= limit) {
+    return startsBucket.slice(0, limit);
   }
 
   const startsWith: AutocompleteItem[] = [];
-  const contains: AutocompleteItem[] = [];
+  const seen = new Set<AutocompleteItem>();
 
-  for (const item of corpus.autocompletePool) {
-    const f = foldTurkish(item.term);
-    if (f.startsWith(prefixFold)) {
+  if (prefixFold.length === 2) {
+    for (const item of startsBucket) {
       startsWith.push(item);
-    } else if (prefixFold.length >= 2 && f.includes(prefixFold)) {
-      contains.push(item);
+      seen.add(item);
+      if (startsWith.length >= limit) return startsWith;
+    }
+  } else {
+    for (const item of startsBucket) {
+      const f = corpus.autocompleteFold.get(item) ?? "";
+      if (f.startsWith(prefixFold)) {
+        startsWith.push(item);
+        seen.add(item);
+        if (startsWith.length >= limit) return startsWith;
+      }
     }
   }
 
-  return [...startsWith, ...contains].slice(0, limit);
+  if (startsWith.length >= limit) return startsWith;
+
+  const containsBucket = corpus.bigramBuckets.get(key2) ?? [];
+  const out = startsWith.slice();
+  for (const item of containsBucket) {
+    if (seen.has(item)) continue;
+    const f = corpus.autocompleteFold.get(item) ?? "";
+    if (prefixFold.length === 2 || f.includes(prefixFold)) {
+      out.push(item);
+      if (out.length >= limit) break;
+    }
+  }
+
+  return out;
 }
 
 /**

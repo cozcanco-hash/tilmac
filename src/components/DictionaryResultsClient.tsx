@@ -1,18 +1,34 @@
 "use client";
 
-import { useState, useEffect, useMemo } from "react";
+import { useState, useMemo, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { Bookmark, Check, Copy } from "lucide-react";
+import { ArrowUpRight, Bookmark, Check, Copy } from "lucide-react";
 import type { DictionarySearchResult, TranslationRow } from "@/lib/dictionary";
-import { toTermSlug } from "@/lib/turkish";
+import { foldTurkish, toTermSlug } from "@/lib/turkish";
 import { PronounceButton } from "./PronounceButton";
 import {
   readSavedWords,
+  subscribeSavedWords,
   toggleSavedWord,
-  WORDBOOK_EVENT,
+  type SavedWordItem,
 } from "./SiteHeader";
 
 type DirectionFilter = "all" | "en-tr" | "tr-en";
+
+type SentenceBreakdownEntry = {
+  matchedText: string;
+  canonicalTerm: string;
+  lang: "tr" | "en";
+  categoryTr: string;
+  posAbbr: string;
+  topTargets: string[];
+  isCompound: boolean;
+};
+
+const EMPTY_SAVED_SERVER: SavedWordItem[] = [];
+function getSavedServer(): SavedWordItem[] {
+  return EMPTY_SAVED_SERVER;
+}
 
 interface DictionaryResultsClientProps {
   result: DictionarySearchResult;
@@ -25,35 +41,102 @@ function stripClarification(term: string): string {
 export function DictionaryResultsClient({
   result,
 }: DictionaryResultsClientProps) {
+  return (
+    <DictionaryResultsInner
+      key={`${result.normalizedFold}::${result.query}`}
+      result={result}
+    />
+  );
+}
+
+function DictionaryResultsInner({ result }: DictionaryResultsClientProps) {
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [direction, setDirection] = useState<DirectionFilter>("all");
+  const [senseQuery, setSenseQuery] = useState<string>("");
+  const [showExamples, setShowExamples] = useState<boolean>(true);
   const [copiedId, setCopiedId] = useState<string | null>(null);
-  const [savedIds, setSavedIds] = useState<Set<string>>(new Set());
 
-  useEffect(() => {
-    setSelectedCategory("all");
-    setDirection("all");
-  }, [result.normalizedFold]);
+  const savedList = useSyncExternalStore(
+    subscribeSavedWords,
+    readSavedWords,
+    getSavedServer
+  );
 
-  useEffect(() => {
-    const sync = () => {
-      setSavedIds(new Set(readSavedWords().map((w) => w.id)));
-    };
-    sync();
-    window.addEventListener(WORDBOOK_EVENT, sync);
-    return () => window.removeEventListener(WORDBOOK_EVENT, sync);
-  }, []);
+  const savedIds = useMemo(
+    () => new Set(savedList.map((w) => w.id)),
+    [savedList]
+  );
+
+  const sentenceBreakdown =
+    (
+      result as DictionarySearchResult & {
+        sentenceBreakdown?: Array<SentenceBreakdownEntry>;
+      }
+    ).sentenceBreakdown ?? [];
+  const hasSentenceBreakdown = sentenceBreakdown.length > 0;
 
   const hasBothDirections =
     (result.enToTr.length > 0 || result.compoundsEnToTr.length > 0) &&
     (result.trToEn.length > 0 || result.compoundsTrToEn.length > 0);
 
+  const directionRows = useMemo(() => {
+    const list: TranslationRow[] = [];
+    if (direction !== "tr-en") {
+      list.push(...result.enToTr, ...result.compoundsEnToTr);
+    }
+    if (direction !== "en-tr") {
+      list.push(...result.trToEn, ...result.compoundsTrToEn);
+    }
+    return list;
+  }, [direction, result]);
+
+  const categoryCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const row of directionRows) {
+      counts.set(row.categorySlug, (counts.get(row.categorySlug) ?? 0) + 1);
+    }
+    return counts;
+  }, [directionRows]);
+
+  const visibleCategories = useMemo(
+    () =>
+      result.availableCategories.filter(
+        (cat) => (categoryCounts.get(cat.slug) ?? 0) > 0
+      ),
+    [result.availableCategories, categoryCounts]
+  );
+
+  const effectiveCategory =
+    selectedCategory !== "all" && !categoryCounts.has(selectedCategory)
+      ? "all"
+      : selectedCategory;
+
+  const foldedSenseQuery = useMemo(
+    () => foldTurkish(senseQuery),
+    [senseQuery]
+  );
+
   const filterRows = useMemo(() => {
-    return (rows: TranslationRow[]) =>
-      selectedCategory === "all"
-        ? rows
-        : rows.filter((r) => r.categorySlug === selectedCategory);
-  }, [selectedCategory]);
+    return (rows: TranslationRow[]) => {
+      let next =
+        effectiveCategory === "all"
+          ? rows
+          : rows.filter((r) => r.categorySlug === effectiveCategory);
+
+      if (foldedSenseQuery) {
+        next = next.filter(
+          (r) =>
+            foldTurkish(r.sourceTerm).includes(foldedSenseQuery) ||
+            foldTurkish(r.targetTerm).includes(foldedSenseQuery) ||
+            foldTurkish(r.categoryTr).includes(foldedSenseQuery) ||
+            (r.exampleEn &&
+              foldTurkish(r.exampleEn).includes(foldedSenseQuery)) ||
+            (r.exampleTr && foldTurkish(r.exampleTr).includes(foldedSenseQuery))
+        );
+      }
+      return next;
+    };
+  }, [effectiveCategory, foldedSenseQuery]);
 
   const enToTrFiltered =
     direction === "tr-en" ? [] : filterRows(result.enToTr);
@@ -64,27 +147,39 @@ export function DictionaryResultsClient({
   const compTrToEnFiltered =
     direction === "en-tr" ? [] : filterRows(result.compoundsTrToEn);
 
+  const visibleFilteredCount =
+    enToTrFiltered.length +
+    trToEnFiltered.length +
+    compEnToTrFiltered.length +
+    compTrToEnFiltered.length;
+
+  const hasAnyExample = useMemo(
+    () => directionRows.some((r) => Boolean(r.exampleEn && r.exampleTr)),
+    [directionRows]
+  );
+
   const handleCopy = async (row: TranslationRow) => {
     try {
       await navigator.clipboard.writeText(
         `${row.sourceTerm} — ${row.targetTerm}`
       );
       setCopiedId(row.id);
-      setTimeout(() => setCopiedId(null), 1500);
+      setTimeout(() => {
+        setCopiedId((current) => (current === row.id ? null : current));
+      }, 1600);
     } catch {
       // Clipboard API unavailable
     }
   };
 
   const handleBookmark = (row: TranslationRow) => {
-    const next = toggleSavedWord({
+    toggleSavedWord({
       id: row.id,
       sourceTerm: row.sourceTerm,
       sourceLang: row.sourceLang,
       targetTerm: row.targetTerm,
       categoryTr: row.categoryTr,
     });
-    setSavedIds(new Set(next.map((w) => w.id)));
   };
 
   const hasEnglishHeadword =
@@ -98,15 +193,19 @@ export function DictionaryResultsClient({
       <div className="term-header-card">
         <div className="term-headline-group">
           <div className="term-title-row">
-            <h1 className="term-h1">{result.canonicalDisplayTerm}</h1>
+            <h1 className="term-h1">
+              {result.canonicalDisplayTerm || result.query}
+            </h1>
             {result.primaryIpa ? (
               <span className="ipa-badge">{result.primaryIpa}</span>
             ) : null}
           </div>
           <p className="term-meta-line">
             {result.totalCount > 0
-              ? `${result.availableCategories.length} kategoride toplam ${result.totalCount} bağlamsal karşılık ve bileşik kullanım bulundu.`
-              : "Tam eşleşen sözlük maddesi bulunamadı."}
+              ? `${result.availableCategories.length} kategoride ${result.totalCount} karşılık ve bileşik kullanım`
+              : hasSentenceBreakdown
+                ? `Cümle içinde ${sentenceBreakdown.length} terim ve deyim çözümlendi`
+                : "Tam eşleşen sözlük maddesi bulunamadı"}
           </p>
         </div>
 
@@ -135,20 +234,20 @@ export function DictionaryResultsClient({
               <PronounceButton
                 text={result.canonicalDisplayTerm}
                 locale="tr-TR"
-                label="TR Seslendir"
+                label="TR"
               />
             ) : null}
           </div>
         ) : null}
       </div>
 
-      {/* Morphological Stem / Diacritic Resolution Banners */}
+      {/* Morphological Stem / Diacritic Resolution Notices */}
       {result.resolvedLemma ? (
         <div className="resolution-banner" role="status">
           <span>
-            Aradığınız <strong>&ldquo;{result.resolvedLemma.originalQuery}&rdquo;</strong>{" "}
-            ifadesi ({result.resolvedLemma.note}) kök sözcük olan{" "}
-            <strong>&ldquo;{result.resolvedLemma.lemma}&rdquo;</strong> maddesine
+            <strong>&ldquo;{result.resolvedLemma.originalQuery}&rdquo;</strong>{" "}
+            ({result.resolvedLemma.note}) kök madde olan{" "}
+            <strong>&ldquo;{result.resolvedLemma.lemma}&rdquo;</strong> olarak
             çözümlendi.
           </span>
         </div>
@@ -157,81 +256,231 @@ export function DictionaryResultsClient({
       {result.diacriticCorrectedFrom ? (
         <div className="resolution-banner" role="status">
           <span>
-            Türkçe karakter eşleştirmesiyle{" "}
-            <strong>&ldquo;{result.diacriticCorrectedFrom}&rdquo;</strong> araması için{" "}
-            <strong>&ldquo;{result.canonicalDisplayTerm}&rdquo;</strong> sonuçları
+            <strong>&ldquo;{result.diacriticCorrectedFrom}&rdquo;</strong>{" "}
+            araması için Türkçe karakter eşleştirmesiyle{" "}
+            <strong>&ldquo;{result.canonicalDisplayTerm}&rdquo;</strong>{" "}
             gösteriliyor.
           </span>
         </div>
       ) : null}
 
-      {/* Direction & Domain Category Filters */}
+      {/* Sentence Term & Idiom Breakdown Panel */}
+      {hasSentenceBreakdown ? (
+        <section
+          className="sentence-panel"
+          aria-label="Cümle İçi Terim ve Deyim Çözümlemesi"
+        >
+          <div className="sentence-panel-header">
+            <h2 className="sentence-panel-title">
+              Cümle İçi Terim &amp; Deyim Çözümlemesi
+            </h2>
+            <span className="sentence-panel-count">
+              {sentenceBreakdown.length} ifade
+            </span>
+          </div>
+
+          <div className="sentence-list">
+            {sentenceBreakdown.map((item, idx) => {
+              const showMatchedDiff =
+                foldTurkish(item.matchedText) !==
+                  foldTurkish(item.canonicalTerm) ||
+                item.matchedText.toLowerCase() !==
+                  item.canonicalTerm.toLowerCase();
+
+              return (
+                <Link
+                  key={`${item.canonicalTerm}-${item.matchedText}-${idx}`}
+                  href={`/cevir/${toTermSlug(stripClarification(item.canonicalTerm))}`}
+                  prefetch={true}
+                  className="sentence-row"
+                >
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "baseline",
+                      flexWrap: "wrap",
+                      gap: "0.5rem",
+                      minWidth: 0,
+                    }}
+                  >
+                    <span className="mono-meta">
+                      {String(idx + 1).padStart(2, "0")}
+                    </span>
+
+                    <span className="sentence-chip-term">
+                      {item.canonicalTerm}
+                    </span>
+
+                    {showMatchedDiff ? (
+                      <span
+                        style={{
+                          fontSize: "0.76rem",
+                          color: "var(--text-muted)",
+                        }}
+                      >
+                        (&ldquo;{item.matchedText}&rdquo;)
+                      </span>
+                    ) : null}
+
+                    <span
+                      className={`lang-pill ${
+                        item.lang === "en" ? "lang-pill-en" : "lang-pill-tr"
+                      }`}
+                    >
+                      {item.lang}
+                    </span>
+
+                    <span className="pos-tag">{item.posAbbr}</span>
+
+                    {item.isCompound ? (
+                      <span className="cat-badge">Deyim / Öbek</span>
+                    ) : null}
+                  </div>
+
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      gap: "0.65rem",
+                      marginLeft: "auto",
+                    }}
+                  >
+                    <span className="sentence-chip-targets">
+                      {item.topTargets.join(" · ")}
+                    </span>
+                    <span className="sentence-chip-meta">
+                      {item.categoryTr}
+                    </span>
+                    <ArrowUpRight
+                      size={14}
+                      strokeWidth={1.75}
+                      style={{ color: "var(--text-muted)", flexShrink: 0 }}
+                    />
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+      ) : null}
+
+      {/* Direction, Category Count Chips & Quick Sense Filter (>6 results) */}
       {result.totalCount > 0 ? (
-        <div className="filter-toolbar">
-          {hasBothDirections ? (
-            <div className="direction-tabs" role="tablist">
-              <button
-                type="button"
-                role="tab"
-                aria-selected={direction === "all"}
-                className={`dir-tab ${direction === "all" ? "dir-tab-active" : ""}`}
-                onClick={() => setDirection("all")}
-              >
-                Tüm Yönler
-              </button>
-              <button
-                type="button"
-                role="tab"
-                aria-selected={direction === "en-tr"}
-                className={`dir-tab ${direction === "en-tr" ? "dir-tab-active" : ""}`}
-                onClick={() => setDirection("en-tr")}
-              >
-                İngilizce → Türkçe
-              </button>
-              <button
-                type="button"
-                role="tab"
-                aria-selected={direction === "tr-en"}
-                className={`dir-tab ${direction === "tr-en" ? "dir-tab-active" : ""}`}
-                onClick={() => setDirection("tr-en")}
-              >
-                Türkçe → İngilizce
-              </button>
+        <div className="filter-bar">
+          {(hasBothDirections || result.totalCount > 6) ? (
+            <div className="filter-top-row">
+              {hasBothDirections ? (
+                <div className="direction-tabs" role="tablist">
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected={direction === "all"}
+                    className={`dir-tab ${direction === "all" ? "dir-tab-active" : ""}`}
+                    onClick={() => setDirection("all")}
+                  >
+                    Tümü
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected={direction === "en-tr"}
+                    className={`dir-tab ${direction === "en-tr" ? "dir-tab-active" : ""}`}
+                    onClick={() => setDirection("en-tr")}
+                  >
+                    EN → TR
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected={direction === "tr-en"}
+                    className={`dir-tab ${direction === "tr-en" ? "dir-tab-active" : ""}`}
+                    onClick={() => setDirection("tr-en")}
+                  >
+                    TR → EN
+                  </button>
+                </div>
+              ) : null}
+
+              {result.totalCount > 6 ? (
+                <div className="filter-inline-actions">
+                  <input
+                    type="search"
+                    value={senseQuery}
+                    onChange={(e) => setSenseQuery(e.target.value)}
+                    placeholder="Anlamlarda filtrele..."
+                    aria-label="Anlamlarda filtrele"
+                    className="filter-inline-input"
+                  />
+
+                  <button
+                    type="button"
+                    onClick={() => setShowExamples((prev) => !prev)}
+                    aria-pressed={showExamples}
+                    disabled={!hasAnyExample}
+                    className={`filter-toggle-btn ${
+                      showExamples && hasAnyExample
+                        ? "filter-toggle-btn-active"
+                        : ""
+                    }`}
+                    title="Örnek cümle görünürlüğünü aç/kapat"
+                  >
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        width: "6px",
+                        height: "6px",
+                        borderRadius: "99px",
+                        background:
+                          showExamples && hasAnyExample
+                            ? "var(--accent-primary)"
+                            : "var(--border-strong)",
+                      }}
+                    />
+                    <span>Örnekler</span>
+                  </button>
+                </div>
+              ) : null}
             </div>
           ) : null}
 
-          {result.availableCategories.length > 1 ? (
+          {visibleCategories.length > 1 ? (
             <div className="category-chips" aria-label="Kategori filtresi">
               <button
                 type="button"
-                className={`cat-chip ${selectedCategory === "all" ? "cat-chip-active" : ""}`}
+                className={`cat-chip ${effectiveCategory === "all" ? "cat-chip-active" : ""}`}
                 onClick={() => setSelectedCategory("all")}
               >
-                Tümü ({result.totalCount})
+                <span>Tümü</span>
+                <span className="cat-chip-count">{directionRows.length}</span>
               </button>
-              {result.availableCategories.map((cat) => (
-                <button
-                  key={cat.slug}
-                  type="button"
-                  className={`cat-chip ${selectedCategory === cat.slug ? "cat-chip-active" : ""}`}
-                  onClick={() => setSelectedCategory(cat.slug)}
-                >
-                  {cat.nameTr}
-                </button>
-              ))}
+
+              {visibleCategories.map((cat) => {
+                const count = categoryCounts.get(cat.slug) ?? 0;
+                const isActive = effectiveCategory === cat.slug;
+                return (
+                  <button
+                    key={cat.slug}
+                    type="button"
+                    className={`cat-chip ${isActive ? "cat-chip-active" : ""}`}
+                    onClick={() => setSelectedCategory(cat.slug)}
+                  >
+                    <span>{cat.nameTr}</span>
+                    <span className="cat-chip-count">{count}</span>
+                  </button>
+                );
+              })}
             </div>
           ) : null}
         </div>
       ) : null}
 
-      {/* Matrix Sections */}
+      {/* Minimalist Tabular Sections */}
       {enToTrFiltered.length > 0 ? (
         <MatrixSection
-          title="İngilizce → Türkçe Karşılıklar"
+          title="İngilizce → Türkçe"
           badge="EN → TR"
-          sourceHeader="İngilizce"
-          targetHeader="Türkçe"
           rows={enToTrFiltered}
+          showExamples={showExamples}
           copiedId={copiedId}
           savedIds={savedIds}
           onCopy={handleCopy}
@@ -241,11 +490,10 @@ export function DictionaryResultsClient({
 
       {trToEnFiltered.length > 0 ? (
         <MatrixSection
-          title="Türkçe → İngilizce Karşılıklar"
+          title="Türkçe → İngilizce"
           badge="TR → EN"
-          sourceHeader="Türkçe"
-          targetHeader="İngilizce"
           rows={trToEnFiltered}
+          showExamples={showExamples}
           copiedId={copiedId}
           savedIds={savedIds}
           onCopy={handleCopy}
@@ -255,11 +503,10 @@ export function DictionaryResultsClient({
 
       {compEnToTrFiltered.length > 0 ? (
         <MatrixSection
-          title="İçinde Geçen İngilizce Terimler, Deyimler ve Fiil Öbekleri"
+          title="İngilizce Deyim, Fiil Öbeği ve Bileşik Terimler"
           badge="EN ÖBEK"
-          sourceHeader="Bileşik Terim / Deyim"
-          targetHeader="Türkçe Karşılığı"
           rows={compEnToTrFiltered}
+          showExamples={showExamples}
           copiedId={copiedId}
           savedIds={savedIds}
           onCopy={handleCopy}
@@ -269,11 +516,10 @@ export function DictionaryResultsClient({
 
       {compTrToEnFiltered.length > 0 ? (
         <MatrixSection
-          title="İçinde Geçen Türkçe Terimler ve İfadeler"
+          title="Türkçe Deyim ve Bileşik İfadeler"
           badge="TR ÖBEK"
-          sourceHeader="Bileşik İfade"
-          targetHeader="İngilizce Karşılığı"
           rows={compTrToEnFiltered}
+          showExamples={showExamples}
           copiedId={copiedId}
           savedIds={savedIds}
           onCopy={handleCopy}
@@ -281,19 +527,54 @@ export function DictionaryResultsClient({
         />
       ) : null}
 
+      {/* Filtered-to-zero inline notice when sense filter hides all rows */}
+      {result.totalCount > 0 && visibleFilteredCount === 0 ? (
+        <div
+          style={{
+            padding: "1.35rem 0",
+            borderTop: "1px solid var(--border-subtle)",
+            fontSize: "0.86rem",
+            color: "var(--text-secondary)",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: "1rem",
+          }}
+        >
+          <span>Seçili filtreyle eşleşen anlam satırı bulunamadı.</span>
+          <button
+            type="button"
+            className="filter-toggle-btn"
+            onClick={() => {
+              setSenseQuery("");
+              setSelectedCategory("all");
+              setDirection("all");
+            }}
+          >
+            Filtreleri sıfırla
+          </button>
+        </div>
+      ) : null}
+
       {/* Empty State + Fuzzy "Did You Mean?" */}
-      {result.totalCount === 0 ? (
+      {result.totalCount === 0 && !hasSentenceBreakdown ? (
         <div className="empty-card">
-          <h2 style={{ fontSize: "1.15rem", marginBottom: "0.45rem" }}>
+          <h2
+            style={{
+              fontSize: "1.05rem",
+              fontWeight: 600,
+              marginBottom: "0.35rem",
+            }}
+          >
             &ldquo;{result.query}&rdquo; için kayıtlı karşılık bulunamadı
           </h2>
-          <p style={{ color: "var(--text-secondary)", fontSize: "0.92rem" }}>
-            Yazımı kontrol edebilir veya tekil/yalın haliyle tekrar
+          <p style={{ color: "var(--text-secondary)", fontSize: "0.88rem" }}>
+            Yazımı kontrol edebilir veya kelimenin yalın haliyle tekrar
             arayabilirsiniz.
           </p>
 
           {result.suggestions.length > 0 ? (
-            <div style={{ marginTop: "1.2rem" }}>
+            <div style={{ marginTop: "1.15rem" }}>
               <span className="section-label">Bunu mu demek istediniz?</span>
               <div className="suggestion-pills">
                 {result.suggestions.map((sug) => (
@@ -318,9 +599,8 @@ export function DictionaryResultsClient({
 interface MatrixSectionProps {
   title: string;
   badge: string;
-  sourceHeader: string;
-  targetHeader: string;
   rows: TranslationRow[];
+  showExamples: boolean;
   copiedId: string | null;
   savedIds: Set<string>;
   onCopy: (row: TranslationRow) => void;
@@ -330,9 +610,8 @@ interface MatrixSectionProps {
 function MatrixSection({
   title,
   badge,
-  sourceHeader,
-  targetHeader,
   rows,
+  showExamples,
   copiedId,
   savedIds,
   onCopy,
@@ -351,20 +630,13 @@ function MatrixSection({
           </span>
           <span>{title}</span>
         </h2>
-        <span className="dict-count">{rows.length} madde</span>
+        <span className="dict-count">
+          {String(rows.length).padStart(2, "0")} madde
+        </span>
       </div>
 
       <div className="dict-table-wrap">
         <table className="dict-table">
-          <thead>
-            <tr>
-              <th className="col-rank">#</th>
-              <th className="col-cat">Kategori</th>
-              <th className="col-term">{sourceHeader}</th>
-              <th className="col-term">{targetHeader}</th>
-              <th className="col-actions">İşlem</th>
-            </tr>
-          </thead>
           <tbody>
             {rows.map((row, index) => {
               const isSaved = savedIds.has(row.id);
@@ -374,22 +646,32 @@ function MatrixSection({
 
               return (
                 <tr key={row.id}>
-                  <td className="col-rank">{index + 1}</td>
+                  <td className="col-rank">
+                    {String(index + 1).padStart(2, "0")}
+                  </td>
+
                   <td className="col-cat">
-                    <span className="cat-badge">{row.categoryTr}</span>
+                    <span
+                      style={{
+                        fontSize: "0.78rem",
+                        color: "var(--text-muted)",
+                      }}
+                    >
+                      {row.categoryTr}
+                    </span>
                   </td>
+
                   <td className="col-term">
-                    <div>
-                      <Link
-                        href={`/cevir/${toTermSlug(stripClarification(row.sourceTerm))}`}
-                        prefetch={true}
-                        className="term-link"
-                      >
-                        {row.sourceTerm}
-                      </Link>{" "}
-                      <span className="pos-tag">{row.sourcePosAbbr}</span>
-                    </div>
+                    <Link
+                      href={`/cevir/${toTermSlug(stripClarification(row.sourceTerm))}`}
+                      prefetch={true}
+                      className="term-link"
+                    >
+                      {row.sourceTerm}
+                    </Link>{" "}
+                    <span className="pos-tag">{row.sourcePosAbbr}</span>
                   </td>
+
                   <td className="col-term">
                     <div>
                       <Link
@@ -402,28 +684,42 @@ function MatrixSection({
                       <span className="pos-tag">{row.targetPosAbbr}</span>
                     </div>
 
-                    {row.exampleEn && row.exampleTr ? (
+                    {showExamples && row.exampleEn && row.exampleTr ? (
                       <div className="example-block">
                         <div className="example-en">{row.exampleEn}</div>
                         <div className="example-tr">{row.exampleTr}</div>
                       </div>
                     ) : null}
                   </td>
+
                   <td className="col-actions">
                     <PronounceButton
                       text={stripClarification(englishText)}
                       locale="en-US"
                       compact
                     />
-                    <button
-                      type="button"
-                      className="row-action-btn"
-                      onClick={() => onCopy(row)}
-                      title="Çeviriyi kopyala"
-                      aria-label="Çeviriyi kopyala"
-                    >
-                      {isCopied ? <Check size={15} /> : <Copy size={15} />}
-                    </button>
+
+                    {isCopied ? (
+                      <span className="copied-badge" role="status">
+                        <Check
+                          size={11}
+                          strokeWidth={2.2}
+                          style={{ marginRight: "3px" }}
+                        />
+                        Kopyalandı
+                      </span>
+                    ) : (
+                      <button
+                        type="button"
+                        className="row-action-btn"
+                        onClick={() => onCopy(row)}
+                        title="Çeviriyi kopyala"
+                        aria-label="Çeviriyi kopyala"
+                      >
+                        <Copy size={14} strokeWidth={1.8} />
+                      </button>
+                    )}
+
                     <button
                       type="button"
                       className={`row-action-btn ${isSaved ? "row-action-saved" : ""}`}
@@ -436,7 +732,8 @@ function MatrixSection({
                       aria-label="Kelime defterine kaydet"
                     >
                       <Bookmark
-                        size={15}
+                        size={14}
+                        strokeWidth={1.8}
                         fill={isSaved ? "currentColor" : "none"}
                       />
                     </button>

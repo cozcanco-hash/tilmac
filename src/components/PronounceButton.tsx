@@ -23,8 +23,15 @@ export function PronounceButton({
   const handleSpeak = useCallback(() => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
 
+    if (speaking) {
+      window.speechSynthesis.cancel();
+      setSpeaking(false);
+      return;
+    }
+
     window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(text);
+    const cleanText = text.replace(/\s*\([^)]*\)\s*/g, "").trim() || text;
+    const utterance = new SpeechSynthesisUtterance(cleanText);
     utterance.lang = locale;
     utterance.rate = 0.94;
 
@@ -43,7 +50,7 @@ export function PronounceButton({
     utterance.onerror = () => setSpeaking(false);
 
     window.speechSynthesis.speak(utterance);
-  }, [text, locale]);
+  }, [text, locale, speaking]);
 
   if (compact) {
     return (
@@ -53,8 +60,9 @@ export function PronounceButton({
         className={`row-action-btn ${speaking ? "row-action-saved" : ""}`}
         title={`${text} (${locale}) sesli dinle`}
         aria-label={`${text} sesli dinle`}
+        aria-pressed={speaking}
       >
-        <Volume2 size={15} />
+        <Volume2 size={14} strokeWidth={1.8} />
       </button>
     );
   }
@@ -65,8 +73,9 @@ export function PronounceButton({
       onClick={handleSpeak}
       className={`accent-btn ${speaking ? "accent-btn-speaking" : ""}`}
       title={`${text} — ${label ?? locale} telaffuzu`}
+      aria-pressed={speaking}
     >
-      <Volume2 size={14} />
+      <Volume2 size={13} strokeWidth={1.8} />
       <span>{label ?? locale}</span>
     </button>
   );

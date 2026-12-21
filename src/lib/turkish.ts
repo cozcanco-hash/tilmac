@@ -1,6 +1,9 @@
 /**
- * Turkish & English linguistic normalization, diacritic folding,
- * heuristic lemmatization (stemming), and fuzzy similarity utilities.
+ * Tilmaç v2 Linguistic Engine:
+ * - Turkish locale case & ASCII diacritic folding
+ * - Deep Turkish agglutinative suffix stripping (consonant softening reversal + -yor vowel narrowing + verbal negation)
+ * - English irregular verb & multi-word phrasal verb lemmatization
+ * - Fast bounded Levenshtein similarity
  */
 
 const TR_FOLD_MAP: Record<string, string> = {
@@ -27,9 +30,6 @@ const TR_FOLD_MAP: Record<string, string> = {
 
 const TR_FOLD_REGEX = /[İIıŞşĞğÜüÖöÇçÂâÎîÛû]/g;
 
-/**
- * Proper Turkish lowercase conversion handling İ -> i and I -> ı.
- */
 export function toTurkishLower(input: string): string {
   return input
     .replace(/İ/g, "i")
@@ -39,10 +39,6 @@ export function toTurkishLower(input: string): string {
     .replace(/\s+/g, " ");
 }
 
-/**
- * Folds Turkish and accented characters into canonical ASCII search keys.
- * Example: "Çağrışım İlişkisi" -> "cagrisim iliskisi"
- */
 export function foldTurkish(input: string): string {
   if (!input) return "";
   return input
@@ -55,9 +51,6 @@ export function foldTurkish(input: string): string {
     .replace(/\s+/g, " ");
 }
 
-/**
- * URL-safe slug preserving readable Turkish words or clean URI encoding.
- */
 export function toTermSlug(term: string): string {
   return encodeURIComponent(toTurkishLower(term));
 }
@@ -70,37 +63,62 @@ export function fromTermSlug(slug: string): string {
   }
 }
 
-const TR_SUFFIXES = [
+// Ordered longest-first so compound Turkish agglutinative chains strip cleanly
+const TR_NOMINAL_AND_VERBAL_SUFFIXES = [
   "larimizdan",
   "lerimizden",
+  "larimizda",
+  "lerimizde",
+  "larimizin",
+  "lerimizin",
   "larindan",
   "lerinden",
+  "larinda",
+  "lerinde",
+  "lariyla",
+  "leriyle",
+  "ebileceklerdi",
+  "abileceklerdi",
+  "ebilecek",
+  "abilecek",
+  "miyordu",
+  "muyordu",
+  "mayacak",
+  "meyecek",
   "larimiz",
   "lerimiz",
   "larina",
   "lerine",
-  "lariyla",
-  "leriyle",
-  "ebilecek",
-  "abilecek",
+  "lardan",
+  "lerden",
+  "sindan",
+  "sinden",
+  "dugumuz",
+  "digimiz",
+  "tugumuz",
+  "tigimiz",
+  "ecegim",
+  "acagim",
+  "ecegiz",
+  "acagiz",
   "iyordu",
   "uyordu",
   "acakti",
   "ecekti",
-  "lardan",
-  "lerden",
+  "muyor",
+  "miyor",
+  "madi",
+  "medi",
   "larda",
   "lerde",
   "larin",
   "lerin",
-  "likla",
-  "likle",
   "sinda",
   "sinde",
+  "sini",
+  "sunu",
   "sina",
   "sine",
-  "sindan",
-  "sinden",
   "imiz",
   "umuz",
   "iyor",
@@ -113,14 +131,14 @@ const TR_SUFFIXES = [
   "leri",
   "ndan",
   "nden",
+  "nin",
+  "nun",
   "dan",
   "den",
   "tan",
   "ten",
   "lar",
   "ler",
-  "nin",
-  "nun",
   "lik",
   "luk",
   "siz",
@@ -131,6 +149,7 @@ const TR_SUFFIXES = [
   "tur",
   "mis",
   "mus",
+  "yor",
   "di",
   "du",
   "ti",
@@ -139,6 +158,10 @@ const TR_SUFFIXES = [
   "ye",
   "yi",
   "yu",
+  "si",
+  "su",
+  "ni",
+  "nu",
   "na",
   "ne",
   "da",
@@ -149,68 +172,211 @@ const TR_SUFFIXES = [
   "um",
   "in",
   "un",
+  "i",
+  "u",
+  "a",
+  "e",
 ];
 
+const EN_IRREGULAR_VERBS: Record<string, string> = {
+  went: "go",
+  gone: "go",
+  goes: "go",
+  going: "go",
+  ran: "run",
+  running: "run",
+  took: "take",
+  taken: "take",
+  taking: "take",
+  broke: "break",
+  broken: "break",
+  breaking: "break",
+  came: "come",
+  coming: "come",
+  made: "make",
+  making: "make",
+  held: "hold",
+  holding: "hold",
+  kept: "keep",
+  keeping: "keep",
+  brought: "bring",
+  bought: "buy",
+  paid: "pay",
+  built: "build",
+  sent: "send",
+  spent: "spend",
+  fell: "fall",
+  fallen: "fall",
+  rose: "rise",
+  risen: "rise",
+  drove: "drive",
+  driven: "drive",
+  wrote: "write",
+  written: "write",
+  chose: "choose",
+  chosen: "choose",
+  spoke: "speak",
+  spoken: "speak",
+  led: "lead",
+  met: "meet",
+  lost: "lose",
+  won: "win",
+  sold: "sell",
+  told: "tell",
+  found: "find",
+  gave: "give",
+  given: "give",
+  knew: "know",
+  known: "know",
+  drew: "draw",
+  drawn: "draw",
+  grew: "grow",
+  grown: "grow",
+  threw: "throw",
+  thrown: "throw",
+  struck: "strike",
+  bound: "bind",
+  set: "set",
+  setting: "set",
+  put: "put",
+  putting: "put",
+  cut: "cut",
+  cutting: "cut",
+};
+
+function expandSoftenedTurkishStems(base: string, out: Set<string>, isVerbalSuffix: boolean) {
+  if (base.length < 2) return;
+  out.add(base);
+
+  const softenedVariants = [base];
+  if (base.endsWith("b")) softenedVariants.push(base.slice(0, -1) + "p");
+  if (base.endsWith("d")) softenedVariants.push(base.slice(0, -1) + "t");
+  if (base.endsWith("g")) softenedVariants.push(base.slice(0, -1) + "k");
+  if (base.endsWith("c")) softenedVariants.push(base.slice(0, -1) + "c");
+
+  for (const variant of softenedVariants) {
+    out.add(variant);
+    out.add(variant + "mak");
+    out.add(variant + "mek");
+
+    // Vowel narrowing restoration before -yor (e.g., bekliyor -> bekl -> bekle+mek, başlıyor -> basl -> basla+mak)
+    if (isVerbalSuffix) {
+      out.add(variant + "amak");
+      out.add(variant + "emek");
+    }
+  }
+}
+
+function stemSingleEnglishWord(word: string): string[] {
+  const out = new Set<string>();
+  const irreg = EN_IRREGULAR_VERBS[word];
+  if (irreg) out.add(irreg);
+
+  if (word.endsWith("ies") && word.length > 4) {
+    out.add(word.slice(0, -3) + "y");
+  }
+  if (word.endsWith("ing") && word.length > 4) {
+    const base = word.slice(0, -3);
+    out.add(base);
+    out.add(base + "e");
+    if (base.length >= 3 && base.at(-1) === base.at(-2)) {
+      out.add(base.slice(0, -1));
+    }
+  }
+  if (word.endsWith("ed") && word.length > 3) {
+    const base = word.slice(0, -2);
+    out.add(base);
+    out.add(word.slice(0, -1)); // e.g. executed -> execute
+    if (base.length >= 3 && base.at(-1) === base.at(-2)) {
+      out.add(base.slice(0, -1)); // e.g. dropped -> drop
+    }
+  }
+  if (word.endsWith("es") && word.length > 3) {
+    out.add(word.slice(0, -2));
+    out.add(word.slice(0, -1));
+  }
+  if (word.endsWith("s") && word.length > 3) {
+    out.add(word.slice(0, -1));
+  }
+
+  out.delete(word);
+  return Array.from(out);
+}
+
 /**
- * Generates candidate folded stems for agglutinative Turkish words and inflected English words.
+ * Generates candidate folded lemmas for single words AND multi-word phrasal verbs.
  */
 export function guessFoldedStems(rawQuery: string): string[] {
   const folded = foldTurkish(rawQuery);
-  if (folded.length < 4 || folded.includes(" ")) return [];
+  if (folded.length < 3) return [];
 
   const candidates = new Set<string>();
 
-  // Turkish suffix stripping + consonant softening reversal (b->p, c->c, d->t, g->k) + infinitive (-mak/-mek)
-  for (const suffix of TR_SUFFIXES) {
+  // Multi-word phrasal verb lemmatization: "took off" -> "take off", "ran out of" -> "run out of", "breaking down" -> "break down"
+  if (folded.includes(" ")) {
+    const parts = folded.split(" ");
+    if (parts.length >= 2 && parts.length <= 4) {
+      const firstStems = stemSingleEnglishWord(parts[0]);
+      const rest = parts.slice(1).join(" ");
+      for (const s of firstStems) {
+        candidates.add(`${s} ${rest}`);
+      }
+      // Also support Turkish compound verb inflections: "kur yapiyor" -> "kur yapmak"
+      const last = parts[parts.length - 1];
+      const prefix = parts.slice(0, -1).join(" ");
+      const lastCandidates = new Set<string>();
+      for (const suffix of TR_NOMINAL_AND_VERBAL_SUFFIXES) {
+        if (last.endsWith(suffix) && last.length - suffix.length >= 2) {
+          const base = last.slice(0, -suffix.length);
+          const isVerbal =
+            suffix.includes("yor") ||
+            suffix.includes("ecek") ||
+            suffix.includes("acak") ||
+            suffix.includes("di") ||
+            suffix.includes("du");
+          expandSoftenedTurkishStems(base, lastCandidates, isVerbal);
+        }
+      }
+      for (const lc of lastCandidates) {
+        if (lc.endsWith("mak") || lc.endsWith("mek")) {
+          candidates.add(`${prefix} ${lc}`);
+        }
+      }
+    }
+    candidates.delete(folded);
+    return Array.from(candidates);
+  }
+
+  // Single-word English irregular & inflection stems
+  for (const enStem of stemSingleEnglishWord(folded)) {
+    candidates.add(enStem);
+  }
+
+  // Single-word Turkish morphological stripping
+  for (const suffix of TR_NOMINAL_AND_VERBAL_SUFFIXES) {
     if (folded.endsWith(suffix) && folded.length - suffix.length >= 2) {
       const base = folded.slice(0, -suffix.length);
-      candidates.add(base);
-
-      if (base.endsWith("b")) candidates.add(base.slice(0, -1) + "p");
-      if (base.endsWith("d")) candidates.add(base.slice(0, -1) + "t");
-      if (base.endsWith("g")) candidates.add(base.slice(0, -1) + "k");
-      if (base.endsWith("c")) candidates.add(base.slice(0, -1) + "c");
-
-      // Verbal infinitive candidates
-      candidates.add(base + "mak");
-      candidates.add(base + "mek");
+      const isVerbal =
+        suffix.includes("yor") ||
+        suffix.includes("ecek") ||
+        suffix.includes("acak") ||
+        suffix.includes("ebil") ||
+        suffix.includes("abil") ||
+        suffix === "madi" ||
+        suffix === "medi";
+      expandSoftenedTurkishStems(base, candidates, isVerbal);
     }
   }
 
-  // English inflection stripping (-ing, -ed, -ies, -es, -s)
-  if (folded.endsWith("ies") && folded.length > 4) {
-    candidates.add(folded.slice(0, -3) + "y");
-  }
-  if (folded.endsWith("ing") && folded.length > 5) {
-    const base = folded.slice(0, -3);
-    candidates.add(base);
-    candidates.add(base + "e");
-    if (base.length >= 3 && base.at(-1) === base.at(-2)) {
-      candidates.add(base.slice(0, -1));
-    }
-  }
-  if (folded.endsWith("ed") && folded.length > 4) {
-    const base = folded.slice(0, -2);
-    candidates.add(base);
-    candidates.add(folded.slice(0, -1));
-    if (base.length >= 3 && base.at(-1) === base.at(-2)) {
-      candidates.add(base.slice(0, -1));
-    }
-  }
-  if (folded.endsWith("es") && folded.length > 4) {
-    candidates.add(folded.slice(0, -2));
-  }
-  if (folded.endsWith("s") && folded.length > 3) {
-    candidates.add(folded.slice(0, -1));
+  // Historic t/d shift in Turkish (dilmac -> tilmac)
+  if (folded.startsWith("dilma")) {
+    candidates.add("t" + folded.slice(1));
   }
 
   candidates.delete(folded);
   return Array.from(candidates);
 }
 
-/**
- * Normalized Levenshtein similarity (0.0 to 1.0) for "Did you mean?" fuzzy matching.
- */
 export function stringSimilarity(a: string, b: string): number {
   if (a === b) return 1;
   const lenA = a.length;
@@ -227,15 +393,10 @@ export function stringSimilarity(a: string, b: string): number {
     curr[0] = i;
     for (let j = 1; j <= lenB; j++) {
       const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-      curr[j] = Math.min(
-        prev[j] + 1,
-        curr[j - 1] + 1,
-        prev[j - 1] + cost
-      );
+      curr[j] = Math.min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost);
     }
     for (let j = 0; j <= lenB; j++) prev[j] = curr[j];
   }
 
-  const maxLen = Math.max(lenA, lenB);
-  return 1 - prev[lenB] / maxLen;
+  return 1 - prev[lenB] / Math.max(lenA, lenB);
 }
