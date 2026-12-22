@@ -18,6 +18,17 @@ export default function SourcesPage() {
 
       <section>
         <h2>Günlük İngilizce ve iş yazışmaları</h2>
+        <p><a href="/kaynak/ifadeler.txt">Günlük ve iş İngilizcesi kalıpları</a> için Türkçe karşılıkları Tilmaç’ta hazırladık.
+          İngilizce kullanımları kontrol ederken ABD Dışişleri Bakanlığının
+          <a href="https://americanenglish.state.gov/resources/loop" lang="en"> In the Loop</a> kılavuzundan,
+          <a href="https://dictionary.cambridge.org/dictionary/english/" lang="en"> Cambridge Dictionary</a> ve
+          <a href="https://tatoeba.org/"> Tatoeba</a> örneklerinden yararlandık.</p>
+        <p>Listede <code>loop</code> kılavuzu, <code>cambridge</code> sözlük maddesini,
+          <code> tatoeba</code> İngilizce örneğin numarasını ve yazarını gösterir.
+          <code> topic</code> işaretli kalıpları ise British Council’ın
+          <a href="https://learnenglish.britishcouncil.org/free-resources/speaking"> konuşma</a> ve
+          <a href="https://www.teachingenglish.org.uk/teaching-resources/teaching-adults/english-business/meetings-3-managing-meeting"> toplantı yönetimi</a>
+          gibi derslerindeki konulardan yola çıkarak hazırladık.</p>
         <p>Konuşma kalıpları ve örnek cümleler arasında <a href="https://tatoeba.org/">Tatoeba</a> katkıcılarının
           metinleri yer alıyor. Yeni seçkiyi <a href="https://www.manythings.org/anki/">ManyThings</a> üzerinden
           aldık. İfadeleri madde başına dönüştürürken sondaki noktalama işaretlerini kaldırdık.</p>

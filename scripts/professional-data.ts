@@ -5,6 +5,15 @@ import { foldTurkish } from "../src/lib/turkish";
 type Origin = "editorial" | "microsoft" | "wikidata" | "tatoeba";
 export type ProfessionalPair = SeedPair & { origin: Origin };
 const categories = new Set(CATEGORIES.map(c => c.slug));
+const topics = new Set([
+  "social", "plans", "requests", "food", "shopping", "travel", "routine",
+  "meeting", "agreement", "calls", "video", "arrangements", "mail", "project", "negotiate", "payment", "jobs",
+]);
+// Highlight everyday senses on crowded lists such as "out", "take" and "mind".
+const featuredExpressions = new Set([
+  "out of the woods", "it slipped my mind", "split the bill", "on the house", "I'm running a bit late",
+  "call in sick", "set a deadline", "take notes", "keep me in the loop", "You're on mute", "Let's touch base",
+]);
 
 function rows(path: string, fields: string, optionalExample = false) {
   const [header, ...lines] = readFileSync(path, "utf8").trimEnd().split(/\r?\n/);
@@ -18,6 +27,28 @@ function rows(path: string, fields: string, optionalExample = false) {
       throw new Error(path + " line " + (i + 2) + " is invalid");
     }
     return cols;
+  });
+}
+
+// The reference documents English usage or the lesson topic, not the Turkish translation.
+export function readExpressions() {
+  const seen = new Set<string>();
+  return rows("public/kaynak/ifadeler.txt", "en tr category area reference").map(([en, tr, cat, area, ref]) => {
+    const key = foldTurkish(en);
+    if (!key.includes(" ") || seen.has(key)) throw new Error("Invalid or repeated expression: " + en);
+    seen.add(key);
+    if (!["daily", "work"].includes(area) || !["idiom", "phrasal", area === "work" ? "trade" : "daily"].includes(cat)) {
+      throw new Error("Check expression group for " + en);
+    }
+    if (ref !== "loop" && !/^cambridge:[a-z0-9-]+$/.test(ref) && !/^tatoeba:\d+:[\w.-]+$/.test(ref)
+      && !(ref.startsWith("topic:") && topics.has(ref.slice(6)))) {
+      throw new Error("Check expression source for " + en);
+    }
+    const pos = cat === "idiom" ? 6 : cat === "phrasal" ? 5 : 7;
+    // Keep idioms and short collocations visible ahead of full messages.
+    const popularity = featuredExpressions.has(en) ? 950 : pos === 6 || en.split(" ").length <= 3 ? 885 : 865;
+    return { en, tr, cat, enPos: pos, trPos: pos === 5 ? 2 : pos, origin: "editorial",
+      rank: 4, popularity } satisfies ProfessionalPair;
   });
 }
 
@@ -37,6 +68,7 @@ export function readProfessionalData() {
     add({ en, tr, cat, enPos: pos, trPos: pos === 5 ? 2 : pos, exEn, exTr, origin: "editorial",
       rank: exEn ? 2 : 5, popularity: exEn ? 890 : 820 });
   }
+  for (const expression of readExpressions()) add(expression);
   for (const [en, tr, cat, code, id] of rows("data/professional/microsoft.tsv", "en tr category pos tbx_id")) {
     if (!/^[1-4]$/.test(code) || !/^\d+_\d+_\d+$/.test(id)) throw new Error("Check TBX entry for " + en);
     const pos = Number(code) as PosCode;
@@ -50,6 +82,9 @@ export function readProfessionalData() {
     const file = "public/kaynak/tatoeba-" + group + ".txt";
     for (const [en, tr, cat, enID, , trID] of rows(file, "en tr category en_sentence_id en_author tr_sentence_id tr_author")) {
       if (!/^\d+$/.test(enID) || !/^\d+$/.test(trID) || cat !== group) throw new Error("Check Tatoeba entry for " + en);
+      // Retain original attribution in the snapshot. Use the reviewed Turkish
+      // equivalent for "Thank you for your cooperation" instead of a mismatched possessive.
+      if (enID === "54488" && trID === "1383248") continue;
       add({ en, tr, cat, enPos: 7, trPos: 7, origin: "tatoeba", rank: 12, popularity: cat === "trade" ? 475 : 390 });
     }
   }

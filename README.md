@@ -51,3 +51,23 @@ Yeni kayıt ekledikten sonra `npm test` ile arşivi yeniden oluşturup her kayd�
 Seçki hazırlanırken yazım, biçim ve tekrar denetimlerine ek olarak çok dilli MiniLM ve LaBSE ile anlam yakınlığı kontrol edildi. Bunlar otomatik ön eleme araçlarıdır. Her kayıt bir alan uzmanı tarafından doğrulanmadı. Model dosyaları ve kaynak derlemleri web uygulamasına eklenmez. Kaynak sitelere arama isteği gönderilmez.
 
 Üretilen SQLite arşivi Node.js 24'te Zstandard ile sıkıştırılır. Eski arşivlerin gzip biçimi de okunabilir. Bir ve iki harfli ön eklerde en popüler 16 öneri derleme sırasında hesaplanır. Yeni doğrudan eşleşmeler sözlüğe eklenir, çekimli ve araya zamir giren biçimler aramada çözümlenir. Bu biçimler çeviri sayısını artırmaz.
+
+## Günlük konuşma ve iş İngilizcesi (v8-everyday-business)
+
+[İfade listesi](public/kaynak/ifadeler.txt) sekmeyle ayrılmış beş sütun içerir. İngilizce maddeyi, Türkçe karşılığı, kategoriyi, kullanım alanını ve başvuru kaynağını birlikte kaydedin. Kullanım alanı `daily` veya `work` olabilir. Deyimler `idiom`, öbek fiiller `phrasal`, diğer kalıplar ise alana göre `daily` veya `trade` kategorisindedir. Türkçe çevirileri Tilmaç için hazırladık.
+
+- `loop` kaydı, [In the Loop](https://americanenglish.state.gov/resources/loop) kılavuzundaki bir deyime veya kullanım örneğine gönderme yapar.
+- `cambridge` sonrasındaki kod, [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/) adresine eklenecek madde yoludur. Örneğin [take the minutes](https://dictionary.cambridge.org/dictionary/english/take-the-minutes). Bir kalıbın çekimli biçimi veya kullanıldığı cümle de maddeye örnek olabilir.
+- `tatoeba` sonrasındaki iki alan İngilizce örneğin numarası ve katkıcısıdır. [Örnek bağlantısındaki](https://tatoeba.org/en/sentences/show/4502262) sayıyı bu numarayla değiştirin. İngilizce kalıbın cümledeki kişi ve zaman çekimi değişebilir. Kaynak arşiv ve atıf bilgileri v6 bölümündedir.
+- `topic` ile başlayanlar, aşağıdaki konuşma ve iş durumları için hazırladığımız özgün kalıplardır. Bağlantılar konuyu ve iletişim amacını gösterir. Derslerden cümle veya sözlük tanımı aktarılmadı.
+
+| Konu kodları | Başvuru kaynakları |
+|---|---|
+| social, plans, requests | [Haberlere karşılık verme](https://learnenglish.britishcouncil.org/free-resources/speaking/b1/responding-news), [plan değişikliği](https://learnenglish.britishcouncil.org/free-resources/listening/a2/changing-plans), [ricada bulunma](https://learnenglish.britishcouncil.org/free-resources/speaking/b1/asking-favour) |
+| food, shopping, travel, routine | [Kafede sipariş](https://learnenglish.britishcouncil.org/free-resources/listening/a1/ordering-cafe), [alışveriş](https://learnenglish.britishcouncil.org/free-resources/listening/a1/shopping-clothes), [ulaşım](https://learnenglish.britishcouncil.org/free-resources/listening/a2/transport-announcements), [günlük işler](https://learnenglish.britishcouncil.org/free-resources/vocabulary/a1-a2/daily-routine-vocabulary-a1-beginner-english-vocabulary-lesson) |
+| meeting, agreement, project | [Toplantı yönetimi](https://www.teachingenglish.org.uk/teaching-resources/teaching-adults/english-business/meetings-3-managing-meeting), [görüş bildirme](https://learnenglish.britishcouncil.org/free-resources/speaking/b1/agreeing-disagreeing), [proje toplantısı](https://learnenglish.britishcouncil.org/free-resources/listening/c1/project-management-meeting) |
+| calls, video | [Telefonda mesaj bırakma](https://learnenglish.britishcouncil.org/free-resources/listening/a2/leaving-message), [mikrofon](https://support.microsoft.com/en-us/teams/meetings/mute-and-unmute-your-mic-in-microsoft-teams) ve [ekran paylaşımı](https://support.microsoft.com/en-gb/teams/chat/share-your-screen-in-a-chat-in-microsoft-teams) |
+| mail, arrangements | [İş yazışmaları](https://learnenglish.britishcouncil.org/free-resources/business/english-emails), [randevu ayarlama](https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-5-making-arrangements) |
+| negotiate, payment, jobs | [Pazarlık](https://www.teachingenglish.org.uk/teaching-resources/teaching-adults/english-business/negotiations-4-bargaining), [ödeme koşulları](https://www.business.gov.uk/export-from-uk/learn/categories/funding-financing-and-getting-paid/get-paid/decide-when-get-paid-export-orders/), [iş görüşmeleri](https://learnenglish.britishcouncil.org/free-resources/business/youre-hired), [fazla mesai](https://www.acas.org.uk/pay-for-working-extra-hours) |
+
+`npm test` her yeni ifadenin doğrudan çevirisini, ters yöndeki eşleşmesini ve otomatik tamamlama sonucunu kontrol eder. Öneri sırası editoryal tercihtir. Kaynakların tüm İngilizce konuşurlar için bir kullanım sıklığı sıralaması verdiği varsayılmaz.

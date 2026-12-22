@@ -1,0 +1,1031 @@
+en	tr	category	area	reference
+a big deal	önemli bir mesele	daily	daily	tatoeba:3315229:CK
+a change of pace	her zamankinden farklı bir uğraş	daily	daily	tatoeba:1164403:CK
+a dime a dozen	her yerde bulunabilen	idiom	daily	cambridge:dime-a-dozen
+a fish out of water	sudan çıkmış balık	idiom	daily	loop
+a good sport	yenilgiyi olgunlukla karşılayan kişi	daily	daily	tatoeba:1167542:CK
+a piece of cake	çocuk oyuncağı	idiom	daily	cambridge:piece-of-cake
+a rough patch	zor bir dönem	idiom	daily	tatoeba:9323578:CK
+a slip of the tongue	dil sürçmesi	daily	daily	tatoeba:4012332:CK
+a stone's throw away	bir taş atımı mesafede	idiom	daily	tatoeba:2627941:Hybrid
+A table for two, please	İki kişilik bir masa lütfen	daily	daily	topic:food
+a word of advice	ufak bir tavsiye	daily	daily	cambridge:word
+across the street	caddenin karşısında	daily	daily	tatoeba:278384:CK
+all over the place	darmadağın	idiom	daily	tatoeba:4353251:CK
+all set	her şeyi hazır	daily	daily	cambridge:set
+Am I going the right way	Doğru yolda mıyım	daily	daily	topic:travel
+an open secret	herkesin bildiği sır	idiom	daily	tatoeba:2780760:sharptoothed
+Are we still on for tonight	Bu akşamki planımız geçerli mi	daily	daily	topic:plans
+Are you ready to order	Sipariş vermeye hazır mısınız	daily	daily	tatoeba:54369:CK
+As far as I can remember	Hatırladığım kadarıyla	daily	daily	tatoeba:250605:CK
+as good as new	yeni gibi	daily	daily	tatoeba:58710:CK
+as luck would have it	şansa bak ki	idiom	daily	cambridge:as-luck-would-have-it
+at the last minute	son dakikada	daily	daily	loop
+back on your feet	yeniden ayağa kalkmış	idiom	daily	tatoeba:6247086:CK
+better safe than sorry	tedbiri elden bırakmamak en iyisi	idiom	daily	cambridge:better-safe-than-sorry
+blow off steam	stres atmak	idiom	daily	loop
+blow your own horn	kendi kendini övmek	idiom	daily	loop
+book a table for two	iki kişilik masa ayırtmak	daily	daily	topic:food
+break someone's heart	birinin kalbini kırmak	idiom	daily	cambridge:break-heart
+break the habit	alışkanlıktan vazgeçmek	daily	daily	cambridge:break-a-habit
+bring down the house	salonu alkıştan inletmek	idiom	daily	loop
+burn your bridges	köprüleri yakmak	idiom	daily	loop
+burst into tears	gözyaşlarına boğulmak	daily	daily	tatoeba:295219:CK
+by the skin of your teeth	kıl payı	idiom	daily	loop
+call it a night	bu gecelik işi bırakmak	idiom	daily	cambridge:call-it-a-night
+call it even	ödeşmiş sayılmak	idiom	daily	cambridge:call-it-even
+Call me when you're free	Müsait olunca beni ara	daily	daily	topic:plans
+calm someone down	birini sakinleştirmek	phrasal	daily	topic:routine
+Can I ask you a favor	Senden bir iyilik isteyebilir miyim	daily	daily	tatoeba:71172:CK
+Can I borrow your phone	Telefonunu ödünç alabilir miyim	daily	daily	tatoeba:3328143:CK
+Can I bring a friend	Bir arkadaşımı getirebilir miyim	daily	daily	tatoeba:4135359:CK
+Can I exchange this	Bunu değiştirebilir miyim	daily	daily	tatoeba:7681765:ouitroisheures19
+Can I get a refund	Paramı geri alabilir miyim	daily	daily	tatoeba:3737736:CK
+Can I get past	Geçebilir miyim	daily	daily	topic:requests
+Can I get this to go	Bunu paket yaptırabilir miyim	daily	daily	topic:food
+Can I give you a hand	Yardım edebilir miyim	daily	daily	tatoeba:2646645:CK
+Can I have a glass of water	Bir bardak su alabilir miyim	daily	daily	tatoeba:4135155:CK
+Can I have a word with you	Seninle kısaca konuşabilir miyim	daily	daily	tatoeba:40080:CK
+Can I pay in cash	Nakit ödeyebilir miyim	daily	daily	topic:shopping
+Can I return this	Bunu iade edebilir miyim	daily	daily	tatoeba:3731494:CM
+Can I take a rain check	Başka bir zamana bıraksak olur mu	daily	daily	tatoeba:3328183:CK
+Can I take your order	Siparişinizi alabilir miyim	daily	daily	tatoeba:9158362:shekitten
+Can we do it another day	Başka bir gün yapabilir miyiz	daily	daily	topic:plans
+Can we pay separately	Ayrı ayrı ödeyebilir miyiz	daily	daily	topic:food
+Can you give me a ride	Beni arabayla bırakabilir misin	daily	daily	tatoeba:533068:darinmex
+Can you pick me up	Beni alabilir misin	daily	daily	tatoeba:6610448:Eccles17
+can't make heads or tails of	hiçbir şey anlayamamak	idiom	daily	loop
+catch a cold	soğuk algınlığına yakalanmak	daily	daily	cambridge:catch-a-cold
+catch a flight	uçağa yetişmek	daily	daily	tatoeba:3148317:CK
+catch my breath	nefesimi toparlamak	daily	daily	tatoeba:3734130:CK
+catch someone's eye	birinin dikkatini çekmek	idiom	daily	loop
+catch the bus	otobüse yetişmek	daily	daily	topic:travel
+catch the train	trene yetişmek	daily	daily	tatoeba:4704197:CK
+catch up on sleep	uyku açığını kapatmak	daily	daily	topic:routine
+change buses	otobüs değiştirmek	daily	daily	tatoeba:252523:CK
+change trains	tren değiştirmek	daily	daily	tatoeba:268384:CK
+change your mind	fikrini değiştirmek	daily	daily	loop
+cheer someone up	birini neşelendirmek	phrasal	daily	tatoeba:2282438:Hybrid
+chew the fat	çene çalmak	idiom	daily	cambridge:chew-the-fat
+clean up your act	kendine çekidüzen vermek	idiom	daily	cambridge:clean-up-act
+clear up a misunderstanding	bir yanlış anlaşılmayı gidermek	daily	daily	topic:routine
+come over for dinner	akşam yemeğine gelmek	daily	daily	tatoeba:3328534:CK
+come what may	ne olursa olsun	idiom	daily	tatoeba:36788:CM
+cool your heels	beklemek zorunda kalmak	idiom	daily	loop
+couch potato	vaktini televizyon karşısında geçiren kişi	idiom	daily	loop
+Could I have a receipt	Fiş alabilir miyim	daily	daily	topic:shopping
+Could I have the bill, please	Hesabı alabilir miyim lütfen	daily	daily	tatoeba:435203:CK
+Could we have a few more minutes	Bize birkaç dakika daha verebilir misiniz	daily	daily	topic:food
+Could we see the menu	Menüye bakabilir miyiz	daily	daily	topic:food
+Could you drop me off here	Beni burada bırakabilir misiniz	daily	daily	topic:travel
+Could you gift-wrap it	Hediye paketi yapabilir misiniz	daily	daily	topic:shopping
+Could you give me a hand	Bana yardım edebilir misin	daily	daily	tatoeba:3151596:CK
+Could you help me with this	Bana bu konuda yardımcı olabilir misiniz	daily	daily	topic:requests
+Could you show me how to do it	Nasıl yapıldığını gösterebilir misiniz	daily	daily	topic:requests
+Could you take me to the airport	Beni havalimanına götürebilir misiniz	daily	daily	topic:travel
+Count me out	Ben yokum	daily	daily	tatoeba:2245238:CK
+cry wolf	yok yere imdat istemek	idiom	daily	cambridge:cry-wolf
+cut it out	kes şunu	daily	daily	tatoeba:29900:CK
+dead tired	yorgunluktan bitkin	daily	daily	tatoeba:501385:CK
+do someone a favor	birine iyilik yapmak	daily	daily	loop
+do the housework	ev işi yapmak	daily	daily	topic:routine
+do the shopping	alışveriş yapmak	daily	daily	tatoeba:2114561:halfb1t
+Do you have a table for two	İki kişilik boş masanız var mı	daily	daily	topic:food
+Do you have any change	Bozuk paranız var mı	daily	daily	tatoeba:2258156:_undertoad
+Do you have any plans for the weekend	Hafta sonu için planın var mı	daily	daily	tatoeba:1670794:CK
+Do you have this in a different color	Bunun başka rengi var mı	daily	daily	topic:shopping
+Do you have this in another size	Bunun başka bedeni var mı	daily	daily	topic:shopping
+Do you mind if I sit here	Buraya oturmamın sakıncası var mı	daily	daily	tatoeba:1324089:Scott
+Do you need a bag	Poşet ister misiniz	daily	daily	tatoeba:4573458:imjcooper
+Do you need a hand	Yardıma ihtiyacın var mı	daily	daily	tatoeba:1886073:CK
+Do you take cards	Kart kabul ediyor musunuz	daily	daily	topic:shopping
+Do you want to come along	Sen de gelmek ister misin	daily	daily	tatoeba:27693:CK
+Does this bus go to the airport	Bu otobüs havalimanına gider mi	daily	daily	topic:travel
+Does this contain nuts	Bunda sert kabuklu yemiş var mı	daily	daily	topic:food
+don't get me wrong	beni yanlış anlama	daily	daily	tatoeba:240255:CK
+don't hold your breath	boşuna umutlanma	idiom	daily	loop
+Don't pull my leg	Benimle dalga geçme	idiom	daily	tatoeba:268459:CM
+Don't wait for me	Beni bekleme	daily	daily	tatoeba:2271363:CK
+down in the dumps	morali bozuk	idiom	daily	loop
+draw a blank	aklına hiçbir şey gelmemek	idiom	daily	loop
+drop a hint	üstü kapalı bir ipucu vermek	daily	daily	cambridge:drop-a-hint
+easy does it	yavaş ve dikkatli ol	idiom	daily	cambridge:easy-does-it
+eat like a horse	çok yemek yemek	idiom	daily	cambridge:eat-like-a-horse
+eat out	dışarıda yemek yemek	phrasal	daily	cambridge:eat-out
+Either way is fine	İkisi de olur	daily	daily	topic:social
+Enjoy the rest of your day	Günün geri kalanı güzel geçsin	daily	daily	tatoeba:1989728:CK
+every now and then	ara sıra	daily	daily	cambridge:every-now-and-then
+fall asleep	uykuya dalmak	daily	daily	topic:routine
+fall for it	oyuna gelmek	phrasal	daily	tatoeba:1887467:CK
+feel at home	kendini evinde hissetmek	idiom	daily	tatoeba:4904881:CK
+feel free	çekinme	daily	daily	tatoeba:810296:BraveSentry
+feel under the weather	kendini keyifsiz hissetmek	idiom	daily	cambridge:under-the-weather
+find your feet	yeni ortama alışmak	idiom	daily	cambridge:find-feet
+fit like a glove	üstüne tam oturmak	idiom	daily	cambridge:fit-like-a-glove
+for a change	bir değişiklik olsun diye	daily	daily	loop
+get a grip	kendini toparla	idiom	daily	tatoeba:2549569:CK
+get a kick out of	çok keyif almak	idiom	daily	tatoeba:270517:CK
+get along well	iyi geçinmek	daily	daily	tatoeba:3545887:danieljtah
+get away with it	yaptığı yanına kâr kalmak	idiom	daily	tatoeba:1140839:CK
+get back home	eve dönmek	daily	daily	tatoeba:2331791:CK
+get carried away	kendini kaptırmak	idiom	daily	tatoeba:2270382:CK
+Get home safely	Eve sağ salim var	daily	daily	tatoeba:5747325:CM
+get in touch with	iletişime geçmek	daily	daily	tatoeba:2254086:_undertoad
+get it off your chest	içini dökmek	idiom	daily	loop
+get off the train	trenden inmek	daily	daily	tatoeba:7544240:CK
+get on someone's nerves	birinin sinirine dokunmak	idiom	daily	tatoeba:182151:fcbond
+get on the train	trene binmek	daily	daily	tatoeba:2254138:_undertoad
+get on well with	iyi anlaşmak	daily	daily	tatoeba:5752256:CM
+get out of bed on the wrong side	yatağın ters tarafından kalkmak	idiom	daily	cambridge:get-out-of-bed-on-the-wrong-side
+get over a cold	soğuk algınlığını atlatmak	daily	daily	tatoeba:6025209:CK
+get ready for work	işe gitmek için hazırlanmak	daily	daily	tatoeba:1893733:CK
+get some fresh air	biraz temiz hava almak	daily	daily	tatoeba:2662410:sharptoothed
+get some rest	biraz dinlenmek	daily	daily	tatoeba:1553506:CK
+get some sleep	biraz uyumak	daily	daily	tatoeba:1860724:CK
+get stuck in traffic	trafikte kalmak	daily	daily	cambridge:stuck
+get the wrong idea	yanlış anlamak	daily	daily	tatoeba:1656251:Spamster
+get to the bottom of	işin aslını öğrenmek	idiom	daily	loop
+get your act together	kendine çekidüzen vermek	idiom	daily	loop
+give it a go	bir denemek	idiom	daily	tatoeba:3151400:CK
+give it a try	bir denemek	daily	daily	tatoeba:2649224:CK
+give it some thought	üzerinde biraz düşünmek	daily	daily	tatoeba:33023:CK
+Give my regards to your family	Ailene selamlarımı ilet	daily	daily	tatoeba:1007968:CK
+give someone a lift	birini arabayla bırakmak	idiom	daily	tatoeba:4014761:CK
+give someone a piece of your mind	birine ağzına geleni söylemek	idiom	daily	loop
+give someone the silent treatment	biriyle konuşmayarak tepki göstermek	daily	daily	cambridge:silent-treatment
+go bananas	çılgına dönmek	idiom	daily	loop
+go for a run	koşuya çıkmak	daily	daily	tatoeba:1421622:kokage
+go for a walk	yürüyüşe çıkmak	daily	daily	tatoeba:2878232:CK
+go for it	durma, dene	phrasal	daily	tatoeba:4394847:CK
+go grocery shopping	market alışverişi yapmak	daily	daily	tatoeba:430012:witbrock
+go out for dinner	akşam yemeğine çıkmak	daily	daily	tatoeba:6666430:CK
+go out on a limb	risk alıp öne çıkmak	idiom	daily	loop
+go with the flow	akışına bırakmak	idiom	daily	cambridge:go-with-the-flow
+go without a hitch	sorunsuz geçmek	daily	daily	cambridge:without-a-hitch
+Good luck with that	Bu konuda bol şans	daily	daily	tatoeba:5716762:CK
+grab a bite to eat	bir şeyler atıştırmak	daily	daily	tatoeba:5374231:Hybrid
+hang out with friends	arkadaşlarla vakit geçirmek	daily	daily	topic:routine
+hard to swallow	kabullenmesi zor	idiom	daily	cambridge:hard-to-swallow
+have a blast	çok eğlenmek	idiom	daily	tatoeba:1227189:CM
+have a change of heart	fikri değişmek	idiom	daily	tatoeba:1961637:CK
+have a chat	sohbet etmek	daily	daily	tatoeba:3008807:CK
+Have a good one	Günün güzel geçsin	daily	daily	topic:social
+have a nap	kestirmek	daily	daily	tatoeba:5656495:CK
+have a sweet tooth	tatlıya düşkün olmak	idiom	daily	cambridge:sweet-tooth
+have a word with	biriyle kısaca konuşmak	daily	daily	tatoeba:40080:CK
+have lunch	öğle yemeği yemek	daily	daily	tatoeba:64175:CK
+have the time of your life	hayatının en güzel anlarını yaşamak	idiom	daily	cambridge:time-of-life
+head over heels	sırılsıklam âşık	idiom	daily	loop
+hear it through the grapevine	kulağına çalınmak	idiom	daily	cambridge:grapevine
+Here you go	Buyurun	daily	daily	topic:requests
+hit the books	ders çalışmaya koyulmak	idiom	daily	tatoeba:54271:CM
+hit the sack	yatmaya gitmek	idiom	daily	loop
+hold a grudge	kin tutmak	daily	daily	tatoeba:2279406:CK
+Hold on a minute	Bir dakika bekle	daily	daily	tatoeba:1839429:CK
+How about tomorrow	Yarın nasıl olur	daily	daily	tatoeba:328023:CK
+How are you feeling	Kendini nasıl hissediyorsun	daily	daily	tatoeba:1839466:CK
+How do I get to the station	İstasyona nasıl gidebilirim	daily	daily	tatoeba:4135188:CK
+How do you pronounce this	Bu nasıl telaffuz edilir	daily	daily	tatoeba:1834255:LanguageExpert
+How do you say this in English	Bunu İngilizce nasıl söylersiniz	daily	daily	topic:requests
+How do you spell your name	Adınızı harf harf söyler misiniz	daily	daily	tatoeba:63915:CK
+How far is it from here	Buradan ne kadar uzakta	daily	daily	tatoeba:62119:CK
+How much are these	Bunlar ne kadar	daily	daily	tatoeba:4052285:CK
+how time flies	zaman ne çabuk geçiyor	daily	daily	tatoeba:240401:CM
+How was your weekend	Hafta sonun nasıl geçti	daily	daily	tatoeba:466007:CK
+How's everything going	Her şey nasıl gidiyor	daily	daily	tatoeba:3636376:CK
+How's your day been	Günün nasıl geçti	daily	daily	topic:social
+I can relate	Ne hissettiğini anlayabiliyorum	daily	daily	tatoeba:2301301:CK
+I can't make up my mind	Karar veremiyorum	daily	daily	tatoeba:2728731:Amastan
+I couldn't be happier	Daha mutlu olamazdım	daily	daily	tatoeba:2044484:CK
+I didn't catch your name	Adınızı duyamadım	daily	daily	tatoeba:873543:ColinG
+I didn't mean to interrupt	Sözünü kesmek istemedim	daily	daily	tatoeba:2269326:CK
+I didn't quite catch that	Tam duyamadım	daily	daily	tatoeba:2275904:CK
+I didn't see that coming	Bunu hiç beklemiyordum	daily	daily	tatoeba:2275924:CK
+I don't quite understand	Tam olarak anlamıyorum	daily	daily	tatoeba:5190375:CK
+I feel much better now	Şimdi çok daha iyiyim	daily	daily	tatoeba:1140177:CK
+I feel the same way	Ben de aynı şekilde hissediyorum	daily	daily	tatoeba:2952060:CK
+I had a great time	Çok güzel vakit geçirdim	daily	daily	tatoeba:1849068:Spamster
+I have a sore throat	Boğazım ağrıyor	daily	daily	tatoeba:417891:CK
+I have to get going	Artık yola çıkmam lazım	daily	daily	tatoeba:2360479:CK
+I hope so too	Ben de öyle umuyorum	daily	daily	tatoeba:299486:CK
+I know how you feel	Nasıl hissettiğini biliyorum	daily	daily	tatoeba:20318:CK
+I lost track of time	Zamanın nasıl geçtiğini fark etmedim	daily	daily	tatoeba:1887546:CK
+I need to see a doctor	Doktora görünmem gerekiyor	daily	daily	tatoeba:6271665:CK
+I need to think it over	Bunu iyice düşünmem lazım	daily	daily	topic:routine
+I really appreciate it	Bunun için gerçekten minnettarım	daily	daily	tatoeba:268955:CK
+I see what you're saying	Ne demek istediğini anlıyorum	daily	daily	topic:requests
+I think I've caught a cold	Sanırım üşüttüm	daily	daily	topic:routine
+I won't be able to make it	Gelmem mümkün olmayacak	daily	daily	tatoeba:3011039:CK
+I'd like to check in	Giriş yapmak istiyorum	daily	daily	tatoeba:266036:CK
+I'd like to check out	Çıkış yapmak istiyorum	daily	daily	tatoeba:40245:CK
+I'd like to make an appointment	Randevu almak istiyorum	daily	daily	tatoeba:6063905:mailohilohi
+I'd love to	Çok isterim	daily	daily	tatoeba:6921453:CK
+I'll be right there	Hemen geliyorum	daily	daily	tatoeba:2149122:Hybrid
+I'll be with you in a minute	Birazdan sizinle ilgileneceğim	daily	daily	tatoeba:2543110:CK
+I'll drop you off	Seni bırakırım	daily	daily	tatoeba:26100:CK
+I'll get off at the next stop	Bir sonraki durakta ineceğim	daily	daily	topic:travel
+I'll have the same	Ben de aynısından alayım	daily	daily	tatoeba:1846830:CK
+I'll pick you up	Seni almaya geleceğim	daily	daily	tatoeba:3303901:Hybrid
+I'll see what I can do	Ne yapabileceğime bakarım	daily	daily	tatoeba:869447:CK
+I'll see you there	Orada görüşürüz	daily	daily	tatoeba:2548760:CK
+I'll take both	İkisini de alacağım	daily	daily	tatoeba:6666444:CK
+I'm all ears	Can kulağıyla dinliyorum	daily	daily	tatoeba:320084:CM
+I'm all set	Hazırım	idiom	daily	tatoeba:2247905:CK
+I'm allergic to nuts	Sert kabuklu yemişlere alerjim var	daily	daily	topic:food
+I'm feeling under the weather	Kendimi biraz hasta hissediyorum	idiom	daily	cambridge:under-the-weather
+I'm glad you could make it	Gelebildiğine sevindim	daily	daily	tatoeba:2544200:CK
+I'm happy for you	Senin adına sevindim	daily	daily	tatoeba:2044417:CK
+I'm heading home	Eve gidiyorum	daily	daily	tatoeba:3635892:CK
+I'm here for you	Yanındayım	daily	daily	tatoeba:834857:CM
+I'm in the same boat	Ben de aynı durumdayım	idiom	daily	cambridge:in-the-same-boat
+I'm just browsing	Sadece göz atıyorum	daily	daily	topic:shopping
+I'm just pulling your leg	Seninle şakalaşıyorum	idiom	daily	cambridge:pull-leg
+I'm not so sure	Pek emin değilim	daily	daily	tatoeba:1839537:CK
+I'm on cloud nine	Mutluluktan havalara uçuyorum	idiom	daily	cambridge:be-on-cloud-nine
+I'm on my way home	Eve dönüyorum	daily	daily	tatoeba:3573749:CK
+I'm on the fence	Kararsızım	idiom	daily	cambridge:on-the-fence
+I'm over the moon	Sevinçten havalara uçuyorum	idiom	daily	cambridge:be-over-the-moon
+I'm proud of you	Seninle gurur duyuyorum	daily	daily	tatoeba:15913:CK
+I'm running a bit late	Biraz gecikiyorum	daily	daily	cambridge:run
+I'm taking a day off	Bir gün izin alıyorum	daily	daily	topic:routine
+I'm up for it	Bana uyar, varım	daily	daily	topic:plans
+If you ask me	Bana sorarsan	daily	daily	tatoeba:3722692:CM
+in a heartbeat	bir an bile tereddüt etmeden	idiom	daily	tatoeba:4689839:patgfisher
+in a hurry	acelesi olan	daily	daily	loop
+in a pinch	gerektiğinde, sıkışınca	idiom	daily	cambridge:in-a-pinch
+in the middle of nowhere	kuş uçmaz kervan geçmez bir yerde	idiom	daily	tatoeba:2892430:CK
+in the mood for	canı istemek	daily	daily	tatoeba:2361888:CK
+Is there a discount	İndirim var mı	daily	daily	tatoeba:2631938:CK
+Is this on sale	Bu indirimde mi	daily	daily	tatoeba:9823461:DJ_Saidez
+It completely slipped my mind	Aklımdan tamamen çıkmış	daily	daily	cambridge:slip-memory-mind
+It depends on the weather	Hava durumuna bağlı	daily	daily	tatoeba:456087:lukaszpp
+It doesn't ring a bell	Bana hiç tanıdık gelmiyor	idiom	daily	cambridge:ring-a-bell
+It fits perfectly	Üstüme tam oldu	daily	daily	tatoeba:2248724:CK
+it rings a bell	kulağıma tanıdık geliyor	idiom	daily	cambridge:ring-a-bell
+it slipped my mind	aklımdan çıkmış	idiom	daily	cambridge:slip-memory-mind
+It won't happen again	Bir daha olmayacak	daily	daily	tatoeba:1702534:Spamster
+It's a piece of cake	Çocuk oyuncağı	idiom	daily	tatoeba:21259:Eldad
+it's a small world	dünya ne küçük	idiom	daily	tatoeba:271093:CK
+it's about time	çoktan vakti gelmişti	daily	daily	tatoeba:41699:CK
+It's all good	Sorun yok	daily	daily	topic:social
+It's been a while	Görüşmeyeli epey oldu	daily	daily	tatoeba:2280364:CK
+It's easier said than done	Söylemesi kolay, yapması zor	idiom	daily	cambridge:easier-said-than-done
+It's fine by me	Benim için sorun yok	daily	daily	tatoeba:6438348:CK
+It's good to see you again	Seni tekrar görmek güzel	daily	daily	tatoeba:1894587:CK
+it's no big deal	büyütülecek bir şey değil	daily	daily	tatoeba:532854:CM
+It's none of my business	Beni ilgilendirmez	daily	daily	tatoeba:42382:CK
+It's not my cup of tea	Bu bana göre değil	idiom	daily	cambridge:not-be-cup-of-tea
+it's not rocket science	o kadar da zor değil	idiom	daily	tatoeba:479759:sacredceltic
+It's nothing personal	Kişisel algılama	daily	daily	tatoeba:1037831:papabear
+It's on your left	Solunuzda kalıyor	daily	daily	topic:travel
+It's on your right	Sağınızda kalıyor	daily	daily	topic:travel
+It's out of stock	Stokta kalmadı	daily	daily	tatoeba:31173:CK
+It's raining cats and dogs	Bardaktan boşanırcasına yağmur yağıyor	idiom	daily	cambridge:rain-cats-and-dogs
+It's your call	Karar senin	daily	daily	tatoeba:1140206:CK
+jump to conclusions	hemen sonuca varmak	daily	daily	tatoeba:274065:CK
+Just a second	Bir saniye	daily	daily	tatoeba:2954107:CK
+keep a promise	sözünü tutmak	daily	daily	tatoeba:253166:CM
+keep a secret	sır saklamak	daily	daily	tatoeba:9594:CK
+keep an eye out for	gözünü dört açıp kollamak	idiom	daily	cambridge:keep-an-eye-out-for
+keep someone waiting	birini bekletmek	daily	daily	tatoeba:1750183:Spamster
+keep your chin up	moralini yüksek tut	idiom	daily	tatoeba:3506456:CK
+keep your cool	soğukkanlılığını korumak	idiom	daily	loop
+keep your distance	mesafeni korumak	daily	daily	tatoeba:2249510:CK
+keep your voice down	alçak sesle konuşmak	daily	daily	tatoeba:1860649:CK
+kick the habit	kötü alışkanlığı bırakmak	idiom	daily	cambridge:kick-the-habit
+leave someone alone	birini rahat bırakmak	daily	daily	tatoeba:25534:CK
+Let me know how it goes	Nasıl geçtiğini bana anlat	daily	daily	tatoeba:1845494:CK
+Let me know when we get there	Oraya varınca bana haber ver	daily	daily	tatoeba:50937:CK
+Let me put it another way	Başka türlü anlatayım	daily	daily	tatoeba:3155892:CK
+Let me sleep on it	Bir gece düşüneyim	daily	daily	tatoeba:3177944:CK
+Let me think about it	Bir düşüneyim	daily	daily	tatoeba:869514:CK
+let off steam	stres atmak	idiom	daily	tatoeba:1653261:CM
+let someone down	birini hayal kırıklığına uğratmak	phrasal	daily	cambridge:let-down
+let someone off the hook	birini zor durumdan kurtarmak	phrasal	daily	cambridge:let-off-the-hook
+Let's call it a night	Bu gecelik bu kadar	daily	daily	cambridge:call-it-a-night
+Let's catch up	Görüşüp hasret giderelim	daily	daily	topic:plans
+Let's do it another time	Başka zaman yapalım	daily	daily	tatoeba:32652:CK
+Let's get going	Hadi yola çıkalım	daily	daily	tatoeba:54239:CK
+Let's get together	Bir araya gelelim	daily	daily	tatoeba:2249531:CK
+Let's grab a bite	Bir şeyler atıştıralım	daily	daily	tatoeba:5374231:Hybrid
+Let's grab a coffee	Hadi bir kahve içelim	daily	daily	topic:plans
+Let's head out	Hadi çıkalım	daily	daily	tatoeba:2007894:CK
+Let's play it by ear	Duruma göre hareket edelim	daily	daily	tatoeba:32979:CK
+Let's stay in touch	İletişimi koparmayalım	daily	daily	tatoeba:2007732:CK
+like father, like son	armut dibine düşer	idiom	daily	tatoeba:2345:brauliobezerra
+like pulling teeth	deveye hendek atlatmak gibi	idiom	daily	cambridge:like-pulling-teeth
+look after yourself	kendine iyi bak	daily	daily	tatoeba:2815048:Hybrid
+look for a place to stay	kalacak yer aramak	daily	daily	topic:routine
+look on the bright side	iyi tarafından bakmak	idiom	daily	tatoeba:3722247:CM
+lose your cool	soğukkanlılığını kaybetmek	idiom	daily	loop
+lose your temper	öfkesine hâkim olamamak	idiom	daily	loop
+make a fuss	yaygara koparmak	daily	daily	tatoeba:61537:CM
+make a scene	olay çıkarmak	daily	daily	tatoeba:1860439:CK
+make an effort	çaba göstermek	daily	daily	tatoeba:3736753:CK
+make it up to someone	birine karşı hatasını telafi etmek	phrasal	daily	cambridge:make-it-up-to
+make room for	yer açmak	daily	daily	tatoeba:272103:CK
+make someone's day	birinin gününü güzelleştirmek	idiom	daily	cambridge:make-day
+make the bed	yatağı toplamak	daily	daily	tatoeba:33956:CK
+make up an excuse	bahane uydurmak	daily	daily	cambridge:make-up
+make up with someone	biriyle barışmak	phrasal	daily	topic:routine
+Make yourself comfortable	Rahatına bak	daily	daily	tatoeba:38562:CK
+May I ask you something	Size bir şey sorabilir miyim	daily	daily	tatoeba:39949:CK
+mind your own business	kendi işine bak	idiom	daily	loop
+miss a call	bir aramayı kaçırmak	daily	daily	topic:routine
+miss a flight	uçağı kaçırmak	daily	daily	topic:travel
+miss the point	asıl meseleyi gözden kaçırmak	idiom	daily	cambridge:miss-the-point
+miss the train	treni kaçırmak	daily	daily	tatoeba:326172:CK
+My flight has been delayed	Uçağım rötar yaptı	daily	daily	topic:travel
+my hands are tied	elim kolum bağlı	idiom	daily	tatoeba:1682711:Spamster
+My treat	Benden olsun	daily	daily	tatoeba:433758:CK
+Nice talking to you	Seninle konuşmak güzeldi	daily	daily	tatoeba:1897730:CK
+Nice to meet you too	Ben de memnun oldum	daily	daily	topic:social
+No big deal	Önemli bir şey değil	daily	daily	tatoeba:532854:CM
+not a chance	imkânı yok	daily	daily	tatoeba:769303:U2FS
+Not anymore	Artık değil	daily	daily	tatoeba:1440166:CK
+off the hook	sorumluluktan kurtulmuş	idiom	daily	tatoeba:3724455:CM
+on edge	gergin	idiom	daily	loop
+on second thought	bir daha düşününce	daily	daily	tatoeba:243973:CK
+on the go	sürekli hareket hâlinde	idiom	daily	cambridge:on-the-go
+on the house	müessesenin ikramı	idiom	daily	cambridge:on-the-house
+on the spur of the moment	bir anlık kararla	idiom	daily	loop
+out of hand	kontrolden çıkmış	idiom	daily	cambridge:out-of-hand
+out of luck	şansı yaver gitmeyen	idiom	daily	loop
+over my dead body	ancak cesedimi çiğneyerek	idiom	daily	cambridge:over-my-dead-body
+pay a visit	ziyarette bulunmak	daily	daily	tatoeba:256027:CK
+pay attention to	dikkat etmek	daily	daily	topic:routine
+pay the bills	faturaları ödemek	daily	daily	tatoeba:5712870:CK
+pick up the check	hesabı üstlenmek	daily	daily	tatoeba:319873:CK
+play it cool	renk vermemek	idiom	daily	tatoeba:325175:CK
+pop in	kısaca uğramak	phrasal	daily	tatoeba:3726583:CM
+pull someone's leg	birini şaka yollu kandırmak	idiom	daily	cambridge:pull-leg
+pull yourself together	kendini toparla	idiom	daily	tatoeba:2249834:CK
+put yourself in my shoes	kendini benim yerime koy	idiom	daily	tatoeba:32990:CK
+rain or shine	yağmur çamur demeden	idiom	daily	tatoeba:241199:CK
+rub someone the wrong way	birini sinir etmek	idiom	daily	loop
+run into someone	biriyle karşılaşmak	phrasal	daily	tatoeba:6852008:Hybrid
+run late	gecikmek	daily	daily	cambridge:run
+run out of money	parası bitmek	daily	daily	tatoeba:433612:CK
+run out of steam	gücü tükenmek	idiom	daily	cambridge:run-out-of-steam
+run out of time	zamanı kalmamak	daily	daily	tatoeba:3309991:CK
+save the day	günü kurtarmak	idiom	daily	cambridge:save-the-day
+save up for	bir şey almak için para biriktirmek	daily	daily	topic:routine
+Say hi to your family	Ailene selam söyle	daily	daily	topic:social
+sit tight	sabırla beklemek	idiom	daily	loop
+sleep in	geç kalkmak	phrasal	daily	tatoeba:1887601:CK
+Sorry to keep you waiting	Seni beklettiğim için özür dilerim	daily	daily	tatoeba:2751025:sharptoothed
+Sorry, I can't make it	Üzgünüm, gelemeyeceğim	daily	daily	topic:plans
+sort things out	işleri yoluna koymak	phrasal	daily	topic:routine
+Sounds good to me	Bana uyar	daily	daily	tatoeba:3467901:Hybrid
+Sounds like a plan	Kulağa iyi bir plan gibi geliyor	daily	daily	tatoeba:3725409:CM
+spend time with family	aileyle vakit geçirmek	daily	daily	topic:routine
+split the bill	hesabı paylaşmak	daily	daily	tatoeba:4502262:CK
+stand a chance	şansı olmak	daily	daily	tatoeba:2281811:CK
+stay up late	geç saate kadar uyanık kalmak	daily	daily	tatoeba:706660:Swift
+take a deep breath	derin bir nefes almak	daily	daily	tatoeba:442538:blay_paul
+take a shortcut	kestirmeden gitmek	daily	daily	tatoeba:278512:CM
+take a shower	duş almak	daily	daily	tatoeba:2250042:CK
+take a taxi	taksiye binmek	daily	daily	tatoeba:40958:CK
+Take care on your way home	Eve giderken dikkat et	daily	daily	topic:social
+Take the first left	İlk sokaktan sola dönün	daily	daily	topic:travel
+Take the second right	İkinci sokaktan sağa dönün	daily	daily	topic:travel
+Take your pick	İstediğini seç	daily	daily	tatoeba:2250068:CK
+Talk to you soon	Yakında görüşürüz	daily	daily	tatoeba:2547242:CK
+Tell me about it	Sorma gitsin	daily	daily	tatoeba:5944:CK
+Text me when you get there	Varınca bana mesaj at	daily	daily	topic:plans
+Thanks anyway	Yine de teşekkürler	daily	daily	tatoeba:485099:Scott
+Thanks for coming over	Uğradığın için teşekkürler	daily	daily	tatoeba:1898232:CK
+Thanks for having me	Beni ağırladığın için teşekkürler	daily	daily	tatoeba:793314:brauliobezerra
+Thanks for waiting	Beklediğin için teşekkürler	daily	daily	tatoeba:2250089:CK
+That depends	Duruma bağlı	daily	daily	tatoeba:3593975:CK
+That doesn't make sense	Bu hiç mantıklı değil	daily	daily	tatoeba:3594047:CK
+That sounds great	Kulağa harika geliyor	daily	daily	tatoeba:1839561:CK
+That's a shame	Yazık olmuş	daily	daily	tatoeba:435170:CK
+That's music to my ears	Bunu duymak beni çok mutlu etti	idiom	daily	cambridge:be-music-to-ears
+that's the last straw	bu bardağı taşıran son damla	idiom	daily	tatoeba:42979:CM
+The pleasure is mine	Asıl ben memnun oldum	daily	daily	tatoeba:240653:Eldad
+These things happen	Böyle şeyler olur	daily	daily	tatoeba:870648:CK
+time is running out	zaman daralıyor	idiom	daily	cambridge:time-is-running-out
+to make matters worse	işin kötüsü	daily	daily	tatoeba:53982:CM
+under your nose	gözünün önünde	idiom	daily	cambridge:under-nose
+walk on eggshells	diken üstünde olmak	idiom	daily	cambridge:walk-on-eggs
+Watch out for cars	Arabalara dikkat et	daily	daily	tatoeba:280489:CM
+We're ready to order	Sipariş vermeye hazırız	daily	daily	topic:food
+What a coincidence	Ne tesadüf	daily	daily	tatoeba:18131:CK
+What are you up to	Ne yapıyorsun	daily	daily	tatoeba:516639:kebukebu
+What brings you here	Seni buraya hangi rüzgâr attı	daily	daily	tatoeba:1886801:CK
+What do you do for a living	Ne iş yapıyorsun	daily	daily	tatoeba:410785:CK
+What do you mean by that	Bununla ne demek istiyorsun	daily	daily	tatoeba:43210:CK
+what goes around comes around	ne ekersen onu biçersin	idiom	daily	cambridge:what-goes-around-comes-around
+What have you been up to	Son zamanlarda neler yapıyorsun	daily	daily	tatoeba:551091:darinmex
+What time does boarding start	Uçağa biniş saat kaçta başlıyor	daily	daily	topic:travel
+What time is the next train	Bir sonraki tren saat kaçta	daily	daily	topic:travel
+What time shall we meet	Saat kaçta buluşalım	daily	daily	tatoeba:4316912:orcrist
+What would you like to drink	Ne içmek istersiniz	daily	daily	tatoeba:24765:CK
+What's new with you	Sende ne var ne yok	daily	daily	tatoeba:3729069:CM
+What's the Wi-Fi password	Wi-Fi şifresi nedir	daily	daily	tatoeba:6063929:mailohilohi
+Whatever works for you	Sana nasıl uyarsa	daily	daily	topic:social
+When will it be back in stock	Ne zaman tekrar stokta olacak	daily	daily	topic:shopping
+Where is baggage claim	Bagaj teslim yeri nerede	daily	daily	topic:travel
+Where should we meet	Nerede buluşalım	daily	daily	tatoeba:38156:CK
+Where's the nearest ATM	En yakın ATM nerede	daily	daily	topic:travel
+Where's the nearest bus stop	En yakın otobüs durağı nerede	daily	daily	tatoeba:1065022:CK
+Which bus should I take	Hangi otobüse binmeliyim	daily	daily	topic:travel
+Which platform does the train leave from	Tren hangi perondan kalkıyor	daily	daily	tatoeba:2706685:CM
+words fail me	diyecek söz bulamıyorum	idiom	daily	cambridge:words-fail
+work things out	sorunları çözmek	phrasal	daily	topic:routine
+Would you like to join us	Bize katılmak ister misin	daily	daily	tatoeba:4012158:CK
+You can do it	Yapabilirsin	daily	daily	tatoeba:1391:brauliobezerra
+You can't miss it	Hemen fark edersiniz	daily	daily	tatoeba:52103:CK
+You deserve it	Bunu hak ediyorsun	daily	daily	tatoeba:8510627:CK
+You hit the nail on the head	Tam üstüne bastın	idiom	daily	cambridge:hit-the-nail-on-the-head
+you made my day	günümü güzelleştirdin	idiom	daily	tatoeba:1652328:Spamster
+You must be kidding	Şaka yapıyor olmalısın	daily	daily	tatoeba:32858:CK
+you name it	aklına ne gelirse	idiom	daily	cambridge:you-name-it
+you never know	hiç belli olmaz	daily	daily	tatoeba:1389720:CM
+you're pulling my leg	benimle dalga geçiyorsun	idiom	daily	tatoeba:1215700:wallebot
+You've got this	Sen bu işi başarırsın	daily	daily	topic:social
+a ballpark estimate	kabaca bir tahmin	trade	work	cambridge:ballpark
+a big ask	yerine getirmesi zor bir istek	trade	work	cambridge:big-ask
+a bone of contention	anlaşmazlık konusu	idiom	work	loop
+a losing battle	kazanılması mümkün olmayan mücadele	idiom	work	tatoeba:2650087:Hybrid
+a tight deadline	kısıtlı teslim süresi	trade	work	cambridge:deadline
+a tough call	vermesi zor bir karar	trade	work	tatoeba:5757865:CM
+accept a job offer	iş teklifini kabul etmek	trade	work	topic:jobs
+accept a proposal	bir teklifi kabul etmek	trade	work	topic:negotiate
+accept an offer	teklifi kabul etmek	trade	work	cambridge:accept
+across the board	istisnasız her alanda	idiom	work	loop
+add an item to the agenda	gündeme bir madde eklemek	trade	work	topic:meeting
+address a concern	bir endişeyi ele almak	trade	work	cambridge:concern
+agree on a price	fiyatta anlaşmak	trade	work	tatoeba:11676020:ddnktr
+agree on the terms	şartlarda anlaşmak	trade	work	cambridge:agree
+ahead of the game	rakiplerinden bir adım önde	idiom	work	cambridge:be-ahead-of-the-game
+All the best	En iyi dileklerimle	trade	work	tatoeba:5168486:CK
+allocate resources	kaynak tahsis etmek	trade	work	topic:project
+any other business	gündem dışı konular	trade	work	cambridge:any-other-business
+Any updates on this	Bu konuda bir gelişme var mı	trade	work	topic:project
+Apologies for the late response	Geç yanıt verdiğim için özür dilerim	trade	work	topic:mail
+apply for a job	bir işe başvurmak	trade	work	tatoeba:1936566:CK
+apply for a position	bir pozisyona başvurmak	trade	work	tatoeba:11554709:CK
+approve the minutes	toplantı tutanağını onaylamak	trade	work	cambridge:minute
+Are we all on the same page	Hepimiz aynı fikirde miyiz	trade	work	cambridge:page
+Are we in agreement	Hemfikir miyiz	trade	work	topic:agreement
+arrange a meeting	toplantı ayarlamak	trade	work	tatoeba:2546727:CK
+as a follow-up to our meeting	toplantımızın devamı olarak	trade	work	topic:mail
+as a reminder	hatırlatma amacıyla	trade	work	cambridge:reminder-of
+as a rule of thumb	genel bir kural olarak	idiom	work	tatoeba:62166:CK
+as promised	söz verdiğim gibi	trade	work	tatoeba:324169:CK
+ask for a discount	indirim istemek	trade	work	topic:negotiate
+ask for a raise	zam istemek	trade	work	topic:jobs
+ask for feedback	geri bildirim istemek	trade	work	topic:agreement
+assign a task	görev vermek	trade	work	topic:project
+at a later date	daha sonraki bir tarihte	trade	work	cambridge:date
+at a standstill	durma noktasında	idiom	work	tatoeba:4494030:CK
+at the top of the list	listenin başında	trade	work	tatoeba:2954197:CK
+at your convenience	size uygun bir zamanda	trade	work	cambridge:at-convenience
+attach a file	dosya eklemek	trade	work	cambridge:attach
+attend a job interview	iş görüşmesine katılmak	trade	work	topic:jobs
+attend a meeting	toplantıya katılmak	trade	work	tatoeba:2360435:CK
+back in business	yeniden faaliyette	trade	work	tatoeba:2547786:CK
+back to basics	temel konulara dönüş	idiom	work	tatoeba:5677691:CK
+back-to-back meetings	arka arkaya toplantılar	trade	work	topic:project
+beat the deadline	işi son tarihten önce bitirmek	trade	work	topic:project
+before the deadline	son tarihten önce	trade	work	tatoeba:1810154:Eldad
+Before we move on	Devam etmeden önce	trade	work	topic:meeting
+Before we wrap up	Bitirmeden önce	trade	work	topic:meeting
+behind the curve	gelişmelerin gerisinde	idiom	work	cambridge:be-behind-the-curve
+bite the hand that feeds you	ekmek yediğin kapıya ihanet etmek	idiom	work	tatoeba:71047:akvo
+bring someone on board	birini ekibe katmak	idiom	work	cambridge:board
+bring someone up to speed	birine son gelişmeleri aktarmak	idiom	work	cambridge:up-to-speed
+build bridges	ilişkileri düzeltmek	trade	work	cambridge:build-bridges
+business as usual	işler her zamanki gibi	trade	work	tatoeba:1737319:Spamster
+by the end of the month	ay sonuna kadar	trade	work	tatoeba:5936776:CK
+by the end of the week	haftanın sonuna kadar	trade	work	tatoeba:3329936:CK
+call a meeting	toplantı düzenlemek	trade	work	tatoeba:32297:CK
+call in sick	hasta olduğu için işe gelemeyeceğini bildirmek	trade	work	cambridge:sick
+call it quits	bırakmaya karar vermek	idiom	work	tatoeba:5405109:CK
+Can I call you back later	Sizi daha sonra arayabilir miyim	trade	work	tatoeba:6019945:Hybrid
+Can I take a message	Mesajınızı alabilir miyim	trade	work	cambridge:message
+Can we have a quick call	Kısaca telefonda görüşebilir miyiz	trade	work	topic:calls
+Can we jump on a quick call	Hemen kısa bir görüşme yapabilir miyiz	trade	work	topic:calls
+Can we meet the deadline	İşi zamanında yetiştirebilir miyiz	trade	work	topic:project
+Can we reschedule	Başka bir zamana alabilir miyiz	trade	work	tatoeba:2245046:CK
+Can we take this offline	Bu konuyu toplantı dışında ayrıca görüşebilir miyiz	trade	work	topic:meeting
+Can you do any better on the price	Fiyatta biraz daha indirim yapabilir misiniz	trade	work	topic:negotiate
+Can you give me an update	Bana son durumu aktarabilir misin	trade	work	tatoeba:5729906:CM
+Can you hear me clearly	Sesim net geliyor mu	trade	work	topic:video
+Can you put it in the chat	Sohbete yazabilir misiniz	trade	work	topic:video
+Can you see my screen	Ekranımı görebiliyor musunuz	trade	work	topic:video
+Can you take care of this	Bununla ilgilenebilir misin	trade	work	topic:project
+cancel a meeting	toplantıyı iptal etmek	trade	work	topic:meeting
+carry weight	sözü geçmek	idiom	work	tatoeba:285488:CK
+change hands	el değiştirmek	trade	work	cambridge:change-hands
+change of plans	plan değişikliği	trade	work	tatoeba:2968947:Hybrid
+circulate the minutes	toplantı tutanağını katılımcılara iletmek	trade	work	cambridge:minutes
+clear the way for	önünü açmak	idiom	work	cambridge:clear-the-way-for
+close a deal	anlaşmayı sonuçlandırmak	trade	work	cambridge:close-a-deal
+come to a decision	karara varmak	trade	work	tatoeba:2986852:CK
+come to an agreement	anlaşmaya varmak	trade	work	tatoeba:464424:lukaszpp
+come to grips with	bir meseleyi kavrayıp ele almak	idiom	work	tatoeba:10746581:CK
+come up with a solution	bir çözüm üretmek	trade	work	tatoeba:5661616:CK
+conference call	konferans görüşmesi	trade	work	topic:calls
+confirm an appointment	randevuyu teyit etmek	trade	work	topic:arrangements
+confirm an order	siparişi onaylamak	trade	work	topic:payment
+confirm payment	ödemeyi teyit etmek	trade	work	topic:payment
+copy someone in	birini e-postaya bilgi için eklemek	phrasal	work	cambridge:copy-in
+Could I leave a message	Mesaj bırakabilir miyim	trade	work	topic:calls
+Could we meet in person	Yüz yüze görüşebilir miyiz	trade	work	topic:arrangements
+Could we move it to tomorrow	Yarına alabilir miyiz	trade	work	topic:arrangements
+Could you be more specific	Biraz daha somut konuşabilir misiniz	trade	work	tatoeba:704786:Archibald
+Could you clarify what you mean	Ne demek istediğinizi açıklayabilir misiniz	trade	work	topic:agreement
+Could you give us an example	Bize bir örnek verebilir misiniz	trade	work	tatoeba:3154047:CK
+Could you go over that again	Bunun üzerinden tekrar geçebilir misiniz	trade	work	cambridge:go-over
+Could you hold the line	Hatta bekleyebilir misiniz	trade	work	topic:calls
+Could you meet us halfway	Orta yolu bulmak için siz de biraz esneyebilir misiniz	trade	work	topic:negotiate
+Could you please confirm	Teyit edebilir misiniz	trade	work	tatoeba:4601352:CK
+Could you put me through to sales	Beni satış bölümüne bağlayabilir misiniz	trade	work	topic:calls
+Could you resend the file	Dosyayı yeniden gönderebilir misiniz	trade	work	topic:mail
+Could you send me a quote	Bana fiyat teklifi gönderebilir misiniz	trade	work	topic:payment
+Could you share your screen	Ekranınızı paylaşabilir misiniz	trade	work	topic:video
+Could you speak up	Biraz daha yüksek sesle konuşabilir misiniz	trade	work	cambridge:speak-up
+Could you speak up a little	Biraz daha yüksek sesle konuşabilir misiniz	trade	work	topic:calls
+Could you tell me about yourself	Biraz kendinizden bahseder misiniz	trade	work	topic:jobs
+Could you unmute yourself	Mikrofonunuzu açabilir misiniz	trade	work	topic:video
+cover for someone	birinin yokluğunda işlerini üstlenmek	phrasal	work	tatoeba:2245243:CK
+crunch the numbers	rakamları inceleyip hesap yapmak	idiom	work	cambridge:crunch-the-numbers
+cut through the red tape	bürokratik engelleri aşmak	idiom	work	cambridge:red-tape
+deal with a problem	bir sorunla ilgilenmek	trade	work	topic:project
+delegate tasks	görevleri devretmek	trade	work	topic:project
+do the math	hesabını yapmak	idiom	work	tatoeba:2300677:CK
+Do you have any updates	Yeni bir gelişme var mı	trade	work	topic:project
+Does anyone have any questions	Sorusu olan var mı	trade	work	topic:meeting
+Does anyone have anything to add	Eklemek istediğiniz bir şey var mı	trade	work	topic:meeting
+Does that make sense	Anlatabildim mi	trade	work	tatoeba:2871635:CK
+Does the price include VAT	Fiyata KDV dâhil mi	trade	work	topic:payment
+Does tomorrow work for you	Yarın size uyar mı	trade	work	topic:arrangements
+don't count your chickens before they hatch	dereyi görmeden paçaları sıvama	idiom	work	tatoeba:684022:jakov
+draw a line under	bir konuyu kapatmak	idiom	work	cambridge:draw-a-line-under
+easy money	kolay para	trade	work	tatoeba:1886995:Spamster
+exceed expectations	beklentileri aşmak	trade	work	topic:project
+express an opinion	görüş bildirmek	trade	work	cambridge:opinion
+face the facts	gerçeklerle yüzleşmek	idiom	work	tatoeba:4498473:CK
+fall behind schedule	programın gerisinde kalmak	trade	work	cambridge:fall-behind-schedule
+fall through the cracks	gözden kaçmak	idiom	work	cambridge:fall-through-the-cracks
+Feel free to contact me	Benimle iletişime geçmekten çekinmeyin	trade	work	tatoeba:1448205:CK
+feel the pinch	maddi sıkıntıyı hissetmek	idiom	work	loop
+fill someone in	birine olup biteni anlatmak	phrasal	work	tatoeba:2245492:CK
+finalize the agreement	anlaşmaya son şeklini vermek	trade	work	topic:negotiate
+find a middle ground	orta yolu bulmak	trade	work	cambridge:middle-ground
+find a solution	çözüm bulmak	trade	work	tatoeba:5758353:CM
+find a time that works	uygun bir zaman bulmak	trade	work	topic:arrangements
+first come, first served	ilk gelene öncelik verilir	trade	work	tatoeba:243993:CK
+first thing tomorrow morning	yarın sabah ilk iş	trade	work	cambridge:first-thing
+fly under the radar	dikkat çekmeden ilerlemek	idiom	work	cambridge:beneath-the-radar
+follow up on an email	bir e-postayla ilgili yeniden iletişime geçmek	trade	work	cambridge:follow-up
+follow up with a client	bir müşteriyle tekrar iletişime geçmek	trade	work	cambridge:follow-up
+follow-up call	takip görüşmesi	trade	work	cambridge:follow-up
+following our meeting	toplantımızın ardından	trade	work	topic:mail
+foot the bill	masrafı üstlenmek	idiom	work	tatoeba:21107:Swift
+for future reference	ileride başvurmak üzere	trade	work	cambridge:for-future-reference
+for the record	kayda geçmesi için	trade	work	tatoeba:2247193:CK
+forward an email	bir e-postayı iletmek	trade	work	topic:mail
+from day one	ilk günden itibaren	trade	work	loop
+from the ground up	temelden başlayarak	idiom	work	tatoeba:2711573:sharptoothed
+further to my previous email	önceki e-postama ek olarak	trade	work	topic:mail
+get a job	iş bulmak	trade	work	tatoeba:1972630:CK
+get a job offer	iş teklifi almak	trade	work	topic:jobs
+get a promotion	terfi almak	trade	work	topic:jobs
+get a quote	fiyat teklifi almak	trade	work	topic:payment
+get a raise	zam almak	trade	work	tatoeba:1887979:CK
+get approval	onay almak	trade	work	topic:project
+get back on track	yeniden yoluna girmek	idiom	work	tatoeba:5049878:al_ex_an_der
+get back to you	size geri dönmek	trade	work	cambridge:get-back-to
+get down to brass tacks	işin özüne inmek	idiom	work	loop
+get everyone on the same page	herkesin aynı noktada buluşmasını sağlamak	idiom	work	cambridge:page
+get laid off	işten çıkarılmak	trade	work	tatoeba:6772386:CK
+get off the ground	hayata geçmek	idiom	work	cambridge:get-off-the-ground
+get straight down to business	doğrudan işe koyulmak	idiom	work	cambridge:get-down-to
+get the go-ahead	onay almak	idiom	work	loop
+get the job done	işi tamamlamak	trade	work	tatoeba:3312232:CK
+get the message across	ne demek istediğini anlatabilmek	trade	work	cambridge:get-the-message-across
+get the most out of	en iyi şekilde yararlanmak	trade	work	tatoeba:24675:CK
+get the work done	işi bitirmek	trade	work	tatoeba:73141:CK
+get things moving	işleri harekete geçirmek	idiom	work	topic:meeting
+get up to speed	son gelişmelerden haberdar olmak	idiom	work	cambridge:up-to-speed
+get your hands dirty	işe bizzat el atmak	idiom	work	tatoeba:8078650:Hybrid
+get your priorities straight	önceliklerini doğru belirlemek	trade	work	tatoeba:2207452:Hybrid
+give feedback	geri bildirim vermek	trade	work	topic:agreement
+give someone a heads-up	birine önceden haber vermek	idiom	work	cambridge:give-a-heads-up
+give someone an update	birine son durumu aktarmak	trade	work	tatoeba:5729906:CM
+go according to plan	plana göre ilerlemek	trade	work	cambridge:go-according-to-plan
+go back to square one	başa dönmek	idiom	work	loop
+go in circles	aynı konuların etrafında dönüp durmak	idiom	work	topic:meeting
+go on a business trip	iş seyahatine çıkmak	trade	work	topic:jobs
+go over budget	bütçeyi aşmak	trade	work	cambridge:over
+go public	halka açılmak	trade	work	cambridge:go-public
+go through the motions	işi göstermelik yapmak	idiom	work	loop
+go under	iflas etmek	phrasal	work	cambridge:go-under
+go up in smoke	boşa gitmek	idiom	work	loop
+hand in your notice	istifa dilekçeni vermek	phrasal	work	topic:jobs
+hand in your resignation	istifanı sunmak	trade	work	tatoeba:298921:CK
+hand over responsibility	sorumluluğu devretmek	trade	work	topic:jobs
+hand over the project	projeyi devretmek	trade	work	topic:jobs
+handle a complaint	şikâyetle ilgilenmek	trade	work	topic:project
+have a head start	avantajlı başlamak	trade	work	cambridge:head-start-on
+have a say	söz hakkı olmak	trade	work	tatoeba:5922580:mailohilohi
+have the final say	son söz hakkına sahip olmak	trade	work	tatoeba:3729613:CM
+hit a dead end	çıkmaza girmek	idiom	work	cambridge:dead-end
+hit the brakes	frene basmak	idiom	work	tatoeba:1860708:CK
+hit the jackpot	turnayı gözünden vurmak	idiom	work	loop
+hit the mark	tam isabet etmek	idiom	work	tatoeba:301738:CM
+hit the target	hedefe ulaşmak	trade	work	tatoeba:5852646:CK
+hold a meeting	toplantı yapmak	trade	work	tatoeba:322356:CK
+How are we doing on time	Zaman açısından ne durumdayız	trade	work	topic:project
+How does that sound	Bu size nasıl geliyor	trade	work	tatoeba:1272976:CK
+I agree in principle	İlke olarak katılıyorum	trade	work	tatoeba:4495549:CK
+I agree up to a point	Bir noktaya kadar katılıyorum	trade	work	topic:agreement
+I beg to differ	İzninizle, ben farklı düşünüyorum	trade	work	tatoeba:264982:CM
+I can barely hear you	Sizi zar zor duyabiliyorum	trade	work	tatoeba:1887101:CK
+I couldn't agree more	Size tamamen katılıyorum	trade	work	tatoeba:2476856:arnxy20
+I forgot to attach the file	Dosyayı eklemeyi unuttum	trade	work	topic:mail
+I have a scheduling conflict	Aynı saatte başka bir randevum var	trade	work	topic:arrangements
+I have some reservations	Bazı çekincelerim var	trade	work	topic:agreement
+I hope you're doing well	Umarım iyisinizdir	trade	work	topic:mail
+I just wanted to follow up	Konuyu tekrar sormak istedim	trade	work	topic:mail
+I look forward to hearing from you soon	Yakında sizden haber almayı umuyorum	trade	work	tatoeba:52108:CK
+I look forward to seeing you	Sizi görmeyi sabırsızlıkla bekliyorum	trade	work	tatoeba:4132550:CK
+I look forward to working with you	Sizinle çalışmayı sabırsızlıkla bekliyorum	trade	work	tatoeba:3736889:CK
+I look forward to your reply	Yanıtınızı bekliyorum	trade	work	topic:mail
+I lost my connection	Bağlantım koptu	trade	work	topic:video
+I need a status update	Son durum hakkında bilgiye ihtiyacım var	trade	work	topic:project
+I second that	Bu öneriyi destekliyorum	trade	work	tatoeba:5416399:CK
+I see what you mean	Ne demek istediğinizi anlıyorum	trade	work	tatoeba:873815:CK
+I see your point	Ne demek istediğinizi anlıyorum	trade	work	tatoeba:63850:CK
+I take your point	Söylediğiniz noktayı anlıyorum	trade	work	topic:agreement
+I was on mute	Mikrofonum kapalıymış	trade	work	cambridge:mute
+I will be in touch	Sizinle iletişime geçeceğim	trade	work	topic:mail
+I'd appreciate an update	Son durumu bildirirseniz sevinirim	trade	work	topic:project
+I'll be back in the office tomorrow	Yarın ofise dönmüş olacağım	trade	work	topic:jobs
+I'll be in touch soon	Yakında sizinle iletişime geçeceğim	trade	work	topic:mail
+I'll call you right back	Sizi hemen geri arayacağım	trade	work	tatoeba:1943793:LanguageExpert
+I'll confirm by email	E-postayla teyit edeceğim	trade	work	topic:arrangements
+I'll follow up on that	O konuyu takip edeceğim	trade	work	topic:project
+I'll get back to you on that	Bu konuda size dönüş yapacağım	trade	work	topic:arrangements
+I'll get back to you shortly	En kısa sürede size döneceğim	trade	work	topic:arrangements
+I'll get it done	İşi bitireceğim	trade	work	tatoeba:2549352:CK
+I'll keep you in the loop	Seni de gelişmelerden haberdar edeceğim	trade	work	cambridge:be-in-the-loop-be-out-of-the-loop
+I'll keep you posted	Gelişmeleri sana bildireceğim	trade	work	cambridge:keep-posted
+I'll keep you updated	Sana gelişmeleri aktaracağım	trade	work	topic:meeting
+I'll look into it	Konuyu araştıracağım	trade	work	tatoeba:1890918:CK
+I'll put you through	Sizi bağlıyorum	trade	work	tatoeba:265369:CM
+I'll send you a meeting invite	Size toplantı daveti göndereceğim	trade	work	topic:arrangements
+I'll take care of it	Ben hallederim	trade	work	tatoeba:433528:CK
+I'm happy to help	Memnuniyetle yardımcı olurum	trade	work	tatoeba:6873217:CK
+I'm in a meeting	Toplantıdayım	trade	work	tatoeba:3200334:CK
+I'm looking forward to it	Sabırsızlıkla bekliyorum	trade	work	tatoeba:21276:CK
+I'm not sure I agree	Katıldığımdan emin değilim	trade	work	tatoeba:2547702:CK
+I'm off today	Bugün izinliyim	trade	work	tatoeba:5852564:CK
+I'm on another call	Başka bir görüşmedeyim	trade	work	topic:jobs
+I'm on it	Ben ilgileniyorum	trade	work	topic:project
+I'm on leave	İzinliyim	trade	work	tatoeba:5742495:LeeSooHa
+I'm on my lunch break	Öğle molasındayım	trade	work	tatoeba:2179171:Hybrid
+I'm open to suggestions	Önerilere açığım	trade	work	tatoeba:700006:darinmex
+I'm out of the office today	Bugün ofiste değilim	trade	work	topic:jobs
+I'm returning your call	Aramanıza dönüş yapıyorum	trade	work	tatoeba:2545924:CK
+I'm snowed under	İşlerim başımdan aşkın	trade	work	cambridge:snowed-under
+I'm tied up at the moment	Şu anda meşgulüm	trade	work	cambridge:tie-up
+I'm working from home today	Bugün evden çalışıyorum	trade	work	topic:jobs
+I'm working on it	Üzerinde çalışıyorum	trade	work	tatoeba:1832136:Spamster
+I've attached the file	Dosyayı ekledim	trade	work	topic:mail
+identify the problem	sorunu belirlemek	trade	work	tatoeba:5725831:CM
+If I understand you correctly	Sizi doğru anladıysam	trade	work	topic:agreement
+in a tight spot	zor durumda	idiom	work	tatoeba:5915644:CK
+in good shape	iyi durumda	idiom	work	tatoeba:2758864:orcrist
+in high demand	çok rağbet gören	trade	work	cambridge:in-demand
+in line with	doğrultusunda	trade	work	tatoeba:70742:Zifre
+in reply to your email	e-postanıza yanıt olarak	trade	work	topic:mail
+in the right direction	doğru yönde	trade	work	tatoeba:434200:lukaszpp
+in the short run	kısa vadede	trade	work	cambridge:in-the-short-run
+in writing	yazılı olarak	trade	work	loop
+iron out the details	ayrıntılardaki pürüzleri gidermek	idiom	work	cambridge:iron-out
+Is the price negotiable	Fiyatta pazarlık payı var mı	trade	work	topic:negotiate
+Is there any room for negotiation	Pazarlık payı var mı	trade	work	topic:negotiate
+Is this a good time to talk	Konuşmak için uygun bir zaman mı	trade	work	tatoeba:3181555:CK
+issue a refund	para iadesi yapmak	trade	work	topic:payment
+It's a bad line	Hat çok kötü	trade	work	topic:calls
+join a meeting	toplantıya katılmak	trade	work	topic:meeting
+join the call	görüşmeye katılmak	trade	work	topic:video
+Just a quick reminder	Kısa bir hatırlatma	trade	work	topic:mail
+Just to clarify	Netlik kazandırmak adına	trade	work	topic:agreement
+keep a close eye on	yakından takip etmek	idiom	work	tatoeba:307775:CK
+keep everyone in the loop	herkesi gelişmelerden haberdar etmek	idiom	work	cambridge:be-in-the-loop-be-out-of-the-loop
+keep me in the loop	beni de gelişmelerden haberdar et	idiom	work	cambridge:be-in-the-loop-be-out-of-the-loop
+keep me posted	beni gelişmelerden haberdar et	trade	work	cambridge:keep-posted
+keep someone informed	birine düzenli olarak bilgi vermek	trade	work	cambridge:keep-informed
+keep someone updated	birini gelişmelerden haberdar etmek	trade	work	tatoeba:2249504:CK
+keep the ball rolling	işin hız kesmeden sürmesini sağlamak	idiom	work	loop
+keep track of	takibini yapmak	trade	work	tatoeba:4905007:CK
+keep up the good work	böyle devam et	trade	work	cambridge:keep-up
+keep your options open	seçeneklerini açık tutmak	idiom	work	cambridge:keep-options-open
+kick things off	başlangıç yapmak	phrasal	work	cambridge:kick-off
+lay the groundwork	zemin hazırlamak	trade	work	cambridge:lay
+lead by example	davranışlarıyla örnek olmak	trade	work	tatoeba:5157788:CK
+learn the hard way	acı tecrübeyle öğrenmek	idiom	work	loop
+leave room for	pay bırakmak	trade	work	tatoeba:1137673:jdonnarumma
+Let me check my calendar	Takvimime bakayım	trade	work	tatoeba:2645041:CK
+Let me know if I can help	Yardımcı olabileceğim bir şey varsa bana bildirin	trade	work	topic:mail
+Let me know if you have any questions	Sorunuz olursa bana bildirin	trade	work	topic:mail
+Let me share my screen	Ekranımı paylaşayım	trade	work	topic:video
+Let's agree to disagree	Aynı fikirde olmadığımızı kabul edelim	trade	work	tatoeba:913836:CK
+Let's catch up next week	Gelecek hafta görüşüp son gelişmeleri konuşalım	trade	work	topic:arrangements
+Let's circle back to this	Bu konuya tekrar dönelim	trade	work	topic:meeting
+Let's come back to that later	O konuya daha sonra dönelim	trade	work	topic:meeting
+Let's get back on track	Asıl konumuza dönelim	trade	work	tatoeba:5049878:al_ex_an_der
+Let's get back to the main point	Asıl konuya dönelim	trade	work	topic:meeting
+let's get down to business	asıl konuya geçelim	idiom	work	cambridge:get-down-to
+Let's get straight to the point	Doğrudan konuya geçelim	trade	work	topic:meeting
+Let's get the ball rolling	Hadi işe koyulalım	trade	work	cambridge:get-start-the-ball-rolling
+Let's go over the agenda	Gündemi gözden geçirelim	trade	work	topic:meeting
+Let's move on	Sıradaki konuya geçelim	trade	work	tatoeba:2007914:CK
+Let's move on to the next item	Bir sonraki maddeye geçelim	trade	work	tatoeba:4415522:meerkat
+Let's park that for now	O konuyu şimdilik bir kenara bırakalım	trade	work	topic:meeting
+Let's put this on hold	Bunu şimdilik askıya alalım	trade	work	topic:meeting
+Let's recap	Kısaca üzerinden geçelim	trade	work	topic:meeting
+Let's schedule a follow-up meeting	Bir takip toplantısı planlayalım	trade	work	topic:arrangements
+Let's stick to the agenda	Gündeme bağlı kalalım	trade	work	topic:meeting
+Let's take a short break	Kısa bir ara verelim	trade	work	tatoeba:471780:Swift
+Let's take a vote	Oylama yapalım	trade	work	tatoeba:1894527:CK
+Let's take this offline	Bu konuyu toplantıdan sonra ayrıca görüşelim	trade	work	topic:meeting
+Let's touch base	Kısaca görüşelim	trade	work	cambridge:touch-base
+Let's touch base tomorrow	Yarın kısaca görüşelim	trade	work	cambridge:touch-base
+Let's wrap it up	Toparlayıp bitirelim	trade	work	cambridge:wrap-up
+Let's wrap up	Toparlayalım	trade	work	cambridge:wrap-up
+look at the big picture	konuyu bir bütün olarak değerlendirmek	idiom	work	tatoeba:5178657:CK
+look for a job	iş aramak	trade	work	tatoeba:1025265:CK
+Looking forward to hearing from you	Haberinizi bekliyorum	trade	work	tatoeba:17944:CK
+Looking forward to your reply	Yanıtınızı bekliyorum	trade	work	tatoeba:64004:CK
+loop someone in	birini yazışmaya dâhil etmek	phrasal	work	topic:mail
+lose ground	gerilemek	idiom	work	cambridge:lose-ground
+make a concession	taviz vermek	trade	work	topic:negotiate
+make a counteroffer	karşı teklifte bulunmak	trade	work	topic:negotiate
+make a deal	anlaşma yapmak	trade	work	tatoeba:2007815:CK
+make a down payment	peşinat ödemek	trade	work	cambridge:make-a-down-payment-on
+make a good impression	iyi bir izlenim bırakmak	trade	work	loop
+make a living	geçimini sağlamak	trade	work	tatoeba:5825329:CK
+make a name for yourself	adını duyurmak	idiom	work	cambridge:make-a-name-for
+make a payment	ödeme yapmak	trade	work	cambridge:payment
+make a phone call	telefon etmek	trade	work	tatoeba:279325:CK
+make a plan	plan yapmak	trade	work	tatoeba:3109592:CK
+make a point	bir noktaya dikkat çekmek	trade	work	tatoeba:3619986:CK
+make a profit	kâr etmek	trade	work	cambridge:profit
+make a suggestion	öneride bulunmak	trade	work	tatoeba:2905762:Hybrid
+make an exception	istisna yapmak	trade	work	tatoeba:2948369:Hybrid
+make or break	başarıyı ya da başarısızlığı belirlemek	idiom	work	loop
+make progress	ilerleme kaydetmek	trade	work	tatoeba:807437:Source_VOA
+make the cut	elemeyi geçmek	idiom	work	tatoeba:10538987:CK
+make up for lost time	kaybedilen zamanı telafi etmek	idiom	work	tatoeba:18168:CK
+May I add something	Bir şey ekleyebilir miyim	trade	work	topic:agreement
+May I ask who's calling	Kimin aradığını öğrenebilir miyim	trade	work	topic:calls
+meet a target	hedefi tutturmak	trade	work	cambridge:meet
+meet expectations	beklentileri karşılamak	trade	work	cambridge:meet
+meet the deadline	işi zamanında yetiştirmek	trade	work	tatoeba:2541289:CK
+meet the requirements	gereklilikleri karşılamak	trade	work	cambridge:meet-a-requirement
+meet the target	hedefe ulaşmak	trade	work	topic:project
+miss the deadline	son tarihi kaçırmak	trade	work	tatoeba:73603:CM
+miss the mark	hedefi tutturamamak	idiom	work	cambridge:miss-the-mark
+move forward with	hayata geçirmeye devam etmek	phrasal	work	topic:project
+mute your microphone	mikrofonunu kapatmak	trade	work	topic:video
+My connection is unstable	Bağlantım sık sık kesiliyor	trade	work	topic:video
+negotiate a contract	sözleşme koşullarını müzakere etmek	trade	work	cambridge:negotiate
+negotiate payment terms	ödeme koşullarını müzakere etmek	trade	work	topic:negotiate
+negotiate the price	fiyat pazarlığı yapmak	trade	work	topic:negotiate
+next steps	sonraki adımlar	trade	work	topic:project
+no room for error	hataya yer yok	trade	work	tatoeba:5517113:CK
+not set in stone	henüz kesinleşmemiş	idiom	work	cambridge:set
+off the table	artık gündemde olmayan	idiom	work	cambridge:table
+offer a discount	indirim teklif etmek	trade	work	cambridge:discount
+on a business trip	iş seyahatinde	trade	work	tatoeba:6666103:CK
+on a roll	başarıdan başarıya koşan	idiom	work	tatoeba:5852557:CK
+on a tight schedule	zamanı kısıtlı	trade	work	cambridge:tight
+on annual leave	yıllık izinde	trade	work	topic:jobs
+on maternity leave	doğum izninde	trade	work	tatoeba:2997372:CK
+on sick leave	hastalık izninde	trade	work	cambridge:sick-leave
+on such short notice	bu kadar kısa süre kala	trade	work	tatoeba:1096360:CK
+on the dot	tam saatinde	idiom	work	tatoeba:73361:CK
+on the drawing board	tasarım aşamasında	idiom	work	tatoeba:269238:CM
+on the horizon	ufukta görünen	idiom	work	cambridge:on-the-horizon
+on the same wavelength	aynı frekansta	idiom	work	cambridge:on-the-same-wavelength
+on the table	görüşmeye açık	idiom	work	cambridge:on-the-table
+on time and within budget	zamanında ve bütçeyi aşmadan	trade	work	topic:project
+out of business	faaliyetini durdurmuş	trade	work	loop
+out of the woods	tehlikeyi atlatmış	idiom	work	loop
+pay an invoice	faturayı ödemek	trade	work	cambridge:invoice
+pay in full	tamamını ödemek	trade	work	topic:payment
+pay in installments	taksitle ödemek	trade	work	tatoeba:437053:lukaszpp
+pay the balance	kalan tutarı ödemek	trade	work	topic:payment
+pay the price	bedelini ödemek	idiom	work	tatoeba:22323:CK
+payment in advance	peşin ödeme	trade	work	cambridge:payment
+pick up the pace	tempoyu artırmak	idiom	work	tatoeba:2646030:CK
+pick up the slack	başkalarının eksik bıraktığı işleri üstlenmek	phrasal	work	cambridge:pick-up-take-up-the-slack
+play by the rules	kurallara uygun davranmak	idiom	work	tatoeba:2050591:CK
+Please acknowledge receipt	Lütfen teslim aldığınızı teyit edin	trade	work	topic:mail
+Please copy me in	Lütfen beni de yazışmaya ekleyin	trade	work	topic:mail
+Please find attached the invoice	Faturayı ekte bulabilirsiniz	trade	work	topic:mail
+Please find the details below	Ayrıntıları aşağıda bulabilirsiniz	trade	work	topic:mail
+Please find the requested documents attached	İstediğiniz belgeleri ekte bulabilirsiniz	trade	work	topic:mail
+Please hold the line	Lütfen hattan ayrılmayın	trade	work	tatoeba:279340:CK
+Please keep me in the loop	Lütfen beni de gelişmelerden haberdar edin	trade	work	cambridge:be-in-the-loop-be-out-of-the-loop
+Please keep me updated	Lütfen bana güncel bilgi verin	trade	work	tatoeba:2943141:al_ex_an_der
+Please keep us informed	Lütfen gelişmeleri bize bildirin	trade	work	cambridge:keep-informed
+Please keep us posted	Lütfen bizi gelişmelerden haberdar edin	trade	work	cambridge:keep-posted
+Please let me know if this works	Lütfen bunun sizin için uygun olup olmadığını bildirin	trade	work	topic:mail
+Please let me know what you think	Lütfen görüşünüzü bana bildirin	trade	work	topic:mail
+Please let us know your availability	Lütfen müsait olduğunuz zamanları bize bildirin	trade	work	topic:mail
+Please mute your microphone	Lütfen mikrofonunuzu kapatın	trade	work	topic:video
+Please reply by Friday	Lütfen cuma gününe kadar yanıt verin	trade	work	topic:mail
+Please see the attachment	Lütfen ekteki dosyaya bakın	trade	work	topic:mail
+Please send us the invoice	Lütfen faturayı bize gönderin	trade	work	topic:payment
+process a refund	iade talebini işleme almak	trade	work	topic:payment
+process an order	siparişi işleme almak	trade	work	topic:payment
+proof of payment	ödeme belgesi	trade	work	topic:payment
+provide a quotation	fiyat teklifi vermek	trade	work	topic:payment
+provide a reference	referans olmak	trade	work	topic:jobs
+provide an update	güncel bilgi vermek	trade	work	topic:project
+pull a few strings	tanıdıkları devreye sokmak	idiom	work	cambridge:pull-strings
+pull the plug on	fişini çekmek	idiom	work	cambridge:pull-the-plug
+push back the deadline	son tarihi ertelemek	trade	work	topic:project
+push the meeting back	toplantıyı daha ileri bir saate veya tarihe almak	trade	work	topic:meeting
+put a plan into action	bir planı uygulamaya koymak	trade	work	topic:project
+put a plan into practice	bir planı hayata geçirmek	trade	work	topic:project
+put in a good word for	birinin lehine konuşmak	idiom	work	tatoeba:239795:CK
+put it to a vote	oylamaya sunmak	trade	work	topic:agreement
+put someone through	birini telefonda bağlamak	phrasal	work	tatoeba:72613:CM
+put something on hold	bir şeyi askıya almak	idiom	work	cambridge:put-on-hold
+put the cart before the horse	işleri ters sırayla yapmak	idiom	work	loop
+put the finishing touches on	son rötuşları yapmak	idiom	work	cambridge:put-the-finishing-touches-on
+quit your job	işinden ayrılmak	trade	work	tatoeba:1495804:CK
+raise a concern	bir endişeyi dile getirmek	trade	work	cambridge:concern
+raise an issue	bir konuyu gündeme getirmek	trade	work	topic:agreement
+reach a compromise	uzlaşmaya varmak	trade	work	tatoeba:1095180:CK
+reach a decision	bir karara varmak	trade	work	cambridge:reach-a-decision-agreement-conclusion-etc
+receive a payment	ödeme almak	trade	work	topic:payment
+regarding your inquiry	sorunuzla ilgili olarak	trade	work	topic:mail
+renew a contract	sözleşmeyi yenilemek	trade	work	cambridge:renew
+reply to all	tümünü yanıtlamak	trade	work	cambridge:reply
+request a quote	fiyat teklifi istemek	trade	work	topic:payment
+request a refund	para iadesi talep etmek	trade	work	tatoeba:6783898:CK
+request approval	onay istemek	trade	work	topic:project
+request time off	izin talep etmek	trade	work	topic:jobs
+reschedule an appointment	randevunun zamanını değiştirmek	trade	work	cambridge:reschedule
+resolve an issue	bir sorunu çözmek	trade	work	cambridge:issue
+return a call	bir aramaya dönüş yapmak	trade	work	topic:calls
+review a proposal	teklifi incelemek	trade	work	topic:project
+roll up your sleeves	kolları sıvamak	idiom	work	tatoeba:2891823:CK
+room for improvement	gelişme payı	trade	work	tatoeba:4073338:Hybrid
+run a tight ship	işleri sıkı bir disiplinle yürütmek	idiom	work	tatoeba:2404170:CK
+run into trouble	sorunla karşılaşmak	trade	work	loop
+save the date	o günü ayırın	trade	work	cambridge:save-the-date
+schedule an interview	mülakat ayarlamak	trade	work	topic:jobs
+seal the deal	anlaşmayı kesinleştirmek	idiom	work	tatoeba:5154809:kemushi69
+send a follow-up email	bir konuyu takip etmek için tekrar e-posta göndermek	trade	work	topic:mail
+send a meeting link	toplantı bağlantısı göndermek	trade	work	topic:video
+send a quote	fiyat teklifi göndermek	trade	work	topic:payment
+send a reminder	hatırlatma göndermek	trade	work	cambridge:reminder
+send an invoice	fatura göndermek	trade	work	topic:payment
+send in an application	başvuru göndermek	trade	work	topic:jobs
+set a date	tarih belirlemek	trade	work	tatoeba:2007841:CK
+set a deadline	son tarih belirlemek	trade	work	cambridge:set
+set a goal	hedef belirlemek	trade	work	cambridge:set
+set a target	hedef koymak	trade	work	cambridge:set
+set a time limit	süre sınırı koymak	trade	work	topic:project
+set priorities	öncelikleri belirlemek	trade	work	cambridge:priority
+set the agenda	gündemi belirlemek	trade	work	cambridge:set-the-agenda
+set the bar high	çıtayı yüksek tutmak	idiom	work	cambridge:set-the-bar-high-low
+set the stage for	zemin hazırlamak	idiom	work	cambridge:set-the-stage-for
+set up a call	telefon görüşmesi ayarlamak	trade	work	topic:calls
+share your screen	ekranını paylaşmak	trade	work	topic:video
+share your thoughts	görüşlerini paylaşmak	trade	work	tatoeba:5751984:CM
+show someone the ropes	birine işin inceliklerini öğretmek	idiom	work	cambridge:show-teach-the-ropes
+sign on the dotted line	sözleşmeye imza atmak	idiom	work	tatoeba:3618796:CK
+smooth things over	gerginliği yatıştırmak	phrasal	work	cambridge:smooth-over
+solve a problem	sorun çözmek	trade	work	tatoeba:4872167:zvzuibqx
+Something has come up	Beklenmedik bir işim çıktı	trade	work	topic:arrangements
+Sorry for the confusion	Karışıklık için özür dilerim	trade	work	topic:mail
+Sorry for the inconvenience	Verdiğim rahatsızlık için özür dilerim	trade	work	tatoeba:2541324:CK
+Sorry for the short notice	Bu kadar geç haber verdiğim için özür dilerim	trade	work	topic:mail
+speak your mind	aklından geçeni açıkça söylemek	idiom	work	loop
+stand your ground	geri adım atmamak	idiom	work	loop
+start a meeting	toplantıyı başlatmak	trade	work	topic:meeting
+start from scratch	sıfırdan başlamak	idiom	work	loop
+stay in touch	iletişimde kalmak	trade	work	tatoeba:2250007:CK
+stick to the agenda	gündeme bağlı kalmak	trade	work	topic:meeting
+stick to the plan	plana sadık kalmak	trade	work	tatoeba:3309756:CK
+still pending	hâlâ beklemede	trade	work	tatoeba:4501427:CK
+strike a deal	anlaşma sağlamak	trade	work	cambridge:strike-a-deal
+subject to approval	onaya tabi	trade	work	cambridge:subject-to
+submit a report	rapor sunmak	trade	work	cambridge:submit
+swap shifts	vardiya değiştirmek	trade	work	topic:jobs
+take a few days off	birkaç gün izin almak	trade	work	tatoeba:3635959:CK
+take a message	birinin mesajını not almak	trade	work	cambridge:message
+take a step back	bir adım geri çekilip durumu değerlendirmek	idiom	work	tatoeba:3392935:CK
+take a vote	oylama yapmak	trade	work	tatoeba:1894527:CK
+take action	harekete geçmek	trade	work	tatoeba:2111488:CK
+take notes	not almak	trade	work	tatoeba:6681984:CK
+take over from someone	görevi birinden devralmak	phrasal	work	topic:jobs
+take ownership	sorumluluk üstlenmek	trade	work	cambridge:ownership
+take responsibility for	sorumluluğunu üstlenmek	trade	work	tatoeba:5730916:CM
+take sick leave	hastalık izni almak	trade	work	topic:jobs
+take the initiative	inisiyatif almak	trade	work	cambridge:take-the-initiative
+take the lead on a project	bir projeye liderlik etmek	trade	work	topic:project
+take the minutes	toplantı tutanağını tutmak	trade	work	cambridge:take-the-minutes
+take the plunge	cesaret edip ilk adımı atmak	idiom	work	cambridge:take-the-plunge
+take the reins	dizginleri ele almak	idiom	work	topic:project
+talk shop	iş dışında da iş konuşmak	idiom	work	tatoeba:3181241:CK
+Thank you for getting back to me	Dönüş yaptığınız için teşekkür ederim	trade	work	topic:mail
+Thank you for making time	Zaman ayırdığınız için teşekkür ederim	trade	work	topic:meeting
+Thank you for the clarification	Açıklamanız için teşekkür ederim	trade	work	topic:mail
+Thank you for the heads-up	Önceden haber verdiğiniz için teşekkür ederim	trade	work	topic:mail
+Thank you for your consideration	Talebimi değerlendirdiğiniz için teşekkür ederim	trade	work	topic:mail
+Thank you for your cooperation	İş birliğiniz için teşekkür ederim	trade	work	tatoeba:54488:CK
+Thank you for your email	E-postanız için teşekkür ederim	trade	work	tatoeba:4263053:JFMorais
+Thank you for your order	Siparişiniz için teşekkür ederiz	trade	work	topic:payment
+Thank you for your support	Desteğiniz için teşekkür ederim	trade	work	tatoeba:2644069:CK
+Thanks for letting me know	Haber verdiğiniz için teşekkürler	trade	work	tatoeba:2707067:CM
+Thanks for the quick turnaround	İşi bu kadar hızlı tamamladığınız için teşekkürler	trade	work	topic:mail
+Thanks for your time	Zaman ayırdığınız için teşekkürler	trade	work	topic:meeting
+That's a fair point	Bu konuda haklısınız	trade	work	topic:agreement
+That's a good point	İyi bir noktaya değindiniz	trade	work	tatoeba:1841579:CK
+That's all from me	Benim söyleyeceklerim bu kadar	trade	work	topic:meeting
+That's our best offer	En iyi teklifimiz bu	trade	work	topic:negotiate
+That's outside our budget	Bu bütçemizi aşıyor	trade	work	topic:negotiate
+That's worth considering	Bu dikkate değer	trade	work	tatoeba:2713418:CK
+the big picture	büyük resim	idiom	work	tatoeba:5178657:CK
+the bottom line	işin özü	idiom	work	loop
+The order has been shipped	Sipariş kargoya verildi	trade	work	topic:payment
+The payment has been made	Ödeme yapıldı	trade	work	topic:payment
+there's no rush	aceleye gerek yok	trade	work	tatoeba:1839564:CK
+think ahead	ilerisini düşünmek	phrasal	work	cambridge:think-ahead
+think it through	enine boyuna düşünmek	phrasal	work	cambridge:think-through
+time will tell	zaman gösterecek	idiom	work	tatoeba:535287:darinmex
+To sum up	Özetlemek gerekirse	trade	work	topic:meeting
+too many cooks spoil the broth	horozu çok olan köyde sabah geç olur	idiom	work	tatoeba:459245:Shishir
+touch base with	kısaca görüşüp bilgi almak	trade	work	cambridge:touch-base-with
+track an order	siparişi takip etmek	trade	work	topic:payment
+track progress	ilerlemeyi takip etmek	trade	work	topic:project
+turn a profit	kâr elde etmek	trade	work	cambridge:turn-a-profit
+turn down a job offer	iş teklifini reddetmek	trade	work	topic:jobs
+turn down an offer	teklifi reddetmek	trade	work	cambridge:offer
+turn on your camera	kameranı açmak	trade	work	topic:video
+turn the tables	durumu kendi lehine çevirmek	idiom	work	loop
+under budget	bütçenin altında	trade	work	topic:project
+under pressure	baskı altında	trade	work	tatoeba:2273572:CK
+under the table	el altından	idiom	work	loop
+until further notice	ikinci bir duyuruya kadar	trade	work	tatoeba:64985:CK
+up and running	çalışır durumda	idiom	work	cambridge:up-and-running
+up to the task	işin üstesinden gelebilecek durumda	trade	work	tatoeba:284677:CK
+upon receipt of payment	ödeme alındığında	trade	work	cambridge:receipt
+use up your annual leave	yıllık izninin tamamını kullanmak	trade	work	topic:jobs
+We got cut off	Hat kesildi	trade	work	cambridge:cut-off
+We have a deal	Anlaştık	trade	work	tatoeba:2549593:CK
+We haven't received your payment yet	Ödemeniz henüz elimize ulaşmadı	trade	work	topic:payment
+We need more time	Daha fazla zamana ihtiyacımız var	trade	work	tatoeba:1893760:CK
+We're ahead of schedule	Programın ilerisindeyiz	trade	work	cambridge:ahead-of-schedule
+We're behind schedule	Programın gerisindeyiz	trade	work	cambridge:fall-behind-schedule
+We're on the same page	Aynı fikirdeyiz	trade	work	cambridge:page
+We're on the same wavelength	Aynı frekanstayız	trade	work	cambridge:on-the-same-wavelength
+We're on track	Plana uygun ilerliyoruz	trade	work	tatoeba:5756733:CM
+We're running a little behind	Programın biraz gerisindeyiz	trade	work	tatoeba:5133787:CK
+We're running out of time	Zamanımız tükeniyor	trade	work	tatoeba:1777602:Spamster
+We're working on it	Üzerinde çalışıyoruz	trade	work	tatoeba:1893605:CK
+weekly check-in	haftalık durum görüşmesi	trade	work	topic:meeting
+What are the next steps	Bundan sonraki adımlar neler	trade	work	topic:meeting
+What are your payment terms	Ödeme koşullarınız nelerdir	trade	work	topic:payment
+What are your salary expectations	Maaş beklentiniz nedir	trade	work	topic:jobs
+What are your strengths	Güçlü yönleriniz neler	trade	work	topic:jobs
+What time works best for you	Size en uygun saat kaç	trade	work	topic:arrangements
+What's the status of the project	Proje ne durumda	trade	work	topic:project
+What's your take on this	Bu konudaki görüşünüz nedir	trade	work	tatoeba:869524:CK
+When can we expect delivery	Teslimat ne zaman yapılır	trade	work	topic:payment
+When is it due	Ne zamana yetişmesi gerekiyor	trade	work	topic:project
+When is the deadline	Son tarih ne zaman	trade	work	topic:project
+When would be convenient for you	Ne zaman sizin için uygun olur	trade	work	topic:arrangements
+Who will take care of this	Bununla kim ilgilenecek	trade	work	topic:meeting
+Who's calling, please	Kim arıyor acaba	trade	work	tatoeba:6272223:CK
+Who's taking the minutes	Tutanağı kim tutuyor	trade	work	topic:meeting
+win someone over	birini ikna edip yanına çekmek	phrasal	work	cambridge:win-over
+with regard to your request	talebinizle ilgili olarak	trade	work	topic:mail
+within budget	bütçe dâhilinde	trade	work	cambridge:within-budget
+work around the clock	gece gündüz çalışmak	idiom	work	cambridge:round-around-the-clock
+work as a team	ekip olarak çalışmak	trade	work	tatoeba:4121160:Hybrid
+work from home	evden çalışmak	trade	work	topic:jobs
+work in progress	devam eden çalışma	trade	work	tatoeba:3494008:al_ex_an_der
+work the night shift	gece vardiyasında çalışmak	trade	work	topic:jobs
+work under pressure	baskı altında çalışmak	trade	work	topic:jobs
+work your way up	çalışarak yükselmek	idiom	work	tatoeba:5181104:CK
+Would you like to leave a message	Mesaj bırakmak ister misiniz	trade	work	cambridge:message
+wrap things up	işleri toparlayıp bitirmek	phrasal	work	cambridge:wrap-up
+wrap up a meeting	toplantıyı sonlandırmak	trade	work	topic:meeting
+You have a point	Söylediğinizde haklılık payı var	trade	work	tatoeba:36518:CK
+You're on mute	Mikrofonunuz kapalı	trade	work	cambridge:mute
+Your microphone is muted	Mikrofonunuz kapalı	trade	work	cambridge:mute
+Your screen is frozen	Ekranınız dondu	trade	work	topic:video

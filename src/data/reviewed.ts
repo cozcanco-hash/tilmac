@@ -176,6 +176,8 @@ const entries: Entry[] = [
   ["close the deal", "anlaşmayı sonuçlandırmak", 7, "We closed the deal on Friday.", "Cuma günü anlaşmayı sonuçlandırdık.", 1, "trade"],
   ["sign a contract", "sözleşme imzalamak", 2, "We signed a contract yesterday.", "Dün bir sözleşme imzaladık.", 1, "law"],
   ["customary law", "örf ve âdet hukuku", 1, "The court applied customary law.", "Mahkeme örf ve âdet hukukunu uyguladı.", 0, "law"],
+  ["loop", "döngü", 1, "The video plays in a loop.", "Video bir döngü içinde oynatılıyor."],
+  ["appointment", "randevu", 1, "I need to reschedule my appointment.", "Randevumu başka bir zamana almam gerekiyor."],
 ];
 
 export const REVIEWED_PAIRS: SeedPair[] = entries.map(

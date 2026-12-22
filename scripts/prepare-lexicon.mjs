@@ -27,6 +27,9 @@ const exclude = [
   ["give up", ["atmak"]], ["look up", ["müracaat"]], ["call off", ["iptal"]],
   // Separate senses in REVIEWED_PAIRS so "söndürmek" appears just once.
   ["put out", ["söndürmek veya bildiri yayınlamak"]],
+  ["let someone down", ["tekme atmak"]], ["pull someone's leg", ["dalga deçmek"]],
+  ["a word of advice", ["hikmet"]], ["out of hand", ["kudurgan", "kuduruk"]],
+  ["catch the bus", ["otobüsü yakalamak", "kendini öldürmek", "intihar etmek"]],
 ];
 const dbFile = zlib.gunzipSync(readFileSync("data/tilmac-lexicon.sqlite.gz"));
 writeFileSync(path, dbFile);
@@ -190,7 +193,7 @@ try {
         FROM headwords CROSS JOIN (SELECT 1 AS n UNION ALL SELECT 2)
         WHERE length(term_fold)>=n
       ) WHERE rn<=16;
-    UPDATE meta SET value='v7-expressions' WHERE key='version';
+    UPDATE meta SET value='v8-everyday-business' WHERE key='version';
     UPDATE meta SET value=value || ' + Tilmaç alan terimleri ve kalıplar + Unicode CLDR 48 (Unicode-3.0) + Tatoeba / ManyThings (CC BY 2.0 FR) + Microsoft Terminology + Wikidata (CC0)' WHERE key='sources';
     UPDATE meta SET value=(SELECT count(*) FROM pairs) WHERE key='pairs_count';
     UPDATE meta SET value=(SELECT count(*) * 2 FROM pairs) WHERE key='directional_senses';

@@ -113,7 +113,7 @@ function resolveSqlitePath(): string | null {
   const stat = fs.statSync(/*turbopackIgnore: true*/ gzPath);
   const tmpTarget = path.join(
     os.tmpdir(),
-    `tilmac-lexicon-v7-${stat.size}-${Math.trunc(stat.mtimeMs)}.sqlite`
+    `tilmac-lexicon-v8-${stat.size}-${Math.trunc(stat.mtimeMs)}.sqlite`
   );
   if (fs.existsSync(/*turbopackIgnore: true*/ tmpTarget)) {
     return tmpTarget;

@@ -6,11 +6,11 @@ import { getCategoryCatalog, getCategoryDetails, getDailyPick } from "../src/lib
 import { fromTermSlug, toTermSlug } from "../src/lib/turkish";
 import { getSqliteLexiconStats, sitemapPages, sitemapTerms, sqliteGetCategoryEntries } from "../src/lib/sqlite-lexicon";
 import { readDomainData } from "./domain-data";
-import { readProfessionalData } from "./professional-data";
+import { readExpressions, readProfessionalData } from "./professional-data";
 
 test("the reviewed archive is the serving dictionary", () => {
   const stats = getSqliteLexiconStats();
-  assert.equal(stats?.version, "v7-expressions");
+  assert.equal(stats?.version, "v8-everyday-business");
   assert.ok(stats.pairsCount >= 250000 && stats.headwordsCount >= 270000);
   assert.equal(getCategoryCatalog().reduce((n,c) => n + c.count, 0), stats.pairsCount);
 });
@@ -266,4 +266,48 @@ test("expression lists respect spelling and skip multiword or unmatched searches
   }
   const soot = await getWordExpressions(await searchDictionary("is", "tr"));
   assert.ok(soot.every(item => !item.term.includes("iş")));
+});
+
+test("daily and work expressions resolve directly with natural Turkish and preserve autocomplete", async () => {
+  for (const { en, tr } of readExpressions()) {
+    const result = await searchDictionary(en, undefined, "translation");
+    assert.equal(result.enToTr[0]?.targetTerm, tr, en);
+    const reverse = await searchDictionary(tr, undefined, "translation");
+    assert.ok(reverse.trToEn.some(row => row.targetTerm === en), tr);
+    assert.equal((await autocompleteTerms(en))[0]?.term, en);
+  }
+  for (const [q, expected] of [
+    ["It slipped my mind!", "aklımdan çıkmış"],
+    ["You’re on mute.", "Mikrofonunuz kapalı"],
+    ["Keep me in the loop.", "beni de gelişmelerden haberdar et"],
+    ["Could you share your screen?", "Ekranınızı paylaşabilir misiniz"],
+    ["LET SOMEONE DOWN", "birini hayal kırıklığına uğratmak"],
+    ["pull someone's leg", "birini şaka yollu kandırmak"],
+    ["catch the bus", "otobüse yetişmek"],
+    ["Thank you for your cooperation", "İş birliğiniz için teşekkür ederim"],
+  ]) {
+    const result = await searchDictionary(q, undefined, "translation");
+    assert.deepEqual(result.enToTr.map(row => row.targetTerm), [expected], q);
+  }
+});
+
+test("common phrases are reachable from the matching word in either language", async () => {
+  for (const [word, term, meaning] of [
+    ["bill", "split the bill", "hesabı paylaşmak"],
+    ["house", "on the house", "müessesenin ikramı"],
+    ["agenda", "set the agenda", "gündemi belirlemek"],
+    ["loop", "keep me in the loop", "beni de gelişmelerden haberdar et"],
+    ["take", "take notes", "not almak"],
+    ["out", "out of the woods", "tehlikeyi atlatmış"],
+    ["deadline", "set a deadline", "son tarih belirlemek"],
+    ["sick", "call in sick", "hasta olduğu için işe gelemeyeceğini bildirmek"],
+    ["gündem", "gündem dışı konular", "any other business"],
+    ["kahve", "Hadi bir kahve içelim", "Let's grab a coffee"],
+    ["fatura", "fatura göndermek", "send an invoice"],
+    ["toplantı", "toplantı ayarlamak", "arrange a meeting"],
+  ]) {
+    const result = await searchDictionary(word, undefined, "translation");
+    const list = await getWordExpressions(result);
+    assert.ok(list.some(item => item.term === term && item.translations.includes(meaning)), word + " → " + term);
+  }
 });
