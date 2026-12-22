@@ -2,7 +2,7 @@
 
 Tek kutuya Türkçe veya İngilizce bir kelime, terim, deyim ya da kalıp yazın. Tilmaç dili belirler ve sözlükteki karşılıkları gösterir. Yazarken önerilerden birini seçerek iki dilde de kullanılan sözcükleri ayırt edebilirsiniz.
 
-- `/cevir/[slug]` doğrudan çevirilere ayrılmıştır. Kayıtlı ifadeler ve çekimli biçimler de aranabilir.
+- `/cevir/[slug]` önce doğrudan çevirileri, tek kelimelik aramalarda da kelimenin geçtiği deyim ve kalıpları gösterir. İlk sekiz ifade açıktır. Listede en fazla 40 ifade yer alır. Çekimli kelimeler için sözlükteki madde başı kullanılır. İfade bağlantıları yalnızca seçildiğinde yüklenir.
 - `/kaynaklar` sözlük verilerinin atıflarını ve lisanslarını içerir.
 - Eski kategori, bağlam ve alıştırma bağlantıları çeviri kutusuna yönlendirilir. Tilmaç son aramaları yerel depolamaya yazmaz. Açık veya koyu tema tercihi korunur.
 

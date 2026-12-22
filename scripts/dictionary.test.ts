@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { autocompleteTerms, searchDictionary } from "../src/lib/dictionary";
+import { getWordExpressions } from "../src/lib/word-expressions";
 import { getCategoryCatalog, getCategoryDetails, getDailyPick } from "../src/lib/word-of-day";
 import { fromTermSlug, toTermSlug } from "../src/lib/turkish";
 import { getSqliteLexiconStats, sitemapPages, sitemapTerms, sqliteGetCategoryEntries } from "../src/lib/sqlite-lexicon";
@@ -196,7 +197,7 @@ test("terms, idioms and business messages have direct mobile search results", as
   }
 });
 
-test("the translation page returns only direct senses, without breaking the full search API", async () => {
+test("direct translations agree with the full search API and exclude unrelated phrases", async () => {
   for (const q of ["kitap", "su", "şu", "run", "kitaplarımızdan", "called it off", "the last straw", "I’m on my way!"]) {
     const full = await searchDictionary(q);
     const direct = await searchDictionary(q, undefined, "translation");
@@ -211,4 +212,58 @@ test("the translation page returns only direct senses, without breaking the full
   assert.deepEqual(missing.suggestions, []);
   assert.equal((await searchDictionary("definately", undefined, "translation")).suggestions[0], "definitely");
   assert.equal((await searchDictionary("is", "tr", "translation")).trToEn[0].targetTerm, "soot");
+});
+
+test("word pages show idioms, phrasal verbs and collocations in the source language", async () => {
+  for (const [q, target, phrase, meaning] of [
+    ["run", "koşmak", "in the long run", "uzun vadede"],
+    ["run", "koşmak", "run out of", "tüketmek"],
+    ["break", "kırmak", "break the ice", "buzları eritmek"],
+    ["take", "almak", "take off", "havalanmak"],
+    ["book", "kitap", "by the book", "kitabına uygun"],
+    ["kitap", "book", "kitap kurdu", "bookworm"],
+    ["göz", "eye", "göz kulak olmak", "keep an eye on"],
+    ["el", "hand", "el ele vermek", "join forces"],
+    ["su", "water", "havanda su dövmek", "beat a dead horse"],
+    ["iş", "job", "iş görüşmesi", "job interview"],
+    ["I", "ben", "I don't know", "bilmiyorum"],
+    ["sözleşme", "contract", "sözleşme imzalamak", "sign a contract"],
+  ]) {
+    const result = await searchDictionary(q, undefined, "translation");
+    const direct = [...result.enToTr, ...result.trToEn];
+    assert.equal(direct[0].targetTerm, target, q);
+    const list = await getWordExpressions(result);
+    assert.ok(list.slice(0, 8).some(r => r.term === phrase && r.translations.includes(meaning)), q + " → " + phrase);
+    assert.equal(new Set(list.map(r => r.term)).size, list.length);
+    assert.ok(list.length <= 40);
+    const opened = await searchDictionary(phrase, result.primaryLang, "translation");
+    assert.ok([...opened.enToTr, ...opened.trToEn].some(r => r.targetTerm.includes(meaning)), phrase);
+  }
+  const run = await getWordExpressions(await searchDictionary("ran"));
+  assert.deepEqual(run.find(r => r.term === "run into")?.translations, ["tesadüfen karşılaşmak", "sorunla karşılaşmak"]);
+  const put = await getWordExpressions(await searchDictionary("put"));
+  assert.deepEqual(put.find(r => r.term === "put out")?.translations, ["söndürmek", "yayımlamak"]);
+  const hand = await getWordExpressions(await searchDictionary("el"));
+  assert.equal(hand.find(r => r.term === "el kaldırmak")?.translations[0], "raise one's hand");
+  const smile = await getWordExpressions(await searchDictionary("smile"));
+  assert.equal(smile.filter(r => r.term.endsWith("smile from ear to ear")).length, 1);
+  assert.ok((await getWordExpressions(await searchDictionary("in"))).some(r => r.term === "in the long run"));
+});
+
+test("expression lists respect spelling and skip multiword or unmatched searches", async () => {
+  for (const q of ["kar", "kâr", "su", "şu", "iş", "kitap"]) {
+    const list = await getWordExpressions(await searchDictionary(q));
+    assert.ok(list.length > 0);
+    for (const item of list) {
+      const words = item.term.toLocaleLowerCase("tr").match(/[\p{L}\p{N}]+/gu)!;
+      assert.ok(words.length > 1 && words.includes(q), item.term);
+    }
+  }
+  const plain = await getWordExpressions(await searchDictionary("kitap"));
+  assert.deepEqual(await getWordExpressions(await searchDictionary("kitaplarımızdan")), plain);
+  for (const q of ["run into", "called it off", "göz kulak olmak", "zzzzabcxyz", "We called it off yesterday"]) {
+    assert.deepEqual(await getWordExpressions(await searchDictionary(q, undefined, "translation")), [], q);
+  }
+  const soot = await getWordExpressions(await searchDictionary("is", "tr"));
+  assert.ok(soot.every(item => !item.term.includes("iş")));
 });

@@ -25,6 +25,8 @@ const exclude = [
   ["once in a blue moon", ["Hiçbir zaman", "kırkyılda bir", "kırkyılın başı"]],
   ["put up with", ["döymek", "taşımak"]], ["menstruate", ["ana vatan kan ağlamak"]],
   ["give up", ["atmak"]], ["look up", ["müracaat"]], ["call off", ["iptal"]],
+  // Separate senses in REVIEWED_PAIRS so "söndürmek" appears just once.
+  ["put out", ["söndürmek veya bildiri yayınlamak"]],
 ];
 const dbFile = zlib.gunzipSync(readFileSync("data/tilmac-lexicon.sqlite.gz"));
 writeFileSync(path, dbFile);
@@ -137,6 +139,21 @@ try {
       sample_json = (SELECT json_group_array(en) FROM
         (SELECT DISTINCT en FROM pairs WHERE cat_id=categories.id ORDER BY tier, popularity DESC, id LIMIT 4));
   `);
+  // The upstream index skips frequent words, including "el" in "el kaldırmak".
+  // Fill the gaps once at build time for dictionary entries and idioms.
+  const addToken = db.prepare("INSERT OR IGNORE INTO compound_tokens VALUES (?,?,?,?,?)");
+  const expressions = db.prepare(`SELECT id,en_fold,tr_fold,tier,popularity FROM pairs
+    WHERE tier <= 2 OR (tier=3 AND cat_id IN (3,4))`);
+  for (const row of expressions.iterate()) {
+    for (const lang of ["en", "tr"]) {
+      const phrase = row[lang + "_fold"];
+      if (!/[ -]/.test(phrase)) continue;
+      for (const word of new Set(phrase.split(/[ -]+/))) {
+        if (word) addToken.run(word, lang, row.tier, row.popularity, row.id);
+      }
+    }
+  }
+
   // The accent-free fold is only a lookup key. Index each spelling independently.
   const insert = db.prepare("INSERT INTO headwords (lang,term,term_fold,pos,preview_target,category_tr,popularity,is_compound) VALUES (?,?,?,?,?,?,?,?)");
   const sitemap = db.prepare("INSERT OR IGNORE INTO sitemap_terms VALUES (?)");

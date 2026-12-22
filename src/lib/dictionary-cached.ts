@@ -4,8 +4,8 @@ import { cacheLife, cacheTag } from "next/cache";
 import {
   getAllIndexedHeadwords,
   searchDictionary,
-  type DictionarySearchResult,
 } from "./dictionary";
+import { getWordExpressions } from "./word-expressions";
 import { foldTurkish } from "./turkish";
 
 /**
@@ -16,11 +16,12 @@ import { foldTurkish } from "./turkish";
 export async function getCachedDictionaryResult(
   rawQuery: string,
   language?: "en" | "tr"
-): Promise<DictionarySearchResult> {
+) {
   const fold = foldTurkish(rawQuery) || "empty";
   cacheLife("days");
   cacheTag("dictionary", `term:${fold.slice(0, 180)}`);
-  return searchDictionary(rawQuery, language, "translation");
+  const result = await searchDictionary(rawQuery, language, "translation");
+  return { ...result, expressions: await getWordExpressions(result) };
 }
 
 export async function getCachedTopHeadwords(limit = 40) {

@@ -5,6 +5,7 @@ import { ArrowLeftRight, ChevronDown } from "lucide-react";
 import { SearchBar } from "@/components/SearchBar";
 import { CopyTranslation } from "@/components/CopyTranslation";
 import { getCachedDictionaryResult, getCachedTopHeadwords } from "@/lib/dictionary-cached";
+import type { WordExpression } from "@/lib/word-expressions";
 import { fromTermSlug, termPath } from "@/lib/turkish";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://tilmac.vercel.app";
@@ -21,7 +22,12 @@ const loadTerm = cache(async (slug: string, language?: "en" | "tr") => {
   const rows = result.primaryLang === "tr" ? result.trToEn : result.enToTr;
   const translations = [...new Set(rows.map(row => row.targetTerm))];
   const other = result.alternatives?.find(item => item.term === term && item.lang !== result.primaryLang);
-  return { query, term, language, translations, other, source: result.primaryLang, suggestion: result.suggestions[0] };
+  return {
+    query, term, language, translations, other,
+    source: result.primaryLang,
+    suggestion: result.suggestions[0],
+    expressions: result.expressions,
+  };
 });
 
 async function readTerm({ params, searchParams }: TermProps) {
@@ -51,8 +57,26 @@ export async function generateMetadata(props: TermProps): Promise<Metadata> {
   };
 }
 
+const VISIBLE_EXPRESSIONS = 8;
+
+function ExpressionList({ items, source }: { items: WordExpression[]; source: "tr" | "en" }) {
+  const target = source === "en" ? "tr" : "en";
+  return (
+    <ul className="expressions">
+      {items.map(({ term, translations }) => (
+        <li key={term}>
+          <Link href={termPath(term, source)} prefetch={false}>
+            <span lang={source}>{term}</span>
+            <span lang={target}>{translations.join(", ")}</span>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 async function TermResults(props: TermProps) {
-  const { query, term, language, translations, source, other, suggestion } = await readTerm(props);
+  const { query, term, language, translations, source, other, suggestion, expressions } = await readTerm(props);
   const [first, ...rest] = translations;
   const target = source === "en" ? "tr" : "en";
   const key = `${query}:${language ?? ""}`;
@@ -117,6 +141,18 @@ async function TermResults(props: TermProps) {
               {rest.slice(3).map(text => <li key={text}>{text}</li>)}
             </ul>
           </details>
+        )}
+        {source && expressions.length > 0 && (
+          <section className="word-expressions" aria-label="Deyimler ve kalıplar">
+            <h2>Deyimler ve kalıplar</h2>
+            <ExpressionList items={expressions.slice(0, VISIBLE_EXPRESSIONS)} source={source} />
+            {expressions.length > VISIBLE_EXPRESSIONS && (
+              <details>
+                <summary>Diğer ifadeler <ChevronDown size={15} aria-hidden="true" /></summary>
+                <ExpressionList items={expressions.slice(VISIBLE_EXPRESSIONS)} source={source} />
+              </details>
+            )}
+          </section>
         )}
       </section>
     </SearchBar>

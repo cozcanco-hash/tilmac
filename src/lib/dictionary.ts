@@ -504,7 +504,7 @@ function finishSearch(
 }
 
 
-// The translation page only needs matches for the entire query. The existing
+// Translation pages load expressions separately for the selected headword. The
 // search API also includes compounds and a word-by-word analysis.
 type SearchMode = "full" | "translation";
 

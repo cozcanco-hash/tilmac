@@ -253,7 +253,32 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
 .result summary::-webkit-details-marker { display: none; }
 .result details[open] summary svg { transform: rotate(180deg); }
 .result ul { list-style: none; }
-.result li { padding: .5rem 0; border-bottom: 1px solid var(--border-subtle); }
+.result li { border-bottom: 1px solid var(--border-subtle); }
+.result > details li { padding: .5rem 0; }
+
+.word-expressions { margin-top: 2rem; }
+.word-expressions h2 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -.015em;
+  padding-bottom: .7rem;
+  border-bottom: 1px solid var(--border-strong);
+}
+.expressions a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  column-gap: 1.5rem;
+  padding: .78rem 0;
+  font-size: .965rem;
+}
+.expressions a:hover span:first-child, .expressions a:focus-visible span:first-child {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.expressions span:first-child { font-weight: 500; }
+.expressions span:last-child { color: var(--text-secondary); }
+.result .word-expressions details { margin-top: .25rem; }
+
 .other-lang {
   display: inline-flex;
   align-items: center;
@@ -285,4 +310,6 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
   .clear-btn { width: 2rem; }
   .suggestions button { padding-inline: .8rem; }
   .result-heading span, .other-lang { font-size: .8rem; }
+  .expressions a { grid-template-columns: minmax(0, 1fr); gap: .12rem; padding: .65rem 0; }
+  .expressions span:last-child { font-size: .925rem; }
 }
