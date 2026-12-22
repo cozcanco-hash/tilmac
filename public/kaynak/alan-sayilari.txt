@@ -1,0 +1,25 @@
+kod	alan	terim_hedefi	kalıp_hedefi	yeni_terim	yeni_kalıp	toplam_yeni
+1	Hukuk ve sözleşmeler	5000	3000	661	293	954
+2	Makine, imalat ve bakım	5500	2000	2985	139	3124
+3	İş İngilizcesi ve yazışmalar	2000	5000	1282	1781	3063
+4	Günlük konuşma ve deyimler	1000	5500	6	6193	6199
+5	Dış ticaret, lojistik ve gümrük	4000	2000	353	159	512
+6	Yazılım, veri ve yapay zekâ	3500	1500	1681	136	1817
+7	Bankacılık ve finans	4500	1500	1202	188	1390
+8	Tıp ve sağlık	4300	1200	4202	25	4227
+9	Elektrik, elektronik ve otomasyon	4400	1100	703	60	763
+10	İnşaat ve mimarlık	4000	1000	1396	54	1450
+11	Enerji ve çevre	3200	800	1658	41	1699
+12	Otomotiv ve elektrikli araçlar	3100	900	280	253	533
+13	Muhasebe, vergi ve denetim	3000	1000	281	67	348
+14	Satış, pazarlama ve e-ticaret	2000	1500	709	201	910
+15	İnsan kaynakları ve işe alım	2000	1500	808	440	1248
+16	Satın alma ve kalite yönetimi	2400	1100	139	72	211
+17	Turizm, konaklama ve seyahat	1500	1500	421	1335	1756
+18	Sigorta ve risk yönetimi	1800	700	81	53	134
+19	Denizcilik ve liman işletmeciliği	1600	400	100	61	161
+20	Havacılık ve yer hizmetleri	1500	500	116	119	235
+21	Tarım ve gıda	1700	300	1321	27	1348
+22	Tekstil ve hazır giyim	1300	200	211	72	283
+23	Eğitim ve akademik dil	1000	500	6609	200	6809
+24	Kamu yönetimi ve diplomasi	700	300	850	25	875

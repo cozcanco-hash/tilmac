@@ -1,0 +1,32 @@
+en	tr	sector	source
+application lifecycle management	uygulama yaşam döngüsü yönetimi	3	39622_2307577_2310573
+corporate social responsibility report	kurumsal sosyal sorumluluk raporu	3	49321_2794542_2794835
+enterprise content management	kurumsal içerik yönetimi	3	13234_237381_297242
+key management service	anahtar yönetimi hizmeti	3	869_557910_678697
+mailing address	posta adresi	3	19402_658527_693468
+resource management system	kaynak yönetim sistemi	3	31604_1608167_1618150
+authorization server	yetkilendirme sunucusu	6	42505_2409071_2409384
+database administrator	veri tabanı yöneticisi	6	25607_1177137_1285877
+device management	cihaz yönetimi	6	2810_236967_1908668
+expansion slot	genişletme yuvası	6	7130_162659_162683
+hardware profile	donanım profili	6	2035_466958_2170337
+isolated storage	yalıtılmış depolama	6	7652_187476_1120862
+location services	konum servisleri	6	31972_1629245_1693966
+memory slot	bellek yuvası	6	44194_2483156_2485053
+personal identification number	kişisel kimlik numarası	6	6602_91966_304268
+secret key encryption	gizli anahtar şifrelemesi	6	5032_118153_118182
+telemetry data	telemetri verileri	6	32930_1998703_2001198
+international bank account number	uluslararası banka hesap numarası	7	12476_228489_354481
+simple mail transfer protocol	basit posta aktarım protokolü	7	13298_113006_113032
+transfer order	transfer emri	7	14028_232545_354562
+drug allergy	ilaç alerjisi	8	33182_1762746_1993724
+durable medical equipment	dayanıklı tıbbi ekipman	8	50797_2874390_2875279
+human papillomavirus vaccine	insan papilloma virüsü aşısı	8	33211_1763077_1993759
+trusted execution environment	güvenilir yürütme ortamı	11	51601_2902278_2903261
+generally accepted accounting principles	genel kabul görmüş muhasebe ilkeleri	13	4578_163051_163093
+brand colors	marka renkleri	14	14261_343632_369644
+customer satisfaction index	müşteri memnuniyeti endeksi	14	39088_2270438_2275660
+marketing automation	pazarlama otomasyonu	14	9857_182634_350288
+quality of service	hizmet kalitesi	16	4412_156182_156220
+risk management	risk yönetimi	18	6157_252101_1151334
+fair usage policy	adil kullanım politikası	24	33610_1803834_2056692

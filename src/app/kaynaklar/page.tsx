@@ -18,6 +18,50 @@ export default function SourcesPage() {
         Alan terimlerini seçerken aşağıdaki kurumların yayınlarından da yararlanıyoruz.</p>
 
       <section>
+        <h2>24 alanda terimler ve kalıplar</h2>
+        <p><a href="/kaynak/alanlar.txt">Tilmaç için hazırladığımız çevirileri</a> ve
+          <a href="/kaynak/alan-sayilari.txt"> alanlara göre yeni kayıt sayılarını</a> inceleyebilirsiniz.
+          Listelerdeki kodlar konu alanlarını gösterir. Bir terim birden çok sektörde kullanılabilir.
+          Kaynaklardan seçilen çiftleri yazım ve anlam yakınlığı açısından otomatik olarak
+          taradık. Her çeviri alan uzmanı incelemesinden geçmedi.</p>
+        <details>
+          <summary>Yeni kayıtların kaynakları ve lisansları</summary>
+          <p>Makale yazarlarının Türkçe ve İngilizce terimlerini Musa Peker’in
+            <a href="https://huggingface.co/datasets/musapeker/dergipark-tr-en-abstracts"> DergiPark derleminden</a> seçtik.
+            Dergi lisansı CC BY veya CC BY-SA olan kayıtları ayrı tuttuk. Anahtar
+            sözcükleri ve birden fazla makalede geçen kısa ifadeleri eşleştirdik.
+            Yazımı ve büyük harfleri düzenledik. Makale metinlerinin hakları yazarlarına ve dergilerine aittir.</p>
+          <ul>
+            <li><a href="/kaynak/dergipark-teknik.txt">Teknik terimler</a>,
+              <a href="/kaynak/dergipark-meslek.txt"> mesleki terimler</a> ve
+              <a href="/kaynak/dergipark-egitim-saglik.txt"> eğitim ve sağlık</a> seçkileri
+              <a href="https://creativecommons.org/licenses/by/4.0/deed.tr"> CC BY</a> kapsamındadır.</li>
+            <li><a href="/kaynak/dergipark-sa.txt">Aynı lisansla paylaşılan terimler</a> için
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr"> CC BY-SA</a> geçerlidir.</li>
+          </ul>
+          <p>Son sütunda her kaynak için dergi kodu ve makale numarası yer alır.
+            Yazar ve yayın bilgilerine ulaşmak için
+            <a href="https://dergipark.org.tr/en/pub/sagakaderg/article/1000065"> bu örnek bağlantıdaki</a>
+            {" "}dergi kodunu ve makale numarasını değiştirin. İki kaynak varsa aralarında virgül bulunur.</p>
+          <p><a href="/kaynak/tatoeba-konusma.txt">Konuşma örnekleri</a> ve
+            <a href="/kaynak/tatoeba-is-seyahat.txt"> iş, seyahat ve diğer alanlardaki ifadeler</a>
+            {" "}aşağıda açıklanan Tatoeba arşivinden gelir. Sondaki noktalama işaretini kaldırdık,
+            bazı yazımları düzelttik. Dosyalarda iki dilde de cümle numaraları ve katkıcılar yer alır.
+            Lisans <a href="https://creativecommons.org/licenses/by/2.0/fr/">CC BY 2.0 Fransa</a>.</p>
+          <p><a href="/kaynak/odoo.txt">Odoo Community seçkisi</a> için
+            <a href="/kaynak/odoo-lisans.txt"> LGPL v3 ve telif bildirimi</a> geçerlidir.
+            Odoo S.A. ve katkıcıların çevirilerinden seçtiğimiz terimlerin yazımını düzenleyip alan kodu ekledik.
+            Özgün çevirmen bilgileri için
+            <a href="https://github.com/odoo/odoo/tree/f45e40046f1e9e43fb5b0f47f48d4941cf7408b9/addons"> modül dizininde</a>
+            {" "}son sütunda belirtilen modülün <code>i18n/tr.po</code> dosyasına bakın.</p>
+          <p><a href="/kaynak/microsoft-alan.txt">Microsoft terimleri</a> için
+            <a href="/kaynak/ms-pl.txt"> Microsoft Public License</a>,
+            <a href="/kaynak/vikiveri-alan.txt"> Vikiveri başlıkları</a> için
+            <a href="https://www.wikidata.org/wiki/Wikidata:Licensing"> CC0</a> geçerlidir.
+            Terim kimlikleri son sütundadır.</p>
+        </details>
+      </section>
+      <section>
         <h2>Günlük İngilizce ve iş yazışmaları</h2>
         <p><a href="/kaynak/ifadeler.txt">Günlük ve iş İngilizcesi kalıpları</a> için Türkçe karşılıkları Tilmaç’ta hazırladık.
           İngilizce kullanımları kontrol ederken ABD Dışişleri Bakanlığının

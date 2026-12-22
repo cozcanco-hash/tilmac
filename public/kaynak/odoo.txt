@@ -1,0 +1,80 @@
+en	tr	sector	source
+contract proposal	sözleşme teklifi	1	hr_recruitment
+contract types	sözleşme türleri	1	hr
+maintenance equipment	bakım ekipmanı	2	maintenance
+total quantity	toplam miktar	2	mrp
+company information	şirket bilgileri	3	account_peppol
+company logo	şirket logosu	3	hr
+estimated cost	tahmini maliyet	3	delivery
+hourly cost	saatlik maliyet	3	sale_timesheet
+product value	ürün değeri	3	stock_account
+stress management	stres yönetimi	3	hr_skills
+total costs	toplam maliyet	3	project
+delivery cost	teslimat maliyeti	5	delivery
+delivery methods	teslim yöntemleri	5	sale
+delivery route	teslimat rotası	5	stock
+foreign trade	dış ticaret	5	account
+shipping cost	nakliye maliyeti	5	stock_delivery
+shipping weight	nakliye ağırlığı	5	stock
+standard delivery	standart teslimat	5	delivery
+productivity losses	verimlilik kayıpları	6	mrp
+bank address	banka adresi	7	hr
+bank information	banka bilgileri	7	hr
+bank reference	banka referansı	7	payment
+bank transaction	banka işlemi	7	account
+incoming payments	gelen ödemeler	7	account
+insufficient credit	yetersiz kredi	7	mass_mailing_sms
+payment amount	ödeme tutarı	7	account_payment
+payment currency	ödeme para birimi	7	account
+payment date	ödeme tarihi	7	account
+payment reference	ödeme referansı	7	account
+payment terminals	ödeme terminalleri	7	point_of_sale
+payment transaction	ödeme işlemi	7	payment
+transfer date	transfer tarihi	7	account
+additional costs	ek maliyetler	13	stock_landed_costs
+budget management	bütçe yönetimi	13	account
+product category	ürün kategorisi	13	account
+product cost	ürün maliyeti	13	product
+salary expenses	maaş giderleri	13	account
+sales taxes	satış vergileri	13	account
+tax amount	vergi miktarı	13	hr_expense
+tax computation	vergi hesaplaması	13	account
+tax-excluded price	vergi hariç fiyat	13	point_of_sale
+tax-included price	vergi dâhil fiyat	13	point_of_sale
+total tax	toplam vergi	13	sale
+average price	ortalama fiyat	14	account
+customer account	müşteri hesabı	14	point_of_sale
+customer payments	müşteri ödemeleri	14	account
+customer signature	müşteri imzası	14	sale
+discount amount	indirim tutarı	14	account
+discounted price	indirimli fiyat	14	product
+marketing expenses	pazarlama giderleri	14	account
+monthly demand	aylık talep	14	purchase_stock
+online payment	çevrim içi ödeme	14	sale
+online sales	çevrim içi satışlar	14	website_sale
+order date	sipariş tarihi	14	point_of_sale
+order reference	sipariş referansı	14	purchase
+order status	sipariş durumu	14	sale
+order summary	sipariş özeti	14	website_sale
+original price	orijinal fiyat	14	product
+price control	fiyat kontrolü	14	point_of_sale
+price information	fiyat bilgisi	14	website_sale
+product sales	ürün satışı	14	account
+sales analysis	satış analizi	14	sale
+sales expenses	satış giderleri	14	account
+sales price	satış fiyatı	14	product
+total price	toplam fiyat	14	point_of_sale
+unpaid orders	ödenmemiş siparişler	14	website_sale
+employee expenses	personel masrafları	15	hr_expense
+employment types	istihdam türleri	15	hr
+job position	iş pozisyonu	15	website_hr_recruitment
+work hours	çalışma saatleri	15	hr_attendance
+purchase analysis	satın alma analizi	16	purchase
+purchase report	satın alma raporu	16	purchase
+purchase value	alım değeri	16	fleet
+vendor payments	tedarikçi ödemeleri	16	account
+insurance expenses	sigorta giderleri	18	account
+unemployment insurance	işsizlik sigortası	18	account
+average cost	ortalama maliyet	23	purchase
+recurring cost	yinelenen maliyet	23	fleet
+total amount	toplam tutar	23	purchase

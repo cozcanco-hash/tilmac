@@ -1,4 +1,6 @@
 import test from "node:test";
+import { readFileSync } from "node:fs";
+import { readSectorData } from "./sector-data";
 import assert from "node:assert/strict";
 import { autocompleteTerms, searchDictionary } from "../src/lib/dictionary";
 import { getWordExpressions } from "../src/lib/word-expressions";
@@ -10,7 +12,7 @@ import { readExpressions, readProfessionalData, readSpecialistTerms } from "./pr
 
 test("the reviewed archive is the serving dictionary", () => {
   const stats = getSqliteLexiconStats();
-  assert.equal(stats?.version, "v9-law-tech");
+  assert.equal(stats?.version, "v10-sectors");
   assert.ok(stats.pairsCount >= 250000 && stats.headwordsCount >= 270000);
   assert.equal(getCategoryCatalog().reduce((n,c) => n + c.count, 0), stats.pairsCount);
 });
@@ -132,6 +134,59 @@ test("new pairs are searchable in both directions, with the right examples", asy
     if (found.length !== 1) errors.push(en + " / " + tr + " (" + found.length + ")");
   }
   assert.deepEqual(errors, []);
+});
+
+test("sector totals and both directions agree with the source files", async () => {
+  const rows = readSectorData();
+  const totals = readFileSync("public/kaynak/alan-sayilari.txt", "utf8").trimEnd().split(/\r?\n/).slice(1);
+  assert.equal(totals.length, 24);
+  assert.equal(getSqliteLexiconStats()?.pairsCount, 252556 + rows.length);
+  for (const [index, line] of totals.entries()) {
+    const [sector, , , , terms, expressions, total] = line.split("\t");
+    const subset = rows.filter(r => r.sector === index + 1);
+    const nouns = subset.filter(r => r.enPos === 1).length;
+    assert.equal(Number(sector), index + 1);
+    assert.ok(nouns && subset.length > nouns, sector);
+    assert.deepEqual([nouns, subset.length - nouns, subset.length], [terms, expressions, total].map(Number));
+  }
+  const errors: string[] = [];
+  for (const { en, tr } of rows) {
+    const forward = await searchDictionary(en, "en", "translation");
+    const reverse = await searchDictionary(tr, "tr", "translation");
+    const hits = forward.enToTr.filter(row => row.targetTerm === tr && reverse.trToEn.some(back =>
+      back.id === row.id.replace("sq-en-", "sq-tr-") && back.targetTerm === en));
+    if (hits.length !== 1) errors.push(en + " / " + tr);
+  }
+  assert.deepEqual(errors, []);
+});
+
+test("sector headwords, conversational punctuation and word lists stay searchable", async () => {
+  for (const [query, expected] of [
+    ["bearing preload", "rulman ön yükü"],
+    ["I'll take your word for it!", "Sözüne güveniyorum"],
+    ["debt service coverage ratio", "borç servisi karşılama oranı"],
+    ["seam allowance", "dikiş payı"],
+    ["I enjoyed your company", "Seninle vakit geçirmek hoşuma gitti"],
+    ["runway excursion", "pistten çıkma"],
+    ["berth allocation", "rıhtım tahsisi"],
+    ["policy exclusion", "teminat dışı hâl"],
+    ["roll back a deployment", "dağıtımı geri almak"],
+    ["joint communiqué", "ortak bildiri"],
+    ["address the reviewers’ comments", "hakemlerin görüşlerini yanıtlamak"],
+  ]) {
+    const result = await searchDictionary(query, undefined, "translation");
+    assert.equal(result.enToTr[0]?.targetTerm, expected, query);
+    assert.equal((await searchDictionary(expected, undefined, "translation")).trToEn[0]?.targetTerm,
+      query.replaceAll("’", "'").replace(/!$/, ""), expected);
+  }
+  for (const [query, phrase] of [["bearing","bearing preload"],["runway","runway excursion"],["pist","pist ihlali"]]) {
+    const head = await searchDictionary(query, undefined, "translation");
+    assert.ok((await getWordExpressions(head)).some(row => row.term === phrase), query);
+  }
+  assert.ok((await autocompleteTerms("servisi karşılam")).some(item => item.term === "borç servisi karşılama oranı"));
+  assert.ok((await getWordExpressions(await searchDictionary("fruit")))
+    .some(row => row.term === "A tree that bears fruit gets stoned"));
+  assert.deepEqual(await autocompleteTerms("stonedgehfy"), []);
 });
 
 test("mobile punctuation, abbreviations, and domain phrases resolve directly", async () => {

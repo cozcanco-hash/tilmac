@@ -1,0 +1,45 @@
+en	tr	sector	source
+commercial law	ticaret hukuku	1	Q219186
+crimes against humanity	insanlığa karşı suçlar	1	Q173462
+criminal justice	ceza adaleti	1	Q117488
+financial law	mali hukuk	1	Q1416588
+international court	uluslararası mahkeme	1	Q1262438
+international criminal law	uluslararası ceza hukuku	1	Q1055905
+international humanitarian law	uluslararası insancıl hukuk	1	Q381148
+legal status	hukuki durum	1	Q2628882
+public international law	uluslararası kamu hukuku	1	Q6406743
+refugee law	mülteci hukuku	1	Q3039753
+space law	uzay hukuku	1	Q1434707
+temporary protected status	geçici koruma statüsü	1	Q7698988
+transitional justice	geçiş dönemi adaleti	1	Q845562
+dangerous goods	tehlikeli maddeler	5	Q757138
+international trade	uluslararası ticaret	5	Q178803
+trade bloc	ticaret bloku	5	Q1129645
+trade mission	ticaret misyonu	5	Q7832059
+capital account	sermaye hesabı	7	Q1728567
+cashless society	nakitsiz toplum	7	Q25548518
+cryptocurrency exchange	kripto para borsası	7	Q25401607
+economic integration	ekonomik entegrasyon	7	Q729438
+financial centre	finans merkezi	7	Q1066984
+global financial system	küresel finansal sistem	7	Q574833
+international dollar	uluslararası dolar	7	Q550207
+international economics	uluslararası iktisat	7	Q47417
+international finance	uluslararası finans	7	Q2048185
+international political economy	uluslararası politik ekonomi	7	Q1667430
+middle income trap	orta gelir tuzağı	7	Q82107
+poverty threshold	yoksulluk sınırı	7	Q205660
+regional integration	bölgesel entegrasyon	7	Q462668
+valuation of options	opsiyon değerleme	7	Q380382
+forensic dentistry	adli diş hekimliği	8	Q1437164
+electron-beam processing	elektron ışınıyla işleme	9	Q12103748
+ultrasonic flow meter	ultrasonik akışmetre	9	Q2165466
+public space	halka açık alan	10	Q294440
+seismic wave	sismik dalga	10	Q186167
+air-cooled engine	hava soğutmalı motor	12	Q2699306
+internet of vehicles	araçların interneti	12	Q104830269
+rechargeable alkaline battery	şarj edilebilir alkalin pil	12	Q10777239
+exclusive economic zone	münhasır ekonomik bölge	19	Q202008
+aircraft maintenance checks	hava aracı bakım kontrolleri	20	Q639280
+international airport	uluslararası havalimanı	20	Q644371
+uncontrolled airspace	kontrolsüz hava sahası	20	Q4118537
+plus-size clothing	büyük beden giyim	22	Q7205582

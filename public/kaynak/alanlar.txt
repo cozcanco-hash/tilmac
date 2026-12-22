@@ -1,0 +1,1859 @@
+en	tr	sector	pos
+agency agreement	acentelik sözleşmesi	1	1
+amend the agency agreement	acentelik sözleşmesini değiştirmek	1	2
+amend the confidentiality clause	gizlilik hükmünü değiştirmek	1	2
+amend the construction contract	inşaat sözleşmesini değiştirmek	1	2
+amend the consultancy agreement	danışmanlık sözleşmesini değiştirmek	1	2
+amend the dispute resolution clause	uyuşmazlık çözüm hükmünü değiştirmek	1	2
+amend the distribution agreement	dağıtım sözleşmesini değiştirmek	1	2
+amend the employment contract	iş sözleşmesini değiştirmek	1	2
+amend the exclusive distribution agreement	münhasır dağıtım sözleşmesini değiştirmek	1	2
+amend the force majeure clause	mücbir sebep hükmünü değiştirmek	1	2
+amend the franchise agreement	franchise sözleşmesini değiştirmek	1	2
+amend the lease agreement	kira sözleşmesini değiştirmek	1	2
+amend the licence agreement	lisans sözleşmesini değiştirmek	1	2
+amend the maintenance contract	bakım sözleşmesini değiştirmek	1	2
+amend the penalty clause	ceza koşulunu değiştirmek	1	2
+amend the price adjustment clause	fiyat uyarlama hükmünü değiştirmek	1	2
+amend the sales contract	satış sözleşmesini değiştirmek	1	2
+amend the service agreement	hizmet sözleşmesini değiştirmek	1	2
+amend the supply agreement	tedarik sözleşmesini değiştirmek	1	2
+amend the termination clause	fesih hükmünü değiştirmek	1	2
+amicable settlement of disputes	uyuşmazlıkların dostane çözümü	1	1
+as amended from time to time	zaman zaman yapılan değişikliklerle birlikte	1	7
+at the sole discretion of the buyer	tamamen alıcının takdirine bağlı olarak	1	7
+automatic renewal clause	otomatik yenileme hükmü	1	1
+be binding on both parties	her iki tarafı da bağlamak	1	2
+bear the burden of proof	ispat yükünü taşımak	1	2
+binding arbitration clause	bağlayıcı tahkim şartı	1	1
+breach a duty of care	özen yükümlülüğünü ihlal etmek	1	2
+bring a claim for damages	tazminat talebiyle dava açmak	1	2
+bring an action for annulment	iptal davası açmak	1	2
+challenge the court order	mahkeme kararına itiraz etmek	1	2
+choice of forum clause	yetkili mahkeme kaydı	1	1
+choice of law clause	uygulanacak hukuka ilişkin hüküm	1	1
+claim for compensation	tazminat istemi	1	1
+claim for reimbursement	masrafların geri ödenmesi talebi	1	1
+comply with a court order	mahkeme kararına uymak	1	2
+comply with applicable law	yürürlükteki hukuka uymak	1	2
+consider the claim for compensation	tazminat talebini değerlendirmek	1	2
+consider the claim for reimbursement	masrafların geri ödenmesi talebini değerlendirmek	1	2
+consider the motion to dismiss	davanın reddi talebini değerlendirmek	1	2
+consider the request for a hearing	duruşma talebini değerlendirmek	1	2
+consider the request for an extension of time	ek süre talebini değerlendirmek	1	2
+consider the request for arbitration	tahkim talebini değerlendirmek	1	2
+consider the request for interim measures	geçici tedbir talebini değerlendirmek	1	2
+consider the settlement offer	sulh teklifini değerlendirmek	1	2
+construction contract	inşaat sözleşmesi	1	1
+consultancy agreement	danışmanlık sözleşmesi	1	1
+contest the jurisdiction of the court	mahkemenin yetkisine itiraz etmek	1	2
+contractual penalty	ceza koşulu	1	1
+counterparty risk	karşı taraf riski	1	1
+default interest rate	temerrüt faizi oranı	1	1
+dispute resolution clause	uyuşmazlık çözüm hükmü	1	1
+distribution agreement	dağıtım sözleşmesi	1	1
+draft a construction contract	inşaat sözleşmesi hazırlamak	1	2
+draft a consultancy agreement	danışmanlık sözleşmesi hazırlamak	1	2
+draft a distribution agreement	dağıtım sözleşmesi hazırlamak	1	2
+draft a franchise agreement	franchise sözleşmesi hazırlamak	1	2
+draft a lease agreement	kira sözleşmesi hazırlamak	1	2
+draft a licence agreement	lisans sözleşmesi hazırlamak	1	2
+draft a maintenance contract	bakım sözleşmesi hazırlamak	1	2
+draft a sales contract	satış sözleşmesi hazırlamak	1	2
+draft a service agreement	hizmet sözleşmesi hazırlamak	1	2
+draft a supply agreement	tedarik sözleşmesi hazırlamak	1	2
+draft an agency agreement	acentelik sözleşmesi hazırlamak	1	2
+draft an employment contract	iş sözleşmesi hazırlamak	1	2
+draft an exclusive distribution agreement	münhasır dağıtım sözleşmesi hazırlamak	1	2
+duty of confidentiality	sır saklama yükümlülüğü	1	1
+effective date of termination	feshin geçerlilik tarihi	1	1
+enforce the court order	mahkeme kararını icra etmek	1	2
+enforceability of the agreement	sözleşmenin icra edilebilirliği	1	1
+enter into a settlement agreement	sulh sözleşmesi yapmak	1	2
+exclusive distribution agreement	münhasır dağıtım sözleşmesi	1	1
+exercise a contractual right	sözleşmeden doğan bir hakkı kullanmak	1	2
+franchise agreement	franchise sözleşmesi	1	1
+fulfil the conditions precedent	ön koşulları yerine getirmek	1	2
+give written notice of termination	yazılı fesih bildiriminde bulunmak	1	2
+governing law clause	uygulanacak hukuk hükmü	1	1
+include a confidentiality clause	sözleşmeye gizlilik hükmü eklemek	1	2
+include a dispute resolution clause	sözleşmeye uyuşmazlık çözüm hükmü eklemek	1	2
+include a force majeure clause	sözleşmeye mücbir sebep hükmü eklemek	1	2
+include a penalty clause	sözleşmeye ceza koşulu eklemek	1	2
+include a price adjustment clause	sözleşmeye fiyat uyarlama hükmü eklemek	1	2
+include a termination clause	sözleşmeye fesih hükmü eklemek	1	2
+indemnification clause	tazmin yükümlülüğüne ilişkin hüküm	1	1
+injunctive relief	tedbir yoluyla hukuki koruma	1	1
+issue a preliminary injunction	ihtiyati tedbir kararı vermek	1	2
+liability cap	sorumluluk üst sınırı	1	1
+lift an injunction	tedbir kararını kaldırmak	1	2
+limitation of liability clause	sorumluluğu sınırlayan hüküm	1	1
+maintenance contract	bakım sözleşmesi	1	1
+material adverse change	esaslı olumsuz değişiklik	1	1
+negotiate a confidentiality clause	gizlilik hükmü üzerinde müzakere etmek	1	2
+negotiate a dispute resolution clause	uyuşmazlık çözüm hükmü üzerinde müzakere etmek	1	2
+negotiate a force majeure clause	mücbir sebep hükmü üzerinde müzakere etmek	1	2
+negotiate a penalty clause	ceza koşulu üzerinde müzakere etmek	1	2
+negotiate a price adjustment clause	fiyat uyarlama hükmü üzerinde müzakere etmek	1	2
+negotiate a termination clause	fesih hükmü üzerinde müzakere etmek	1	2
+non-solicitation clause	çalışan veya müşteri ayartmama hükmü	1	1
+notice of breach	ihlal bildirimi	1	1
+notice of default	temerrüt ihtarı	1	1
+obtain prior written consent	önceden yazılı onay almak	1	2
+order of precedence	öncelik sırası	1	1
+outstanding obligations	henüz yerine getirilmemiş yükümlülükler	1	1
+power of representation	temsil yetkisi	1	1
+precautionary attachment	ihtiyati haciz	1	1
+price adjustment clause	fiyat uyarlama hükmü	1	1
+recover legal costs	yargılama giderlerini karşı taraftan tahsil etmek	1	2
+registered office address	şirketin kayıtlı merkez adresi	1	1
+reject the claim for compensation	tazminat talebini reddetmek	1	2
+reject the claim for reimbursement	masrafların geri ödenmesi talebini reddetmek	1	2
+reject the motion to dismiss	davanın reddi talebini reddetmek	1	2
+reject the request for a hearing	duruşma talebini reddetmek	1	2
+reject the request for an extension of time	ek süre talebini reddetmek	1	2
+reject the request for arbitration	tahkim talebini reddetmek	1	2
+reject the request for interim measures	geçici tedbir talebini reddetmek	1	2
+reject the settlement offer	sulh teklifini reddetmek	1	2
+remove the confidentiality clause	sözleşmeden gizlilik hükmünü çıkarmak	1	2
+remove the dispute resolution clause	sözleşmeden uyuşmazlık çözüm hükmünü çıkarmak	1	2
+remove the force majeure clause	sözleşmeden mücbir sebep hükmünü çıkarmak	1	2
+remove the penalty clause	sözleşmeden ceza koşulunu çıkarmak	1	2
+remove the price adjustment clause	sözleşmeden fiyat uyarlama hükmünü çıkarmak	1	2
+remove the termination clause	sözleşmeden fesih hükmünü çıkarmak	1	2
+request for a hearing	duruşma talebi	1	1
+request for an extension of time	ek süre talebi	1	1
+request for arbitration	tahkim talebi	1	1
+request for interim measures	geçici tedbir talebi	1	1
+reserve all rights	tüm hakları saklı tutmak	1	2
+review the agency agreement	acentelik sözleşmesini incelemek	1	2
+review the construction contract	inşaat sözleşmesini incelemek	1	2
+review the consultancy agreement	danışmanlık sözleşmesini incelemek	1	2
+review the distribution agreement	dağıtım sözleşmesini incelemek	1	2
+review the employment contract	iş sözleşmesini incelemek	1	2
+review the exclusive distribution agreement	münhasır dağıtım sözleşmesini incelemek	1	2
+review the franchise agreement	franchise sözleşmesini incelemek	1	2
+review the lease agreement	kira sözleşmesini incelemek	1	2
+review the licence agreement	lisans sözleşmesini incelemek	1	2
+review the maintenance contract	bakım sözleşmesini incelemek	1	2
+review the sales contract	satış sözleşmesini incelemek	1	2
+review the service agreement	hizmet sözleşmesini incelemek	1	2
+review the supply agreement	tedarik sözleşmesini incelemek	1	2
+sales contract	satış sözleşmesi	1	1
+seek injunctive relief	ihtiyati tedbir talebinde bulunmak	1	2
+serve a notice of default	temerrüt ihtarı tebliğ etmek	1	2
+serve notice on the other party	karşı tarafa bildirimde bulunmak	1	2
+set aside the court order	mahkeme kararını kaldırmak	1	2
+settlement offer	sulh teklifi	1	1
+sign a construction contract	inşaat sözleşmesi imzalamak	1	2
+sign a consultancy agreement	danışmanlık sözleşmesi imzalamak	1	2
+sign a distribution agreement	dağıtım sözleşmesi imzalamak	1	2
+sign a franchise agreement	franchise sözleşmesi imzalamak	1	2
+sign a lease agreement	kira sözleşmesi imzalamak	1	2
+sign a licence agreement	lisans sözleşmesi imzalamak	1	2
+sign a maintenance contract	bakım sözleşmesi imzalamak	1	2
+sign a sales contract	satış sözleşmesi imzalamak	1	2
+sign a service agreement	hizmet sözleşmesi imzalamak	1	2
+sign a supply agreement	tedarik sözleşmesi imzalamak	1	2
+sign an agency agreement	acentelik sözleşmesi imzalamak	1	2
+sign an employment contract	iş sözleşmesi imzalamak	1	2
+sign an exclusive distribution agreement	münhasır dağıtım sözleşmesi imzalamak	1	2
+statutory limitation period	kanuni zamanaşımı süresi	1	1
+subject to prior written approval	önceden yazılı onay alınması koşuluyla	1	7
+subject to the terms of this agreement	bu sözleşmenin koşullarına tabi olarak	1	7
+submit a claim for compensation	tazminat talebi sunmak	1	2
+submit a claim for reimbursement	masrafların geri ödenmesi talebi sunmak	1	2
+submit a motion to dismiss	davanın reddi talebi sunmak	1	2
+submit a request for a hearing	duruşma talebi sunmak	1	2
+submit a request for an extension of time	ek süre talebi sunmak	1	2
+submit a request for arbitration	tahkim talebi sunmak	1	2
+submit a request for interim measures	geçici tedbir talebi sunmak	1	2
+submit a settlement offer	sulh teklifi sunmak	1	2
+supply agreement	tedarik sözleşmesi	1	1
+suspend the performance of obligations	yükümlülüklerin ifasını askıya almak	1	2
+terminate for cause	haklı nedenle feshetmek	1	2
+terminate for convenience	sebep göstermeksizin feshetmek	1	2
+terminate the agency agreement	acentelik sözleşmesini feshetmek	1	2
+terminate the construction contract	inşaat sözleşmesini feshetmek	1	2
+terminate the consultancy agreement	danışmanlık sözleşmesini feshetmek	1	2
+terminate the distribution agreement	dağıtım sözleşmesini feshetmek	1	2
+terminate the employment contract	iş sözleşmesini feshetmek	1	2
+terminate the exclusive distribution agreement	münhasır dağıtım sözleşmesini feshetmek	1	2
+terminate the franchise agreement	franchise sözleşmesini feshetmek	1	2
+terminate the lease agreement	kira sözleşmesini feshetmek	1	2
+terminate the licence agreement	lisans sözleşmesini feshetmek	1	2
+terminate the maintenance contract	bakım sözleşmesini feshetmek	1	2
+terminate the sales contract	satış sözleşmesini feshetmek	1	2
+terminate the service agreement	hizmet sözleşmesini feshetmek	1	2
+terminate the supply agreement	tedarik sözleşmesini feshetmek	1	2
+the parties agree as follows	taraflar aşağıdaki hususlarda anlaşmıştır	1	7
+to the fullest extent permitted by law	hukukun izin verdiği azami ölçüde	1	7
+unless otherwise agreed in writing	yazılı olarak aksi kararlaştırılmadıkça	1	7
+unless otherwise provided by law	kanunda aksi öngörülmedikçe	1	7
+withdraw the claim for compensation	tazminat talebini geri çekmek	1	2
+withdraw the claim for reimbursement	masrafların geri ödenmesi talebini geri çekmek	1	2
+withdraw the motion to dismiss	davanın reddi talebini geri çekmek	1	2
+withdraw the request for a hearing	duruşma talebini geri çekmek	1	2
+withdraw the request for an extension of time	ek süre talebini geri çekmek	1	2
+withdraw the request for arbitration	tahkim talebini geri çekmek	1	2
+withdraw the request for interim measures	geçici tedbir talebini geri çekmek	1	2
+withdraw the settlement offer	sulh teklifini geri çekmek	1	2
+without prejudice to existing rights	mevcut haklar saklı kalmak kaydıyla	1	7
+adjust the air pressure	hava basıncını ayarlamak	2	2
+adjust the belt tension	kayış gerginliğini ayarlamak	2	2
+adjust the clamping force	sıkma kuvvetini ayarlamak	2	2
+adjust the cutting speed	kesme hızını ayarlamak	2	2
+adjust the feed rate	ilerleme hızını ayarlamak	2	2
+adjust the flow rate	debiyi ayarlamak	2	2
+adjust the operating pressure	çalışma basıncını ayarlamak	2	2
+adjust the spindle speed	iş mili devrini ayarlamak	2	2
+align the shafts	milleri hizalamak	2	2
+allowable tolerance	izin verilen tolerans	2	1
+axial internal clearance	eksenel iç boşluk	2	1
+bearing assembly	rulman grubu	2	1
+bearing housing	rulman yatağı	2	1
+bearing preload	rulman ön yükü	2	1
+belt tension	kayış gerginliği	2	1
+changeover time	ürün değişim süresi	2	1
+check for leaks	sızıntı olup olmadığını kontrol etmek	2	2
+clamping force	sıkma kuvveti	2	1
+conveyor belt tension	konveyör bant gerginliği	2	1
+cutting tool	kesici takım	2	1
+draw up a maintenance plan	bakım planı hazırlamak	2	2
+draw up a maintenance schedule	bakım takvimi hazırlamak	2	2
+draw up a production plan	üretim planı hazırlamak	2	2
+draw up a production schedule	üretim takvimi hazırlamak	2	2
+drive belt	tahrik kayışı	2	1
+drive pulley	tahrik kasnağı	2	1
+feed rate	ilerleme hızı	2	1
+follow the maintenance plan	bakım planını uygulamak	2	2
+follow the production plan	üretim planını uygulamak	2	2
+grease fitting	gresörlük	2	1
+guide rail	kılavuz ray	2	1
+hydraulic hose	hidrolik hortum	2	1
+increase the air pressure	hava basıncını artırmak	2	2
+increase the belt tension	kayış gerginliğini artırmak	2	2
+increase the clamping force	sıkma kuvvetini artırmak	2	2
+increase the cutting speed	kesme hızını artırmak	2	2
+increase the feed rate	ilerleme hızını artırmak	2	2
+increase the flow rate	debiyi artırmak	2	2
+increase the operating pressure	çalışma basıncını artırmak	2	2
+increase the spindle speed	iş mili devrini artırmak	2	2
+inspect the air filter	hava filtresini kontrol etmek	2	2
+inspect the bearing assembly	rulman grubunu kontrol etmek	2	2
+inspect the coupling	kaplini kontrol etmek	2	2
+inspect the cutting tool	kesici takımı kontrol etmek	2	2
+inspect the drive belt	tahrik kayışını kontrol etmek	2	2
+inspect the drive shaft	tahrik milini kontrol etmek	2	2
+inspect the guide rail	kılavuz rayı kontrol etmek	2	2
+inspect the hydraulic hose	hidrolik hortumu kontrol etmek	2	2
+inspect the hydraulic pump	hidrolik pompayı kontrol etmek	2	2
+inspect the oil filter	yağ filtresini kontrol etmek	2	2
+inspect the pressure gauge	basınç göstergesini kontrol etmek	2	2
+inspect the protective cover	koruyucu kapağı kontrol etmek	2	2
+inspect the retaining ring	segmanı kontrol etmek	2	2
+inspect the safety valve	emniyet valfini kontrol etmek	2	2
+inspect the sealing ring	sızdırmazlık halkasını kontrol etmek	2	2
+inspect the shaft seal	mil keçesini kontrol etmek	2	2
+install the air filter	hava filtresini takmak	2	2
+install the bearing assembly	rulman grubunu takmak	2	2
+install the coupling	kaplini takmak	2	2
+install the cutting tool	kesici takımı takmak	2	2
+install the drive belt	tahrik kayışını takmak	2	2
+install the drive shaft	tahrik milini takmak	2	2
+install the guide rail	kılavuz rayı takmak	2	2
+install the hydraulic hose	hidrolik hortumu takmak	2	2
+install the hydraulic pump	hidrolik pompayı takmak	2	2
+install the oil filter	yağ filtresini takmak	2	2
+install the pressure gauge	basınç göstergesini takmak	2	2
+install the protective cover	koruyucu kapağı takmak	2	2
+install the retaining ring	segmanı takmak	2	2
+install the safety valve	emniyet valfini takmak	2	2
+install the sealing ring	sızdırmazlık halkasını takmak	2	2
+install the shaft seal	mil keçesini takmak	2	2
+isolate the power supply	güç kaynağını devreden ayırmak	2	2
+lubrication interval	yağlama aralığı	2	1
+machining allowance	işleme payı	2	1
+measure surface roughness	yüzey pürüzlülüğünü ölçmek	2	2
+measure the air pressure	hava basıncını ölçmek	2	2
+measure the belt tension	kayış gerginliğini ölçmek	2	2
+measure the clamping force	sıkma kuvvetini ölçmek	2	2
+measure the cutting speed	kesme hızını ölçmek	2	2
+measure the feed rate	ilerleme hızını ölçmek	2	2
+measure the flow rate	debiyi ölçmek	2	2
+measure the operating pressure	çalışma basıncını ölçmek	2	2
+measure the spindle speed	iş mili devrini ölçmek	2	2
+overall equipment effectiveness	toplam ekipman etkinliği	2	1
+preventive maintenance schedule	önleyici bakım takvimi	2	1
+production plan	üretim planı	2	1
+protective cover	koruyucu kapak	2	1
+radial internal clearance	radyal iç boşluk	2	1
+reduce machine downtime	makinenin duruş süresini azaltmak	2	2
+reduce the air pressure	hava basıncını azaltmak	2	2
+reduce the belt tension	kayış gerginliğini azaltmak	2	2
+reduce the clamping force	sıkma kuvvetini azaltmak	2	2
+reduce the cutting speed	kesme hızını azaltmak	2	2
+reduce the feed rate	ilerleme hızını azaltmak	2	2
+reduce the flow rate	debiyi azaltmak	2	2
+reduce the operating pressure	çalışma basıncını azaltmak	2	2
+reduce the spindle speed	iş mili devrini azaltmak	2	2
+release residual pressure	artık basıncı tahliye etmek	2	2
+remove the air filter	hava filtresini sökmek	2	2
+remove the bearing assembly	rulman grubunu sökmek	2	2
+remove the coupling	kaplini sökmek	2	2
+remove the cutting tool	kesici takımı sökmek	2	2
+remove the drive belt	tahrik kayışını sökmek	2	2
+remove the drive shaft	tahrik milini sökmek	2	2
+remove the guide rail	kılavuz rayı sökmek	2	2
+remove the hydraulic hose	hidrolik hortumu sökmek	2	2
+remove the hydraulic pump	hidrolik pompayı sökmek	2	2
+remove the oil filter	yağ filtresini sökmek	2	2
+remove the pressure gauge	basınç göstergesini sökmek	2	2
+remove the protective cover	koruyucu kapağı sökmek	2	2
+remove the retaining ring	segmanı sökmek	2	2
+remove the safety valve	emniyet valfini sökmek	2	2
+remove the sealing ring	sızdırmazlık halkasını sökmek	2	2
+remove the shaft seal	mil keçesini sökmek	2	2
+replace a worn bearing	aşınmış rulmanı değiştirmek	2	2
+replace the air filter	hava filtresini değiştirmek	2	2
+replace the bearing assembly	rulman grubunu değiştirmek	2	2
+replace the coupling	kaplini değiştirmek	2	2
+replace the cutting tool	kesici takımı değiştirmek	2	2
+replace the drive belt	tahrik kayışını değiştirmek	2	2
+replace the drive shaft	tahrik milini değiştirmek	2	2
+replace the guide rail	kılavuz rayı değiştirmek	2	2
+replace the hydraulic hose	hidrolik hortumu değiştirmek	2	2
+replace the hydraulic pump	hidrolik pompayı değiştirmek	2	2
+replace the oil filter	yağ filtresini değiştirmek	2	2
+replace the pressure gauge	basınç göstergesini değiştirmek	2	2
+replace the protective cover	koruyucu kapağı değiştirmek	2	2
+replace the retaining ring	segmanı değiştirmek	2	2
+replace the safety valve	emniyet valfini değiştirmek	2	2
+replace the sealing ring	sızdırmazlık halkasını değiştirmek	2	2
+replace the shaft seal	mil keçesini değiştirmek	2	2
+resume normal operation	normal çalışmaya dönmek	2	2
+retaining ring	segman	2	1
+revise the maintenance plan	bakım planını gözden geçirip güncellemek	2	2
+revise the maintenance schedule	bakım takvimini gözden geçirip güncellemek	2	2
+revise the production plan	üretim planını gözden geçirip güncellemek	2	2
+revise the production schedule	üretim takvimini gözden geçirip güncellemek	2	2
+set the spindle speed	iş mili devrini ayarlamak	2	2
+shaft misalignment	mil eksen kaçıklığı	2	1
+shut down the production line	üretim hattını durdurmak	2	2
+spindle runout	iş mili salgısı	2	1
+spindle speed	iş mili devri	2	1
+thread pitch	vida adımı	2	1
+tighten to the specified torque	belirtilen torkla sıkmak	2	2
+tightening sequence	sıkma sırası	2	1
+tool wear rate	takım aşınma hızı	2	1
+unplanned downtime	plansız duruş süresi	2	1
+action item owner	yapılacak işten sorumlu kişi	3	1
+agree on the next steps	sonraki adımlar üzerinde anlaşmak	3	2
+approval workflow	onay süreci	3	1
+attend the board meeting	yönetim kurulu toplantısına katılmak	3	2
+attend the client meeting	müşteri toplantısına katılmak	3	2
+attend the conference call	telekonferansa katılmak	3	2
+attend the follow-up call	takip görüşmesine katılmak	3	2
+attend the product demonstration	ürün tanıtımına katılmak	3	2
+attend the project meeting	proje toplantısına katılmak	3	2
+attend the team meeting	ekip toplantısına katılmak	3	2
+attend the training session	eğitim oturumuna katılmak	3	2
+attend the video call	görüntülü görüşmeye katılmak	3	2
+business plan	iş planı	3	1
+Can we revisit this next week	Bu konuyu gelecek hafta tekrar ele alabilir miyiz	3	7
+cancel the board meeting	yönetim kurulu toplantısını iptal etmek	3	2
+cancel the client meeting	müşteri toplantısını iptal etmek	3	2
+cancel the conference call	telekonferansı iptal etmek	3	2
+cancel the follow-up call	takip görüşmesini iptal etmek	3	2
+cancel the product demonstration	ürün tanıtımını iptal etmek	3	2
+cancel the project meeting	proje toplantısını iptal etmek	3	2
+cancel the team meeting	ekip toplantısını iptal etmek	3	2
+cancel the training session	eğitim oturumunu iptal etmek	3	2
+cancel the video call	görüntülü görüşmeyi iptal etmek	3	2
+circulate the agenda	gündemi katılımcılara iletmek	3	2
+client meeting	müşteri toplantısı	3	1
+confirm receipt of this email	bu e-postayı aldığını teyit etmek	3	2
+confirmation email	onay e-postası	3	1
+Could we move this to next week	Bunu gelecek haftaya erteleyebilir miyiz	3	7
+Could you clarify the last point	Son maddeyi açıklayabilir misiniz	3	7
+Could you send me a breakdown of the costs	Maliyetlerin dökümünü bana gönderebilir misiniz	3	7
+Could you send me the latest version	Bana son sürümü gönderebilir misiniz	3	7
+Could you share your availability for next week	Gelecek hafta hangi saatlerde müsait olduğunuzu paylaşabilir misiniz	3	7
+Could you walk us through the figures	Rakamları bize adım adım açıklayabilir misiniz	3	7
+draft proposal	taslak teklif	3	1
+escalate the issue	konuyu üst yönetime iletmek	3	2
+flag a potential issue	olası bir soruna dikkat çekmek	3	2
+formal complaint	resmî şikâyet	3	1
+forward the confirmation email	onay e-postasını iletmek	3	2
+forward the follow-up email	takip e-postasını iletmek	3	2
+forward the formal complaint	resmî şikâyeti iletmek	3	2
+forward the meeting invitation	toplantı davetini iletmek	3	2
+forward the private message	özel mesajı iletmek	3	2
+forward the reminder email	hatırlatma e-postasını iletmek	3	2
+forward the written request	yazılı talebi iletmek	3	2
+get back to you by Friday	cuma gününe kadar size dönüş yapmak	3	2
+get written approval	yazılı onay almak	3	2
+I want to go over these numbers with you	Bu rakamları seninle gözden geçirmek istiyorum	3	7
+I'll get back to you by the end of the day	Gün sonuna kadar size dönüş yapacağım	3	7
+I'll keep you posted on any changes	Bir değişiklik olursa size haber vereceğim	3	7
+I'll send you a summary shortly	Birazdan size bir özet göndereceğim	3	7
+I'm available after lunch	Öğle yemeğinden sonra müsaitim	3	7
+I'm following up on my previous email	Önceki e-postamla ilgili tekrar yazıyorum	3	7
+I've attached the revised proposal	Güncellenmiş teklifi ekte gönderiyorum	3	7
+I've sent you a calendar invite	Size bir takvim daveti gönderdim	3	7
+keep the project on track	projenin planlandığı gibi ilerlemesini sağlamak	3	2
+Let's go over the figures	Rakamları gözden geçirelim	3	7
+meeting agenda item	toplantı gündem maddesi	3	1
+meeting recap	toplantı özeti	3	1
+move the deadline up	son tarihi öne çekmek	3	2
+out-of-office reply	ofis dışında olunduğunu bildiren otomatik yanıt	3	1
+outstanding action items	tamamlanmamış işler	3	1
+Please find the signed copy attached	İmzalı nüshayı ekte bulabilirsiniz	3	7
+Please keep me copied on future emails	Lütfen bundan sonraki e-postalarda beni de bilgiye ekleyin	3	7
+Please let me know if I've missed anything	Atladığım bir şey varsa lütfen bana bildirin	3	7
+postpone the board meeting	yönetim kurulu toplantısını ertelemek	3	2
+postpone the client meeting	müşteri toplantısını ertelemek	3	2
+postpone the conference call	telekonferansı ertelemek	3	2
+postpone the follow-up call	takip görüşmesini ertelemek	3	2
+postpone the product demonstration	ürün tanıtımını ertelemek	3	2
+postpone the project meeting	proje toplantısını ertelemek	3	2
+postpone the team meeting	ekip toplantısını ertelemek	3	2
+postpone the training session	eğitim oturumunu ertelemek	3	2
+postpone the video call	görüntülü görüşmeyi ertelemek	3	2
+prepare a business plan	iş planı hazırlamak	3	2
+prepare a contact list	iletişim listesi hazırlamak	3	2
+prepare a cost estimate	maliyet tahmini hazırlamak	3	2
+prepare a draft proposal	taslak teklif hazırlamak	3	2
+prepare a meeting agenda	toplantı gündemi hazırlamak	3	2
+prepare a progress report	ilerleme raporu hazırlamak	3	2
+prepare a project brief	proje özeti hazırlamak	3	2
+prepare a project budget	proje bütçesi hazırlamak	3	2
+prepare a project timeline	proje zaman çizelgesi hazırlamak	3	2
+prepare a status report	durum raporu hazırlamak	3	2
+product demonstration	ürün tanıtımı	3	1
+project brief	proje özeti	3	1
+project budget	proje bütçesi	3	1
+project meeting	proje toplantısı	3	1
+receive a confirmation email	onay e-postası almak	3	2
+receive a follow-up email	takip e-postası almak	3	2
+receive a formal complaint	resmî şikâyet almak	3	2
+receive a meeting invitation	toplantı daveti almak	3	2
+receive a private message	özel mesaj almak	3	2
+receive a reminder email	hatırlatma e-postası almak	3	2
+receive a written request	yazılı talep almak	3	2
+reminder email	hatırlatma e-postası	3	1
+reply to the confirmation email	onay e-postasını yanıtlamak	3	2
+reply to the follow-up email	takip e-postasını yanıtlamak	3	2
+reply to the formal complaint	resmî şikâyeti yanıtlamak	3	2
+reply to the meeting invitation	toplantı davetini yanıtlamak	3	2
+reply to the private message	özel mesajı yanıtlamak	3	2
+reply to the reminder email	hatırlatma e-postasını yanıtlamak	3	2
+reply to the written request	yazılı talebi yanıtlamak	3	2
+reschedule the board meeting	yönetim kurulu toplantısını yeniden planlamak	3	2
+reschedule the client meeting	müşteri toplantısını yeniden planlamak	3	2
+reschedule the conference call	telekonferansı yeniden planlamak	3	2
+reschedule the follow-up call	takip görüşmesini yeniden planlamak	3	2
+reschedule the product demonstration	ürün tanıtımını yeniden planlamak	3	2
+reschedule the project meeting	proje toplantısını yeniden planlamak	3	2
+reschedule the team meeting	ekip toplantısını yeniden planlamak	3	2
+reschedule the training session	eğitim oturumunu yeniden planlamak	3	2
+reschedule the video call	görüntülü görüşmeyi yeniden planlamak	3	2
+review the business plan	iş planını incelemek	3	2
+review the contact list	iletişim listesini incelemek	3	2
+review the cost estimate	maliyet tahminini incelemek	3	2
+review the draft proposal	taslak teklifi incelemek	3	2
+review the meeting agenda	toplantı gündemini incelemek	3	2
+review the progress report	ilerleme raporunu incelemek	3	2
+review the project brief	proje özetini incelemek	3	2
+review the project budget	proje bütçesini incelemek	3	2
+review the project timeline	proje zaman çizelgesini incelemek	3	2
+review the status report	durum raporunu incelemek	3	2
+revised quotation	güncellenmiş fiyat teklifi	3	1
+schedule a board meeting	yönetim kurulu toplantısı planlamak	3	2
+schedule a client meeting	müşteri toplantısı planlamak	3	2
+schedule a conference call	telekonferans planlamak	3	2
+schedule a follow-up call	takip görüşmesi planlamak	3	2
+schedule a product demonstration	ürün tanıtımı planlamak	3	2
+schedule a project meeting	proje toplantısı planlamak	3	2
+schedule a team meeting	ekip toplantısı planlamak	3	2
+schedule a training session	eğitim oturumu planlamak	3	2
+schedule a video call	görüntülü görüşme planlamak	3	2
+send a calendar invite	takvim daveti göndermek	3	2
+send a confirmation email	onay e-postası göndermek	3	2
+send a formal complaint	resmî şikâyet göndermek	3	2
+send a meeting invitation	toplantı daveti göndermek	3	2
+send a private message	özel mesaj göndermek	3	2
+send a reminder email	hatırlatma e-postası göndermek	3	2
+send a written request	yazılı talep göndermek	3	2
+share the business plan	iş planını paylaşmak	3	2
+share the contact list	iletişim listesini paylaşmak	3	2
+share the cost estimate	maliyet tahminini paylaşmak	3	2
+share the draft proposal	taslak teklifi paylaşmak	3	2
+share the meeting agenda	toplantı gündemini paylaşmak	3	2
+share the meeting minutes	toplantı tutanağını paylaşmak	3	2
+share the progress report	ilerleme raporunu paylaşmak	3	2
+share the project brief	proje özetini paylaşmak	3	2
+share the project budget	proje bütçesini paylaşmak	3	2
+share the project timeline	proje zaman çizelgesini paylaşmak	3	2
+share the status report	durum raporunu paylaşmak	3	2
+tentative delivery date	geçici teslim tarihi	3	1
+Thanks for the heads-up	Önceden haber verdiğin için teşekkürler	3	7
+training session	eğitim oturumu	3	1
+update the business plan	iş planını güncellemek	3	2
+update the contact list	iletişim listesini güncellemek	3	2
+update the cost estimate	maliyet tahminini güncellemek	3	2
+update the draft proposal	taslak teklifi güncellemek	3	2
+update the meeting agenda	toplantı gündemini güncellemek	3	2
+update the progress report	ilerleme raporunu güncellemek	3	2
+update the project brief	proje özetini güncellemek	3	2
+update the project budget	proje bütçesini güncellemek	3	2
+update the project timeline	proje zaman çizelgesini güncellemek	3	2
+update the status report	durum raporunu güncellemek	3	2
+What's our next step	Bundan sonraki adımımız ne	3	7
+a change of plans	plan değişikliği	4	1
+a friend of a friend	bir arkadaşın arkadaşı	4	1
+a quick bite	ayaküstü atıştırmalık	4	1
+a spare set of keys	yedek anahtar takımı	4	1
+catch the last train	son trene yetişmek	4	2
+Could we split the check	Hesabı bölüşebilir miyiz	4	7
+Could you put that in writing	Bunu yazılı olarak verebilir misiniz	4	7
+Do you mind if I join you	Size katılmamın bir sakıncası var mı	4	7
+Do you want some company	Sana eşlik etmemi ister misin	4	7
+get off at the next stop	sonraki durakta inmek	4	2
+Give me a second to think	Düşünmem için bir saniye ver	4	7
+I could use a hand	Biraz yardım iyi olur	4	7
+I didn't catch the last part	Son kısmı duyamadım	4	7
+I didn't mean it that way	Öyle demek istemedim	4	7
+I didn't realize you had company	Misafirin olduğunu fark etmedim	4	7
+I enjoyed your company	Seninle vakit geçirmek hoşuma gitti	4	7
+I'll get this one	Bu sefer ben ödeyeyim	4	7
+I'll keep you company	Sana eşlik ederim	4	7
+I'll let you know when I get there	Oraya varınca sana haber veririm	4	7
+I'll make it up to you	Bunu telafi edeceğim	4	7
+I'll take your word for it	Sözüne güveniyorum	4	7
+I'm just around the corner	Hemen köşedeyim	4	7
+I'm just looking around	Sadece etrafa bakıyorum	4	7
+Is it too late to cancel	İptal etmek için çok mu geç	4	7
+It can wait until tomorrow	Yarına kadar bekleyebilir	4	7
+It's on the tip of my tongue	Dilimin ucunda	4	7
+lost property office	kayıp eşya bürosu	4	1
+missed delivery notice	teslim edilemeyen gönderi bildirimi	4	1
+run a few errands	birkaç ufak işi halletmek	4	2
+Something came up at the last minute	Son anda bir işim çıktı	4	7
+Thanks for keeping me company	Bana eşlik ettiğin için teşekkürler	4	7
+That rings a bell	Bu bana tanıdık geliyor	4	7
+We've got company	Gelen var	4	7
+You've got a point there	Bu konuda haklısın	4	7
+amend the cargo manifest	yük manifestosunu düzeltmek	5	2
+amend the commercial invoice	ticari faturayı düzeltmek	5	2
+amend the customs declaration	gümrük beyannamesini düzeltmek	5	2
+amend the delivery note	sevk irsaliyesini düzeltmek	5	2
+amend the packing list	çeki listesini düzeltmek	5	2
+amend the transit declaration	transit beyannamesini düzeltmek	5	2
+amend the transport document	taşıma belgesini düzeltmek	5	2
+arrange door-to-door delivery	kapıdan kapıya teslimat ayarlamak	5	2
+backorder quantity	bekleyen sipariş miktarı	5	1
+binding tariff information	bağlayıcı tarife bilgisi	5	1
+book cargo space	yük için yer ayırtmak	5	2
+calculate the customs value	gümrük kıymetini hesaplamak	5	2
+calculate the gross weight	brüt ağırlığı hesaplamak	5	2
+calculate the net weight	net ağırlığı hesaplamak	5	2
+calculate the total value of the goods	eşyanın toplam değerini hesaplamak	5	2
+calculate the value of the shipment	sevkiyatın değerini hesaplamak	5	2
+cargo manifest	yük manifestosu	5	1
+change the delivery address	teslimat adresini değiştirmek	5	2
+change the delivery date	teslim tarihini değiştirmek	5	2
+change the delivery terms	teslim koşullarını değiştirmek	5	2
+change the delivery window	teslimat zaman aralığını değiştirmek	5	2
+change the final destination	nihai varış yerini değiştirmek	5	2
+change the pickup location	teslim alma noktasını değiştirmek	5	2
+change the port of loading	yükleme limanını değiştirmek	5	2
+change the shipping address	gönderim adresini değiştirmek	5	2
+change the shipping date	sevkiyat tarihini değiştirmek	5	2
+change the shipping method	gönderim yöntemini değiştirmek	5	2
+chargeable weight	ücrete esas ağırlık	5	1
+check the cargo manifest	yük manifestosunu kontrol etmek	5	2
+check the commercial invoice	ticari faturayı kontrol etmek	5	2
+check the customs declaration	gümrük beyannamesini kontrol etmek	5	2
+check the delivery note	sevk irsaliyesini kontrol etmek	5	2
+check the packing list	çeki listesini kontrol etmek	5	2
+check the transit declaration	transit beyannamesini kontrol etmek	5	2
+check the transport document	taşıma belgesini kontrol etmek	5	2
+clear customs at the border	sınırda gümrük işlemlerini tamamlamak	5	2
+clear the goods through customs	eşyanın gümrük işlemlerini tamamlamak	5	2
+collect the goods from the warehouse	malları depodan teslim almak	5	2
+combined transport document	kombine taşıma belgesi	5	1
+confirm the delivery address	teslimat adresini teyit etmek	5	2
+confirm the delivery date	teslim tarihini teyit etmek	5	2
+confirm the delivery terms	teslim koşullarını teyit etmek	5	2
+confirm the delivery window	teslimat zaman aralığını teyit etmek	5	2
+confirm the final destination	nihai varış yerini teyit etmek	5	2
+confirm the pickup location	teslim alma noktasını teyit etmek	5	2
+confirm the port of loading	yükleme limanını teyit etmek	5	2
+confirm the shipping address	gönderim adresini teyit etmek	5	2
+confirm the shipping date	sevkiyat tarihini teyit etmek	5	2
+confirm the shipping method	gönderim yöntemini teyit etmek	5	2
+consignee address	alıcı adresi	5	1
+consolidate shipments	sevkiyatları birleştirmek	5	2
+consolidated shipment	konsolide gönderi	5	1
+country of dispatch	sevk ülkesi	5	1
+customs broker fee	gümrük müşavirliği ücreti	5	1
+customs clearance fee	gümrükleme ücreti	5	1
+customs transit procedure	gümrük transit rejimi	5	1
+customs valuation method	gümrük kıymetini belirleme yöntemi	5	1
+customs value	gümrük kıymeti	5	1
+customs value of goods	eşyanın gümrük kıymeti	5	1
+customs warehousing procedure	gümrük antrepo rejimi	5	1
+declare the customs value	gümrük kıymetini beyan etmek	5	2
+declare the gross weight	brüt ağırlığı beyan etmek	5	2
+declare the net weight	net ağırlığı beyan etmek	5	2
+declare the total value of the goods	eşyanın toplam değerini beyan etmek	5	2
+declare the value of the goods	eşyanın kıymetini beyan etmek	5	2
+declare the value of the shipment	sevkiyatın değerini beyan etmek	5	2
+delivery attempt	teslimat girişimi	5	1
+delivery note	sevk irsaliyesi	5	1
+delivery terms	teslim koşulları	5	1
+delivery window	teslimat zaman aralığı	5	1
+dimensional weight	hacimsel ağırlık	5	1
+dispatch advice	sevkiyat bildirimi	5	1
+door-to-door transport	kapıdan kapıya taşıma	5	1
+duty-free allowance	gümrük vergisi muafiyet sınırı	5	1
+estimated time of arrival	tahmini varış zamanı	5	1
+estimated time of departure	tahmini hareket zamanı	5	1
+export declaration	ihracat beyannamesi	5	1
+final destination	nihai varış yeri	5	1
+freight forwarding agent	taşıma işleri komisyoncusu	5	1
+full truckload	komple kamyon yükü	5	1
+gross weight	brüt ağırlık	5	1
+import declaration	ithalat beyannamesi	5	1
+inland clearance depot	iç gümrükleme terminali	5	1
+inward processing procedure	dâhilde işleme rejimi	5	1
+issue a certificate of origin	menşe şahadetnamesi düzenlemek	5	2
+last-mile delivery	son kilometre teslimatı	5	1
+less than truckload	parsiyel kamyon yükü	5	1
+lodge a customs declaration	gümrük beyannamesi vermek	5	2
+meet the shipping deadline	sevkiyatı son tarihe yetiştirmek	5	2
+net weight	net ağırlık	5	1
+non-preferential origin	tercihli olmayan menşe	5	1
+origin of the goods	eşyanın menşei	5	1
+outward processing procedure	hariçte işleme rejimi	5	1
+partial shipment allowed	kısmi sevkiyata izin verilir	5	7
+pay import duties	ithalat vergilerini ödemek	5	2
+pay storage charges	depolama ücretlerini ödemek	5	2
+pickup location	teslim alma noktası	5	1
+port handling charge	liman elleçleme ücreti	5	1
+preferential tariff treatment	tercihli tarife uygulaması	5	1
+prepare a cargo manifest	yük manifestosu hazırlamak	5	2
+prepare a commercial invoice	ticari fatura hazırlamak	5	2
+prepare a customs declaration	gümrük beyannamesi hazırlamak	5	2
+prepare a delivery note	sevk irsaliyesi hazırlamak	5	2
+prepare a packing list	çeki listesi hazırlamak	5	2
+prepare a transit declaration	transit beyannamesi hazırlamak	5	2
+prepare a transport document	taşıma belgesi hazırlamak	5	2
+proof of delivery	teslim belgesi	5	1
+proof of preferential origin	tercihli menşe ispat belgesi	5	1
+provide a tracking number	takip numarası vermek	5	2
+provide proof of origin	menşe ispat belgesi sunmak	5	2
+release goods for free circulation	eşyayı serbest dolaşıma sokmak	5	2
+release the consignment	gönderiyi serbest bırakmak	5	2
+return to sender	göndericiye iade	5	1
+shipper's instructions	gönderici talimatları	5	1
+shipping date	sevkiyat tarihi	5	1
+specify the delivery address	teslimat adresini belirtmek	5	2
+specify the delivery date	teslim tarihini belirtmek	5	2
+specify the delivery terms	teslim koşullarını belirtmek	5	2
+specify the delivery window	teslimat zaman aralığını belirtmek	5	2
+specify the final destination	nihai varış yerini belirtmek	5	2
+specify the pickup location	teslim alma noktasını belirtmek	5	2
+specify the port of loading	yükleme limanını belirtmek	5	2
+specify the shipping address	gönderim adresini belirtmek	5	2
+specify the shipping date	sevkiyat tarihini belirtmek	5	2
+specify the shipping method	gönderim yöntemini belirtmek	5	2
+submit the commercial invoice	ticari faturayı sunmak	5	2
+submit the customs declaration	gümrük beyannamesini sunmak	5	2
+submit the delivery note	sevk irsaliyesini sunmak	5	2
+submit the packing list	çeki listesini sunmak	5	2
+submit the transit declaration	transit beyannamesini sunmak	5	2
+submit the transport document	taşıma belgesini sunmak	5	2
+temporary admission procedure	geçici ithalat rejimi	5	1
+total value of the goods	eşyanın toplam değeri	5	1
+track a shipment	bir gönderiyi takip etmek	5	2
+transit accompanying document	transit refakat belgesi	5	1
+transit declaration	transit beyannamesi	5	1
+transport document	taşıma belgesi	5	1
+value of the shipment	sevkiyatın değeri	5	1
+verify the customs value	gümrük kıymetini doğrulamak	5	2
+verify the gross weight	brüt ağırlığı doğrulamak	5	2
+verify the net weight	net ağırlığı doğrulamak	5	2
+verify the total value of the goods	eşyanın toplam değerini doğrulamak	5	2
+verify the value of the shipment	sevkiyatın değerini doğrulamak	5	2
+batch inference	toplu çıkarım	6	1
+create a configuration file	yapılandırma dosyası oluşturmak	6	2
+create a data model	veri modeli oluşturmak	6	2
+create a database table	veri tabanı tablosu oluşturmak	6	2
+create a feature branch	özellik dalı oluşturmak	6	2
+create a test case	test senaryosu oluşturmak	6	2
+create a test environment	test ortamı oluşturmak	6	2
+create a training dataset	eğitim veri kümesi oluşturmak	6	2
+create a user profile	kullanıcı profili oluşturmak	6	2
+create a validation rule	doğrulama kuralı oluşturmak	6	2
+data retention policy	veri saklama politikası	6	1
+database table	veri tabanı tablosu	6	1
+debug the database query	veri tabanı sorgusunun hatalarını ayıklamak	6	2
+debug the test script	test betiğinin hatalarını ayıklamak	6	2
+debug the unit test	birim testinin hatalarını ayıklamak	6	2
+delete the configuration file	yapılandırma dosyasını silmek	6	2
+delete the data model	veri modelini silmek	6	2
+delete the database table	veri tabanı tablosunu silmek	6	2
+delete the feature branch	özellik dalını silmek	6	2
+delete the test case	test senaryosunu silmek	6	2
+delete the test environment	test ortamını silmek	6	2
+delete the training dataset	eğitim veri kümesini silmek	6	2
+delete the user profile	kullanıcı profilini silmek	6	2
+delete the validation rule	doğrulama kuralını silmek	6	2
+fine-tuning dataset	ince ayar veri kümesi	6	1
+handle a timeout	zaman aşımını ele almak	6	2
+inference latency	çıkarım gecikmesi	6	1
+invalidate the cache	önbelleği geçersiz kılmak	6	2
+merge a pull request	birleştirme isteğini kabul edip birleştirmek	6	2
+model drift	model sapması	6	1
+precision and recall	kesinlik ve duyarlılık	6	1
+queue a background job	arka plan işini kuyruğa almak	6	2
+rate limit exceeded	istek sınırı aşıldı	6	7
+reduce inference latency	çıkarım gecikmesini azaltmak	6	2
+release candidate	sürüm adayı	6	1
+resolve a merge conflict	birleştirme çakışmasını çözmek	6	2
+restore from a backup	yedekten geri yüklemek	6	2
+revert a commit	bir kayıttaki değişiklikleri geri almak	6	2
+roll back a deployment	dağıtımı geri almak	6	2
+run a regression test	regresyon testi çalıştırmak	6	2
+run the database query	veri tabanı sorgusunu çalıştırmak	6	2
+run the test script	test betiğini çalıştırmak	6	2
+run the unit test	birim testini çalıştırmak	6	2
+split the dataset	veri kümesini bölmek	6	2
+test coverage	test kapsamı	6	1
+train a model from scratch	bir modeli sıfırdan eğitmek	6	2
+training data leakage	eğitim verisi sızıntısı	6	1
+update the configuration file	yapılandırma dosyasını güncellemek	6	2
+update the data model	veri modelini güncellemek	6	2
+update the database table	veri tabanı tablosunu güncellemek	6	2
+update the feature branch	özellik dalını güncellemek	6	2
+update the test case	test senaryosunu güncellemek	6	2
+update the test environment	test ortamını güncellemek	6	2
+update the training dataset	eğitim veri kümesini güncellemek	6	2
+update the user profile	kullanıcı profilini güncellemek	6	2
+update the validation rule	doğrulama kuralını güncellemek	6	2
+validate the input	girdi verisini doğrulamak	6	2
+write a database query	veri tabanı sorgusu yazmak	6	2
+write a test script	test betiği yazmak	6	2
+write a unit test	birim testi yazmak	6	2
+apply for a business loan	ticari krediye başvurmak	7	2
+apply for a car loan	taşıt kredisine başvurmak	7	2
+apply for a housing loan	konut kredisine başvurmak	7	2
+apply for a personal loan	ihtiyaç kredisine başvurmak	7	2
+apply for a short-term loan	kısa vadeli krediye başvurmak	7	2
+available credit limit	kullanılabilir kredi limiti	7	1
+bank transfer receipt	banka havale dekontu	7	1
+beneficiary bank	lehtar banka	7	1
+business account	ticari hesap	7	1
+business loan	ticari kredi	7	1
+car loan	taşıt kredisi	7	1
+cash advance limit	nakit avans limiti	7	1
+check the balance on the business account	ticari hesabın bakiyesini kontrol etmek	7	2
+check the balance on the current account	vadesiz hesabın bakiyesini kontrol etmek	7	2
+check the balance on the foreign currency account	döviz hesabının bakiyesini kontrol etmek	7	2
+check the balance on the joint account	ortak hesabın bakiyesini kontrol etmek	7	2
+check the balance on the savings account	tasarruf hesabının bakiyesini kontrol etmek	7	2
+close the business account	ticari hesabı kapatmak	7	2
+close the current account	vadesiz hesabı kapatmak	7	2
+close the foreign currency account	döviz hesabını kapatmak	7	2
+close the joint account	ortak hesabı kapatmak	7	2
+close the savings account	tasarruf hesabını kapatmak	7	2
+daily withdrawal limit	günlük para çekme limiti	7	1
+debt service coverage ratio	borç servisi karşılama oranı	7	1
+debt-to-equity ratio	borç özkaynak oranı	7	1
+default on a loan	kredi borcunu ödemeyerek temerrüde düşmek	7	2
+draw down a loan	kredi kullanmak	7	2
+early repayment charge	erken ödeme ücreti	7	1
+effective annual interest rate	efektif yıllık faiz oranı	7	1
+expected credit losses	beklenen kredi zararları	7	1
+extend the loan term	kredi vadesini uzatmak	7	2
+fixed-rate mortgage	sabit faizli konut kredisi	7	1
+foreign currency account	döviz hesabı	7	1
+foreign exchange exposure	döviz kuru riskine maruz kalma	7	1
+hedge against currency risk	kur riskine karşı korunmak	7	2
+housing loan	konut kredisi	7	1
+interest coverage ratio	faiz karşılama oranı	7	1
+intermediary bank fee	aracı banka ücreti	7	1
+issue a bank guarantee	banka teminat mektubu düzenlemek	7	2
+joint account	ortak hesap	7	1
+loan-to-value ratio	kredinin teminat değerine oranı	7	1
+lower the base rate	temel faiz oranını düşürmek	7	2
+lower the cash advance limit	nakit avans limitini düşürmek	7	2
+lower the credit limit	kredi limitini düşürmek	7	2
+lower the daily withdrawal limit	günlük para çekme limitini düşürmek	7	2
+lower the interest rate	faiz oranını düşürmek	7	2
+lower the transaction limit	işlem limitini düşürmek	7	2
+make an early repayment	erken ödeme yapmak	7	2
+maturity mismatch	vade uyumsuzluğu	7	1
+net interest margin	net faiz marjı	7	1
+non-performing loan	takipteki kredi	7	1
+open a business account	ticari hesap açmak	7	2
+open a current account	vadesiz hesap açmak	7	2
+open a foreign currency account	döviz hesabı açmak	7	2
+open a joint account	ortak hesap açmak	7	2
+open a savings account	tasarruf hesabı açmak	7	2
+open a term deposit account	vadeli mevduat hesabı açmak	7	2
+outstanding principal	kalan anapara	7	1
+personal loan	ihtiyaç kredisi	7	1
+profit distribution	kâr dağıtımı	7	1
+provide collateral	teminat göstermek	7	2
+raise the base rate	temel faiz oranını yükseltmek	7	2
+raise the cash advance limit	nakit avans limitini yükseltmek	7	2
+raise the credit limit	kredi limitini yükseltmek	7	2
+raise the daily withdrawal limit	günlük para çekme limitini yükseltmek	7	2
+raise the interest rate	faiz oranını yükseltmek	7	2
+raise the transaction limit	işlem limitini yükseltmek	7	2
+refinance a mortgage	konut kredisini yeniden finanse etmek	7	2
+repay the business loan	ticari krediyi geri ödemek	7	2
+repay the car loan	taşıt kredisini geri ödemek	7	2
+repay the housing loan	konut kredisini geri ödemek	7	2
+repay the outstanding balance	kalan borcu ödemek	7	2
+repay the personal loan	ihtiyaç kredisini geri ödemek	7	2
+repay the short-term loan	kısa vadeli krediyi geri ödemek	7	2
+request a bank statement	hesap ekstresi istemek	7	2
+revolving credit facility	rotatif kredi limiti	7	1
+risk-weighted assets	risk ağırlıklı varlıklar	7	1
+set the base rate	temel faiz oranını belirlemek	7	2
+set the cash advance limit	nakit avans limitini belirlemek	7	2
+set the credit limit	kredi limitini belirlemek	7	2
+set the daily withdrawal limit	günlük para çekme limitini belirlemek	7	2
+set the interest rate	faiz oranını belirlemek	7	2
+set the transaction limit	işlem limitini belirlemek	7	2
+short-term loan	kısa vadeli kredi	7	1
+take out a business loan	ticari kredi kullanmak	7	2
+take out a car loan	taşıt kredisi kullanmak	7	2
+take out a housing loan	konut kredisi kullanmak	7	2
+take out a personal loan	ihtiyaç kredisi kullanmak	7	2
+take out a short-term loan	kısa vadeli kredi kullanmak	7	2
+transaction limit	işlem limiti	7	1
+variable interest rate	değişken faiz oranı	7	1
+check vital signs	yaşam bulgularını kontrol etmek	8	2
+chief complaint	başlıca şikâyet	8	1
+collect a blood sample	kan örneği almak	8	2
+diagnostic imaging	tanısal görüntüleme	8	1
+Do I need to fast before the test	Testten önce aç kalmam gerekiyor mu	8	7
+family history of heart disease	ailede kalp hastalığı öyküsü	8	1
+fasting blood glucose	açlık kan şekeri	8	1
+follow-up care	takip bakımı	8	1
+informed consent form	aydınlatılmış onam formu	8	1
+make a follow-up appointment	kontrol randevusu almak	8	2
+measure blood pressure	kan basıncını ölçmek	8	2
+medical history form	tıbbi öykü formu	8	1
+medication reconciliation	ilaç uzlaştırması	8	1
+obtain informed consent	aydınlatılmış onam almak	8	2
+outpatient appointment	poliklinik randevusu	8	1
+postoperative recovery	ameliyat sonrası iyileşme	8	1
+preoperative assessment	ameliyat öncesi değerlendirme	8	1
+prescription refill	reçete yenileme	8	1
+refer a patient to a specialist	hastayı uzman hekime sevk etmek	8	2
+renew a prescription	reçeteyi yenilemek	8	2
+review the test results	tetkik sonuçlarını değerlendirmek	8	2
+schedule a follow-up visit	kontrol randevusu ayarlamak	8	2
+When will my results be ready	Sonuçlarım ne zaman hazır olur	8	7
+breaking capacity	kesme kapasitesi	9	1
+calibrate the sensor	sensörü kalibre etmek	9	2
+check electrical continuity	elektriksel sürekliliği kontrol etmek	9	2
+check the current draw	çekilen akımı kontrol etmek	9	2
+check the earth resistance	topraklama direncini kontrol etmek	9	2
+check the input voltage	giriş gerilimini kontrol etmek	9	2
+check the insulation resistance	yalıtım direncini kontrol etmek	9	2
+check the load current	yük akımını kontrol etmek	9	2
+check the output voltage	çıkış gerilimini kontrol etmek	9	2
+check the power consumption	güç tüketimini kontrol etmek	9	2
+check the signal strength	sinyal gücünü kontrol etmek	9	2
+check the supply voltage	besleme gerilimini kontrol etmek	9	2
+control panel wiring	kontrol panosu kablolaması	9	1
+current draw	çekilen akım	9	1
+disconnect the control unit	kontrol ünitesinin bağlantısını kesmek	9	2
+disconnect the power supply	güç bağlantısını kesmek	9	2
+disconnect the proximity sensor	yaklaşım sensörünün bağlantısını kesmek	9	2
+disconnect the relay	rölenin bağlantısını kesmek	9	2
+disconnect the temperature sensor	sıcaklık sensörünün bağlantısını kesmek	9	2
+earth leakage current	toprağa kaçak akım	9	1
+earth resistance	topraklama direnci	9	1
+insulation resistance test	yalıtım direnci testi	9	1
+junction box cover	bağlantı kutusu kapağı	9	1
+measure the current draw	çekilen akımı ölçmek	9	2
+measure the earth resistance	topraklama direncini ölçmek	9	2
+measure the input voltage	giriş gerilimini ölçmek	9	2
+measure the insulation resistance	yalıtım direncini ölçmek	9	2
+measure the load current	yük akımını ölçmek	9	2
+measure the output voltage	çıkış gerilimini ölçmek	9	2
+measure the power consumption	güç tüketimini ölçmek	9	2
+measure the signal strength	sinyal gücünü ölçmek	9	2
+measure the supply voltage	besleme gerilimini ölçmek	9	2
+measure the voltage drop	gerilim düşümünü ölçmek	9	2
+normally closed contact	normalde kapalı kontak	9	1
+normally open contact	normalde açık kontak	9	1
+phase imbalance	faz dengesizliği	9	1
+power factor correction	güç faktörü düzeltmesi	9	1
+protective earth conductor	koruma topraklama iletkeni	9	1
+pulse width modulation	darbe genişlik modülasyonu	9	1
+rated current	anma akımı	9	1
+rated operating voltage	anma çalışma gerilimi	9	1
+record the current draw	çekilen akımı kaydetmek	9	2
+record the earth resistance	topraklama direncini kaydetmek	9	2
+record the input voltage	giriş gerilimini kaydetmek	9	2
+record the insulation resistance	yalıtım direncini kaydetmek	9	2
+record the load current	yük akımını kaydetmek	9	2
+record the output voltage	çıkış gerilimini kaydetmek	9	2
+record the power consumption	güç tüketimini kaydetmek	9	2
+record the signal strength	sinyal gücünü kaydetmek	9	2
+record the supply voltage	besleme gerilimini kaydetmek	9	2
+replace a blown fuse	atmış sigortayı değiştirmek	9	2
+replace the control unit	kontrol ünitesini değiştirmek	9	2
+replace the power supply	güç kaynağını değiştirmek	9	2
+replace the proximity sensor	yaklaşım sensörünü değiştirmek	9	2
+replace the relay	röleyi değiştirmek	9	2
+replace the temperature sensor	sıcaklık sensörünü değiştirmek	9	2
+reset the circuit breaker	devre kesiciyi yeniden kurmak	9	2
+residual current circuit breaker	kaçak akım koruma şalteri	9	1
+residual current device	kaçak akım koruma cihazı	9	1
+restore power to the circuit	devreye yeniden enerji vermek	9	2
+sensor calibration	sensör kalibrasyonu	9	1
+set the output voltage	çıkış gerilimini ayarlamak	9	2
+signal strength	sinyal gücü	9	1
+surge protection device	aşırı gerilim koruma cihazı	9	1
+switching frequency	anahtarlama frekansı	9	1
+test the control unit	kontrol ünitesini test etmek	9	2
+test the power supply	güç kaynağını test etmek	9	2
+test the proximity sensor	yaklaşım sensörünü test etmek	9	2
+test the relay	röleyi test etmek	9	2
+test the temperature sensor	sıcaklık sensörünü test etmek	9	2
+trip the circuit breaker	devre kesiciyi açtırmak	9	2
+uninterruptible power supply	kesintisiz güç kaynağı	9	1
+variable frequency drive	değişken frekanslı sürücü	9	1
+allowable bearing capacity	izin verilen taşıma gücü	10	1
+approve the building layout	bina yerleşim planını onaylamak	10	2
+approve the construction schedule	inşaat iş programını onaylamak	10	2
+approve the cost breakdown	maliyet dökümünü onaylamak	10	2
+approve the floor plan	kat planını onaylamak	10	2
+approve the progress payment report	hakediş raporunu onaylamak	10	2
+approve the shop drawings	imalat çizimlerini onaylamak	10	2
+approve the site plan	vaziyet planını onaylamak	10	2
+approve the structural design	statik projeyi onaylamak	10	2
+as-built drawings	uygulama sonrası projeler	10	1
+bill of quantities	metraj cetveli	10	1
+building envelope	bina kabuğu	10	1
+building layout	bina yerleşim planı	10	1
+calculate the floor area	kat alanını hesaplamak	10	2
+carry out a site inspection	saha denetimi yapmak	10	2
+clear span	net açıklık	10	1
+concrete compressive strength	beton basınç dayanımı	10	1
+concrete cover	beton örtüsü	10	1
+construction schedule	inşaat iş programı	10	1
+cost breakdown	maliyet dökümü	10	1
+cure the concrete	betona kür uygulamak	10	2
+erect scaffolding	iskele kurmak	10	2
+expansion joint cover	dilatasyon derzi kapağı	10	1
+fire escape route	yangın kaçış yolu	10	1
+floor-to-ceiling height	net kat yüksekliği	10	1
+formwork system	kalıp sistemi	10	1
+foundation settlement	temel oturması	10	1
+lay the foundations	temelleri atmak	10	2
+load-bearing wall	taşıyıcı duvar	10	1
+obtain a building permit	yapı ruhsatı almak	10	2
+pour the foundation	temel betonunu dökmek	10	2
+practical completion date	işin fiilen tamamlandığı tarih	10	1
+prepare a building layout	bina yerleşim planı hazırlamak	10	2
+prepare a construction schedule	inşaat iş programı hazırlamak	10	2
+prepare a cost breakdown	maliyet dökümü hazırlamak	10	2
+prepare a floor plan	kat planı hazırlamak	10	2
+prepare a progress payment report	hakediş raporu hazırlamak	10	2
+prepare a site plan	vaziyet planı hazırlamak	10	2
+prepare a structural design	statik proje hazırlamak	10	2
+progress payment certificate	hakediş belgesi	10	1
+progress payment report	hakediş raporu	10	1
+raft foundation	radye temel	10	1
+reinforcement detailing	donatı detaylandırması	10	1
+reinforcing steel bar	çelik donatı çubuğu	10	1
+remove the formwork	kalıbı sökmek	10	2
+retaining wall drainage	istinat duvarı drenajı	10	1
+revise the building layout	bina yerleşim planını güncellemek	10	2
+revise the construction schedule	inşaat iş programını güncellemek	10	2
+revise the cost breakdown	maliyet dökümünü güncellemek	10	2
+revise the floor plan	kat planını güncellemek	10	2
+revise the progress payment report	hakediş raporunu güncellemek	10	2
+revise the site plan	vaziyet planını güncellemek	10	2
+revise the structural design	statik projeyi güncellemek	10	2
+shear wall	perde duvar	10	1
+shop drawings	imalat çizimleri	10	1
+site investigation report	zemin etüt raporu	10	1
+structural design	statik proje	10	1
+waterproofing membrane	su yalıtım membranı	10	1
+base load power plant	baz yük santrali	11	1
+battery energy storage system	batarya enerji depolama sistemi	11	1
+calculate the carbon footprint	karbon ayak izini hesaplamak	11	2
+calculate the electricity consumption	elektrik tüketimini hesaplamak	11	2
+calculate the emission rate	emisyon oranını hesaplamak	11	2
+calculate the energy consumption	enerji tüketimini hesaplamak	11	2
+calculate the fuel consumption	yakıt tüketimini hesaplamak	11	2
+calculate the water footprint	su ayak izini hesaplamak	11	2
+carbon border adjustment mechanism	sınırda karbon düzenleme mekanizması	11	1
+carbon offset project	karbon denkleştirme projesi	11	1
+conduct an energy audit	enerji etüdü yapmak	11	2
+connect to the grid	şebekeye bağlanmak	11	2
+curtail power generation	elektrik üretimini kısıtlamak	11	2
+demand-side management	talep tarafı yönetimi	11	1
+electricity consumption	elektrik tüketimi	11	1
+electricity distribution network	elektrik dağıtım şebekesi	11	1
+emission rate	emisyon oranı	11	1
+emissions trading system	emisyon ticaret sistemi	11	1
+environmental impact assessment report	çevresel etki değerlendirmesi raporu	11	1
+feed electricity into the grid	şebekeye elektrik vermek	11	2
+feed-in tariff	elektrik alım garantisi tarifesi	11	1
+fuel consumption	yakıt tüketimi	11	1
+greenhouse gas inventory	sera gazı envanteri	11	1
+grid connection agreement	şebeke bağlantı anlaşması	11	1
+grid connection point	şebeke bağlantı noktası	11	1
+hazardous waste disposal	tehlikeli atık bertarafı	11	1
+installed generation capacity	kurulu üretim gücü	11	1
+measure carbon emissions	karbon emisyonlarını ölçmek	11	2
+monitor air quality	hava kalitesini izlemek	11	2
+monitor the carbon footprint	karbon ayak izini izlemek	11	2
+monitor the electricity consumption	elektrik tüketimini izlemek	11	2
+monitor the emission rate	emisyon oranını izlemek	11	2
+monitor the energy consumption	enerji tüketimini izlemek	11	2
+monitor the fuel consumption	yakıt tüketimini izlemek	11	2
+monitor the water footprint	su ayak izini izlemek	11	2
+peak load demand	puant güç talebi	11	1
+power purchase agreement	elektrik alım anlaşması	11	1
+reduce peak demand	puant talebi azaltmak	11	2
+reduce the carbon footprint	karbon ayak izini azaltmak	11	2
+reduce the electricity consumption	elektrik tüketimini azaltmak	11	2
+reduce the emission rate	emisyon oranını azaltmak	11	2
+reduce the energy consumption	enerji tüketimini azaltmak	11	2
+reduce the fuel consumption	yakıt tüketimini azaltmak	11	2
+reduce the water footprint	su ayak izini azaltmak	11	2
+reduce water consumption	su tüketimini azaltmak	11	2
+renewable energy certificate	yenilenebilir enerji sertifikası	11	1
+rooftop solar installation	çatı tipi güneş enerjisi sistemi	11	1
+sort waste at source	atıkları kaynağında ayrıştırmak	11	2
+waste heat recovery	atık ısı geri kazanımı	11	1
+wastewater discharge permit	atık su deşarj izni	11	1
+water footprint	su ayak izi	11	1
+wind turbine blade	rüzgâr türbini kanadı	11	1
+adaptive cruise control	uyarlanabilir hız sabitleyici	12	1
+battery state of charge	batarya doluluk oranı	12	1
+battery state of health	batarya sağlık durumu	12	1
+blind spot warning	kör nokta uyarısı	12	1
+book a service appointment	servis randevusu almak	12	2
+brake caliper	fren kaliperi	12	1
+brake discs	fren diskleri	12	1
+brake fluid level	fren hidroliği seviyesi	12	1
+brake pad wear	fren balatası aşınması	12	1
+cabin air filter	polen filtresi	12	1
+charging cable connector	şarj kablosu konnektörü	12	1
+charging curve	şarj eğrisi	12	1
+charging port cover	şarj girişi kapağı	12	1
+check the oil level	yağ seviyesini kontrol etmek	12	2
+check the tire pressure	lastik basıncını kontrol etmek	12	2
+electric driving range	elektrikli sürüş menzili	12	1
+engine coolant temperature	motor soğutma suyu sıcaklığı	12	1
+estimate the remaining range	kalan menzili tahmin etmek	12	2
+fast charging station	hızlı şarj istasyonu	12	1
+inspect the brake caliper	fren kaliperini kontrol etmek	12	2
+inspect the brake discs	fren disklerini kontrol etmek	12	2
+inspect the cabin air filter	polen filtresini kontrol etmek	12	2
+inspect the charging cable	şarj kablosunu kontrol etmek	12	2
+inspect the fuel filter	yakıt filtresini kontrol etmek	12	2
+inspect the shock absorber	amortisörü kontrol etmek	12	2
+inspect the spark plugs	bujileri kontrol etmek	12	2
+inspect the timing belt	triger kayışını kontrol etmek	12	2
+inspect the water pump	devirdaim pompasını kontrol etmek	12	2
+inspect the wheel bearing	tekerlek rulmanını kontrol etmek	12	2
+lane departure warning	şeritten ayrılma uyarısı	12	1
+on-board charger	araç içi şarj cihazı	12	1
+plug in the charging cable	şarj kablosunu takmak	12	2
+precondition the battery	bataryayı önceden uygun sıcaklığa getirmek	12	2
+rear-view camera	geri görüş kamerası	12	1
+regenerative braking system	rejeneratif frenleme sistemi	12	1
+remove the brake caliper	fren kaliperini sökmek	12	2
+remove the brake discs	fren disklerini sökmek	12	2
+remove the cabin air filter	polen filtresini sökmek	12	2
+remove the fuel filter	yakıt filtresini sökmek	12	2
+remove the shock absorber	amortisörü sökmek	12	2
+remove the spark plugs	bujileri sökmek	12	2
+remove the timing belt	triger kayışını sökmek	12	2
+remove the water pump	devirdaim pompasını sökmek	12	2
+remove the wheel bearing	tekerlek rulmanını sökmek	12	2
+renew the vehicle registration	araç tescilini yenilemek	12	2
+replace the brake caliper	fren kaliperini değiştirmek	12	2
+replace the brake discs	fren disklerini değiştirmek	12	2
+replace the brake pads	fren balatalarını değiştirmek	12	2
+replace the cabin air filter	polen filtresini değiştirmek	12	2
+replace the fuel filter	yakıt filtresini değiştirmek	12	2
+replace the shock absorber	amortisörü değiştirmek	12	2
+replace the spark plugs	bujileri değiştirmek	12	2
+replace the timing belt	triger kayışını değiştirmek	12	2
+replace the water pump	devirdaim pompasını değiştirmek	12	2
+replace the wheel bearing	tekerlek rulmanını değiştirmek	12	2
+scheduled maintenance interval	periyodik bakım aralığı	12	1
+spark plugs	bujiler	12	1
+timing belt	triger kayışı	12	1
+tire pressure monitoring system	lastik basıncı izleme sistemi	12	1
+tire tread depth	lastik diş derinliği	12	1
+top up the coolant	soğutma sıvısını tamamlamak	12	2
+traction battery	çekiş bataryası	12	1
+usable battery capacity	kullanılabilir batarya kapasitesi	12	1
+vehicle identification number	araç şasi numarası	12	1
+wheel alignment	rot ayarı	12	1
+wheel balancing	balans ayarı	12	1
+wheel bearing	tekerlek rulmanı	12	1
+accrued interest income	tahakkuk etmiş faiz geliri	13	1
+adjusting journal entry	düzeltme yevmiye kaydı	13	1
+audit working papers	denetim çalışma kâğıtları	13	1
+bank reconciliation statement	banka mutabakat tablosu	13	1
+calculate depreciation	amortisman hesaplamak	13	2
+calculate the accrued interest	işlemiş faizi hesaplamak	13	2
+calculate the depreciation expense	amortisman giderini hesaplamak	13	2
+calculate the gross profit	brüt kârı hesaplamak	13	2
+calculate the net profit	net kârı hesaplamak	13	2
+calculate the outstanding balance	ödenmemiş bakiyeyi hesaplamak	13	2
+calculate the tax liability	vergi yükümlülüğünü hesaplamak	13	2
+calculate the taxable income	vergiye tabi geliri hesaplamak	13	2
+carrying amount	defter değeri	13	1
+claim a tax refund	vergi iadesi talep etmek	13	2
+close the books	hesapları kapatmak	13	2
+current tax expense	dönem vergisi gideri	13	1
+deferred tax asset	ertelenmiş vergi varlığı	13	1
+deferred tax liability	ertelenmiş vergi yükümlülüğü	13	1
+depreciation expense	amortisman gideri	13	1
+fair value measurement	gerçeğe uygun değer ölçümü	13	1
+file a tax return	vergi beyannamesi vermek	13	2
+financial report	finansal rapor	13	1
+impairment loss	değer düşüklüğü zararı	13	1
+independent auditor's report	bağımsız denetçi raporu	13	1
+issue a credit note	alacak dekontu düzenlemek	13	2
+material misstatement	önemli yanlışlık	13	1
+month-end closing	ay sonu kapanışı	13	1
+monthly expense report	aylık gider raporu	13	1
+obtain sufficient audit evidence	yeterli denetim kanıtı elde etmek	13	2
+outstanding receivables	tahsil edilmemiş alacaklar	13	1
+payroll report	bordro raporu	13	1
+post a journal entry	yevmiye kaydı yapmak	13	2
+prepare a balance sheet	bilanço hazırlamak	13	2
+prepare a cash flow statement	nakit akış tablosu hazırlamak	13	2
+prepare a financial report	finansal rapor hazırlamak	13	2
+prepare a monthly expense report	aylık gider raporu hazırlamak	13	2
+prepare a payroll report	bordro raporu hazırlamak	13	2
+prepare a tax return	vergi beyannamesi hazırlamak	13	2
+provision for doubtful debts	şüpheli alacak karşılığı	13	1
+qualified audit opinion	sınırlı olumlu denetim görüşü	13	1
+recognise revenue	hasılatı finansal tablolara yansıtmak	13	2
+reconcile the accounts	hesap mutabakatı yapmak	13	2
+record the accrued interest	işlemiş faizi kaydetmek	13	2
+record the depreciation expense	amortisman giderini kaydetmek	13	2
+record the gross profit	brüt kârı kaydetmek	13	2
+record the net profit	net kârı kaydetmek	13	2
+record the outstanding balance	ödenmemiş bakiyeyi kaydetmek	13	2
+record the tax liability	vergi yükümlülüğünü kaydetmek	13	2
+record the taxable income	vergiye tabi geliri kaydetmek	13	2
+recoverable amount	geri kazanılabilir tutar	13	1
+related party transactions	ilişkili taraf işlemleri	13	1
+review the balance sheet	bilançoyu incelemek	13	2
+review the cash flow statement	nakit akış tablosunu incelemek	13	2
+review the financial report	finansal raporu incelemek	13	2
+review the monthly expense report	aylık gider raporunu incelemek	13	2
+review the payroll report	bordro raporunu incelemek	13	2
+review the tax return	vergi beyannamesini incelemek	13	2
+set aside a provision	karşılık ayırmak	13	2
+statement of changes in equity	özkaynak değişim tablosu	13	1
+statement of financial position	finansal durum tablosu	13	1
+submit the balance sheet	bilançoyu sunmak	13	2
+submit the cash flow statement	nakit akış tablosunu sunmak	13	2
+submit the financial report	finansal raporu sunmak	13	2
+submit the monthly expense report	aylık gider raporunu sunmak	13	2
+submit the payroll report	bordro raporunu sunmak	13	2
+submit the tax return	vergi beyannamesini sunmak	13	2
+tax identification number	vergi kimlik numarası	13	1
+taxable income	vergiye tabi gelir	13	1
+taxable temporary difference	vergilendirilebilir geçici fark	13	1
+unearned revenue	ertelenmiş gelir	13	1
+value added tax return	katma değer vergisi beyannamesi	13	1
+verify the accrued interest	işlemiş faizi doğrulamak	13	2
+verify the depreciation expense	amortisman giderini doğrulamak	13	2
+verify the gross profit	brüt kârı doğrulamak	13	2
+verify the net profit	net kârı doğrulamak	13	2
+verify the outstanding balance	ödenmemiş bakiyeyi doğrulamak	13	2
+verify the tax liability	vergi yükümlülüğünü doğrulamak	13	2
+verify the taxable income	vergiye tabi geliri doğrulamak	13	2
+withholding tax rate	vergi kesintisi oranı	13	1
+write off a bad debt	tahsil edilemeyen alacağı kayıtlardan silmek	13	2
+abandon the shopping cart	alışveriş sepetini terk etmek	14	2
+add to the shopping cart	alışveriş sepetine eklemek	14	2
+after-sales support	satış sonrası destek	14	1
+apply a bulk discount	toplu alım indirimi uygulamak	14	2
+apply a loyalty discount	sadakat indirimi uygulamak	14	2
+apply a promotional discount	kampanya indirimi uygulamak	14	2
+apply a seasonal discount	mevsim indirimi uygulamak	14	2
+apply a special discount	özel indirim uygulamak	14	2
+average order value	ortalama sipariş tutarı	14	1
+bulk discount	toplu alım indirimi	14	1
+cart abandonment rate	sepeti terk etme oranı	14	1
+close a sale	satışı sonuçlandırmak	14	2
+complete the purchase	satın alma işlemini tamamlamak	14	2
+convert a lead into a customer	potansiyel müşteriyi kazanmak	14	2
+cost per acquisition	edinme başına maliyet	14	1
+evaluate the customer loyalty program	müşteri sadakat programını değerlendirmek	14	2
+evaluate the marketing campaign	pazarlama kampanyasını değerlendirmek	14	2
+evaluate the referral program	referans programını değerlendirmek	14	2
+evaluate the sales campaign	satış kampanyasını değerlendirmek	14	2
+evaluate the social media campaign	sosyal medya kampanyasını değerlendirmek	14	2
+follow up with a prospect	potansiyel müşteriyle yeniden iletişime geçmek	14	2
+free shipping threshold	ücretsiz kargo alt sınırı	14	1
+guest checkout	üye olmadan alışverişi tamamlama	14	1
+issue a partial refund	kısmi para iadesi yapmak	14	2
+launch a customer loyalty program	müşteri sadakat programı başlatmak	14	2
+launch a marketing campaign	pazarlama kampanyası başlatmak	14	2
+launch a promotional campaign	tanıtım kampanyası başlatmak	14	2
+launch a referral program	referans programı başlatmak	14	2
+launch a sales campaign	satış kampanyası başlatmak	14	2
+launch a social media campaign	sosyal medya kampanyası başlatmak	14	2
+lead conversion rate	potansiyel müşteri dönüşüm oranı	14	1
+limited-time offer	sınırlı süreli teklif	14	1
+loyalty discount	sadakat indirimi	14	1
+manage the customer loyalty program	müşteri sadakat programını yönetmek	14	2
+manage the marketing campaign	pazarlama kampanyasını yönetmek	14	2
+manage the referral program	referans programını yönetmek	14	2
+manage the sales campaign	satış kampanyasını yönetmek	14	2
+manage the social media campaign	sosyal medya kampanyasını yönetmek	14	2
+offer a bulk discount	toplu alım indirimi sunmak	14	2
+offer a loyalty discount	sadakat indirimi sunmak	14	2
+offer a promotional discount	kampanya indirimi sunmak	14	2
+offer a seasonal discount	mevsim indirimi sunmak	14	2
+offer a special discount	özel indirim sunmak	14	2
+offer a volume discount	miktar indirimi sunmak	14	2
+order confirmation email	sipariş onay e-postası	14	1
+out-of-stock item	stokta olmayan ürün	14	1
+proceed to checkout	ödeme adımına geçmek	14	2
+process a return	iade işlemini gerçekleştirmek	14	2
+promotional discount	kampanya indirimi	14	1
+redeem a discount code	indirim kodunu kullanmak	14	2
+referral program	referans programı	14	1
+remove the bulk discount	toplu alım indirimini kaldırmak	14	2
+remove the loyalty discount	sadakat indirimini kaldırmak	14	2
+remove the promotional discount	kampanya indirimini kaldırmak	14	2
+remove the seasonal discount	mevsim indirimini kaldırmak	14	2
+remove the special discount	özel indirimi kaldırmak	14	2
+repeat purchase rate	tekrar satın alma oranı	14	1
+return on ad spend	reklam harcaması getirisi	14	1
+return shipping label	iade kargo etiketi	14	1
+sales campaign	satış kampanyası	14	1
+sales funnel	satış hunisi	14	1
+seasonal discount	mevsim indirimi	14	1
+social media campaign	sosyal medya kampanyası	14	1
+special discount	özel indirim	14	1
+annual performance review	yıllık performans değerlendirmesi	15	1
+applicant tracking system	aday takip sistemi	15	1
+apply for a vacancy	açık pozisyona başvurmak	15	2
+approve the leave request	izin talebini onaylamak	15	2
+approve the remote work request	uzaktan çalışma talebini onaylamak	15	2
+approve the request for a pay rise	maaş artışı talebini onaylamak	15	2
+approve the training request	eğitim talebini onaylamak	15	2
+approve the transfer request	nakil talebini onaylamak	15	2
+arrange a job interview	iş görüşmesi ayarlamak	15	2
+candidate screening	aday ön elemesi	15	1
+carry over unused leave	kullanılmayan izni sonraki döneme devretmek	15	2
+check a candidate's references	adayın referanslarını kontrol etmek	15	2
+compensation package	ücret ve yan haklar paketi	15	1
+competency-based interview	yetkinlik bazlı mülakat	15	1
+conditional job offer	koşullu iş teklifi	15	1
+conduct a job interview	iş görüşmesi yapmak	15	2
+conduct a panel interview	panel mülakatı yapmak	15	2
+conduct a performance review	performans değerlendirmesi yapmak	15	2
+conduct a phone interview	telefon mülakatı yapmak	15	2
+employee referral bonus	çalışan referans primi	15	1
+employee retention rate	çalışanı elde tutma oranı	15	1
+exit interview	işten ayrılma görüşmesi	15	1
+extend a job offer	iş teklifinde bulunmak	15	2
+hand in a resignation letter	istifa mektubunu vermek	15	2
+job requisition	personel talebi	15	1
+negotiate a starting salary	başlangıç maaşı için pazarlık yapmak	15	2
+paid annual leave	ücretli yıllık izin	15	1
+panel interview	panel mülakatı	15	1
+pass the probationary period	deneme süresini başarıyla tamamlamak	15	2
+phone interview	telefon mülakatı	15	1
+reference check	referans kontrolü	15	1
+reject the leave request	izin talebini reddetmek	15	2
+reject the remote work request	uzaktan çalışma talebini reddetmek	15	2
+reject the request for a pay rise	maaş artışı talebini reddetmek	15	2
+reject the training request	eğitim talebini reddetmek	15	2
+reject the transfer request	nakil talebini reddetmek	15	2
+remote work request	uzaktan çalışma talebi	15	1
+request for a pay rise	maaş artışı talebi	15	1
+reschedule the job interview	iş görüşmesini yeniden planlamak	15	2
+reschedule the panel interview	panel mülakatını yeniden planlamak	15	2
+reschedule the performance review	performans değerlendirmesini yeniden planlamak	15	2
+reschedule the phone interview	telefon mülakatını yeniden planlamak	15	2
+salary expectations	maaş beklentisi	15	1
+schedule a job interview	iş görüşmesi planlamak	15	2
+schedule a panel interview	panel mülakatı planlamak	15	2
+schedule a performance review	performans değerlendirmesi planlamak	15	2
+schedule a phone interview	telefon mülakatı planlamak	15	2
+screen job applications	iş başvurularını ön elemeden geçirmek	15	2
+shortlist the candidates	adaylar arasından ön seçim yapmak	15	2
+staff turnover rate	personel devir oranı	15	1
+structured interview	yapılandırılmış mülakat	15	1
+submit a leave request	izin talebi sunmak	15	2
+submit a remote work request	uzaktan çalışma talebi sunmak	15	2
+submit a request for a pay rise	maaş artışı talebi sunmak	15	2
+submit a training request	eğitim talebi sunmak	15	2
+submit a transfer request	nakil talebi sunmak	15	2
+succession planning	yedekleme planlaması	15	1
+training needs assessment	eğitim ihtiyaç analizi	15	1
+training request	eğitim talebi	15	1
+unpaid leave request	ücretsiz izin talebi	15	1
+withdraw the leave request	izin talebini geri çekmek	15	2
+withdraw the remote work request	uzaktan çalışma talebini geri çekmek	15	2
+withdraw the request for a pay rise	maaş artışı talebini geri çekmek	15	2
+withdraw the training request	eğitim talebini geri çekmek	15	2
+withdraw the transfer request	nakil talebini geri çekmek	15	2
+work a notice period	ihbar süresi boyunca çalışmak	15	2
+acceptable quality limit	kabul edilebilir kalite sınırı	16	1
+acceptance sampling plan	kabul örneklemesi planı	16	1
+approve a supplier	tedarikçiyi onaylamak	16	2
+approve the bid evaluation report	teklif değerlendirme raporunu onaylamak	16	2
+approve the corrective action plan	düzeltici faaliyet planını onaylamak	16	2
+approve the price quotation	fiyat teklifini onaylamak	16	2
+approve the purchase order	satın alma siparişini onaylamak	16	2
+approve the purchase requisition	satın alma talebini onaylamak	16	2
+approve the quality control plan	kalite kontrol planını onaylamak	16	2
+approve the supplier agreement	tedarikçi sözleşmesini onaylamak	16	2
+approved supplier list	onaylı tedarikçi listesi	16	1
+bid evaluation report	teklif değerlendirme raporu	16	1
+bid submission deadline	teklif verme süresinin sonu	16	1
+blanket purchase order	çerçeve satın alma siparişi	16	1
+certificate of conformity	uygunluk belgesi	16	1
+close a nonconformity	uygunsuzluğu kapatmak	16	2
+compare supplier quotations	tedarikçi tekliflerini karşılaştırmak	16	2
+competitive bidding	rekabetçi teklif usulü	16	1
+complete the factory inspection	fabrika denetimini tamamlamak	16	2
+complete the product inspection	ürün muayenesini tamamlamak	16	2
+complete the quality audit	kalite denetimini tamamlamak	16	2
+complete the site audit	saha denetimini tamamlamak	16	2
+complete the supplier audit	tedarikçi denetimini tamamlamak	16	2
+comply with the specifications	şartnamelere uymak	16	2
+conduct a factory inspection	fabrika denetimi gerçekleştirmek	16	2
+conduct a product inspection	ürün muayenesi gerçekleştirmek	16	2
+conduct a quality audit	kalite denetimi gerçekleştirmek	16	2
+conduct a site audit	saha denetimi gerçekleştirmek	16	2
+conduct a supplier audit	tedarikçi denetimi yapmak	16	2
+corrective action plan	düzeltici faaliyet planı	16	1
+defect rate	kusur oranı	16	1
+document the inspection results	muayene sonuçlarını belgelemek	16	2
+factory inspection	fabrika denetimi	16	1
+first article inspection	ilk ürün muayenesi	16	1
+framework agreement	çerçeve anlaşma	16	1
+identify the root cause	kök nedeni belirlemek	16	2
+incoming goods inspection	girdi kontrolü	16	1
+initiate corrective action	düzeltici faaliyet başlatmak	16	2
+inspect incoming goods	gelen ürünleri kontrol etmek	16	2
+invitation to tender	ihaleye davet	16	1
+material requisition	malzeme talebi	16	1
+meet the acceptance criteria	kabul ölçütlerini karşılamak	16	2
+negotiate a better price	daha uygun bir fiyat için pazarlık etmek	16	2
+nonconformity report	uygunsuzluk raporu	16	1
+obtain competing bids	alternatif teklifler almak	16	2
+place an order with a supplier	tedarikçiye sipariş vermek	16	2
+preferred supplier	tercih edilen tedarikçi	16	1
+prepare a bid evaluation report	teklif değerlendirme raporu hazırlamak	16	2
+prepare a corrective action plan	düzeltici faaliyet planı hazırlamak	16	2
+prepare a price quotation	fiyat teklifi hazırlamak	16	2
+prepare a purchase order	satın alma siparişi hazırlamak	16	2
+prepare a purchase requisition	satın alma talebi hazırlamak	16	2
+prepare a quality control plan	kalite kontrol planı hazırlamak	16	2
+prepare a supplier agreement	tedarikçi sözleşmesi hazırlamak	16	2
+process capability index	süreç yeterlilik indeksi	16	1
+procurement lead time	tedarik süresi	16	1
+procurement specification	satın alma şartnamesi	16	1
+product inspection	ürün muayenesi	16	1
+purchase requisition form	satın alma talep formu	16	1
+quality assurance plan	kalite güvence planı	16	1
+quality control checklist	kalite kontrol listesi	16	1
+quality control plan	kalite kontrol planı	16	1
+raise a purchase order	satın alma siparişi oluşturmak	16	2
+reject a defective batch	kusurlu partiyi reddetmek	16	2
+reject nonconforming products	uygun olmayan ürünleri reddetmek	16	2
+report a nonconformity	uygunsuzluk bildirmek	16	2
+request a price quotation	fiyat teklifi istemek	16	2
+request a sample	numune istemek	16	2
+review the bid evaluation report	teklif değerlendirme raporunu incelemek	16	2
+review the corrective action plan	düzeltici faaliyet planını incelemek	16	2
+review the price quotation	fiyat teklifini incelemek	16	2
+review the purchase order	satın alma siparişini incelemek	16	2
+review the purchase requisition	satın alma talebini incelemek	16	2
+review the quality control plan	kalite kontrol planını incelemek	16	2
+review the supplier agreement	tedarikçi sözleşmesini incelemek	16	2
+sampling inspection	numune yoluyla muayene	16	1
+schedule a factory inspection	fabrika denetimi planlamak	16	2
+schedule a product inspection	ürün muayenesi planlamak	16	2
+schedule a quality audit	kalite denetimi planlamak	16	2
+schedule a site audit	saha denetimi planlamak	16	2
+schedule a supplier audit	tedarikçi denetimi planlamak	16	2
+send a bid evaluation report	teklif değerlendirme raporu göndermek	16	2
+send a corrective action plan	düzeltici faaliyet planı göndermek	16	2
+send a price quotation	fiyat teklifi göndermek	16	2
+send a purchase order	satın alma siparişi göndermek	16	2
+send a purchase requisition	satın alma talebi göndermek	16	2
+send a quality control plan	kalite kontrol planı göndermek	16	2
+send a supplier agreement	tedarikçi sözleşmesi göndermek	16	2
+site audit	saha denetimi	16	1
+supplier agreement	tedarikçi sözleşmesi	16	1
+supplier audit	tedarikçi denetimi	16	1
+supplier evaluation criteria	tedarikçi değerlendirme ölçütleri	16	1
+supplier lead time	tedarikçi teslim süresi	16	1
+supplier performance review	tedarikçi performans değerlendirmesi	16	1
+supplier qualification	tedarikçi yeterliliği	16	1
+tender documents	ihale belgeleri	16	1
+verify the effectiveness of corrective actions	düzeltici faaliyetlerin etkinliğini doğrulamak	16	2
+adjoining rooms	yan yana odalar	17	1
+airport shuttle service	havalimanı servis hizmeti	17	1
+all-inclusive package	her şey dâhil paket	17	1
+arrange an airport transfer	havalimanı transferi ayarlamak	17	2
+book a double room	çift kişilik oda rezervasyonu yapmak	17	2
+book a family room	aile odası rezervasyonu yapmak	17	2
+book a guided tour	rehberli tur rezervasyonu yapmak	17	2
+book a hotel room	otel odası rezervasyonu yapmak	17	2
+book a rental car	kiralık araç rezervasyonu yapmak	17	2
+book a return flight	dönüş uçuşu rezervasyonu yapmak	17	2
+book a single room	tek kişilik oda rezervasyonu yapmak	17	2
+booking confirmation number	rezervasyon onay numarası	17	1
+cancel without penalty	ceza ödemeden iptal etmek	17	2
+change the booking dates	rezervasyon tarihlerini değiştirmek	17	2
+complimentary breakfast	ücretsiz kahvaltı	17	1
+connecting rooms	ara kapılı odalar	17	1
+Could I have a room on a higher floor	Üst katlardan birinde oda alabilir miyim	17	7
+Could I have an itemised bill	Ayrıntılı hesap alabilir miyim	17	7
+Could I leave my luggage here	Bagajımı burada bırakabilir miyim	17	7
+Could you call a taxi for me	Benim için taksi çağırabilir misiniz	17	7
+Do you have any rooms available for tonight	Bu gece için boş odanız var mı	17	7
+early check-in fee	erken giriş ücreti	17	1
+extend my stay	konaklama süremi uzatmak	17	2
+family room	aile odası	17	1
+free cancellation period	ücretsiz iptal süresi	17	1
+guided tour	rehberli tur	17	1
+half-board accommodation	yarım pansiyon konaklama	17	1
+hotel room	otel odası	17	1
+Is breakfast included in the room rate	Oda fiyatına kahvaltı dâhil mi	17	7
+late check-out fee	geç çıkış ücreti	17	1
+no-show fee	rezervasyona gelmeme ücreti	17	1
+non-refundable reservation	iade yapılamayan rezervasyon	17	1
+rental car	kiralık araç	17	1
+request a room change	oda değişikliği talep etmek	17	2
+return flight	dönüş uçuşu	17	1
+room upgrade	oda kategorisinin yükseltilmesi	17	1
+sea-view room	deniz manzaralı oda	17	1
+tourist information office	turizm danışma bürosu	17	1
+Would it be possible to check in early	Erken giriş yapmam mümkün mü	17	7
+additional coverage	ek teminat	18	1
+aggregate limit of liability	toplam sorumluluk limiti	18	1
+annual premium	yıllık prim	18	1
+appoint a loss adjuster	sigorta eksperi atamak	18	2
+assess the damage	hasarı değerlendirmek	18	2
+be covered by insurance	sigorta kapsamında olmak	18	2
+business interruption insurance	iş durması sigortası	18	1
+cancel an insurance policy	sigorta poliçesini iptal etmek	18	2
+cancel the health insurance policy	sağlık sigortası poliçesini iptal etmek	18	2
+cancel the home insurance policy	konut sigortası poliçesini iptal etmek	18	2
+cancel the liability insurance policy	sorumluluk sigortası poliçesini iptal etmek	18	2
+cancel the life insurance policy	hayat sigortası poliçesini iptal etmek	18	2
+cancel the motor insurance policy	araç sigortası poliçesini iptal etmek	18	2
+cancel the travel insurance policy	seyahat sigortası poliçesini iptal etmek	18	2
+claim reference number	hasar dosya numarası	18	1
+claims history	hasar geçmişi	18	1
+comprehensive motor insurance	kasko sigortası	18	1
+compulsory motor insurance	zorunlu trafik sigortası	18	1
+date of loss	hasar tarihi	18	1
+employer's liability insurance	işveren sorumluluk sigortası	18	1
+fall outside the scope of coverage	teminat kapsamı dışında kalmak	18	2
+file an insurance claim	sigorta tazminatı talebinde bulunmak	18	2
+increase the coverage limit	teminat limitini artırmak	18	2
+insurance claim form	sigorta tazminatı talep formu	18	1
+insurance policy number	sigorta poliçesi numarası	18	1
+insurance premium rate	sigorta prim oranı	18	1
+limit per occurrence	olay başına teminat limiti	18	1
+loss adjuster	sigorta eksperi	18	1
+loss assessment report	hasar tespit raporu	18	1
+loss of income coverage	gelir kaybı teminatı	18	1
+marine cargo insurance	emtia nakliyat sigortası	18	1
+no-claims discount	hasarsızlık indirimi	18	1
+notify the insurer	sigortacıya bildirimde bulunmak	18	2
+pay the deductible	muafiyet tutarını ödemek	18	2
+pay the insurance premium	sigorta primini ödemek	18	2
+policy endorsement	poliçe zeyilnamesi	18	1
+policy exclusion	teminat dışı hâl	18	1
+policy expiry date	poliçe bitiş tarihi	18	1
+policy inception date	poliçe başlangıç tarihi	18	1
+policy renewal date	poliçe yenileme tarihi	18	1
+policy wording	poliçe metni	18	1
+product liability insurance	ürün sorumluluk sigortası	18	1
+professional indemnity insurance	mesleki sorumluluk sigortası	18	1
+reject an insurance claim	sigorta tazminatı talebini reddetmek	18	2
+renew an insurance policy	sigorta poliçesini yenilemek	18	2
+renew the health insurance policy	sağlık sigortası poliçesini yenilemek	18	2
+renew the home insurance policy	konut sigortası poliçesini yenilemek	18	2
+renew the liability insurance policy	sorumluluk sigortası poliçesini yenilemek	18	2
+renew the life insurance policy	hayat sigortası poliçesini yenilemek	18	2
+renew the motor insurance policy	araç sigortası poliçesini yenilemek	18	2
+renew the travel insurance policy	seyahat sigortası poliçesini yenilemek	18	2
+replacement cost value	yenileme maliyeti değeri	18	1
+report a loss	hasar ihbarında bulunmak	18	2
+risk exposure	maruz kalınan risk	18	1
+risk mitigation measures	risk azaltma önlemleri	18	1
+risk register	risk kayıt çizelgesi	18	1
+scope of coverage	teminat kapsamı	18	1
+settle an insurance claim	sigorta tazminatı talebini sonuçlandırmak	18	2
+sum insured	sigorta bedeli	18	1
+take out a health insurance policy	sağlık sigortası poliçesi yaptırmak	18	2
+take out a home insurance policy	konut sigortası poliçesi yaptırmak	18	2
+take out a liability insurance policy	sorumluluk sigortası poliçesi yaptırmak	18	2
+take out a life insurance policy	hayat sigortası poliçesi yaptırmak	18	2
+take out a motor insurance policy	araç sigortası poliçesi yaptırmak	18	2
+take out a travel insurance policy	seyahat sigortası poliçesi yaptırmak	18	2
+take out an insurance policy	sigorta poliçesi yaptırmak	18	2
+third-party liability insurance	üçüncü şahıs mali sorumluluk sigortası	18	1
+travel health insurance	seyahat sağlık sigortası	18	1
+anchor chain	demir zinciri	19	1
+anchorage area	demirleme sahası	19	1
+approve the cargo securing plan	yük bağlama planını onaylamak	19	2
+approve the discharge plan	tahliye planını onaylamak	19	2
+approve the loading plan	yükleme planını onaylamak	19	2
+approve the passage plan	seyir planını onaylamak	19	2
+approve the stowage plan	istif planını onaylamak	19	2
+arrange pilotage	kılavuzluk hizmeti ayarlamak	19	2
+ballast water management	balast suyu yönetimi	19	1
+berth allocation	rıhtım tahsisi	19	1
+berth availability	rıhtım müsaitliği	19	1
+berthing fee	yanaşma ücreti	19	1
+berthing instructions	yanaşma talimatları	19	1
+berthing window	yanaşma zaman aralığı	19	1
+bollard pull	çeki kuvveti	19	1
+bunker delivery note	yakıt teslim belgesi	19	1
+cargo hold cover	ambar kapağı	19	1
+cargo securing manual	yük bağlama el kitabı	19	1
+cargo securing plan	yük bağlama planı	19	1
+cargo stowage plan	yük istif planı	19	1
+cast off the mooring lines	bağlama halatlarını fora etmek	19	2
+check the cargo securing plan	yük bağlama planını kontrol etmek	19	2
+check the discharge plan	tahliye planını kontrol etmek	19	2
+check the loading plan	yükleme planını kontrol etmek	19	2
+check the passage plan	seyir planını kontrol etmek	19	2
+check the stowage plan	istif planını kontrol etmek	19	2
+clean bill of lading	temiz konşimento	19	1
+clear the vessel for departure	gemiye kalkış izni vermek	19	2
+come alongside the quay	rıhtıma aborda olmak	19	2
+container freight station	konteyner yük istasyonu	19	1
+container lashing	konteyner bağlama	19	1
+dangerous goods manifest	tehlikeli yük manifestosu	19	1
+deadweight tonnage	detveyt tonajı	19	1
+demurrage charges	sürastarya ücretleri	19	1
+discharge plan	tahliye planı	19	1
+discharge the cargo	yükü boşaltmak	19	2
+empty container depot	boş konteyner deposu	19	1
+inspect the anchor chain	demir zincirini kontrol etmek	19	2
+inspect the cargo holds	gemi ambarlarını denetlemek	19	2
+inspect the mooring lines	bağlama halatlarını kontrol etmek	19	2
+inspect the towing line	çekme halatını kontrol etmek	19	2
+issue a bill of lading	konşimento düzenlemek	19	2
+lash the containers	konteynerleri bağlayarak sabitlemek	19	2
+laytime calculation	starya hesabı	19	1
+load cargo onto a vessel	gemiye yük yüklemek	19	2
+loading plan	yükleme planı	19	1
+maximum permissible draught	izin verilen azami su çekimi	19	1
+mooring buoy	bağlama şamandırası	19	1
+mooring line	bağlama halatı	19	1
+original bill of lading	orijinal konşimento	19	1
+passage plan	seyir planı	19	1
+pilot boarding area	kılavuz kaptan alma bölgesi	19	1
+pilot ladder	kılavuz çarmıhı	19	1
+pilotage services	kılavuzluk hizmetleri	19	1
+port dues	liman harçları	19	1
+port of destination	varış limanı	19	1
+port of loading	yükleme limanı	19	1
+port of registry	tescil limanı	19	1
+port state control	liman devleti denetimi	19	1
+prepare the cargo securing plan	yük bağlama planını hazırlamak	19	2
+prepare the discharge plan	tahliye planını hazırlamak	19	2
+prepare the loading plan	yükleme planını hazırlamak	19	2
+prepare the passage plan	seyir planını hazırlamak	19	2
+prepare the stowage plan	istif planını hazırlamak	19	2
+quay crane	rıhtım vinci	19	1
+quay length	rıhtım uzunluğu	19	1
+reefer container	soğutuculu konteyner	19	1
+release the anchor chain	demir zincirini serbest bırakmak	19	2
+release the mooring lines	bağlama halatlarını serbest bırakmak	19	2
+release the towing line	çekme halatını serbest bırakmak	19	2
+sea waybill	deniz taşıma senedi	19	1
+secure the anchor chain	demir zincirini sabitlemek	19	2
+secure the cargo	yükü sabitlemek	19	2
+secure the mooring lines	bağlama halatlarını sabitlemek	19	2
+secure the towing line	çekme halatını sabitlemek	19	2
+stowage plan	istif planı	19	1
+submit the cargo manifest	yük manifestosunu sunmak	19	2
+time charter agreement	zaman çarteri sözleşmesi	19	1
+towing line	çekme halatı	19	1
+tug assistance	römorkör yardımı	19	1
+under-keel clearance	omurga altı açıklığı	19	1
+verified gross mass	doğrulanmış brüt ağırlık	19	1
+vessel traffic services	gemi trafik hizmetleri	19	1
+vessel turnaround time	geminin limanda kalış süresi	19	1
+abort the takeoff	kalkıştan vazgeçmek	20	2
+air traffic control clearance	hava trafik kontrol müsaadesi	20	1
+aircraft maintenance manual	uçağın bakım el kitabı	20	1
+aircraft position	uçağın konumu	20	1
+aircraft stand	uçak park yeri	20	1
+aircraft turnaround time	uçağın yerde kalış süresi	20	1
+airworthiness certificate	uçuşa elverişlilik sertifikası	20	1
+alternate aerodrome	yedek meydan	20	1
+approach clearance	yaklaşma müsaadesi	20	1
+apron management service	apron yönetim hizmeti	20	1
+baggage claim area	bagaj teslim alanı	20	1
+baggage handling system	bagaj taşıma sistemi	20	1
+board the aircraft	uçağa binmek	20	2
+centre of gravity limits	ağırlık merkezi sınırları	20	1
+check in online	çevrim içi uçuş kaydı yaptırmak	20	2
+check the aircraft position	uçağın konumunu kontrol etmek	20	2
+check the estimated arrival time	tahmini varış saatini kontrol etmek	20	2
+check the flight number	uçuş numarasını kontrol etmek	20	2
+check the fuel level	yakıt seviyesini kontrol etmek	20	2
+check the runway condition	pist durumunu kontrol etmek	20	2
+checked baggage allowance	kayıtlı bagaj hakkı	20	1
+confirm the aircraft position	uçağın konumunu teyit etmek	20	2
+confirm the estimated arrival time	tahmini varış saatini teyit etmek	20	2
+confirm the flight number	uçuş numarasını teyit etmek	20	2
+confirm the fuel level	yakıt seviyesini teyit etmek	20	2
+confirm the runway condition	pist durumunu teyit etmek	20	2
+controlled airspace	kontrollü hava sahası	20	1
+crosswind component	yan rüzgâr bileşeni	20	1
+denied boarding	uçağa kabul edilmeme	20	1
+departure clearance	kalkış öncesi uçuş müsaadesi	20	1
+departure gate change	biniş kapısı değişikliği	20	1
+divert to an alternate airport	yedek havalimanına yönelmek	20	2
+estimated arrival time	tahmini varış saati	20	1
+excess baggage fee	fazla bagaj ücreti	20	1
+execute a missed approach	pas geçme usulünü uygulamak	20	2
+file a flight plan	uçuş planı sunmak	20	2
+final approach fix	son yaklaşma fiksi	20	1
+flight data recorder	uçuş veri kayıt cihazı	20	1
+flight delay notification	uçuş gecikme bildirimi	20	1
+fuel level	yakıt seviyesi	20	1
+ground handling services	yer hizmetleri	20	1
+ground power unit	yer güç ünitesi	20	1
+ground support equipment	yer destek ekipmanı	20	1
+instrument approach procedure	aletli yaklaşma usulü	20	1
+landing clearance	iniş izni	20	1
+low visibility procedures	düşük görüş usulleri	20	1
+maximum takeoff weight	azami kalkış ağırlığı	20	1
+minimum equipment list	asgari teçhizat listesi	20	1
+missed approach procedure	pas geçme usulü	20	1
+passenger boarding bridge	yolcu biniş köprüsü	20	1
+pushback clearance	geri itme izni	20	1
+pushback tug	uçak geri itme aracı	20	1
+rebook a flight	uçuş için yeniden rezervasyon yapmak	20	2
+receive approach clearance	yaklaşma müsaadesi almak	20	2
+receive landing clearance	iniş izni almak	20	2
+receive pushback clearance	geri itme izni almak	20	2
+receive takeoff clearance	kalkış izni almak	20	2
+receive taxi clearance	taksi izni almak	20	2
+report missing baggage	kayıp bagaj bildirimi yapmak	20	2
+report the aircraft position	uçağın konumunu bildirmek	20	2
+report the estimated arrival time	tahmini varış saatini bildirmek	20	2
+report the flight number	uçuş numarasını bildirmek	20	2
+report the fuel level	yakıt seviyesini bildirmek	20	2
+report the runway condition	pist durumunu bildirmek	20	2
+request approach clearance	yaklaşma müsaadesi istemek	20	2
+request landing clearance	iniş izni istemek	20	2
+request pushback clearance	geri itme izni istemek	20	2
+request takeoff clearance	kalkış izni istemek	20	2
+request taxi clearance	taksi izni istemek	20	2
+runway condition	pist durumu	20	1
+runway edge lights	pist kenar ışıkları	20	1
+runway excursion	pistten çıkma	20	1
+runway holding position	pist bekleme pozisyonu	20	1
+runway incursion	pist ihlali	20	1
+runway overrun	pist sonunu aşma	20	1
+runway safety area	pist emniyet sahası	20	1
+runway surface condition	pist yüzey durumu	20	1
+runway threshold	pist eşiği	20	1
+runway visual range	pist görüş mesafesi	20	1
+takeoff clearance	kalkış izni	20	1
+taxi clearance	taksi izni	20	1
+taxi to the runway	piste taksi yapmak	20	2
+taxiway centerline	taksi yolu merkez hattı	20	1
+vacate the runway	pisti terk etmek	20	2
+wake turbulence	kuyruk türbülansı	20	1
+allergen labelling	alerjen etiketlemesi	21	1
+batch traceability	parti izlenebilirliği	21	1
+best-before date	tavsiye edilen tüketim tarihi	21	1
+check the humidity level	nem seviyesini kontrol etmek	21	2
+check the moisture content	nem içeriğini kontrol etmek	21	2
+check the soil temperature	toprak sıcaklığını kontrol etmek	21	2
+check the storage temperature	depolama sıcaklığını kontrol etmek	21	2
+cold storage facility	soğuk hava deposu	21	1
+comply with food safety standards	gıda güvenliği standartlarına uymak	21	2
+crop rotation plan	ekim nöbeti planı	21	1
+drip irrigation system	damla sulama sistemi	21	1
+food contact materials	gıda ile temas eden malzemeler	21	1
+food recall	gıda ürününü geri çağırma	21	1
+food safety management system	gıda güvenliği yönetim sistemi	21	1
+hazard analysis	tehlike analizi	21	1
+humidity level	nem seviyesi	21	1
+integrated pest management	entegre zararlı yönetimi	21	1
+maintain the cold chain	soğuk zinciri korumak	21	2
+maximum residue limit	maksimum kalıntı limiti	21	1
+microbiological criteria	mikrobiyolojik kriterler	21	1
+monitor storage temperature	depolama sıcaklığını izlemek	21	2
+monitor the humidity level	nem seviyesini izlemek	21	2
+monitor the moisture content	nem içeriğini izlemek	21	2
+monitor the soil temperature	toprak sıcaklığını izlemek	21	2
+monitor the storage temperature	depolama sıcaklığını izlemek	21	2
+pesticide residue analysis	pestisit kalıntı analizi	21	1
+plant protection product	bitki koruma ürünü	21	1
+post-harvest losses	hasat sonrası kayıplar	21	1
+pre-harvest interval	hasat öncesi bekleme süresi	21	1
+prevent cross-contamination	çapraz bulaşmayı önlemek	21	2
+record the humidity level	nem seviyesini kaydetmek	21	2
+record the moisture content	nem içeriğini kaydetmek	21	2
+record the soil temperature	toprak sıcaklığını kaydetmek	21	2
+record the storage temperature	depolama sıcaklığını kaydetmek	21	2
+seed germination rate	tohum çimlenme oranı	21	1
+shelf life study	raf ömrü çalışması	21	1
+soil moisture content	toprağın nem içeriği	21	1
+soil temperature	toprak sıcaklığı	21	1
+storage temperature	depolama sıcaklığı	21	1
+take a soil sample	toprak numunesi almak	21	2
+temperature-controlled transport	sıcaklık kontrollü taşımacılık	21	1
+trace a batch	bir partinin izini sürmek	21	2
+withdraw a product from the market	ürünü piyasadan çekmek	21	2
+abrasion resistance	aşınma direnci	22	1
+adjust the fabric tension	kumaş gerginliğini ayarlamak	22	2
+adjust the seam allowance	dikiş payını ayarlamak	22	2
+adjust the sleeve length	kol boyunu ayarlamak	22	2
+adjust the stitch density	dikiş sıklığını ayarlamak	22	2
+adjust the stitch length	dikiş uzunluğunu ayarlamak	22	2
+adjust the yarn tension	iplik gerginliğini ayarlamak	22	2
+allow for shrinkage	çekme payı bırakmak	22	2
+approve the sample	numuneyi onaylamak	22	2
+care label	bakım etiketi	22	1
+check the fabric tension	kumaş gerginliğini kontrol etmek	22	2
+check the seam allowance	dikiş payını kontrol etmek	22	2
+check the sleeve length	kol boyunu kontrol etmek	22	2
+check the stitch density	dikiş sıklığını kontrol etmek	22	2
+check the stitch length	dikiş uzunluğunu kontrol etmek	22	2
+check the yarn tension	iplik gerginliğini kontrol etmek	22	2
+chest measurement	göğüs ölçüsü	22	1
+colour fastness to light	ışık haslığı	22	1
+colour fastness to rubbing	sürtme haslığı	22	1
+cut the fabric along the grain	kumaşı düz iplik yönünde kesmek	22	2
+cutting layout	kesim yerleşim planı	22	1
+dimensional stability	boyutsal kararlılık	22	1
+double jersey fabric	çift plaka örme kumaş	22	1
+dye lot	boya partisi	22	1
+dyeing process	boyama işlemi	22	1
+fabric composition	kumaş bileşimi	22	1
+fabric inspection	kumaş kontrolü	22	1
+fabric shrinkage	kumaş çekmesi	22	1
+fabric tension	kumaş gerginliği	22	1
+fabric weight	kumaş gramajı	22	1
+fabric width	kumaş eni	22	1
+finishing treatment	apre işlemi	22	1
+garment measurements	giysi ölçüleri	22	1
+hem allowance	etek ucu kıvırma payı	22	1
+inspect the finished garment	bitmiş giysiyi kontrol etmek	22	2
+marker efficiency	pastal verimliliği	22	1
+match the colour sample	renk numunesine uymak	22	2
+measure the fabric tension	kumaş gerginliğini ölçmek	22	2
+measure the fabric width	kumaş enini ölçmek	22	2
+measure the seam allowance	dikiş payını ölçmek	22	2
+measure the sleeve length	kol boyunu ölçmek	22	2
+measure the stitch density	dikiş sıklığını ölçmek	22	2
+measure the stitch length	dikiş uzunluğunu ölçmek	22	2
+measure the yarn tension	iplik gerginliğini ölçmek	22	2
+nonwoven fabric	dokusuz yüzey	22	1
+pattern making	kalıp hazırlama	22	1
+pilling resistance	boncuklanma direnci	22	1
+plain weave	bezayağı örgü	22	1
+pre-production sample	üretim öncesi numune	22	1
+sample approval	numune onayı	22	1
+seam allowance	dikiş payı	22	1
+seam finishing	dikiş temizleme	22	1
+seam slippage	dikiş kayması	22	1
+seam strength	dikiş mukavemeti	22	1
+shade variation	renk tonu farkı	22	1
+shrinkage rate	çekme oranı	22	1
+side seam	yan dikiş	22	1
+single jersey fabric	süprem kumaş	22	1
+size chart	beden tablosu	22	1
+size grading	beden serileme	22	1
+size set sample	beden seti numunesi	22	1
+sleeve length	kol boyu	22	1
+stitch density	dikiş sıklığı	22	1
+stitch length	dikiş uzunluğu	22	1
+tear strength	yırtılma mukavemeti	22	1
+test for colour fastness	renk haslığını test etmek	22	2
+twill weave	dimi örgü	22	1
+warp yarn	çözgü ipliği	22	1
+washing fastness	yıkama haslığı	22	1
+washing instructions	yıkama talimatları	22	1
+weft yarn	atkı ipliği	22	1
+yarn count	iplik numarası	22	1
+yarn tension	iplik gerginliği	22	1
+yarn twist	iplik bükümü	22	1
+academic transcript	not dökümü	23	1
+address the reviewers' comments	hakemlerin görüşlerini yanıtlamak	23	2
+cite the original source	özgün kaynağa atıfta bulunmak	23	2
+conduct a literature review	alanyazın taraması yapmak	23	2
+conflict of interest statement	çıkar çatışması beyanı	23	1
+corresponding author	sorumlu yazar	23	1
+course learning outcomes	dersin öğrenme çıktıları	23	1
+data availability statement	veri kullanılabilirliği beyanı	23	1
+grading rubric	dereceli puanlama anahtarı	23	1
+inclusion and exclusion criteria	dâhil etme ve dışlama ölçütleri	23	1
+meet the course requirements	dersin gereklerini yerine getirmek	23	2
+obtain ethics approval	etik kurul onayı almak	23	2
+peer review process	hakem değerlendirme süreci	23	1
+request an extension of the deadline	son tarihin uzatılmasını istemek	23	2
+research ethics committee	araştırma etik kurulu	23	1
+respond to peer review comments	hakem yorumlarını yanıtlamak	23	2
+revise and resubmit	düzeltip yeniden göndermek	23	2
+revised manuscript	düzeltilmiş makale metni	23	1
+revision deadline	düzeltme için son tarih	23	1
+sample size calculation	örneklem büyüklüğü hesabı	23	1
+submit a manuscript	makaleyi değerlendirmeye sunmak	23	2
+test a hypothesis	bir hipotezi sınamak	23	2
+administrative procedure	idari usul	24	1
+adopt a resolution	karar kabul etmek	24	2
+bilateral consultations	ikili istişareler	24	1
+competent public authority	yetkili kamu makamı	24	1
+consular assistance	konsolosluk yardımı	24	1
+exchange diplomatic notes	karşılıklı diplomatik nota vermek	24	2
+hold bilateral talks	ikili görüşmeler gerçekleştirmek	24	2
+host country agreement	ev sahibi ülke anlaşması	24	1
+implementing regulation	uygulama yönetmeliği	24	1
+instrument of ratification	onay belgesi	24	1
+interagency coordination	kurumlar arası koordinasyon	24	1
+issue a joint statement	ortak açıklama yapmak	24	2
+joint communiqué	ortak bildiri	24	1
+joint statement	ortak açıklama	24	1
+letters of credence	güven mektubu	24	1
+lodge a formal protest	resmî protestoda bulunmak	24	2
+multilateral negotiations	çok taraflı müzakereler	24	1
+note verbale	sözlü nota	24	1
+present letters of credence	güven mektubu sunmak	24	2
+public consultation period	kamuoyu görüşüne sunma süresi	24	1
+public procurement notice	kamu ihale ilanı	24	1
+ratify a treaty	bir antlaşmayı onaylamak	24	2
+regulatory impact assessment	düzenleyici etki analizi	24	1
+submit a draft resolution	karar tasarısı sunmak	24	2

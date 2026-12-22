@@ -113,7 +113,7 @@ function resolveSqlitePath(): string | null {
   const stat = fs.statSync(/*turbopackIgnore: true*/ gzPath);
   const tmpTarget = path.join(
     os.tmpdir(),
-    `tilmac-lexicon-v9-${stat.size}-${Math.trunc(stat.mtimeMs)}.sqlite`
+    `tilmac-lexicon-v10-${stat.size}-${Math.trunc(stat.mtimeMs)}.sqlite`
   );
   if (fs.existsSync(/*turbopackIgnore: true*/ tmpTarget)) {
     return tmpTarget;
@@ -173,6 +173,7 @@ function getSqliteDb(): SqliteDatabase | null {
     const db = new sqliteMod.DatabaseSync(dbPath, { readOnly: true });
     _db = db;
     const indexed = db.prepare("SELECT 1 FROM sqlite_schema WHERE name='short_prefixes'").get();
+    const innerPrefixes = db.prepare("SELECT 1 FROM sqlite_schema WHERE name='inner_prefixes'").get();
 
     _stmts = {
       metaAll: db.prepare("SELECT key, value FROM meta"),
@@ -226,11 +227,19 @@ function getSqliteDb(): SqliteDatabase | null {
         SELECT term, term_fold, lang, pos, preview_target, category_tr, popularity, is_compound
         FROM headwords WHERE term_fold = ? ORDER BY popularity DESC
       `),
-      autocompleteContains: db.prepare(`
+      autocompleteContains: innerPrefixes ? db.prepare(`
+        WITH query(q) AS (SELECT ?)
+        SELECT h.* FROM query
+        JOIN inner_prefixes s ON s.prefix = substr(q,1,3)
+        JOIN headwords h ON h.id = s.id
+        WHERE instr(h.term_fold, ' ' || q) > 0
+        ORDER BY h.popularity DESC, length(h.term), h.id
+        LIMIT ?
+      `) : db.prepare(`
         SELECT term, term_fold, lang, pos, preview_target, category_tr, popularity, is_compound
         FROM headwords
-        WHERE term_fold LIKE ?
-        ORDER BY popularity DESC, length(term) ASC
+        WHERE instr(term_fold, ' ' || ?) > 0
+        ORDER BY popularity DESC, length(term), id
         LIMIT ?
       `),
       fuzzyPrefix2: db.prepare(`
@@ -435,10 +444,10 @@ export function sqliteAutocomplete(
     }
   };
   append([...exact, ...exactPrefix]);
-  // Avoid a full dictionary scan once a multi-word prefix has indexed matches.
+  // Use inner-word matches only if the leading words leave room for suggestions.
   // Keep the infix fallback for individual words and otherwise empty results.
   if (results.length < limit && prefixFold.length >= 3 && (!results.length || !prefixFold.includes(" "))) {
-    append(_stmts.autocompleteContains.all(`% ${prefixFold}%`, limit * 2).map(mapHeadword));
+    append(_stmts.autocompleteContains.all(prefixFold, limit * 2).map(mapHeadword));
   }
   return results;
 }

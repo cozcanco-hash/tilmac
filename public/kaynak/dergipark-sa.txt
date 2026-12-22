@@ -1,0 +1,2368 @@
+en	tr	sector	source
+basin effect	basen etkisi	1	gujsc/1701728
+bingol police	bingol polisi	1	ajit-e/740930
+confidentiality agreements	gizlilik sözleşmeleri	1	jobda/816257
+crime analysis	suç analizi	1	politeknik/1780485
+cyber law	siber hukuk	1	gujsc/1165131
+deformation modulus	deformasyon modülü	1	gujsc/1882792
+digital law	dijital hukuk	1	ajit-e/1197817
+electricity market regulation	elektrik piyasası mevzuatı	1	politeknik/1521114
+factory regulation	fabrika düzenleme	1	jobda/833062
+filtered compensation	filtreli kompanzasyon	1	politeknik/367124
+flow performance	akış performansı	1	politeknik/1651243
+forensic sciences	adli bilimler	1	politeknik/1216163
+high-resolution imagery	yüksek çözünürlüklü görüntüler	1	gujsc/2024794
+intellectual property in online journalism	çevrim içi gazetecilikte fikri mülkiyet	1	ajit-e/740742
+microclimate regulation	mikro iklim düzenlemesi	1	tuzal/1551019
+mobile forensic analysis	mobil adli analiz	1	ajit-e/1752670
+nonlinear dynamic systems	doğrusal olmayan dinamik sistemler	1	gujsc/1956952
+passive filter	pasif filtre	1	politeknik/367124
+patent mining	patent madenciliği	1	politeknik/1294789
+private radio	özel radyo	1	ajit-e/741020
+private television	özel televizyon	1	ajit-e/741020
+reading contract	okuma kontratı	1	ytea/1308410
+rights journalism	hak haberciliği	1	ajit-e/1190219
+second law efficiency	ikinci yasa verimliliği	1	politeknik/1699559
+shear wave velocity profile	kayma dalgası hız profili	1	gujsc/1696906
+social activism	sosyal eylemcilik	1	ajit-e/741058
+spectral aggravation	spektral şiddetlendirme	1	gujsc/1701728
+technical procedures	teknik prosedürler	1	politeknik/898737
+accelerated corrosion	hızlandırılmış korozyon	2	politeknik/825028
+acidic aluminum chloride solutions	asidik alüminyum klorür çözeltileri	2	politeknik/1726959
+acoustic design parameters	akustik tasarım parametreleri	2	politeknik/1646821
+active vibration control	aktif titreşim kontrolü	2	politeknik/1946656
+additive manufacturing design	eklemeli imalat tasarımı	2	gujsc/1828552
+advanced manufacturing technologies	ileri imalat teknolojileri	2	politeknik/367202
+aging heat treatment	yaşlandırma ısıl işlemi	2	gujsc/1952306
+ahlat stone	ahlat taşı	2	politeknik/367915
+air cooled condenser	hava soğutmalı kondenser	2	politeknik/444379
+air density	hava yoğunluğu	2	politeknik/385523
+air heater	hava ısıtıcı	2	gujsc/1514466
+air source heat pump	hava kaynaklı ısı pompası	2	gujsc/1015345
+al-cu alloys	al-cu alaşımları	2	politeknik/367030
+alkaline hydrolysis	alkali hidroliz	2	politeknik/1309440
+alloy iron powder	alaşımlı demir tozu	2	gujsc/1465028
+aluminium composite panel	alüminyum kompozit panel	2	jopar/2017997
+aluminum absorber surface	alüminyum soğurucu yüzey	2	politeknik/368178
+aluminum nitride	alüminyum nitrür	2	gujsc/784306
+aluminum titanate	alüminyum titanat	2	politeknik/773466
+amount of heat	ısı miktarı	2	politeknik/366902
+ankle foot orthosis	ayak bileği ortezi	2	politeknik/420485
+annealing time	tavlama süresi	2	politeknik/534322
+annual capacity factor	yıllık kapasite faktörü	2	politeknik/781397
+anodic oxidation	anodik oksidasyon	2	politeknik/1203990
+anthropogenic pressure	antropojenik baskı	2	jag/1695150
+application security	uygulama güvenliği	2	gujsc/878053
+approach angle	yaklaşma açısı	2	politeknik/367190
+archaeological site detection	arkeolojik yerleşim tespiti	2	tuzal/904699
+archeological ceramic	arkeolojik seramik	2	politeknik/368173
+asynchronous motor design	asenkron motor tasarımı	2	politeknik/372682
+autonomous machines	otonom makineler	2	ajit-e/867383
+average precision	ortalama kesinlik	2	gujsc/878199
+axial force	eksenel kuvvet	2	politeknik/762945
+backpack lidar system	sırt çantası lidar sistemi	2	tuzal/1112140
+balcony height	balkon yüksekliği	2	politeknik/1492090
+ballistic performance	balistik performans	2	politeknik/525011
+basalt fiber	bazalt fiber	2	gujsc/1949628
+bentonite-sand mixtures	bentonit-kum karışımları	2	politeknik/626943
+big-bang big-crunch optimization	big-bang big-crunch optimizasyonu	2	politeknik/368105
+binary particle swarm optimization	ikili parçacık sürü optimizasyonu	2	politeknik/992720
+biodegradable composite membrane	biyobozunur kompozit membran	2	gujsc/1695109
+biodegradable metal	biyoçözünür metal	2	politeknik/1466579
+biodegradable stent	biyobozunur stent	2	politeknik/1269273
+biogas reactor	biyogaz reaktörü	2	politeknik/904631
+biological durability	biyolojik dayanıklılık	2	gujsc/1763534
+biomedical applications	biyomedikal uygulamalar	2	gujsc/1601468
+biomimetic coating	biyomimetik kaplama	2	politeknik/1087415
+book publishing industry	kitap endüstrisi	2	ajit-e/1200490
+bragg peak	bragg piki	2	politeknik/523001
+brightness and roughness	parlaklık ve pürüzlülük	2	politeknik/368019
+burnt area	yanmış alan	2	tuzal/647104
+capacity balancing	kapasite dengeleme	2	gujsc/1598698
+capacity mechanisms	kapasite mekanizmaları	2	politeknik/1115044
+carrying capacity	taşıma gücü	2	politeknik/367005
+case furniture	kutu mobilya	2	politeknik/367957
+cast materials	döküm malzemeler	2	politeknik/1199586
+casting design	döküm tasarımı	2	politeknik/368011
+casting parameters	döküm parametreleri	2	politeknik/368222
+catalyst type	katalizör türü	2	politeknik/1717524
+catalytic and biological activities	katalitik ve biyolojik aktiviteler	2	gujsc/1826514
+cellular production	hücresel üretim	2	cuiibfd/404900
+chain steel	zincir çeliği	2	politeknik/366986
+channel geometry	kanal geometrisi	2	gujsc/1635684
+chaotic map	kaotik harita	2	politeknik/1008594
+chaotic multi-swarm particle swarm optimization	kaotik çoklu-sürü parçacık sürü optimizasyonu	2	politeknik/880994
+chemical additives	kimyasal katkılar	2	politeknik/992277
+chemical treatments	kimyasal işlemler	2	asujse/297987
+co-fe-pt catalyst	co-fe-pt katalizör	2	politeknik/898112
+code metrics	kod metrikleri	2	ajit-e/740683
+cold spray coating	soğuk sprey kaplama	2	politeknik/1128114
+cold work tool steel	soğuk iş takım çeliği	2	politeknik/367941
+colonization resistance	kolonizasyon direnci	2	jicm/1271253
+color image encryption	renkli görüntü şifreleme	2	politeknik/1008594
+colorimetric determination	kolorimetrik tayin	2	politeknik/1195273
+combined heat and power	birleşik ısı ve güç	2	politeknik/367911
+communication satellites orbit	haberleşme uydusu yörüngesi	2	politeknik/1036956
+communication system	haberleşme sistemi	2	gujsc/1154747
+communication time delay	haberleşme zaman gecikmesi	2	politeknik/772330
+compact heat exchanger	kompakt ısı değiştiricileri	2	politeknik/366947
+composite brick	kompozit tuğla	2	politeknik/1080435
+composite filament	kompozit filament	2	politeknik/386962
+composite latex	kompozit lateks	2	politeknik/376390
+composite pipe	kompozit boru	2	gujsc/1172231
+compressive and flexural strength	basınç ve eğilme dayanımı	2	politeknik/691640
+concentric pipe heat exchangers	eşmerkezli borulu ısı değiştiricileri	2	politeknik/367248
+condenser production	kondenser üretim	2	politeknik/1116404
+confining potential	sınırlandırma potansiyeli	2	asujse/302748
+conformal cooling channels	şekil uyumlu soğutma kanalları	2	politeknik/639637
+constraint satisfaction problem	kısıt sağlama problemi	2	politeknik/762967
+contactless palm verification	temassız avuç içi doğrulama	2	politeknik/1143420
+continuous vibrations	sürekli sistemlerin titreşimleri	2	politeknik/1799766
+contradictions matrix	çelişkiler matrisi	2	gujsc/581967
+convex optimization	konveks optimizasyon	2	politeknik/1447229
+cooling diagrams	soğuma diyagramları	2	politeknik/1382745
+cooling season	soğutma sezonu	2	politeknik/780630
+cooling technique	soğutma tekniği	2	politeknik/1128932
+coordinate measuring machine	koordinat ölçme makinesi	2	politeknik/1307207
+coordinate partitioning	koordinat bölümlendirme	2	politeknik/1318238
+coordinated intersections	koordine kavşaklar	2	politeknik/1200368
+core material behavior	çekirdek malzeme davranışı	2	gujsc/1598098
+core materials	nüve materyalleri	2	politeknik/368062
+cost benefit	maliyet avantajı	2	politeknik/953967
+crack geometry	çatlak geometrisi	2	politeknik/707130
+crash performance	çarpışma performansı	2	politeknik/403989
+creative thinking techniques	yaratıcı düşünme teknikleri	2	gujsc/812149
+crew pairing problem	ekip eşleme problemi	2	politeknik/629311
+critical infrastructures	kritik altyapılar	2	gujsc/1165131
+criticality	kritiklik	2	politeknik/367011
+cta-scan image	bta-tarama görüntüsü	2	politeknik/1261854
+cucumber production	salatalık üretimi	2	politeknik/680921
+cultural heritage and documentation	kültürel miras ve dökümantasyon	2	politeknik/1503631
+cultural production	kültürel üretim	2	ajit-e/1251773
+current carrying capacity	akım taşıma kapasitesi	2	politeknik/846235
+cutting direction	kesim yönü	2	politeknik/1852484
+cutting dynamics	kesme dinamiği	2	gujsc/1090856
+cutting fluid	kesme sıvısı	2	politeknik/734894
+cutting problems	kesme problemleri	2	politeknik/366946
+cylindrical curved panel	silindirik eğri panel	2	politeknik/1622599
+damage detection	hasar tespit	2	politeknik/810768
+DC motor speed control	da motor hız kontrolü	2	politeknik/1139517
+decision-support process	karar destek süreci	2	jopar/2019975
+delay margin	gecikme marjı	2	politeknik/593892
+delay propagation	gecikme yayılımı	2	politeknik/629311
+delay-dependent stability	gecikmeye bağlı stabilite	2	politeknik/593892
+denizli travertine	denizli traverteni	2	politeknik/444370
+density of states	durum yoğunluğu	2	politeknik/368047
+depth of cut	talaş derinliği	2	politeknik/368214
+design and optimization	tasarım ve optimizasyon	2	gujsc/1385010
+design calculation	tasarım hesabı	2	politeknik/1187864
+design guideline	tasarım rehberi	2	ajit-e/764580
+design office	tasarım ofisi	2	gujsc/1317593
+design registration	tasarım tescili	2	gujsc/1575225
+design valuation	tasarım değerleme	2	gujsc/1057419
+design valuation report	tasarım değerleme raporu	2	gujsc/1057419
+dielectric modulus	dielektrik modül	2	politeknik/417769
+dielectric properties	dielektrik özellikler	2	gujsc/428691
+dimension design	boyut tasarımı	2	politeknik/1256422
+dimensional accuracy and geometric tolerances	boyutsal doğruluk ve geometrik toleranslar	2	politeknik/1889761
+discrete heat source	ayrık ısı kaynağı	2	politeknik/1169199
+discrete vibration model	ayrık titreşim modeli	2	politeknik/1726887
+distance protection	mesafe koruma	2	gujsc/498867
+distributed regime	dağıtılmış rejim	2	politeknik/1475123
+distribution problem	dağıtım problemi	2	politeknik/1014921
+double guide	çift yolluk	2	gujsc/1418154
+double three-phase machine	çift üç fazlı makine	2	politeknik/1406553
+double tube heat exchanger	çift borulu ısı değiştiricisi	2	politeknik/1819225
+drawing spaces	çizim mekânı	2	politeknik/367032
+drawing table	çizim masası	2	politeknik/367032
+dry ice cooling	kuru buz soğutma	2	politeknik/426649
+drying oven	kurutma fırını	2	politeknik/428011
+dual gradient	dual gradyan	2	politeknik/1335319
+dynamic analyses	dinamik analizler	2	asujse/371344
+dynamic instability	dinamik istikrarsızlık	2	politeknik/1622599
+early-age compressive strength	erken yaş basınç dayanımı	2	politeknik/1638100
+eccentric load	eksantrik yük	2	politeknik/1568347
+edge boundary conditions	kenar sınır koşulları	2	politeknik/1139958
+effect distance	etki mesafesi	2	asujse/310026
+effective channel capacity	efektif kanal kapasitesi	2	gujsc/1154747
+effective diffusivity	efektif difüzite	2	politeknik/991782
+egg cracked detection	yumurta kırık tespiti	2	gujsc/878199
+elastic and plastic limiting length	elastik ve plastik sınır uzunluk	2	politeknik/926465
+elastic properties	elastik özellikler	2	politeknik/368047
+electric machine design tools	elektrikli makine tasarım araçları	2	politeknik/1217145
+electro erosion	elektro erozyon	2	politeknik/705903
+electrophoretic coating	elektroforetik kaplama	2	politeknik/1062272
+elevator traction machine	asansör tahrik makinesi	2	politeknik/1187864
+elliptical gear	eliptik dişli	2	gujsc/1103492
+embedded hardware display	gömülü donanım ekran	2	gujsc/915163
+emergency valve	acil durum valfi	2	gujsc/1825420
+enclosed hot box	mahfazalı sıcak kutu	2	politeknik/755753
+energetic material	enerjetik madde	2	politeknik/740555
+engine power	motor gücü	2	politeknik/367125
+engine vibrations	motor titreşimleri	2	politeknik/1119205
+entertainment performance index	eğlence performans endeksi	2	politeknik/1154751
+epiphyseal prosthesis	epifiz protezi	2	politeknik/950183
+erichsen constant	erichsen sabiti	2	politeknik/1206641
+erosion resistance	erozyon direnci	2	gujsc/1172231
+evaporative cooling	evaporatif soğutma	2	politeknik/687572
+expert advisor	uzman danışman	2	politeknik/544135
+explosion rate	patlama oranı	2	politeknik/426641
+explosive bonding	patlamalı birleştirme	2	politeknik/366895
+explosive ratio	patlayıcı oranı	2	politeknik/366895
+extended surface	genişletilmiş yüzey	2	politeknik/367842
+factorial experimental design	faktöriyel deney tasarımı	2	politeknik/563697
+fake video	sahte video	2	politeknik/1063104
+fault types	arıza tipleri	2	politeknik/933826
+ferromagnetism	ferromanyetizma	2	politeknik/1536597
+fiber and composite	fiber ve kompozit	2	gujsc/1809805
+fiber bragg grating	fiber bragg ızgara	2	politeknik/685320
+fiber diameter	fiber çapı	2	politeknik/1247175
+fine grained material	ince daneli malzeme	2	politeknik/367005
+finite-time thermodynamics	sonlu-zaman termodinamiği	2	politeknik/368182
+fire reaction	yangına tepki	2	politeknik/367867
+flame retarder	yangın geciktirici	2	politeknik/386873
+flame stabilization	alev stabilizasyonu	2	politeknik/1026159
+flow control part	akış kontrol elemanı	2	politeknik/403993
+flow-induced vibration	akışkan kaynaklı titreşim	2	politeknik/1049477
+fluid flow optimization	akışkan akışının optimizasyonu	2	politeknik/1601979
+forming limit diagram	şekillendirme sınır diyagramı	2	politeknik/1392287
+fresnel reflection loss	fresnel yansıma kaybı	2	politeknik/904631
+functional safety	fonksiyonel güvenlik	2	politeknik/1241578
+galilean space	galilean uzay	2	politeknik/747869
+gap factor	boşluk faktörü	2	politeknik/366894
+gas flow velocity	gaz akış hızı	2	politeknik/1246174
+gas nitration	gaz nitrasyon	2	politeknik/993934
+Gaussian fitting technique	Gaussian uyarlama tekniği	2	politeknik/685320
+gear optimization	dişli çark optimizasyonu	2	politeknik/846990
+geometric design parameters	geometrik tasarım parametreleri	2	politeknik/1183354
+geometric optimization	geometrik optimizasyon	2	gujsc/1702303
+glass forming ability	cam oluşum kabiliyeti	2	politeknik/1652973
+graphic processor unit GPU	grafik işlemci birimi gpu	2	ajit-e/740998
+graphite spray	grafit sprey	2	politeknik/368095
+gray cast iron	gri dökme demir	2	gujsc/1512236
+green ammonia production	yeşil amonyak üretimi	2	politeknik/1820252
+green polymers	yeşil polimerler	2	gujsc/1826514
+green processes	yeşil süreçler	2	iid/552555
+green solvent	yeşil çözücü	2	politeknik/740893
+grey wolf optimizer	gri kurt optimize edici	2	politeknik/886712
+grid connected system	şebeke bağlantılı sistem	2	politeknik/389598
+grid problems	şebeke sorunları	2	politeknik/644820
+group interaction	grup etkileşimi	2	ajit-e/740697
+group piles	grup kazıklar	2	politeknik/417754
+haber-bosh process	haber-bosh prosesi	2	politeknik/1820252
+hardness and tensile test	sertlik ve çekme testi	2	politeknik/428975
+harmonic distortion	harmonik bozulma	2	politeknik/1247786
+heat absorption	ısı emme	2	jopar/2017997
+heat deflector	ısı saptırıcı	2	politeknik/368024
+heat generation	ısı üretimi	2	politeknik/667386
+heat island	ısı adası	2	jopar/2017997
+heat reflection	ısı yansıtma	2	jopar/2017997
+heat-assisted machining	ısı destekli işleme	2	politeknik/1409419
+heavy metals removal	ağır metal giderimi	2	asujse/1961193
+high strength steel	yüksek mukavemetli çelik	2	politeknik/1179079
+high velocity impact resistance	yüksek hızlı darbe direnci	2	gujsc/1598098
+hilbert transform approach	hilbert dönüşüm yaklaşımı	2	politeknik/880207
+hilbert-huang transform	hilbert-huang dönüşümü	2	politeknik/508773
+hole machining	delik işleme	2	politeknik/385921
+hot extrusion	sıcak ekstrüzyon	2	politeknik/368268
+hot machining	sıcak işleme	2	politeknik/523697
+hot tensile testing	sıcak çekme testi	2	politeknik/1052154
+hot-box crate	hot-box sandık	2	gujsc/1298220
+hybrid composite	hibrit kompozit	2	politeknik/368268
+hybrid matrix	hibrit matris	2	gujsc/752443
+hybrid nano fluid	hibrit nano akışkan	2	politeknik/716768
+hybrid observer	hibrid gözlemci	2	politeknik/366977
+hydrodynamic instability	hidrodinamik kararsızlık	2	politeknik/1055366
+image design	imaj tasarımı	2	ajit-e/740910
+image stitching	imaj birleştirme	2	politeknik/768444
+industrial communication	endüstriyel haberleşme	2	politeknik/1029629
+industrial control	endüstriyel kontrol	2	politeknik/366898
+industrial design engineering	endüstriyel tasarım mühendisliği	2	gujsc/1898272
+industrial drying	endüstriyel kurutma	2	politeknik/1443193
+industrial machines	endüstriyel makineler	2	gujsc/1598534
+industrial product development	endüstriyel ürün geliştirme	2	gujsc/1711966
+industrial type heat pump	endüstriyel tip ısı pompası	2	politeknik/368300
+infinite series	sonsuz seriler	2	politeknik/1799766
+influence diagrams	etki diyagramları	2	gujsc/929365
+initial guess	başlangıç tahmini	2	politeknik/821806
+injection pressure	enjeksiyon basıncı	2	politeknik/366985
+ink density	mürekkep densitesi	2	politeknik/368087
+innovative application areas	yenilikçi uygulama alanları	2	politeknik/1652973
+innovative design	inovatif tasarım	2	gujsc/98237
+installation cleaning	tesisat temizliği	2	politeknik/1025494
+insulation materials	yalıtım malzemeleri	2	politeknik/1746156
+integral armor material	integral zırh malzemesi	2	politeknik/1463820
+intelligent optimization	zeki optimizasyon	2	politeknik/418851
+intelligent systems	akıllı sistemler	2	gujsc/1273234
+internal losses	içsel kayıplar	2	gujsc/1750963
+inverse kinematic	ters kinematik	2	politeknik/1092642
+ions motion optimization	iyon hareket optimizasyonu	2	politeknik/368105
+iron nanoparticle	demir nanopartikül	2	politeknik/938200
+iron removal	demir giderimi	2	politeknik/1726959
+iron-boride compounds	demir-borür bileşikleri	2	politeknik/1288108
+jet impingement	çarpan jet	2	politeknik/1169199
+jet position	jet konumu	2	politeknik/1169199
+kinematic chain	kinematik zincir	2	politeknik/1318238
+kinetic resolution	kinetik rezolüsyon	2	politeknik/740893
+knowledge based engineering	bilgi tabanlı mühendislik	2	politeknik/368106
+lamellar graphite cast iron	lamel grafitli dökme demir	2	gujsc/1512236
+laminar flow in rectangular duct	dikdörtgen kanallarda laminer akış	2	politeknik/366947
+laminated composite plates	tabakalı kompozit plak	2	politeknik/1910137
+landsat satellite imagery	landsat uydu görüntüsü	2	tuzal/904699
+lane density detection	şerit yoğunluk tespiti	2	gujsc/1273234
+lapping process	lepleme işlemi	2	gujsc/1767352
+laser powder bed	lazer toz yatak	2	politeknik/428093
+laser speed and laser power	laser hızı ve gücü etkisi	2	gujsc/1993770
+lateral force	yanal kuvvet	2	politeknik/1187066
+layered material	katmanlı malzeme	2	gujsc/1397494
+least significant bit	en önemsiz bit	2	politeknik/1008594
+lemon peel	limon kabuğu	2	politeknik/938200
+lightweight clay bricks	hafif kil tuğlalar	2	politeknik/1246745
+limit drawing ration	limit çekme oranı	2	politeknik/392126
+linear transducer	lineer transdüser	2	politeknik/1337734
+liquid phase sintering	sıvı faz sinterleme	2	gujsc/1534192
+liquid-liquid mixture	sıvı-sıvı karışım	2	gujsc/1418154
+liquid-metal embrittlement	sıvı metal kırılganlığı	2	gujsc/1532494
+lithium boron carbide	lityum bor karbür	2	politeknik/368054
+load shifting	yük kaydırma	2	gujsc/1920917
+local and global stability	lokal ve global kararlılık	2	politeknik/778167
+local entropy generation	yerel entropi üretimi	2	politeknik/367013
+localization of material supply	malzeme tedarikinde yerlileştirme	2	ajit-e/740850
+logarithmic barrier	logaritmik bariyer	2	politeknik/1110349
+logarithmic spiral gear	logaritmik spiral dişli	2	politeknik/1916658
+long distance communication	uzak mesafe haberleşme	2	gujsc/1031783
+low density polyethylene	düşük yoğunluklu polietilen	2	gujsc/1465028
+low thermal expansion glasses	düşük termal genleşme katsayılı camlar	2	politeknik/1880999
+machine noise	makine gürültüsü	2	politeknik/371299
+machine-parts grouping	makine-parça gruplaması	2	cuiibfd/404900
+machining speed	işleme hızı	2	politeknik/368170
+machining time	işleme zamanı	2	gujsc/1643768
+macrostructure and microstructure	makro ve mikroyapı	2	gujsc/1734891
+magnesium alloy	magnezyum alaşımı	2	politeknik/1128114
+maintenance strategy selection	bakım strateji seçimi	2	politeknik/862024
+manufacturing cost	imalat maliyeti	2	politeknik/428093
+manufacturing industry firms	imalat sanayii firmaları	2	iid/285653
+manufacturing parameters	imalat parametreleri	2	gujsc/1130098
+manufacturing time	imalat süresi	2	politeknik/428093
+Markov process	Markov süreci	2	cuiibfd/54412
+marshall parameters	marshall parametreleri	2	gujsc/1222037
+marshall quotient	marshall katsayısı	2	politeknik/1133995
+mass production	kitlesel üretim	2	jopar/2017979
+mass-spring system	kütle-yay sistemi	2	politeknik/1726887
+material consumption	malzeme tüketimi	2	gujsc/1437824
+material distribution process	malzeme dağıtım süreci	2	jobda/955554
+materials characterization	malzeme karakterizasyonu	2	politeknik/1651269
+mechanical activation	mekanik aktivasyon	2	politeknik/386907
+mechanical behavior analysis	mekanik davranış analizi	2	politeknik/1601979
+mechanical performance	mekanik performans	2	asujse/1967028
+mechanical robot design	robot mekanik tasarımı	2	politeknik/385545
+mechanical spray	mekanik sprey	2	politeknik/1009218
+mechanical testing	mekanik testler	2	politeknik/1480738
+metal cored wire	metal özlü tel	2	politeknik/1478172
+metal cutting	metal kesme	2	politeknik/452739
+metal oxide semiconductor	metal oksit yarıiletken	2	politeknik/368040
+metallic glass technology	metalik cam teknolojisi	2	politeknik/1652973
+metallurgical properties	metalurjik özellikler	2	gujsc/437488
+micro-channel condenser	mikro kanallı kondenser	2	politeknik/1221179
+microbiological safety	mikrobiyolojik risk analizi	2	jicm/1833272
+microstrip filter	mikroşerit filtre	2	politeknik/1512729
+microstructure and mechanical properties	mikroyapı ve mekanik özellikler	2	politeknik/1231345
+microstructure maps	mikroyapı haritaları	2	politeknik/1382745
+minimal surface area	minimal yüzey alanı	2	politeknik/1947626
+mixture gas	karışım gaz	2	politeknik/367176
+model optimization	model optimizasyonu	2	gujsc/1939109
+model-based design	model tabanlı tasarım	2	politeknik/423603
+modified mix	modifiye karışım	2	politeknik/699662
+motivation profiles	motivasyon profilleri	2	gujsc/1925425
+multi-fidelity optimization	çoklu-fidelite optimizasyon	2	gujsc/1838549
+multi-phase machine	çok fazlı makine	2	politeknik/1406553
+multi-pixel photon counter	çok amaçlı foton sayıcı	2	gujsc/765836
+multilateral resistance terms	çok yönlü direnç terimleri	2	cuiibfd/908521
+multiple access techniques	çoklu erişim teknikleri	2	politeknik/1263687
+nano coating	nano kaplama	2	politeknik/403990
+nano silicate	nano silikat	2	politeknik/399080
+nano solution	nano çözelti	2	politeknik/512092
+nanosecond laser	nanosaniye lazer	2	gujsc/934338
+natural polymers	doğal polimerler	2	gujsc/1826514
+naturally aged wood	doğal yaşlanmış ağaç malzeme	2	politeknik/1072314
+nerve guide conduit	sinir kılavuz kanalları	2	politeknik/1470738
+new ice machine	yeni buz makinesi	2	gujsc/1379208
+nickel addition steel	nikel ilaveli çelik	2	politeknik/963563
+nickel ferrite	nikel ferrit	2	politeknik/1972120
+niti alloys	niti alaşımlar	2	politeknik/979707
+non-alloyed ohmic contacts	alaşımlanmamış omik kontaklar	2	politeknik/873160
+non-homogeneous material	homojen olmayan malzeme	2	politeknik/368278
+non-homogeneous Poisson process	homojen olmayan Poisson süreçleri	2	ajit-e/740869
+non-orthogonal multiple access	dikgen olmayan çoklu erişim	2	politeknik/874319
+non-parametric correlation	non-parametrik korelasyon	2	politeknik/1292856
+normalizing heat treatment	normalizasyon ısıl işlemi	2	gujsc/98306
+nuclear-hydrogen production	nükleer-hidrojen üretimi	2	politeknik/367947
+object-oriented design	nesne yönelimli tasarım	2	politeknik/367892
+office equipment ergonomics	büro donatı ergonomisi	2	gujsc/1777529
+oil tanks	petrol tankları	2	politeknik/1127303
+operation parameter	çalışma parametreleri	2	politeknik/1240323
+operational robustness	operasyonel sağlamlık	2	gujsc/1939109
+optimal trajectory control	optimal yörünge kontrolü	2	politeknik/1198103
+optimization problem	optimizasyon problemi	2	politeknik/762967
+optimization theory	optimizasyon teorisi	2	politeknik/367008
+orbit determination	yörünge belirleme	2	politeknik/1036956
+orbit determination performances	yörünge belirleme performansı	2	politeknik/1036956
+organic chemicals	organik kimyasal	2	gujsc/1312640
+organic coatings	organik katmanlar	2	politeknik/367083
+oxygen evolution reaction	oksijen çıkış reaksiyonu	2	politeknik/1023907
+panel flutter	panel çarpıntısı	2	politeknik/1139958
+parallel hybrid	paralel hibrit	2	politeknik/932448
+parameter design	parametre tasarımı	2	politeknik/368112
+parameter extraction	parametre çıkarımı	2	gujsc/997972
+Pareto-based design analysis	Pareto-temelli tasarım analizi	2	gujsc/338332
+particle dispersion	partikül dağılımı	2	politeknik/660484
+particle size and morphology	parçacık boyutu ve morfolojisi	2	gujsc/1868792
+patentability	patentlenebilirlik	2	politeknik/1294789
+perforation resistance	perforasyon direnci	2	gujsc/1598098
+performance improvement	performans iyileştirmesi	2	politeknik/512092
+performance index	performans indeksi	2	gujsc/1925425
+peritoneal fluid	periton sıvısı	2	jicm/1831869
+permanent deformation resistance	kalıcı deformasyon direnci	2	politeknik/859144
+permanent magnet machine	sabit mıknatıslı makine	2	politeknik/1406553
+personalized design	kişisel tasarım	2	politeknik/885995
+phase diversity	faz çeşitliliği	2	politeknik/605397
+physio-chemical properties of soil	toprağın fiziko-kimyasal özellikleri	2	politeknik/1307668
+physiological factors	fizyolojik faktörler	2	politeknik/886593
+piezoelectric material	piezoelektik malzeme	2	politeknik/657707
+piezoelectric pressure transducer	piezoelektrik basınç algılayıcısı	2	politeknik/1049477
+pile design	kazık tasarımı	2	politeknik/417754
+piston coating	piston kaplama	2	politeknik/1325890
+plain flap	düz flap	2	politeknik/1159822
+plastic limit	plastik limit	2	politeknik/368218
+plastic part warping	plastik parçalarda çarpılma	2	politeknik/639637
+plastic parts	plastik parçalar	2	politeknik/499235
+porous clay brick	gözenekli kil tuğla	2	politeknik/1246745
+powder metal steel	toz metal çelik	2	politeknik/368044
+powder metallurgy steels	toz metalürjisi çelikleri	2	politeknik/368291
+power capacity	güç kapasitesi	2	politeknik/1232637
+pre-heat treatment	ön ısıl işlem	2	gujsc/1030245
+prediction of compressive strength	basınç dayanımı tahmini	2	politeknik/857525
+premixed burner	ön karışımlı yakıcı	2	gujsc/1059160
+pressure capacity	basınç kapasitesi	2	politeknik/368183
+printing industry	basım endüstrisi	2	ajit-e/740655
+prioritizing risks	risklerin önceliklendirilmesi	2	politeknik/1915125
+process assesment	süreç değerlendirme	2	ajit-e/741061
+production blocks	üretim blokları	2	cuiibfd/998478
+production methods	üretim yöntemleri	2	politeknik/1463820
+production performance	üretim performansı	2	politeknik/1116404
+protective work glove	koruyucu iş eldiveni	2	asujse/1967028
+pulse processing	puls işleme	2	gujsc/884948
+pulsed current	darbeli akım	2	politeknik/367247
+pumping direction	pompalama yönü	2	politeknik/367109
+punch speed	zımba hızı	2	politeknik/1206641
+PV parameter extraction	fv parametre çıkarımı	2	politeknik/1155696
+PVC material	pvc malzeme	2	politeknik/1439690
+radiant ceiling cooling	tavan radyant soğutma	2	politeknik/663109
+radiant cooling	radyant soğutma	2	politeknik/444374
+radiation attenuation parameters	radyasyon zayıflama parametreleri	2	politeknik/1004657
+radiation damage center	radyasyon hasar merkezi	2	politeknik/666923
+Rayleigh-Taylor instability	Rayleigh-Taylor kararsızlığı	2	politeknik/1055366
+reaction force observer	tepki kuvveti gözetleyici	2	politeknik/848036
+real time control	gerçek zamanlı kontrol	2	politeknik/461723
+real-time pose tracking	gerçek zamanlı poz takibi	2	politeknik/1049933
+reconfigurable intelligent surfaces	uyarlanabilir akıllı yüzeyler	2	gujsc/1440681
+red radish drying	kırmızıturp kurutma	2	politeknik/552289
+reference material production	referans malzeme üretimi	2	politeknik/1641044
+reflection spectrum	yansıma spektrumu	2	gujsc/718314
+residual bending moment capacity	kalan eğilme momenti kapasitesi	2	politeknik/1841314
+risk calculation	risk hesaplama	2	politeknik/860401
+risk identification	risk tanımlaması	2	gujsc/345755
+rotational surfaces	dönel yüzeyler	2	politeknik/1326633
+rotor dynamic	rotor dinamiği	2	politeknik/1424395
+rotor slot optimization	rotor oluk optimizasyonu	2	politeknik/372682
+roundabout geometry	kavşak geometrisi	2	politeknik/630947
+rule-based control strategy	kural tabanlı kontrol stratejisi	2	politeknik/932448
+salt cave	tuz mağarası	2	tuzal/1112140
+sand drying	kum kurutma	2	politeknik/1284198
+sandwich composite panels	sandviç kompozit panel	2	gujsc/951408
+sandwich foam	sandviç köpük	2	politeknik/527770
+satellite communication	uydu haberleşmesi	2	politeknik/1110050
+satellite power control unit	uydu güç kontrol birimi	2	politeknik/851661
+seasonal storage	mevsimsel depolama	2	politeknik/367855
+security processes	güvenlik süreçleri	2	politeknik/367110
+selective laser melting	seçimli lazer ergitme	2	politeknik/712759
+selective laser sintering	seçici lazer sinterleme	2	gujsc/1993770
+semantic similarity	anlamsal benzerlik	2	politeknik/1294789
+semi-synthetic natural pigment	yarı sentetik doğal pigment	2	politeknik/1834998
+sensorless operation	algılayıcısız çalışma	2	politeknik/366977
+sequential forward selection	sıralı ileri seçim	2	politeknik/391795
+shape factor	şekil katsayısı	2	gujsc/1017647
+shape memory effect	şekil hafıza etkisi	2	politeknik/1701964
+shape parameter	şekil parametresi	2	politeknik/1326633
+shielding gas	koruyucu gaz	2	politeknik/366971
+shielding termination	kalkanlama sonlandırma	2	politeknik/1300561
+sic nanotube	sic nanotüp	2	politeknik/1536597
+silicon nitride reinforced	silisyum nitrür takviyeli	2	gujsc/1734891
+similarity detection	benzerlik tespiti	2	politeknik/842663
+single crystal	tek kristal	2	politeknik/1119884
+single guide	tek yolluk	2	gujsc/1418154
+single support phase	tek ayak destek fazı	2	politeknik/901642
+sitting material	oturma materyali	2	gujsc/784818
+smart mobile systems	akıllı mobil sistemler	2	asujse/400551
+smooth pipe	pürüzsüz boru	2	politeknik/1521326
+snow and wetness	kar ve ıslaklık	2	politeknik/1118193
+sodium cyanide	sodyum siyanür	2	politeknik/1259655
+solid phase reaction	katı faz reaksiyonu	2	politeknik/1288108
+speaker dependent	konuşmacı bağımlı	2	politeknik/389641
+specific angular momentum	spesifik açısal momentum	2	politeknik/747869
+spectroscopic splitting factor	spektroskopik yarılma faktörü	2	politeknik/666923
+steel casting	çelik döküm	2	politeknik/367192
+steel door	çelik kapı	2	jobda/833062
+steel member	çelik eleman	2	politeknik/389634
+steel production	çelik üretimi	2	politeknik/579488
+stone surface protectors	taş yüzey koruyucular	2	politeknik/1537109
+storage modulus	depolama modülü	2	politeknik/979707
+story completion	öykü tamamlama	2	ajit-e/741061
+stray loss	kazan kaybı	2	politeknik/438023
+strength design of furniture	mobilya mukavemet tasarımı	2	politeknik/367194
+strontium modification	stronsiyum modifikasyonu	2	gujsc/1931782
+superficial burning	yüzeysel yakma	2	gujsc/1609989
+superhydrophobic surfaces	süperhidrofobik yüzeyler	2	gujsc/1215925
+supersonic flow	süpersonik akış	2	politeknik/1139958
+support restraint effect	destek kısıtlama etkisi	2	politeknik/1841314
+surface enhanced raman spectroscopy	yüzeyde zenginleştirilmiş raman spektroskopisi	2	politeknik/1216163
+surface hardness	yüzey sertliği	2	gujsc/98305
+surface hardness value	yüzey sertlik değeri	2	politeknik/1614645
+surface hydration	yüzey hidrasyonu	2	asujse/1392277
+surface milling	yüzey frezeleme	2	politeknik/367854
+surface preparation	yüzey hazırlığı	2	gujsc/1625639
+surface processing	yüzey işlemi	2	politeknik/1087415
+surface smoothness and roughness	yüzey düzgünlüğü ve pürüzlülüğü	2	politeknik/367182
+surface-modification nanoparticles	yüzey modifikasyonlu nanopartiküller	2	politeknik/1103490
+swimming equipments	yüzme ekipmanları	2	ijrss/1363220
+swirl burner	girdaplı yakıcı	2	politeknik/1026159
+symmetric six-phase machine	simetrik altı fazlı makine	2	politeknik/1406553
+synchronous machine	senkron makine	2	politeknik/1406553
+synthesis azo colorant	azo renklendirici sentezi	2	politeknik/1834998
+systematic design approach	sistematik tasarım yaklaşımı	2	gujsc/1110717
+systematic mapping	sistematik haritalama	2	politeknik/654503
+tempered steels	ıslah çelikleri	2	politeknik/367943
+thermal characteristics	ısıl karakteristik	2	politeknik/719887
+thermal curing optimization	ısıl kür optimizasyonu	2	politeknik/1638100
+thermal decomposition	termal bozunma metodu	2	gujsc/1894903
+thermal disposal methods	termal bertaraf yöntemleri	2	politeknik/1109423
+thermal performance factor	termal performans faktörüne	2	politeknik/1605687
+thermal plant	termik santral	2	gujsc/98205
+thermal stress analysis	ısıl gerilme analizi	2	politeknik/389620
+thermal systems	termal sistemler	2	gujsc/1395961
+thermally developing flow	termal gelişen akış	2	gujsc/1816535
+thermally induced vibrations	ısıl kaynaklı titreşimler	2	politeknik/1799766
+thermoplastic composite disc	termoplastikkompozit disk	2	politeknik/367983
+thermostatic radiator valve	termostatik radyatör vanası	2	politeknik/1031156
+thickness reduction	kalınlık azaltma	2	politeknik/1179079
+third degree polynomial	üçüncü dereceden polinomlar	2	politeknik/420514
+thyristor controlled reactor	tristör kontrollü reaktör	2	gujsc/530219
+titanium based materials	titanyum esaslı malzemeler	2	politeknik/987216
+titanium boride	titanyum borür	2	politeknik/1625094
+torque control	tork kontrolü	2	politeknik/848036
+total flow time	toplam akış süresi	2	politeknik/996529
+total tardiness	toplam gecikme	2	politeknik/996529
+traditional book publishing	geleneksel kitap yayıncılığı	2	ajit-e/1200490
+traditional mut houses	geleneksel mut evleri	2	politeknik/770354
+trajectory optimization	yörünge optimizasyonu	2	politeknik/368277
+transient thermal analysis	zamana bağlı termal analiz	2	politeknik/1104489
+trapezoidal broad crested weir	trapez geniş başlıklı savak	2	gujsc/930379
+trend map	gidiş haritası	2	politeknik/1000596
+triage process	triyaj işlemi	2	tuzal/1577968
+trigonometric splines	trigonometrik splinler	2	politeknik/368277
+triple periodic minimal surfaces	üçlü periyodik minimal yüzeyler	2	politeknik/1470738
+tube surfaces	tüp yüzeyleri	2	politeknik/747869
+tungsten alloy	tungsten alaşım	2	gujsc/1728541
+tungsten carbide-cobalt	tungsten karbür-kobalt	2	politeknik/367853
+turbo rotary engine	turbo döngüsel motor	2	politeknik/367853
+ultraviolet index	ultraviyole indeksi	2	gujsc/304938
+uncertainty quantification	belirsizlik sayısallaştırma	2	politeknik/1498060
+uniform open-channel flow	üniform açık kanal akışı	2	politeknik/1521326
+vacuum infiltration	vakum infiltrasyon	2	gujsc/1210102
+variable viscosity	değişken viskozite	2	politeknik/1424395
+velocity distribution	hız dağılımı	2	politeknik/367248
+vermicular graphite cast iron	grafitli dökme demir	2	politeknik/368302
+washing performance	yıkama performansı	2	gujsc/1115797
+wavy micro-channel	dalgalı mikrokanal	2	politeknik/996354
+weapon systems	silah sistemleri	2	politeknik/1079334
+wearable and implantable devices	giyilebilir ve takılabilir cihazlar	2	politeknik/450290
+wearable systems	giyilebilir sistemler	2	politeknik/1117947
+weighted histogram	ağırlıklandırılmış histogram	2	gujsc/646817
+welding metallurgy	kaynak metalurjisi	2	politeknik/1428444
+wet air oxidation	ıslak hava oksidasyonu	2	politeknik/368077
+white layer thickness	beyaz katman tabakası	2	politeknik/368170
+wing design	kanat tasarımı	2	politeknik/1646366
+wood based composite material	odun esaslı kompozit malzeme	2	politeknik/367146
+wood chair	ahşap sandalye	2	politeknik/680989
+wood decay	ahşap çürümesi	2	politeknik/526782
+wood modification	ahşap modifikasyonu	2	politeknik/526782
+wood preservation techniques	ahşap koruma teknikleri	2	gujsc/1609989
+wood surface burning	ahşap yüzeyi yakma	2	gujsc/1609989
+wood turning techniques	ağaç tornalama teknikleri	2	politeknik/367182
+wood varnishes	ahşap vernikleri	2	politeknik/420534
+wood-based composites	ahşap esaslı kompozitler	2	gujsc/1935943
+wood-based materials	odun esaslı malzemeler	2	politeknik/368100
+wood-based panels	ahşap esaslı levhalar	2	gujsc/1619276
+wooden sheet materials	ahşap levhalar	2	politeknik/366953
+wooden sink and tub	ahşap lavabo ve küvet	2	politeknik/1256422
+work flow diagram	iş akış diyagramı	2	gujsc/1272214
+working space	çalışma uzayı	2	politeknik/931177
+zinc-aluminum alloy	çinko-alüminyum alaşımı	2	gujsc/98276
+advanced management technologies	ileri yönetim teknolojileri	3	politeknik/367042
+advanced task awareness	ileri görev bilinci	3	iid/1463454
+alternative performance	alternative performansı	3	politeknik/1627566
+autumn season	sonbahar mevsimi	3	jag/1586352
+biomimetic management	biyomimetik yönetim	3	iid/1954841
+business combinations	işletme birleşmeleri	3	cuiibfd/54374
+business intelligence and analytics	iş zekâsı ve analitiği	3	jobda/1405138
+business life	iş yaşamı	3	jobda/1011574
+chilling effect	caydırıcı etki	3	iid/525432
+collaborative leadership	iş birlikçi liderlik	3	iid/1854239
+collaborative planning	iş birlikçi planlama	3	politeknik/1461222
+collaborative robot	iş birlikçi robot	3	politeknik/1241578
+common vision creation	ortak vizyon oluşturma	3	iid/556161
+communication applications	iletişim uygulamaları	3	ajit-e/740972
+communication model	iletişim modeli	3	ajit-e/741048
+communication strategies	iletişim stratejileri	3	politeknik/1430431
+communication tools	iletişim araçları	3	ajit-e/735273
+conflicts of interest	menfaat çatışmaları	3	cuiibfd/54506
+constrained resources	kısıtlı kaynaklar	3	politeknik/367020
+corporate benefit	kurumsal yarar	3	ajit-e/741025
+corporate communication	kurumsal iletişim	3	jobda/1473926
+corporate entrepreneurship	kurumsal girişimcilik	3	iid/285653
+corporate reputation	kurumsal itibar	3	iid/104497
+corporate reputation measurement	kurumsal itibarın ölçülmesi	3	ajit-e/741038
+cost planning	maliyet planlama	3	politeknik/367020
+critical to quality	kritik kalite özelliği	3	iid/104478
+cultural worldview	kültürel dünya görüşü	3	iid/280897
+dark behavior	karanlık davranış	3	jobda/1829678
+dark side	karanlık yüz	3	jobda/1829678
+dark side of leadership	liderliğin karanlık yüzü	3	jobda/1829678
+design and operation problems	tasarım ve işletme sorunları	3	asujse/1076333
+digital archive management systems	sayısal arşiv yönetim sistemleri	3	asujse/305026
+digital female entrepreneurship	dijital kadın girişimciliği	3	jobda/1165019
+digital information management	dijital bilgi yönetimi	3	gujsc/1730945
+dynamic voting	dinamik oylama	3	gujsc/1632938
+effective leadership behaviors	etkili liderlik davranışları	3	iid/556161
+entrepreneurial alertness	girişimci uyanıklığı	3	iid/1558825
+entrepreneurial opportunity recognition	girişimcilik fırsatlarını tanıma	3	iid/1558825
+extra-organisational and global information systems	organizasyon dışı ve küresel bilgi sistemleri	3	gujsc/1588839
+factory planning	fabrika planlama	3	politeknik/367097
+family businesses	aile işletmeleri	3	cuiibfd/54433
+female entrepreneurship	kadın girişimcilik	3	jobda/1165019
+furniture enterprises	mobilya işletmeleri	3	politeknik/367252
+future vision	gelecek vizyonu	3	ijrss/1378131
+goal-line detection	gol çizgisi tespiti	3	gujsc/492108
+hate speech detection	nefret söylemi tespiti	3	gujsc/1942853
+heavy commercial vehicle	ağır ticari araç	3	gujsc/1367887
+heavy-duty vehicle	ağır ticari taşıt	3	politeknik/368050
+hybrid communication model	hibrit iletişim modeli	3	politeknik/368051
+information and communication technologies	bilgi ve iletişim teknolojileri	3	jobda/883214
+integrated basin management	bütünleşik havza yönetimi	3	tuzal/1387400
+knowledge management maturity model	bilgi yönetimi olgunluk modeli	3	jobda/1607204
+laboratory information system	labaratuvar bilgi sistemi	3	ajit-e/740882
+land planning	arazi planlaması	3	jag/1777704
+leader image	lider imajı	3	ajit-e/1998313
+leader support	lider desteği	3	cuiibfd/54461
+limited resource	sınırlı kaynak	3	politeknik/366934
+management approaches	yönetim yaklaşımları	3	cuiibfd/652882
+management problems	yönetim sorunları	3	cuiibfd/54491
+management thought system	yönetim düşünce sistemi	3	iid/395214
+maturity assessment	olgunluk değerlendirme	3	politeknik/1468860
+media organizations	medya şirketleri	3	ajit-e/740937
+microsoft live meeting	microsoft live	3	cuiibfd/54386
+mid-level managers	orta düzey yöneticiler	3	iid/1552841
+military leadership	askerî liderlik	3	iid/280901
+moral decision-making	ahlaki karar alma	3	ijrss/1630014
+multi-criteria decision analysis	çok kriterli karar analizi	3	iid/1450427
+natural parks	tabiat parkları	3	jopar/2016552
+news presentation	haber sunumu	3	klusbmyo/1953782
+non-invasive glucose monitoring	girişimsel olmayan glukoz izleme	3	gujsc/1964565
+old maps	eski haritalar	3	jag/1788332
+optimal coordination	optimal koordinasyon	3	gujsc/1612191
+optimal path planning	optimum yol planlama	3	gujsc/1570730
+organizational change and transformation	organizasyonel değişim ve dönüşüm	3	iid/1956153
+organizational information systems	kurumsal bilgi sistemleri	3	gujsc/1924721
+panoptic fear	panoptik korku	3	iid/525432
+parallel task assignment	paralel görev atama	3	politeknik/717831
+performance measurement models	performans ölçüm modelleri	3	cuiibfd/54444
+population projections	nüfus projeksiyonları	3	jopar/2017812
+postal distribution	posta dağıtımı	3	jobda/1838159
+postal services	posta hizmetleri	3	jobda/1838159
+power poisoning	güç zehirlenmesi	3	iid/648961
+pre-shared key	önceden paylaşılan anahtar	3	gujsc/1682989
+precedent decisions	emsal kararlar	3	gujsc/1668535
+priority rule	öncelik kuralı	3	politeknik/367006
+product commercialization success	ürün ticarileştirme başarısı	3	ajit-e/740637
+professional press organizations	basın meslek örgütleri	3	ajit-e/2004377
+protected areas management	korunan alanların yönetimi	3	jopar/2019815
+prozac leadership	prozac liderlik	3	iid/648961
+purpose of performance appraisal	performans değerlendirme amacı	3	iid/1327431
+quality circles	kalite çemberleri	3	politeknik/1554869
+ranking project	proje sıralama	3	politeknik/368092
+resonant leadership	resonant liderlik	3	iid/1646210
+resource-constrained project scheduling problem	kaynak kısıtlı proje çizelgeleme problemi	3	asujse/878294
+returned product management	geri dönen ürün yönetimi	3	politeknik/1005387
+satisfaction with leader	liderden duyulan tatmin	3	iid/280901
+selection problems	seçim problemleri	3	politeknik/1627566
+shared-memory communication model	paylaşımlı-hafıza iletişim modeli	3	politeknik/368051
+sigma number	sigma sayısı	3	iid/104478
+social benefit organization	toplumsal yarar amaçlı örgüt	3	ajit-e/740676
+socialization of information	bilginin toplumsallaştırılması	3	ajit-e/741055
+strategic improvement	stratejik iyileştirme	3	politeknik/1375638
+system usage	sistem kullanımı	3	ajit-e/740912
+systems development life cycle	sistem geliştirme yaşam döngüsü	3	jobda/1405138
+team excellence	takım mükemmelliği	3	iid/1854239
+topographical accuracy	topografik doğruluk	3	jag/1788332
+trajectory planning	yörünge planlaması	3	politeknik/420514
+vehicle fleet management	araç filo yönetimi	3	politeknik/931490
+woman leader	kadın lider	3	cuiibfd/54397
+youth camp leaders	gençlik kampı liderleri	3	ijrss/1453138
+apnea transitions	apne geçişleri	5	gujsc/1837129
+export marketing behavior	ihracat pazarlaması davranışı	5	cuiibfd/54502
+export-led growth hypothesis	ihracta dayalı büyüme hipotezi	5	cuiibfd/1888958
+humanitarian aid logistics	insani yardım lojistiği	5	politeknik/1292856
+illegal trade	yasa dışı ticaret	5	reforma/1339533
+import function	ithalat fonksiyonu	5	cuiibfd/54438
+information container	bilgi kapsayıcısı	5	gujsc/1730945
+international trade relations	dış ticaret ilişkileri	5	reforma/1124385
+landslide inventory transformation	heyelan envanteri dönüşümü	5	gujsc/1929125
+logistic map	logistic haritası	5	gujsc/1819468
+logistics innovation	lojistik inovasyon	5	ajit-e/1608960
+logistics outsourcing	lojistik outsourcing	5	ajit-e/741051
+logistics service differences	lojistik hizmet farklılıkları	5	ajit-e/1608960
+modes of transportation	ulaşım türleri	5	jopar/2019701
+oil import function	petrol ithalat fonksiyonu	5	cuiibfd/54431
+packaging design	ambalaj tasarımı	5	gujsc/812149
+packaging industry	ambalaj sektörü	5	asujse/765097
+perceived performance of logistic service	algılanan lojistik hizmet performansı	5	ajit-e/740959
+satellite carrier	uydu taşıyıcı sistem	5	politeknik/810993
+space logistics	uzay lojistiği	5	politeknik/1472919
+supply chain strategy	tedarik zinciri stratejisi	5	ajit-e/740850
+transition cost	geçiş maliyeti	5	politeknik/368009
+transition countries	geçiş ülkeleri	5	reforma/483001
+transportation and storage sector	ulaştırma ve depolama	5	cuiibfd/1340616
+urban rail transportation systems	kent içi raylı ulaşım sistemleri	5	politeknik/391798
+urban transport interchange	toplu ulaşımda aktarma merkezleri	5	politeknik/780055
+white goods industry	beyaz eşya sektörü	5	politeknik/1338438
+aerodynamic efficiency	aerodinamik verim	6	politeknik/500043
+alarm prioritization	alarm önceliklendirme	6	ajit-e/1917399
+algorithmic recommendations	algoritmik öneriler	6	ajit-e/1603681
+application areas	uygulama alanları	6	cuiibfd/54418
+arena simulation model	arena simülasyon modeli	6	tuzal/1577968
+arithmetic optimization algorithm	aritmetik optimizasyon algoritması	6	politeknik/1286340
+artificial bee colony programming	yapay arı kolonisi programlama	6	politeknik/972844
+artificial neural network computation	yapay sinir ağı hesaplaması	6	politeknik/1543179
+artificial neural network model	yapay sinir ağı modeli	6	cuiibfd/54412
+automatic license plate recognition	otomatik plaka tanıma	6	politeknik/515830
+average waiting time	ortalama bekleme zamanı	6	politeknik/367216
+back projection algorithm	geriye izdüşüm algoritması	6	tuzal/644282
+backpropagation artificial neural network	geri yayılım yapay sinir ağları	6	politeknik/933826
+behavior detection	davranış tespiti	6	gujsc/1470266
+big data optimization	büyük veri optimizasyonu	6	gujsc/1491099
+bioinformatics topics	biyoinformatik konuları	6	politeknik/1587995
+bitmap image files	bitmap görüntü dosyaları	6	politeknik/367843
+black phosphorus	siyah fosfor	6	politeknik/1830467
+bluetooth technology	bluetooth teknolojisi	6	politeknik/784652
+book publishing	kitap yayıncılığı	6	ajit-e/740932
+boundary objects	sınır nesneleri	6	gujsc/1711966
+branch and end point detection	dallanma ve uç nokta tespiti	6	politeknik/1492002
+cable sequence error	kablo sıralama hatası	6	politeknik/1500454
+cell counting	hücre sayımı	6	politeknik/1484473
+chameleon optimization algorithm	bukalemun optimizasyon algoritması	6	politeknik/1348672
+chance constrained stochastic programming	şans kısıtlı stokastik programlama	6	politeknik/621397
+child security	çocuk güvenliği	6	politeknik/367138
+cloud business intelligence	bulut iş zekâsı	6	ajit-e/975861
+cloud software	bulut yazılımı	6	gujsc/1030997
+CNC codes	CNC kodları	6	politeknik/367206
+CNC simulation	CNC simülasyonu	6	politeknik/368090
+cold spray	soğuk sprey	6	politeknik/1650778
+community detection algorithms	topluluk tespiti algoritmaları	6	politeknik/1074962
+computational fluid dynamics simulation	hesaplamalı akışkanlar dinamiği simülasyonu	6	gujsc/868777
+computational fluid mechanics	hesaplamalı akışkanlar mekaniği	6	politeknik/368151
+computer adaptive testing	bilgisayar uyarlamalı test	6	politeknik/367954
+computer aided detection system	bilgisayar destekli tespit sistemi	6	gujsc/878199
+computer control	bilgisayar kontrolü	6	politeknik/367121
+computer modelling	bilgisayar modellemesi	6	politeknik/1109423
+computer supported modeling	bilgisayar destekli modelleme	6	ajit-e/740697
+computer vision system	bilgisayarlı görü sistemi	6	gujsc/492108
+computer-aided industrial design	bilgisayar destekli endüstriyel tasarım	6	gujsc/1531342
+controller area network	denetleyici alan ağı	6	politeknik/368269
+corporate web sites	kurumsal web siteleri	6	ajit-e/741025
+crossover techniques	çaprazlama teknikleri	6	politeknik/366946
+crow search algorithm	karga arama algoritması	6	politeknik/1030685
+cyber capitalism	siber kapitalizm	6	jobda/491509
+cyber spy	siber casus	6	politeknik/1567237
+cyber-attack detection	siber saldırı tespiti	6	politeknik/1035286
+daily streamflow forecasting	günlük akım tahmini	6	politeknik/1981798
+damage estimate	hasar tahmini	6	tuzal/1577968
+data center topology	veri merkezi topolojisi	6	politeknik/1327964
+data collection and processing	veri toplama ve işleme	6	politeknik/367157
+data hiding	veri gizleme	6	politeknik/367245
+data indexing	veri indeksleme	6	politeknik/1347054
+data link layer security protocol	veri bağı katmanı güvenlik protokolü	6	politeknik/367841
+data mining in education	eğitimde veri madenciliği	6	politeknik/367951
+data mining process	veri madenciliği süreci	6	ajit-e/741019
+data preprocessing	veri ön işleme	6	politeknik/1536669
+data publishing	veri yayımlama	6	politeknik/916234
+data security awareness	veri güvenliği farkındalığı	6	ajit-e/740906
+data traffic received	alınan veri trafiği	6	politeknik/443219
+database analysis	veri tabanı analizi	6	politeknik/367951
+database performance	veri tabanı performansı	6	politeknik/477311
+DC plasma simulation	DC plazma simülasyon	6	politeknik/1406036
+deep convolutional neural network	derin evrişimli sinir ağı	6	politeknik/885838
+developing decision support system	karar destek sistemi geliştirilmesi	6	politeknik/1010236
+diagrammatic representation	diyagramlarla temsil	6	gujsc/1711966
+differential evolution	diferansiyel evrim	6	politeknik/1981798
+digital activism	dijital aktivizm	6	ajit-e/1718256
+digital agora	dijital agora	6	ajit-e/740699
+digital capitalism	dijital kapitalizm	6	ajit-e/740973
+digital exploitation	dijital sömürü	6	klusbmyo/1167020
+digital generation	dijital kuşak	6	ajit-e/740958
+digital human modeling	dijital insan modelleme	6	politeknik/886411
+digital imaging	dijital görüntüleme	6	politeknik/1195273
+digital innovation	dijital inovasyon	6	ajit-e/740758
+digital literacy level	dijital okuryazarlık düzeyi	6	ajit-e/954349
+digital memes	dijital memeler	6	ajit-e/1998279
+digital microscopy	dijital mikroskopi	6	politeknik/1852484
+digital news	dijital haber	6	klusbmyo/1953782
+digital nostalgia	dijital nostalji	6	ajit-e/1603681
+digital participation	dijital katılım	6	ajit-e/1958191
+digital radicalization	dijital radikalleşme	6	ajit-e/1732520
+digital signal processor	sayısal işaret işlemci	6	politeknik/367227
+digital surface model	sayısal yüzey modeli	6	jobda/1681222
+digital surveillance	dijital gözetim	6	ajit-e/1261797
+digital technologies	dijital teknolojiler	6	ajit-e/1340221
+digital voice	sayısal ses	6	politeknik/367245
+distributed data storage	dağıtık veri depolama	6	politeknik/1591401
+distributed simulation	dağıtık simülasyon	6	politeknik/368051
+distributed software development	dağınık yazılım geliştirme	6	ajit-e/740681
+dot gain	nokta kazancı	6	politeknik/367814
+educational social software	eğitsel sosyal yazılım	6	ajit-e/740984
+electrochemical reaction	elektrokimyasal reaksiyon	6	politeknik/1477790
+electrophoretic deposition	elektroforetik biriktirme	6	politeknik/1674243
+embedding algorithm	gömme algoritması	6	politeknik/367246
+emotional speech datasets	duygusal konuşma veri setleri	6	gujsc/1111884
+empirical software engineering	deneysel yazılım mühendisliği	6	politeknik/831391
+ESG data	esg verileri	6	cuiibfd/880468
+extended technology acceptance model	genişletilmiş teknoloji kabul modeli	6	ajit-e/740685
+facial emotion recognition	yüz duygu tanıma	6	politeknik/992720
+fake users	sahte kullanıcılar	6	ajit-e/1738406
+fake video detection	sahte video tespiti	6	politeknik/1721371
+false data injection	sahte veri enjeksiyonu	6	politeknik/976886
+fear of artificial intelligence	yapay zekâ kaygısı	6	iid/1547768
+field applications	saha uygulamaları	6	ajit-e/1340221
+first-fit decreasing heuristic algorithm	ilk uygun azalan sezgisel algoritması	6	politeknik/487602
+franz diffusion	franz difüzyon	6	gujsc/1695109
+fraud detection	sahtecilik tespiti	6	ajit-e/1634530
+free-gliding missile	serbest süzülen füze	6	gujsc/1939109
+fuzzy numbers	bulanık sayılar	6	politeknik/669465
+fuzzy risk analysis	bulanık risk analizi	6	politeknik/368280
+game user experience	oyun kullanıcı deneyimi	6	ajit-e/742608
+gender of technology	teknolojinin cinsiyeti	6	ajit-e/740757
+generalized fuzzy number	genelleştirilmiş bulanık sayı	6	politeknik/368280
+global software development	küresel yazılım geliştirme	6	ajit-e/740681
+gradient boosting regressor	gradyan arttırma regresyonu	6	politeknik/1379049
+gray wolf algorithm	gri kurt algoritması	6	politeknik/389613
+green information technologies	yeşil bilişim teknolojileri	6	ajit-e/1749927
+gridded precipitation dataset	grid yağış veri seti	6	politeknik/1655165
+harmony search algorithm	harmoni arama algoritması	6	gujsc/1491099
+high security	yüksek güvenlik	6	politeknik/367841
+human computer interface	insan bilgisayar arayüzü	6	gujsc/915163
+hybrid culture	hibrit kültür	6	ajit-e/1901555
+hyper reality	hiper gerçeklik	6	ajit-e/740759
+hypersonic flow	hipersonik akış	6	politeknik/1492683
+image security	resim güvenliği	6	politeknik/367816
+immersive experience technologies	sürükleyici deneyim teknolojileri	6	jobda/1850220
+improved bottom left algorithm	geliştirilmiş aşağı sol algoritması	6	politeknik/366946
+induction efficiency	indüksiyon verimliliği	6	politeknik/1588854
+industrial data processing	endüstriyel veri işleme	6	politeknik/1201559
+information security management system	bilgi güvenliği yönetim sistemi	6	gujsc/1001706
+interfacial polarization	arayüzey polarizasyonu	6	politeknik/1830467
+international cyber relations	uluslararası siber ilişkiler	6	ajit-e/1197817
+internet banners	internet bannerları	6	ajit-e/740985
+internet ethical use level	interneti etik kullanım düzeyi	6	ajit-e/740731
+internet of things security	nesnelerin internetinde güvenlik	6	politeknik/627825
+internet products	internette ürün	6	cuiibfd/54428
+internet television	internet televizyonculuğu	6	ajit-e/1513361
+kidney-inspired algorithm	böbrek-ilhamlı algoritma	6	politeknik/417765
+machine learning classification	makine öğrenmesi sınıflandırması	6	gujsc/1958797
+machine learning method	makine öğrenme yöntemi	6	jicm/1609786
+macro section	makro kesit	6	politeknik/1478172
+malware detection	kötücül yazılım tespiti	6	politeknik/1537076
+matched filter algorithm	uyumlanmış filtre algoritması	6	tuzal/644282
+micro channel	mikro kanal	6	politeknik/1341852
+min-max normalization	min-max normalleştirme	6	ajit-e/741019
+mobile interface	mobil arayüz	6	gujsc/1601385
+mobile technologies	mobil teknolojiler	6	jobda/653019
+motor design software	motor tasarım yazılımı	6	politeknik/1217145
+multi-level programming	çok-seviyeli programlama	6	politeknik/1005387
+multi-system identification	çoklu-sistem kimliklendirme	6	politeknik/367963
+narcissistic personality	narsistik kişilik	6	ajit-e/740737
+network data envelopment analysis	ağ yapılı veri zarflama analizi	6	jobda/1870382
+network devices	ağ cihazları	6	politeknik/1340515
+network flow model	ağ akış modeli	6	politeknik/931490
+new media technologies	yeni medya teknolojileri	6	ajit-e/1363700
+new network technologies	yeni ağ teknolojileri	6	ajit-e/741067
+news site	haber sitesi	6	ajit-e/741063
+online media	çevrim içi medya	6	ajit-e/740985
+online self presentation	çevrim içi benlik sunumu	6	ajit-e/740737
+ontology knowledge base	ontoloji bilgi tabanı	6	asujse/400551
+orbital prediction	yörünge tahmini	6	politeknik/1783547
+overlay network diameter	overlay network	6	politeknik/823124
+particle swarm optimization algorithm	parçacık sürü optimizasyon algoritması	6	politeknik/368277
+passenger experience	yolcu deneyimi	6	politeknik/1458878
+pea protein	bezelye proteini	6	politeknik/1718141
+pedal control	pedallı kontrol	6	politeknik/368103
+performance of genetic algorithm	genetik algoritma performansı	6	politeknik/366978
+performances of algorithm	algoritma performansları	6	politeknik/697530
+phase transformation	faz dönüşümü	6	politeknik/1599580
+photocatalytic activity	fotokatalitik aktivite	6	politeknik/1544258
+plasma technology	plazma teknolojisi	6	politeknik/1109423
+power cycle simulation	güç çevrim simülasyonu	6	gujsc/98205
+power network	güç ağı	6	politeknik/1232637
+prediction algorithm	tahmin algoritması	6	politeknik/735408
+preference of internet use	internet kullanım tercihi	6	ajit-e/741044
+printing technologies	baskı teknolojileri	6	gujsc/1736712
+private university websites	özel üniversite web siteleri	6	ajit-e/740885
+professional responsibility	mesleki sorumluluk	6	ajit-e/1796488
+project scheduling	proje programlama	6	politeknik/367006
+protein-protein interaction	protein-protein etkileşimi	6	politeknik/1563133
+pulsed radar	darbeli radar	6	politeknik/366879
+puzzle game	bulmaca oyunu	6	ajit-e/742608
+pyramid feature network	öznitelik piramit ağı	6	gujsc/1021785
+ransomware attacks	fidye yazılımı atakları	6	politeknik/1537076
+reaction parameters	reaksiyon parametreleri	6	politeknik/1717524
+reader comment	okur yorumu	6	ajit-e/740744
+real-time system	gerçek zamanlı sistemler	6	gujsc/1705372
+regime awareness	rejim farkındalığı	6	politeknik/1880444
+remaining useful life	kalan yararlı ömür	6	politeknik/1880444
+robot simulation	robot simülasyonu	6	politeknik/1104014
+routing protocols	yönlendirme protokolleri	6	politeknik/367817
+sandwich plate	sandviç plaka	6	gujsc/1841430
+satellite constellations	uydu konstellasyonları	6	politeknik/1783547
+security agent	güvenlik ajan	6	ajit-e/735091
+sensitivity map	hassasiyet haritası	6	tuzal/1387400
+serial active power filter	seri aktif güç filtresi	6	politeknik/366927
+shortest path algorithms	en kısa yol algoritmaları	6	gujsc/1570730
+simulated annealing algorithm	benzetilmiş tavlama algoritması	6	politeknik/366996
+simulation based training	simülasyon tabanlı eğitim	6	politeknik/1770179
+simulation program	simülasyon programı	6	gujsc/1570730
+small groups	küçük gruplar	6	politeknik/1409006
+smart technology	akıllı teknoloji	6	ajit-e/741074
+social attitudes	sosyal tutum	6	ajit-e/740749
+social hate	toplumsal nefret	6	ajit-e/740744
+social networking	sosyal ağlar	6	ajit-e/740704
+sociology of software	yazılım sosyolojisi	6	ajit-e/740709
+software and platform service	yazılım ve platform hizmeti	6	politeknik/367981
+software reliability models	yazılım güvenilirlik modelleri	6	ajit-e/740869
+software service quality	yazılım hizmet kalitesi	6	jobda/733618
+space-time change	mekân-zaman değişimi	6	jag/1583189
+stochastic data envelopment analysis	stokastik veri zarflama analizi	6	politeknik/621397
+structural efficiency	yapısal verimlilik	6	gujsc/1542929
+swarm algorithms	sürü algoritmaları	6	politeknik/374830
+technical indicators	teknik indikatörler	6	politeknik/1667403
+technological determinist approach	teknolojik determinizm	6	ajit-e/779521
+technological pedagogy	teknolojik pedagoji	6	ajit-e/1718391
+technological products	teknolojik ürünler	6	politeknik/367163
+technological products mobile phone	teknolojik ürünler cep telefonu	6	ajit-e/740853
+technological readiness	teknolojik hazır bulunuşluk	6	jobda/1286327
+technology selection	teknoloji seçimi	6	gujsc/98218
+thematic mapping	tematik haritalama	6	ajit-e/1935613
+thermal efficiency	termal verim	6	politeknik/1377988
+toroidal topologies	toroidal topolojiler	6	politeknik/1327964
+transcription factor	transkripsiyon faktörü	6	politeknik/1509329
+transcription factor binding sites prediction	transkripsiyon faktörü bağlanma bölgeleri	6	politeknik/1509329
+two-stage data envelopment analysis	iki aşamalı veri zarflama analizi	6	politeknik/1375638
+two-stage stochastic programming	iki aşamalı stokastik programlama	6	politeknik/1070424
+update module	güncelleme modülü	6	politeknik/1347054
+upper human	üst insan	6	ajit-e/740734
+user experience design	kullanıcı deneyimi tasarımı	6	politeknik/1588160
+vector format	vektörel format	6	politeknik/367843
+virtualization technology	sanallaştırma teknolojisi	6	gujsc/98208
+water efficiency in architectural areas	mimari alanlarda su verimliliği	6	jopar/2018533
+water jet technology	su jeti teknolojisi	6	politeknik/367002
+wavelet scattering network	dalgacık saçılım ağı	6	politeknik/1660457
+web GIS	web CBS	6	jag/1684204
+web security	web güvenliği	6	gujsc/950639
+web usage mining	web kullanım madenciliği	6	ajit-e/754269
+web-based educational interface	web temelli eğitimsel arayüz	6	politeknik/368269
+web-based vocabulary learning	web-tabanlı kelime öğretimi	6	politeknik/367171
+weighted kappa	ağırlıklı kappa	6	politeknik/1568563
+weighting schemes	ağırlıklandırma şemaları	6	politeknik/1568563
+wet electrospinning technique	ıslak elektroeğirme tekniği	6	politeknik/1484990
+wireless computer networks	kablosuz bilgisayar ağları	6	politeknik/366968
+wireless indoor communication	kablosuz oda içi haberleşme	6	politeknik/367038
+wireless process control	kablosuz proses kontrol	6	politeknik/368071
+wireless sensor networks security	kablosuz algılayıcı ağların güvenliği	6	politeknik/627825
+wooden tray	ahşap tepsi	6	politeknik/1811931
+antibiotic consumption	antibiyotik tüketimi	7	jicm/1556194
+bankers crisis	bankerler krizi	7	cuiibfd/1385920
+banking analytics	bankacılık analitiği	7	ajit-e/1588999
+banking innovation	bankacılıkta inovasyon	7	ajit-e/740678
+bot account detection	bot hesap tespiti	7	politeknik/1136226
+budgeting system	bütçeleme sistemi	7	cuiibfd/54467
+capital controls	sermaye kontrolleri	7	cuiibfd/54420
+common features	ortak özellikler	7	cuiibfd/54471
+conditional cash transfer	şartlı nakit transferi	7	cuiibfd/54413
+consolidated financial statements	konsolide finansal tablolar	7	cuiibfd/54429
+country budget	ülke bütçesi	7	reforma/634191
+credit expansion	kredi genişlemesi	7	cuiibfd/1949236
+credit risk prediction	kredi riski tahmini	7	ajit-e/741024
+critical political economy	eleştirel ekonomi politik	7	klusbmyo/1167020
+cyber security economy	siber güvenlik ekonomisi	7	politeknik/368075
+demographic economics	demografik ekonomi	7	cuiibfd/487050
+digital platform economy	dijital platform ekonomisi	7	cuiibfd/1793062
+economic dispatch	ekonomik dağıtım	7	politeknik/367818
+economic power dispatch	ekonomik güç dağıtımı	7	politeknik/886712
+education and economic development	eğitim ve ekonomik katkı	7	cuiibfd/487050
+fake account detection	sahte hesap tespiti	7	politeknik/1136226
+felt stress	hissedilen stres	7	iid/1128078
+fertility rate	doğurganlık oranı	7	reforma/1313219
+financial kuznets hypothesis	finansal kuznets hipotezi	7	cuiibfd/1833064
+financial ratio analysis	finansal oran analizi	7	jobda/1823974
+financial theories	finansal kuramlar	7	reforma/531489
+forecasting of electricity consumption	elektrik tüketim tahmini	7	gujsc/871922
+foreign experts	yabancı uzman	7	cuiibfd/1750490
+heat transfer in porous media	poroz ortamlarda ısı geçişi	7	politeknik/1573451
+incentives regions	teşvik bölgeleri	7	cuiibfd/54507
+inflation adjustment	enflasyon düzeltmesi	7	klusbmyo/1686849
+innovation economy	innovasyona dayalı ekonomi	7	ajit-e/740668
+investment evaluation	yatırım değerlendirmesi	7	politeknik/763579
+investment incentive impacts	yatırım teşviklerinin etkileri	7	cuiibfd/54507
+knowledge and technology transfer	bilgi ve teknoloji transferi	7	cuiibfd/1750490
+learning economy	öğrenme ekonomisi	7	ajit-e/740970
+load transfer ratio	yük transfer oranı	7	gujsc/1750103
+mortgage finance	ipotekli konut finansmanı	7	cuiibfd/54468
+national innovation system	ulusal inovasyon sistemi	7	ajit-e/740668
+natural gas saving	doğal gaz tasarrufu	7	politeknik/1031156
+neural style transfer	sinirsel stil aktarımı	7	politeknik/885838
+new constitutionalism	yeni anayasacılık	7	cuiibfd/54420
+new media economy	yeni medya ekonomisi	7	ajit-e/735075
+offshore banking	offshore bankacılık	7	cuiibfd/54520
+output growth	çıktı büyümesi	7	cuiibfd/54484
+public banking	kamu bankacılığı	7	iid/1854239
+question bank	soru bankası	7	gujsc/341977
+resource curse	kaynak talihsizliği	7	cuiibfd/1088316
+retinal fundus images	retinal fundus görüntüleri	7	gujsc/1910949
+security investment	güvenlik yatırımı	7	politeknik/368075
+sense of pleasure	haz duygusu	7	ajit-e/740971
+slow media	yavaş medya	7	ajit-e/735075
+spearman correlation	spearman korelasyonu	7	ajit-e/740678
+stochastic resource consumption quantities	stokastik kaynak tüketim miktarları	7	politeknik/1070424
+strategy types	strateji tipleri	7	iid/285653
+techno-economic assessment	tekno-ekonomik değerlendirme	7	politeknik/1820252
+term deposit subscription	vadeli mevduat aboneliği	7	ajit-e/1588999
+transportation investments	ulaştırma yatırımları	7	politeknik/881067
+wholeness complex	bütünleşik kompleks	7	cuiibfd/54467
+world economic forum	dünya ekonomik forumu	7	cuiibfd/54383
+abrasive water jet	aşındırıcı su jeti	8	gujsc/1367899
+abrasive water jet applications	aşındırıcı su jeti uygulamaları	8	politeknik/367002
+abrasive wear	abraziv aşınma	8	politeknik/368070
+acute respiratory infection monitoring system	akut solunum yolu enfeksiyon izleme sistemi	8	asujse/400551
+antibacterial drug resistance	antibakteriyel ilaç direnci	8	jicm/1428784
+behavioural outcomes	davranışsal sonuçlar	8	iid/572572
+biological applications	biyolojik uygulamalar	8	asujse/1618704
+bird mortality	kuş ölümü	8	politeknik/741965
+blood and blood products	kan ve kan ürünleri	8	politeknik/1665168
+body-worn measurement system	giyilebilir ölçüm sistemi	8	gujsc/98284
+bone elasticity	kemik elastikliği	8	politeknik/941106
+bone tissue damage	kemik doku hasarı	8	asujse/1314603
+brain tumor detection	beyin tümörü tespiti	8	gujsc/1501181
+brain vessel analysis	beyin damar analizi	8	politeknik/1492002
+cancer classification	kanser sınıflandırması	8	politeknik/1844237
+cellphone microscopy	cep telefonu mikroskop	8	politeknik/368289
+chest radiology report	göğüs radyoloji raporu	8	politeknik/1395811
+chronic diseases	kronik hastalıklar	8	asujse/1369488
+classification of health status	sağlık durumunun sınıflandırılması	8	politeknik/1388385
+clinical decision support system	klinik karar destek sistemi	8	politeknik/453830
+cognitive crafting	bilişsel beceriklilik	8	iid/504889
+control of mean arterial pressure	ortalama kan basıncı denetimi	8	politeknik/366939
+cytokine storm	sitokin fırtınası	8	jicm/1247409
+dark triad of personality	kişiliğin karanlık yüzü	8	iid/1114626
+dental artificial intelligence applications	diş hekimliğinde yapay zekâ uygulamaları	8	politeknik/1726576
+dental classification	diş sınıflandırması	8	politeknik/1726576
+diabetes diagnosis	diyabet teşhisi	8	politeknik/418851
+dietary compliance	diyet uyumu	8	jicm/1389402
+digital disease	dijital hastalık	8	ajit-e/740677
+digitalization in healthcare services	sağlık hizmetlerinde dijitalleşme	8	ajit-e/1791292
+diversified technique	diversified tekniği	8	ijdshs/1589247
+diversity perception	çeşitlilik algısı	8	iid/1194412
+drug delivery and sensing	ilaç taşıma ve algılama	8	asujse/1618704
+drug release	ilaç salımı	8	gujsc/1823912
+drug sensitivity	ilaç duyarlılığı	8	ajit-e/1771515
+efficacy of systemic elements	sistemik bileşenlerin etki dereceleri	8	cuiibfd/54501
+electrode wear	elektrot aşınması	8	politeknik/368170
+emergency call analysis	acil çağrı analizi	8	politeknik/620613
+emergency call unit	acil çağrı unitesi	8	gujsc/338344
+emergency healthcare professionals	acil sağlık çalışanları	8	ajit-e/1791292
+enteric adenovirus	enterik adenovirüs	8	jicm/509464
+epidemic model	epidemik model	8	politeknik/778167
+epidemiological and clinical data	epidemiyolojik ve klinik veriler	8	jicm/1257106
+fairness reaction	adalet tepkisi	8	iid/425996
+family-work guilt	aile-iş suçluluğu	8	iid/1544878
+fatigue performance test	yorulma performans testi	8	politeknik/1320260
+fault diagnosis and prediction	sorun teşhisi ve tahmini	8	politeknik/1327987
+functional near-infrared spectroscopy	fonksiyonel yakın kızılaltı spektroskopisi	8	politeknik/385474
+functionally graded circular plates	fonksiyonel kademelendirilmiş dairesel plakalar	8	politeknik/389620
+furniture arrangement	mobilya düzenlemesi	8	politeknik/367196
+Gaussian narayana-lucas numbers	Gauss narayana-lucas sayı dizisi	8	asujse/1020770
+gene expression profile	gen ekspresyon profili	8	ajit-e/1771515
+general adjustment	genel uyum	8	politeknik/368308
+generation theory	kuşak teorisi	8	iid/104492
+generational diversity	kuşak farklılığı	8	cuiibfd/54433
+genetic search	genetik arama	8	politeknik/368211
+genital tract infections	genital sistem enfeksiyonları	8	jicm/1878325
+geopolymer resin injection	geopolimer reçine enjeksiyonu	8	gujsc/1821886
+gold recovery	altın kazanımı	8	politeknik/742859
+good health and well-being	sağlık ve kaliteli yaşam	8	gujsc/1620772
+harmonic cam	harmonik kam	8	gujsc/98249
+health enterprise	sağlık girişimi	8	reforma/569115
+health requirements anxiety	sağlık gereklilikleri kaygısı	8	iid/1940351
+healthcare ethics	sağlık etiği	8	ajit-e/1796488
+healthcare information system	sağlık bilgi sistemi	8	ajit-e/740882
+healthcare managers	sağlık yöneticileri	8	iid/1552841
+healthcare spaces	sağlık hizmeti mekanları	8	jopar/2019957
+hospital concept	hastane kavramı	8	reforma/569115
+hospital design	hastane yapıları	8	jopar/2019957
+hot injection	sıcak enjeksiyon	8	politeknik/639950
+immune cells	bağışıklık hücreleri	8	jicm/457705
+immune functions	bağışıklık fonksiyonları	8	jicm/457705
+immune tolerance	bağışıklık toleransı	8	jicm/1537863
+intention to quit	ayrılma niyeti	8	iid/104489
+international codes of disease	uluslararası hastalık kodları	8	politeknik/368208
+internet use for health purposes	sağlık amaçlı internet kullanımı	8	klusbmyo/763173
+intrinsic mode function	içsel mod fonksiyonu	8	politeknik/1636813
+invasive candidiasis	invaziv kandidiyazis	8	jicm/1835701
+kernel function selection	çekirdek fonksiyonu seçimi	8	politeknik/672077
+kidney detection	böbrek tespiti	8	politeknik/1750335
+knowledge hiding	bilgi saklama	8	iid/1114626
+lithium recovery	lityum geri kazanımı	8	gujsc/1332596
+liver fat level	karaciğer yağlanma seviyesi	8	gujsc/646817
+lung sounds	akciğer sesleri	8	politeknik/366936
+medical diagnosis	tıbbi teşhis	8	ajit-e/740974
+medical documentation and secretarial students	tıbbi dokümantasyon ve sekreterlik öğrencileri	8	ajit-e/740707
+medical image classification	tıbbi görüntü sınıflandırma	8	gujsc/1501181
+medical innovation	tıbbi inovasyon	8	ajit-e/740724
+medication dispensing	ilaç dağıtımı	8	gujsc/1872469
+mental mapping	zihinsel haritalama	8	gujsc/338325
+mentoring functions	mentorluk fonksiyonları	8	iid/280042
+microscopic analysis	mikroskobik analiz	8	gujsc/1763534
+movement function	hareket fonksiyonu	8	ijrss/536663
+narayana-lucas numbers	narayana-lucas sayı dizisi	8	asujse/1020770
+national and cultural value	millî ve kültürel değer	8	ijrss/1014701
+need for cognition	biliş ihtiyacı	8	ijrss/468427
+neurotic subject	nevrotik özne	8	ytea/1308476
+paint and varnishes	boya ve vernikler	8	politeknik/367083
+paint removal	boya kaldırma	8	politeknik/1401067
+passive tumor targeting	pasif tümör hedefleme	8	politeknik/496354
+patient trust	hasta güveni	8	cuiibfd/54393
+PCR diagnosis	PCR teşhisi	8	jicm/1257106
+per capita health expenditure	kişi başına sağlık harcaması	8	cuiibfd/54474
+perceptual-cognitive skills	algısal-bilişsel beceriler	8	ijrss/1777164
+personal adjustment	kişisel uyum	8	politeknik/368308
+personal health monitoring technologies	kişisel sağlık izleme teknolojileri	8	jobda/1753922
+polymeric wound dressings	polimerik yara örtüleri	8	gujsc/1111715
+probability distribution functions	olasılık dağılım fonksiyonları	8	politeknik/368275
+prognostic and predictive value	prognostik ve prediktif değer	8	jicm/616540
+prostate cancer detection	prostat kanseri tespiti	8	politeknik/1611704
+psychometric meta-analysis	psikometrik meta analiz	8	iid/104476
+rapid antibody test	hızlı antikor testi	8	jicm/1206881
+reconstructive surgical procedures	rekonstrüktif cerrahi işlemler	8	jicm/1954558
+recreational exercise	rekreasyonel egzersiz	8	ijrss/978762
+rescue services	kurtarma servisleri	8	gujsc/338344
+saltwater aging	tuzlu su yaşlandırması	8	gujsc/1949628
+schiff base derivatives	schiff baz türevleri	8	jicm/2000488
+second generation biofuel	ikinci nesil biyoyakıt	8	politeknik/457956
+secondary air injection	ikincil hava enjeksiyonu	8	politeknik/908649
+service perception	hizmet algısı	8	reforma/569115
+six-stroke engine	altı zamanlı motor	8	gujsc/98249
+smart healthcare systems	akıllı sağlık hizmeti sistemleri	8	gujsc/1872469
+snake shedding	yılan dökülmesi	8	asujse/1298383
+social health	sosyal sağlık	8	ijrss/1526054
+space medicine	uzay tıbbı	8	politeknik/1015295
+surgical robotics	cerrahi robotik	8	politeknik/368102
+technology addiction symptoms	teknoloji bağımlılığı semptomları	8	ajit-e/740677
+test page generation	test sayfası oluşturma	8	gujsc/341977
+tolerance mechanisms	tolerans mekanizmaları	8	jicm/1537863
+two-stroke engine	iki zamanlı motor	8	gujsc/1155633
+ultrasound image	ultrason görüntüsü	8	politeknik/1263520
+uncertainty avoidance dimension	belirsizlikten kaçınma boyutu	8	iid/454009
+value orientation	değer yönelimi	8	ijrss/1797998
+viral variant	viral varyant	8	jicm/1465143
+wavelet activation functions	dalgacık aktivasyon fonksiyonları	8	politeknik/886593
+wearable health technology	giyilebilir sağlık teknolojileri	8	politeknik/768219
+women-men inequality	kadın-erkek eşitsizliği	8	iid/631847
+analog controller	analog denetleyici	9	gujsc/912858
+anode electrode	anot elektrot	9	politeknik/1562930
+asymmetric parallel robot	asimetrik paralel robot	9	politeknik/931177
+asynchronous motors fed by inverter	asenkron motorun invertörle beslenmesi	9	politeknik/367217
+automatic design	otomatik tasarım	9	politeknik/1243525
+automatic follicle detection	otomatik folikül tespiti	9	politeknik/1263520
+automatic image segmentation	otomatik görüntü ayrıştırılması	9	politeknik/367200
+automatic text processing	otomatik metin işleme	9	politeknik/368113
+automatic voltage regulator	otomatik gerilim regülatörü	9	politeknik/957276
+autonomous control systems	otonom kontrol sistemleri	9	politeknik/420529
+autonomous vehicle control systems	otonom araç kontrol sistemleri	9	politeknik/1170311
+average torque	ortalama tork	9	gujsc/1202243
+bi-directional flyback converter	çift yönlü flyback dönüştürücü	9	politeknik/912393
+biomedical sensors	biyomedikal sensörler	9	gujsc/1964565
+bluetooth signal	bluetooth sinyali	9	politeknik/967341
+body sensors	body sensörler	9	politeknik/450290
+broadband light source	geniş bant ışık kaynağı	9	politeknik/1696912
+cam profile	kam profili	9	politeknik/367931
+capacitance-voltage analysis	kapasitans-voltaj analizi	9	gujsc/1878755
+capacity reduction	kapasite azalması	9	politeknik/1742465
+charge control	şarj kontrolü	9	politeknik/1742465
+chronometer circuit	kronometre devresi	9	politeknik/1495380
+classical controllers	klasik kontrolcüler	9	politeknik/1455979
+classical spline	klasik spline	9	politeknik/367931
+combined heat-power system	ısı-güç kombine sistemi	9	politeknik/528793
+community perception	toplum algısı	9	politeknik/1446521
+congestion indicator of filter	filtre tıkanıklık göstergesi	9	politeknik/367204
+control system design	kontrol sistemleri tasarımı	9	gujsc/582081
+core loss	çekirdek kaybı	9	politeknik/368260
+dc-dc converter	dc-dc dönüştürücü	9	gujsc/1598756
+differential protection	diferansiyel koruma	9	politeknik/366891
+diode characteristics	diyot özellikleri	9	gujsc/1376986
+direct field-oriented control	doğrudan alan yönlendirmeli kontrol	9	gujsc/1851288
+direct torque control	doğrudan moment kontrol	9	gujsc/1687368
+dynamic walking robots	dinamik yürüyen robotlar	9	politeknik/573673
+ECG signal processing	EKG sinyal işleme	9	politeknik/366890
+EEG signal analysis	EEG sinyal analizi	9	gujsc/1725034
+electric drive systems	elektrikli tahrik sistemleri	9	gujsc/1851288
+electrical characterization	elektriksel karakterizasyon	9	gujsc/1199922
+electrical power systems stability	elektriksel güç sistem kararlılığı	9	politeknik/593892
+electrical resistivity anomalies	elektriksel yerdirenci anomalileri	9	gujsc/1948183
+electrically conductive polypropylene	elektriği ileten polipropilen	9	politeknik/368060
+electricity anomaly	elektrik anomalisi	9	politeknik/1791727
+electricity distribution systems	elektrik dağıtımı sistemleri	9	politeknik/746615
+electrode dept intensity and microstructure	elektrod dalma derinliği ve mikroyapı	9	politeknik/367932
+electromagnetic permeability	elektromanyetik geçirgenlik	9	gujsc/1908576
+electromagnetic system simulation	elektromanyetik sistem simülasyonu	9	politeknik/366995
+electromechanical impedance	elektromekanik empedans	9	politeknik/513956
+electronic differential system	elektronik diferansiyel sistemi	9	politeknik/873068
+electronic meters	elektronik sayaçlar	9	politeknik/368010
+electronic sector	elektronik sektörü	9	ajit-e/741038
+electronic stethoscope	elektronik stetoskop	9	politeknik/366936
+erbium-doped fiber	erbiyum katkılı fiber	9	politeknik/1696912
+ferrite magnet assisted motors	ferrit mıknatıs destekli motorlar	9	politeknik/1761080
+fiber bragg grating sensor	fiber bragg ızgara sıcaklık sensörü	9	politeknik/880207
+fiber optical sensor	fiber optik sensör	9	politeknik/685320
+field effect transistor	alan etkili transistör	9	politeknik/599510
+field robots	kara robotları	9	politeknik/385545
+force and inertial sensors	kuvvet ve eylemsizlik algılayıcıları	9	gujsc/98284
+four-quadrant control	dört bölge kontrol	9	politeknik/367168
+frequency domain analysis	frekans bölgesinde analiz	9	politeknik/1139517
+frequency estimates	frekans tahminleri	9	ajit-e/900586
+frequency modulated continuous wave	frekans modülasyonlu sürekli dalga	9	politeknik/391797
+frequency response response	frekans tepki cevabı	9	politeknik/1509422
+frequency tables	frekans tabloları	9	politeknik/836087
+frequency-dependent electrical characteristics	frekansa bağlı elektriksel özellikler	9	gujsc/1878755
+generator excitation control system	jeneratör uyarma kontrol sistemi	9	politeknik/772330
+glucose detection	glukoz tespiti	9	gujsc/1964565
+grid-connected inverter	şebeke bağlantılı inverter	9	politeknik/1163609
+half wave inverter	yarım dalga inverter	9	gujsc/1004848
+high power LED	yüksek güçlü LED	9	politeknik/367185
+high voltage cathode	yüksek voltajlı katot	9	gujsc/1850067
+horizontal magnetic shunt	yatay manyetik şönt	9	politeknik/438023
+impedance functions	empedans fonksiyonları	9	politeknik/368162
+induction motor protection	asenkron motor koruma	9	politeknik/367151
+induction motor prototype design	indüksiyon motoru prototip tasarımı	9	politeknik/1217145
+industrial automation systems	endüstriyel otomasyon sistemleri	9	gujsc/390283
+industrial robot selection	endüstriyel robot seçimi	9	politeknik/886117
+inverter design	inverter tasarımı	9	politeknik/521345
+isolation transformer	yalıtım transformatörü	9	politeknik/1206090
+job tension	iş gerilimi	9	iid/337773
+late potentials	geç potansiyeller	9	politeknik/366890
+LED driver	LED sürücü	9	politeknik/1118158
+legged robots	ayaklı robotlar	9	politeknik/573673
+lighting of soccer pitch	futbol sahası aydınlatması	9	gujsc/1031783
+lighting performance	aydınlatma performansı	9	gujsc/1542552
+low frequency oscillations	düşük frekanslı salınımlar	9	politeknik/417765
+magnetic analysis	manyetik analiz	9	politeknik/1078651
+magnetic anomaly	manyetik anomali	9	politeknik/1080410
+magnetic filter	manyetik filtre	9	politeknik/1808952
+magnetic nano fluid	manyetik nano akışkan	9	politeknik/993935
+modular systems	modüler sistemler	9	gujsc/1813580
+modulation techniques	modülasyon teknikleri	9	politeknik/1263687
+multilevel inverter	çok seviyeli inverter	9	politeknik/367008
+multiple robotics	çoklu robotik	9	politeknik/481177
+optical diameter measurement	optik çap ölçümü	9	politeknik/368012
+optical flow	optik akış	9	gujsc/1199340
+optical limiting	optik sınırlama	9	politeknik/933320
+optical power	optik güç	9	politeknik/1602743
+optical power distribution	optik güç dağılımı	9	politeknik/367038
+optical radiation	optik radyasyon	9	politeknik/367897
+parabolic reflector	parabolik reflector	9	gujsc/338316
+paramagnetic center	paramanyetik merkez	9	politeknik/368115
+permanent magnet flux switched motor	sürekli mıknatıslı akı anahtarlamalı motor	9	gujsc/1202243
+permanent magnet vernier	kalıcı mıknatıslı vernier	9	politeknik/1183354
+photonic and electro-optical devices	fotonik ve elektro-optik cihazlar	9	gujsc/1596714
+photovoltaic model	fotovoltaik model	9	politeknik/878934
+photovoltaic simulator	fotovoltaik simülatör	9	politeknik/367938
+piezoelectric sensor	piezoelektrik sensör	9	politeknik/513956
+plastic optical fiber	plastik optik fiber	9	politeknik/904631
+positive electrode	pozitif elektrot	9	politeknik/1525347
+power control	güç kontrolü	9	gujsc/1598756
+power system	güç sistemi	9	politeknik/367804
+power system planning	güç sistem planlaması	9	gujsc/293379
+power system protection	güç sistem koruması	9	gujsc/498867
+primary frequency control	primer frekans kontrolü	9	politeknik/1742465
+protection relay	koruma rölesi	9	politeknik/367133
+pulse repetition interval modulation	darbe tekrarlama aralığı modülasyonu	9	politeknik/1489107
+resonant inverter	rezonans inverter	9	politeknik/1424645
+robot manipulators	robot manipulatörleri	9	politeknik/366958
+rotor faults	rotor arızaları	9	politeknik/368155
+semiconductor crystal	yarıiletken kristal	9	politeknik/664348
+signaling system	sinyalizasyon sistemleri	9	politeknik/1814590
+similarity measure	benzerlik ölçümü	9	politeknik/367200
+smart inverter	akıllı invertör	9	gujsc/1598756
+smart inverter design	akıllı invertör tasarımı	9	gujsc/1598756
+space vector	uzay vektör	9	politeknik/367227
+standard forms	standart formlar	9	politeknik/367242
+static walking robots	statik yürüyen robotlar	9	politeknik/573673
+strain energy release rate	gerilim enerjisi boşalma oranı	9	politeknik/707130
+stress analysis	gerilim analizi	9	gujsc/1663786
+stress concentration factor	gerilim konsantrasyon faktörü	9	politeknik/1883902
+switched reluctance motor	relüktans motor	9	politeknik/367218
+switching loss	anahtarlama kaybı	9	politeknik/367108
+synchronous boost converter	senkron yükseltici dönüştürücü	9	politeknik/1405319
+tactical robots	taktik robotlar	9	politeknik/1079334
+tapered fiber	inceltilmiş fiber	9	asujse/1650656
+terahertz antennas	terahertz antenleri	9	politeknik/1056109
+thermoelectric devices	termoelektrik sistemler	9	politeknik/366873
+three-level boost converter	üç seviyeli yükseltici dönüştürücü	9	gujsc/1922841
+transformer based time series	transformatör tabanlı zaman serisi	9	gujsc/1710629
+transformer protection	transformatör koruma	9	politeknik/366891
+transmission line parameters	iletim hattı parametreleri	9	politeknik/1456959
+trust in automation	otomasyona güven	9	ajit-e/1995083
+ultrasonic assisted machining	ultrasonik yardımlı işleme	9	politeknik/523697
+ultrasonic motor	ultrasonik motor	9	politeknik/367119
+ultrasonic system design	ultrasonik sistem tasarımı	9	politeknik/523697
+ultrasonic wave	ultrasonik ses dalgası	9	gujsc/369221
+variable filter inductance	değişken filtre indüktansı	9	politeknik/521345
+vehicle control systems	araç kontrol sistemleri	9	politeknik/420529
+voice answer	sesli yanıt	9	politeknik/367135
+voltage signal	gerilim sinyali	9	politeknik/367804
+wireless network sensors	kablosuz ağ sensörleri	9	politeknik/389610
+zero crossing circuit	sıfır geçiş devresi	9	politeknik/366891
+acoustic comfort	akustik konfor	10	politeknik/1646821
+adhesive type	yapıştırıcı türü	10	gujsc/1625639
+aggregate gradation	agrega gradasyonu	10	gujsc/1222037
+aggregate type	agrega türü	10	politeknik/949657
+alkali-activated mortar	alkali-aktive edilmiş harç	10	politeknik/714390
+amount of structural material	yapısal malzeme miktarı	10	politeknik/680595
+architectural acoustics	mimari akustik	10	politeknik/367975
+architectural materials	mimari malzeme	10	politeknik/895063
+architectural studio	mimari stüdyo	10	politeknik/1646821
+arias intensity	arias yoğunluğu	10	politeknik/368052
+auxiliary system	yardımcı sistem	10	gujsc/98335
+average maximum acceleration	ortalama maksimum ivme	10	politeknik/368052
+baghdadi wall	bağdadi duvar	10	politeknik/1239942
+basalt aggregate	bazalt agregası	10	politeknik/810673
+biological ponds	biyolojik göletler	10	jopar/2020039
+blended cement	kompoze çimento	10	politeknik/389581
+blind spots	kör noktalar	10	politeknik/385914
+block element	blok eleman	10	politeknik/367085
+building aerodynamics	bina aerodinamiği	10	politeknik/674761
+building cladding materials	yapı kaplama malzemeleri	10	politeknik/1446047
+building configuration	bina konfigürasyonu	10	politeknik/1407217
+building cooperatives	yapı kooperatifleri	10	politeknik/1535737
+building cost	yapı maliyeti	10	politeknik/366944
+building extraction	bina çıkarımı	10	tuzal/1098240
+building life cycle	yapı yaşam döngüsü	10	politeknik/367925
+building performance	bina performansı	10	jopar/2019915
+building period	yapı periyodu	10	politeknik/543239
+building production sector	yapı üretim sektörü	10	jopar/2018501
+building segmentation	bina segmentasyonu	10	gujsc/2024794
+building vibration	bina titreşimleri	10	politeknik/368158
+cellular network architectures	hücresel ağ mimarileri	10	politeknik/1263687
+cement paste	çimento pastası	10	politeknik/403970
+cement-based ceramic adhesive	çimento esaslı seramik yapıştırıcı	10	gujsc/1867028
+ceramic adhesive	seramik yapıştırıcı	10	gujsc/1867028
+coastal urbanization	kıyı kentleşmesi	10	jag/1583189
+cold joint	soğuk derz	10	politeknik/368099
+concrete canals	beton kanallar	10	politeknik/367022
+concrete mechanic and physical properties	beton mekanik ve fiziksel özellikleri	10	politeknik/367849
+concrete panel	beton panel	10	politeknik/389644
+concrete structures	beton bileşen	10	politeknik/403970
+construction cost estimation	yapım maliyeti tahmini	10	politeknik/368093
+construction disputes	inşaat uyuşmazlıkları	10	ajit-e/740986
+construction faults	yapım hataları	10	politeknik/367165
+construction machinery	iş makinaları	10	gujsc/1859024
+construction markets	inşaat pazarları	10	ajit-e/740955
+contemporary use	çağdaş kullanım	10	jopar/2039524
+continuum structural topology	süreklilik yapısal topolojisi	10	gujsc/1761253
+conventional concrete	geleneksel beton	10	politeknik/711975
+cylindrical building	silindirik bina	10	politeknik/1492090
+earthquake damage	deprem hasarı	10	politeknik/367165
+earthquake resistance	depreme dayanıklılık	10	asujse/371344
+equivalent column	eşdeğer kolon	10	politeknik/598627
+female architects	kadın mimarlar	10	jopar/2019957
+fiber alkali activated concretes	lifli alkali aktivasyonlu betonlar	10	politeknik/1741484
+fiber concrete	lifli beton	10	politeknik/857756
+figure-ground relationship	şekil-zemin ilişkisi	10	ytea/746583
+fire safety in buildings	binalarda yangın güvenliği	10	gujsc/1702673
+floor coverings	döşeme kaplamaları	10	politeknik/367236
+frame construction	çerçeve konstrüksiyon	10	politeknik/367194
+frame structure	çerçeve yapı	10	politeknik/606499
+free field motion	serbest zemin hareketi	10	politeknik/368158
+fresh features	taze özellikleri	10	gujsc/1525887
+functionally graded modulus adhesive	fonksiyonel kademelendirilmiş modüllü yapıştırıcı	10	politeknik/389620
+functionally graded structure	işlevsel basamaklandırılmış yapı	10	politeknik/891080
+gas cementation	gaz sementasyon	10	politeknik/836940
+geometric effect	geometrik etki	10	politeknik/367015
+geopolymer foam concrete	geopolimer köpük beton	10	gujsc/1855241
+geotechnical foundation design	geoteknik temel tasarımı	10	politeknik/1722388
+high level architecture	yüksek seviye mimari	10	politeknik/368051
+high performance concrete	yüksek performanslı beton	10	politeknik/399080
+high strength concrete	yüksek dayanımlı beton	10	politeknik/368001
+historic building information modelling	tarihi yapı bilgi modellemesi	10	jopar/2020014
+house price prediction	konut fiyat tahmini	10	gujsc/1544987
+household scale	konut ölçeği	10	gujsc/1987850
+housing market dynamics	konut piyasası dinamikleri	10	politeknik/1724043
+image restoration	görüntü onarımı	10	politeknik/367948
+industrialized building	endüstrileşmiş yapı	10	politeknik/367238
+infrastructure efficiency	altyapı etkinliği	10	politeknik/780110
+integrated architectural systems	bütünleşik mimarlık sistemleri	10	politeknik/367916
+laser surface configuration	lazer yüzey yapılandırma	10	gujsc/934338
+light weight concrete unit	hafif beton eleman	10	politeknik/366991
+masonry wall	tuğla duvar	10	politeknik/389634
+master plan compliance	master plan uyumu	10	politeknik/1832202
+meiji restoration	meiji restorasyonu	10	cuiibfd/1750490
+micro structure and micro hardness	mikro yapı ve mikro sertlik	10	politeknik/368086
+modular co-ordination	modüler koordinasyon	10	politeknik/367238
+moment capacity	moment kapasitesi	10	gujsc/1727452
+multi-stage verification	çok aşamaları doğrulama	10	gujsc/1872469
+multi-story buildings	çok katlı binalar	10	politeknik/971343
+nano adhesive	nano yapıştırıcı	10	gujsc/951408
+nano-structured porous layer	nano yapılı gözenekli astar	10	politeknik/1055366
+natural pozzolan	doğal puzolanlar	10	politeknik/367964
+network structures	ağ yapıları	10	ajit-e/1362927
+normal concrete	normal beton	10	politeknik/367894
+optimum insulation thickness	optimum yalıtım kalınlığı	10	politeknik/741280
+parallel light beam	paralel ışık demeti	10	politeknik/368012
+perlite aggregate	perlit agregası	10	politeknik/367858
+photometry	fotometri	10	gujsc/1542552
+pipe insulation	boru yalıtımı	10	politeknik/741280
+PLS structural equation model	pls yapısal eşitlik model	10	iid/492829
+porous asphalt	gözenekli asfalt	10	gujsc/1101133
+production structure	üretim yapısı	10	reforma/634194
+public construction projects	kamu inşaat projeleri	10	ajit-e/741629
+railway capacity	demiryolu kapasitesi	10	politeknik/884305
+reactive powder concrete	reaktif pudra betonu	10	politeknik/385923
+reclaimed asphalt pavement	geri kazanılmış asfalt kaplamaları	10	politeknik/1419582
+residential construction industry	konut inşaatı sektörü	10	iid/737089
+rib structure	kiriş yapısı	10	politeknik/1159822
+risky building detection	riskli yapı tespiti	10	politeknik/1114577
+road indicator	yol göstergesi	10	politeknik/367805
+road test	yol testi	10	politeknik/368025
+roof damage	çatı hasarları	10	politeknik/367165
+run-time infrastructure	koşum-zaman altyapısı	10	politeknik/368051
+salt crystallization	tuz kristalizasyonu	10	politeknik/1537109
+schottky structures	schottky yapı	10	politeknik/426648
+seismic performance	sismik performans	10	politeknik/945426
+seismic time-series	sismik zaman serisi	10	gujsc/1772273
+self-healing asphalt	kendini iyileştiren asfalt	10	politeknik/810673
+service building	hizmet binası	10	politeknik/389582
+short curing time	kısa kür süresi	10	politeknik/1741484
+smart composite structures	akıllı kompozit yapılar	10	politeknik/1946656
+soil improvement methods	zemin iyileştirme yöntemleri	10	gujsc/1821886
+soil index parameter	zemin indeks değerleri	10	politeknik/367004
+space and perception	mekân ve algı	10	gujsc/338325
+spatial alienation	mekânsal yabancılaşma	10	ytea/946260
+spatial experience	mekânsal deneyim	10	jopar/2019979
+spatial growth	mekânsal büyüme	10	cuiibfd/54414
+spider web structure	örümcek ağı yapısı	10	politeknik/1591401
+steel fiber reinforced concrete	çelik lifli beton	10	politeknik/711975
+sticky floor	yapışkan zemin	10	iid/1562375
+stone protection	taş koruma	10	politeknik/1537109
+structural balance	yapısal denge	10	politeknik/794802
+structural casting component	yapısal döküm parça	10	gujsc/1367887
+structural elements	yapı elemanları	10	politeknik/945426
+structural gravity model	yapısal çekim modeli	10	cuiibfd/908521
+structural panel	yapı paneli	10	politeknik/366932
+structural problems	yapısal sorunlar	10	politeknik/367845
+structural steels	yapı çelikleri	10	politeknik/1428444
+structural wood	yapısal ahşap	10	gujsc/1190933
+structure-property relationship	yapı-özellik ilişkisi	10	politeknik/1859911
+symmetric error structure	simetrik hata yapısı	10	politeknik/621397
+thermal-structural finite element analysis	termal-yapısal sonlu eleman analizi	10	politeknik/1841314
+thin-walled structures	ince cidarlı yapılar	10	politeknik/1335319
+timber mounted roof	ahşap oturtma çatı	10	politeknik/367165
+topology construction	topoloji oluşturma	10	politeknik/1560537
+two-dimensional site response	iki boyutlu zemin tepkisi	10	gujsc/1701728
+unit volume weight	birim hacim ağırlık	10	politeknik/367873
+urban analytics	kentsel analitik	10	jobda/1575356
+urban context	kentsel bağlam	10	tuzal/1300531
+urban development project	kentsel gelişim projesi	10	tuzal/1268275
+urban evacuation	kentsel boşaltma	10	gujsc/1666005
+urban open and green spaces	kentsel açık ve yeşil alan	10	jopar/2020033
+urban planning and design	kentsel planlama ve tasarım	10	jopar/2020033
+urban protected areas	kentsel korunan alanlar	10	jopar/2019815
+urban systems	kentsel sistemler	10	jicm/1634565
+vacuum cementation	vakum sementasyon	10	politeknik/836940
+wall albedo	duvar albedosu	10	politeknik/1703259
+wall construction	duvar kuruluşu	10	jopar/2019792
+wall model	duvar modeli	10	politeknik/1260040
+wall mortar	duvar örgü harcı	10	gujsc/1827670
+wavy-wall channel	dalgalı duvarlı kanal	10	gujsc/1816535
+wet spaces	ıslak mekân	10	politeknik/367046
+window-to-wall ratio	pencere-duvar oranı	10	politeknik/1703259
+wood construction industries	ahşap yapı endüstrisi	10	politeknik/366952
+wooden doors	ahşap kapılar	10	politeknik/368298
+wooden mobile home	ahşap mobil ev	10	gujsc/1573484
+accelerated carbonation test	hızlandırılmış karbonatlaşma deneyi	11	politeknik/367023
+acoustic emission	akustik emisyon	11	politeknik/367157
+acoustic emission method	akustik emisyon yöntemi	11	politeknik/420489
+air fuel ratio	hava yakıt oranı	11	politeknik/444377
+air quality emissions	hava kalitesi emisyonları	11	gujsc/1685807
+air-fuel combustion	hava-yakıt yanması	11	politeknik/367013
+amount of fibrous matter	lifli madde miktarı	11	politeknik/367033
+annealing temperature	tavlama sıcaklığı	11	politeknik/1429518
+austempering temperature	östemperleme sıcaklığı	11	gujsc/1826342
+average flows	ortalama akımlar	11	gujsc/1555448
+biodiversity conservation	biyolojik çeşitliliğin korunması	11	jopar/2019887
+boron nitride nanotube	bor nitrür nanotüp	11	politeknik/1847838
+building energy use	bina enerji tüketimi	11	gujsc/338332
+building solar control	bina güneş kontrolü	11	gujsc/338332
+carbon capture and storage	karbon yakalama ve depolama	11	gujsc/1442017
+carbonized wood	karbonize ahşap	11	gujsc/1609989
+cigarette detection	sigara tespiti	11	gujsc/1620772
+clean sand	temiz kum	11	politeknik/368000
+climate normalization	iklim normalizasyonu	11	gujsc/1987850
+coal ash	kömür külü	11	politeknik/1641044
+colourless distributed combustion	renksiz dağıtılmış yanma	11	gujsc/1924775
+combustion resistance	yanma direnci	11	politeknik/895063
+contrast-to-noise ratio	kontrast-gürültü oranı	11	politeknik/368289
+core temperature	çekirdek sıcaklığı	11	politeknik/1161986
+curing temperature effect	kür sıcaklığının etkisi	11	politeknik/1638100
+cylindrical-parabolic concentrating	silindirik parabolik yoğunlastırıcı	11	gujsc/98219
+daylight performance	gün ışığı performansı	11	politeknik/1495937
+diamond-water nanofluid	elmas-su nanoakışkanı	11	politeknik/1094865
+digital ecosystem	dijital ekosistem	11	ajit-e/1408985
+digital fuel level	dijital yakıt seviye	11	politeknik/367805
+direct observation	doğrudan gözlem	11	jopar/2016501
+distributed energy resources	dağıtılmış enerji kaynakları	11	politeknik/1030685
+diversity climate perception	farklılık iklimi algısı	11	iid/104479
+drying speed	kurutma hızı	11	politeknik/367041
+dynamic emission factors	dinamik emisyon faktörü	11	gujsc/1920917
+ecological footprint awareness	ekolojik ayak izi farkındalığı	11	politeknik/1430431
+efficient energy	etkin enerji kullanımı	11	politeknik/1739874
+egg section wastewater pipes	yumurta kesitli atıksu boruları	11	politeknik/1651243
+electricity generation management process	elektrik üretimi yönetim süreci	11	politeknik/917535
+embodied energy	gömülü enerji	11	politeknik/1207484
+emission control methods	emisyon kontrol yöntemleri	11	politeknik/908649
+energy big data	büyük enerji verileri	11	ajit-e/717859
+energy demand management	enerji talebi yönetimi	11	gujsc/1710629
+energy efficient renovation	enerji etkin yenileme	11	politeknik/1535737
+energy efficient structure design	enerji etkin yapı tasarımı	11	politeknik/770354
+energy management strategy	enerji yönetimi stratejisi	11	politeknik/1303193
+energy market	enerji piyasası	11	gujsc/1470266
+energy outlook	enerji görünümü	11	gujsc/1293759
+energy resilience	enerji dayanıklılığı	11	jopar/2020006
+energy storage technologies	enerji depolama teknolojileri	11	politeknik/1303193
+energy types	enerji türleri	11	gujsc/1904190
+energy usage patterns	enerji kullanım şekilleri	11	politeknik/1446521
+energy-efficient building design parameters	enerji etkin bina tasarım parametreleri	11	gujsc/1980991
+energy-exergy analysis	enerji-ekserji analizi	11	politeknik/389589
+environment and waste management	çevre ve atık yönetimi	11	cuiibfd/652882
+environment management strategies	çevre yönetimi stratejileri	11	cuiibfd/54451
+environmental aging	çevresel yaşlandırma	11	politeknik/1859911
+environmental noise control	çevresel gürültü kontrolü	11	gujsc/1101133
+estimation of flood discharge	taşkın debisi tahmini	11	politeknik/1496489
+exchanger capacity	eşanjör kapasitesi	11	politeknik/366930
+fissile fuel	fisil yakıtlar	11	politeknik/367994
+fissile fuel breeding	fisil yakıt üretimi	11	politeknik/366892
+flame temperature	alev sıcaklığı	11	politeknik/1246174
+forest fire detection	orman yangını tespiti	11	politeknik/367214
+forest fire prediction	orman yangını tahmini	11	politeknik/367214
+foundry wastes	fabrika atıkları	11	politeknik/1080435
+fuel additives	yakıt katkıları	11	politeknik/382994
+fuel injection system	yakıt enjeksiyon sistemi	11	politeknik/368215
+fuel poverty	yakıt yoksulluğu	11	politeknik/588728
+fuel security system	yakıt güvenlik sistemi	11	politeknik/367805
+fuel target	yakıt hedefi	11	politeknik/1055366
+fusil and fissile fuel breeding	fusil ve fisil yakıt üretimi	11	politeknik/367156
+gamma distribution	gamma dağılımı	11	politeknik/368034
+gas flow plates	gaz akış plakaları	11	politeknik/367895
+Gaussian noise	Gauss gürültüsü	11	politeknik/1162469
+glycerol and glycerol carbonate	gliserin ve gliserin karbonat	11	gujsc/98316
+granite waste sludge	granit atık çamuru	11	gujsc/1525887
+gray water treatment	gri su arıtma	11	jopar/2018533
+green hydrogen	yeşil hidrojen	11	gujsc/1974266
+groundwater effects	yeraltı suyunun etkileri	11	gujsc/1830035
+heat pipe planar solar collector	ısı borulu düzlemsel güneş kollektörü	11	politeknik/937433
+heater need	ısıtma ihtiyacı	11	politeknik/367928
+heating degree-day	ısıtma derece-gün	11	politeknik/741280
+heating load	ısıtma yükü	11	jopar/2019792
+high performance carbon	yüksek performans karbon	11	politeknik/599510
+high resolution and sensitivity	yüksek çözünürlük ve duyarlılık	11	politeknik/366957
+horizontal light tubes	yatay ışık tüpleri	11	politeknik/1495937
+human modification	insan modifikasyonu	11	jag/1475713
+hybrid energy	hibrit enerji	11	politeknik/1097700
+hybrid reactor	hibrid reaktör	11	politeknik/366883
+hydrogen gas	hidrojen gazı	11	politeknik/747938
+hydropower generation	hidroelektrik üretimi	11	gujsc/1782621
+hydrothermal carbonization	hidrotermal karbonizasyon	11	gujsc/1491497
+ignition timing	ateşleme zamanı	11	politeknik/366998
+illegal energy usage	usulsüz enerji kullanımı	11	politeknik/368010
+individual heating system	bireysel ısıtma sistemi	11	politeknik/1025494
+industrial tea waste	endüstriyel çay atığı	11	politeknik/599510
+inlet air temperature	giriş hava sıcaklığı	11	politeknik/366998
+institutional environment	kurumsal çevre	11	ajit-e/740668
+inverted polymer solar cells	tersine çevrilmiş güneş hücreleri	11	gujsc/621144
+late cretaceous	geç kretase	11	politeknik/1717879
+logarithmic mean temperature difference	logaritmik ortalama sıcaklık farkı	11	politeknik/1240323
+low power applications	düşük güç uygulamaları	11	asujse/1400173
+mass movements	kütle hareketleri	11	jag/1809740
+mass per unit area	birim alan kütlesi	11	politeknik/367033
+maximum fuel quantity	maksimum yakıt miktarı	11	politeknik/366985
+metal waste	metal atıkları	11	politeknik/810673
+methane combustion	metan yanması	11	politeknik/1447381
+microplastic pollution	mikroplastik kirliliği	11	politeknik/1310805
+monumental mosques sustainability assessment	anıtsal camilerin sürdürülebilirlik değerlendirmesi	11	jopar/2020014
+nano boron	nano bor	11	politeknik/1325355
+nano silver	nano gümüş	11	politeknik/1325355
+noise maps	gürültü haritaları	11	politeknik/417762
+offshore wind energy	deniz üzeri rüzgâr enerjisi	11	politeknik/1653494
+operational energy	operasyonel enerji	11	politeknik/1239942
+outdoor temperature	dış ortam sıcaklığı	11	politeknik/1240323
+outlet temperature	çıkış sıcaklığı	11	politeknik/1377988
+overall comfort	genel konfor	11	politeknik/1841509
+oxygen-enriched combustion	oksijence zenginleştirilmiş yanma	11	politeknik/385918
+oxygenated fuel additives	oksijenli yakıt katkıları	11	politeknik/457956
+ozone prediction	ozon tahmini	11	gujsc/1951920
+parabolic solar collectors	parabolik güneş kollektörleri	11	politeknik/955919
+peer-to-peer energy sharing	eşler arası enerji paylaşımı	11	jopar/2020006
+performance-based wind engineering	performansa dayalı rüzgâr mühendisliği	11	gujsc/1956952
+phase noise	faz gürültüsü	11	politeknik/391797
+photovoltaic solar energy system	fotovoltaik güneş enerji sistemi	11	gujsc/1488286
+physical environment conditions	fiziksel çevre koşulları	11	politeknik/367837
+plastic recycling	plastik geri dönüşüm	11	gujsc/1518578
+polycarbonate sheet	polikarbonat levha	11	politeknik/368018
+power line communication	enerji hattı iletişimi	11	gujsc/1440681
+power loss reduction	güç kaybı azaltımı	11	gujsc/2038174
+precipitation variability	yağış değişkenliği	11	gujsc/1941160
+preheat temperature	öntav sıcaklığı	11	politeknik/367221
+primary energy supply	birincil enerji arzı	11	klusbmyo/1294527
+PV solar panel	pv güneş paneli	11	politeknik/1163785
+recycled paper waste	geri dönüştürülmüş kâğıt atığı	11	politeknik/1761341
+red pepper drying	kırmızıbiber kurutma	11	politeknik/367850
+refrigeration and heating	soğutma ve ısıtma	11	politeknik/1532175
+reheat thermal power plant	ara ısıtmalı termik güç santrali	11	gujsc/1488286
+renewable fuel	yenilenebilir yakıt	11	politeknik/457956
+seasonal drought	mevsimsel kuraklık	11	gujsc/1941160
+seat heating	koltuk ısıtma	11	gujsc/1019643
+sinusoidal motion	sinüzoidal hareket	11	gujsc/1591698
+smart energy	akıllı enerji	11	ajit-e/717859
+smart energy systems	akıllı enerji sistemleri	11	ajit-e/717859
+smoke water	duman suyu	11	gujsc/1217335
+socio-ecological systems	sosya-ekolojik sistemler	11	jopar/2019941
+solar energy simulation	güneş enerjisi simülasyonu	11	politeknik/366950
+solar power facility	güneş enerjisi tesisi	11	politeknik/1446521
+solar simulator	güneş simülatörü	11	politeknik/385469
+solar wall	güneş duvarı	11	gujsc/98335
+solid oxide electrolyzer cells	katı oksit elektrolizör hücreleri	11	gujsc/1635684
+sound alert	sesli uyarı	11	gujsc/1620772
+sound isolation	ses yalıtımı	11	politeknik/367985
+specific kinetic energy	spesifik kinetik enerji	11	politeknik/747869
+stator windings	stator sargıları	11	politeknik/367217
+stochastic wind loading	stokastik rüzgâr yükü	11	gujsc/1956952
+sulfur doped carbon	sülfür katkılı karbon	11	gujsc/1491497
+sunshine duration	güneşlenme süresi	11	politeknik/366885
+surface temperature	yüzey sıcaklığı	11	politeknik/1161986
+sustainability assessment	sürdürülebilirlik değerlendirmesi	11	politeknik/866070
+sustainable educational spaces	sürdürülebilir eğitim mekanları	11	politeknik/367913
+sustainable energy systems	sürdürülebilir enerji sistemleri	11	politeknik/1924076
+sustainable manufacturing	sürdürülebilir imalat	11	politeknik/1325468
+sustainable practices	sürdürülebilir uygulamalar	11	politeknik/1430431
+swimming pool heating system	havuz suyu ısıtma sistemi	11	gujsc/982564
+synthetic fuel	sentetik yakıt	11	gujsc/1924775
+tank water level control	depo su seviye kontrolü	11	politeknik/368306
+transport energy policies	ulaştırma enerji politikaları	11	politeknik/1212520
+trapezoidal section	trapez kesit	11	gujsc/1514466
+tunnel formwork system	tünel kalıp sistemi	11	politeknik/367098
+two-axis solar tracking system	iki eksenli güneş takip sistemi	11	gujsc/1004848
+ultra high temperature	ultra yüksek sıcaklık	11	gujsc/1809805
+uniform temperature distribution	uniform sıcaklık dağılımı	11	gujsc/1751828
+uranium fuels	uranyum yakıtları	11	politeknik/367011
+waste battery recycling	atık batarya geri dönüşümü	11	gujsc/1332596
+waste ceramics	atık seramik	11	gujsc/1867028
+waste concrete	atık beton	11	politeknik/391789
+waste concrete sludge	atık beton çamuru	11	gujsc/1612287
+waste generation factors	atık üretim faktörleri	11	politeknik/1316298
+waste magnesium	atık magnezyum	11	politeknik/403972
+waste utilization	atık kullanımı	11	gujsc/1451944
+water absorption capacity	su tutma kapasitesi	11	politeknik/1247175
+water removal	su giderimi	11	asujse/1002134
+water source heat pump	su kaynaklı ısı pompası	11	politeknik/1073209
+water surface area change	su yüzey alanı değişimi	11	tuzal/796405
+water-based ink	su bazlı mürekkep	11	politeknik/1834998
+waterborne varnish	su çözücülü vernik	11	politeknik/366972
+watershed sustainability index	havza sürdürülebilirlik indeksi	11	politeknik/1634354
+wind power stations	rüzgâr santralleri	11	politeknik/368303
+wind-thermal hybrid plants	rüzgâr-termik hibrit sistemler	11	politeknik/368105
+winding connection group	sargı bağlantı grubu	11	politeknik/368299
+air brake system	havalı fren sistemi	12	gujsc/1825420
+automated guided vehicles	otomatik yönlendirmeli araçlar	12	gujsc/1769052
+automobile number	otomobil sayısı	12	politeknik/367976
+automobile tyres	otomobil lastikleri	12	politeknik/367976
+automotive antennas	otomotiv antenleri	12	gujsc/1590314
+automotive applications	otomotiv uygulamaları	12	gujsc/390283
+automotive authorized services	otomotiv yetkili servisleri	12	politeknik/367868
+automotive brands	otomotiv markaları	12	ajit-e/1641132
+automotive sector	otomotiv sektörü	12	jobda/1286327
+autonomous underwater vehicles	su altı otonom araçları	12	gujsc/1465108
+battery balancing system	batarya dengeleme sistemi	12	politeknik/912393
+battery control	batarya kontrolü	12	gujsc/1724676
+battery electric vehicle	bataryalı elektrikli araç	12	gujsc/1750103
+battery storage	pil depolama	12	politeknik/886712
+brake system	fren sistemi	12	gujsc/1367887
+braking distance	fren mesafesi	12	politeknik/367012
+braking performance	fren performansı	12	gujsc/1643160
+braking response time	frenleme tepki süresi	12	gujsc/1825420
+charging station capacity constraint	şarj istasyonu kapasite kısıtı	12	politeknik/1683994
+diesel engine control	dizel motor kontrolü	12	politeknik/368035
+driver drowsiness detection	sürücü yorgunluk tespiti	12	gujsc/1705372
+electric vehicle adoption intention	elektrikli araç benimseme niyeti	12	gujsc/1839067
+electric vehicle charger	elektrikli araç şarj cihazı	12	gujsc/1528750
+exhaust heat recovery	egzoz ısısı geri kazanımı	12	politeknik/367973
+gasoline-ethanol blends	benzin-etanol karışımları	12	politeknik/367806
+green vehicle routing	yeşilr araç rotalama	12	politeknik/1200084
+green vehicle routing problem	yeşil araç rotalama problemi	12	gujsc/1480578
+heat wheel	ısı tekerleği	12	politeknik/368283
+heavy-duty vehicle brake disc	ağır ticari araç fren diski	12	gujsc/1512236
+instant traffic data	anlık trafik verisi	12	gujsc/98270
+intelligent shifting	akıllı vites değiştirme	12	gujsc/1622406
+internal combustion engine vehicle	içten yanmalı motorlu araç	12	gujsc/1750103
+li-ion battery thermal model	li-ion pil termal modeli	12	politeknik/1161986
+lithium-ion batteries	lityum-iyon bataryalar	12	gujsc/1332596
+manual transmission system	manuel şanzıman sistemi	12	gujsc/1622406
+metal matrix composite brake pad	metal matrisli kompozit fren balatası	12	gujsc/1643160
+motorcycle lane design	motosiklet şerit dizaynı	12	asujse/1551693
+motorcycle safety	motosiklet güvenliği	12	asujse/1551693
+multiple driving modes	çoklu sürüş modu	12	gujsc/1622406
+parking brake lever and ratchet	park freni kolu ve cırcırı	12	politeknik/1325468
+peak-up traffic	yukarı-zirve trafik	12	politeknik/367216
+repetitive traffic loads	tekrarlı trafik yükleri	12	politeknik/1199022
+roulette wheel selection	rulet çemberi seçimi	12	politeknik/367123
+scrap automobile tire	otomobil atık lastiği	12	politeknik/367823
+shared vehicle system	paylaşımlı araç sistemi	12	politeknik/931490
+single-speed transmission	tek vitesli transmisyon	12	politeknik/846990
+steering control	yön kontrolü	12	gujsc/98258
+traffic accident analysis	trafik kazası analizi	12	politeknik/1348075
+traffic control signs	trafik kontrol işaretleri	12	politeknik/367141
+traffic data	trafik verisi	12	politeknik/784652
+traffic density	trafik yoğunluğu	12	gujsc/1273234
+traffic light management	trafik ışık optimizasyonu	12	politeknik/1369924
+traffic loads	trafik yükleri	12	politeknik/811330
+transmission system	iletim sistemi	12	gujsc/293379
+tyre mechanics	lastik mekaniği	12	politeknik/1187066
+tyre waste	lastik atıkları	12	politeknik/367976
+underwater rocket vehicle	su altı roket aracı	12	gujsc/1957832
+vehicle allocation problem	araç atama problemi	12	politeknik/931490
+vehicle design	taşıt tasarımı	12	politeknik/1286340
+vehicle detection	araç tespiti	12	asujse/641978
+vehicle dynamic models	taşıtların dinamik modeli	12	politeknik/366984
+vehicle dynamics	taşıt dinamiği	12	politeknik/1187066
+vehicle model	taşıt modeli	12	politeknik/368050
+vehicle performance	taşıt performansı	12	politeknik/367806
+vehicle safety	taşıt güvenliği	12	politeknik/367012
+vehicle testing	taşıt testi	12	gujsc/1292602
+vehicle wheel	taşıt tekerleği	12	politeknik/366983
+ventilated brake disc	havalandırmalı fren diski	12	gujsc/746457
+waste tire powder	atık lastik tozu	12	asujse/1967028
+wheel dynamic radius	tekerlek dinamik yarıçapı	12	politeknik/367113
+wheel output power	tekerlek çıkış gücü	12	politeknik/367125
+accommodation tax	konaklama vergisi	13	cuiibfd/996325
+accounting social responsibility	muhasebenin sosyal sorumluluğu	13	cuiibfd/54430
+asynchronous motor control	asenkron motorun denetimi	13	politeknik/367240
+environmental cost accounting	çevresel maliyet muhasebesi	13	cuiibfd/54477
+guidance and control	güdüm ve denetim	13	politeknik/1173585
+independent external auditing	bağımsız dış denetim	13	cuiibfd/54480
+international accounting standards	uluslararası muhasebe standartları	13	cuiibfd/54429
+permanent magnet synchronous motor control	sabit mıknatıslı senkron motorun denetimi	13	politeknik/367240
+population exchange	nüfus mübadelesi	13	cuiibfd/635948
+robust control	dayanıklı denetim	13	politeknik/367009
+tax attitude	vergi tutumu	13	cuiibfd/425052
+advertising ban	reklam yasağı	14	cuiibfd/1790219
+advertising types	reklam türleri	14	klusbmyo/1803357
+agile development	çevik gelişim	14	cuiibfd/54411
+agile marketing	çevik pazarlama	14	cuiibfd/54411
+beverage brands	içecek markaları	14	ajit-e/740671
+biological oxygen demand	biyolojik oksijen ihtiyacı	14	jicm/1836677
+black friday sales	black friday satışları	14	ajit-e/1508217
+brand placement	marka yerleştirme	14	ajit-e/740874
+brand positioning	marka konumlandırma	14	jobda/573609
+competition and competitive advantage	rekabet ve rekabet avantajı	14	cuiibfd/54518
+competitive marketing	rekabetçi pazarlama	14	ajit-e/740934
+competitiveness and openness	rekabet gücü ve açıklık	14	cuiibfd/487120
+competitiveness levels	rekabet düzeyi	14	cuiibfd/54383
+console games	konsol oyunları	14	ajit-e/740874
+consumer decision making styles	tüketici karar verme tarzları	14	jobda/1469380
+consumer reviews	tüketici yorumları	14	ajit-e/740705
+content marketing in social media	sosyal medyada içerik pazarlaması	14	ajit-e/741021
+country reputation	ülke itibarı	14	cuiibfd/750722
+customer behaviours	tüketici davranışları	14	ajit-e/741054
+customer retention performance	müşteri tutma performansı	14	iid/492829
+demand side flexibility	talep tarafı esnekliği	14	gujsc/1710629
+digital advertising and marketing	dijital reklamcılık ve pazarlama	14	jobda/1021911
+digital business models	dijital iş modelleri	14	jobda/729499
+digital consumer behavior	dijital tüketici davranışı	14	jobda/1812568
+digital marketing channels	dijital pazarlama kanalları	14	jobda/726408
+digital marketing strategies	dijital pazarlama stratejileri	14	jobda/726408
+digital media literacy	dijital medya okuryazarlığı	14	jobda/962705
+discount days	indirim günleri	14	ajit-e/1010282
+effortless luxury paradox	zahmetsiz lüks paradoksu	14	jobda/1850220
+energy consumer segmentation	enerji tüketici grupları	14	gujsc/1710629
+flexible consumer groups	esnek tüketici grupları	14	gujsc/1710629
+global journalists council	küresel gazeteciler konseyi	14	ajit-e/2004377
+incremental innovation	artımsal inovasyon	14	ajit-e/741619
+internet marketing	internette pazarlama	14	cuiibfd/54428
+local marketing	yerel pazarlama	14	ajit-e/1641132
+location based marketing	lokasyon bazlı pazarlama	14	ajit-e/740732
+meme culture	meme kültürü	14	ajit-e/1732520
+mobile shopping	mobil alışveriş	14	ajit-e/740858
+modular product design	modüler ürün tasarımı	14	gujsc/1802056
+nation branding	ulus markası	14	cuiibfd/750722
+online personal advertisement	çevrim içi kişi reklamı	14	ajit-e/741047
+online retailing	internet perakendeciliği	14	ajit-e/741023
+online shopping trends	çevrim içi alışveriş eğilimleri	14	jobda/1812568
+person brand	kişi markası	14	ajit-e/741047
+price change	fiyat değişikliği	14	cuiibfd/54490
+price direction prediction	fiyat yönü tahminleme	14	politeknik/1667403
+product strategies	ürün stratejileri	14	cuiibfd/54428
+purposes of social media use	sosyal medya kullanım amaçları	14	ajit-e/740634
+radical innovation	radikal inovasyon	14	ajit-e/741619
+residential electrical power demand	evsel elektrik güç talebi	14	politeknik/521345
+social action platforms	sosyal eylem platformu	14	ajit-e/740878
+social participation	toplumsal katılım	14	ajit-e/740878
+store experience	mağaza deneyimi	14	ajit-e/741074
+thought traps	düşünce tuzakları	14	jobda/1793246
+upholstered furniture	döşemeli mobilya	14	politeknik/368225
+var-Granger causality	var-Granger nedensellik	14	cuiibfd/648762
+wearable devices	giyilebilir cihazlar	14	jobda/1753922
+willingness to recommend	tavsiye niyeti	14	ajit-e/741023
+career attitude	kariyer tutumu	15	iid/732033
+coercive change	zorlayıcı değişim	15	iid/104474
+conformist behavior	konformist davranış	15	iid/1558850
+digital competency	dijital yetkinlik	15	jobda/582625
+digital work environment	dijitalleşen çalışma yaşamı	15	jobda/1980521
+dual career couples	çift kariyerli eşler	15	iid/368544
+dynamic capabilities	dinamik yetenekler	15	iid/1528832
+employee creative performance	yaratıcı çalışan performansı	15	iid/644694
+employee perceptions in decision-making	örgütsel karar vermede çalışan algısı	15	iid/1854239
+excess workload	iş yükü fazlalığı	15	iid/443772
+happiness at work	çalışma mutluluğu	15	iid/553308
+high-performance human resources practices	yüksek performanslı insan kaynakları uygulamaları	15	iid/612161
+ideal change	ideal değişim	15	iid/104474
+individual creativity	bireysel yaratıcılık	15	iid/1558759
+intention to join	katılma niyeti	15	iid/104497
+invisible barriers	görünmez engeller	15	iid/1371072
+job accidents	iş kazaları	15	politeknik/385914
+job insecurity perception	iş güvencesizliği algısı	15	iid/440968
+kaleidoscope career model	kaleydoskop kariyer modeli	15	iid/724197
+light personality traits	aydınlık kişilik özellikleri	15	iid/1458110
+mobbing and workplace exclusion	mobbing ve iş yerinde dışlanma	15	iid/1946128
+motor competence	motor yeterlilik	15	ijrss/1908399
+natural hazards	doğal afetler	15	iid/1572944
+new career approaches	yeni kariyer yaklaşımları	15	iid/724197
+occupational safety automation	iş güvenliği otomasyonu	15	politeknik/368041
+occupational safety in vocational training	mesleki eğitimde iş güvenliği	15	politeknik/368041
+organisational virtue	örgütsel erdemlilik	15	klusbmyo/1832253
+organizational attraction	örgütsel çekicilik	15	iid/104497
+organizational diversity	örgütsel çeşitlilik	15	iid/1194412
+organizational emotional memory	örgütsel duygusal hafıza	15	cuiibfd/482392
+organizational entropy	örgütsel entropi	15	jag/1463291
+organizational identity	örgütsel kimlik	15	iid/1826419
+organizational immunity	örgütsel bağışıklık	15	iid/1954841
+organizational leadership	örgütsel liderlik	15	ajit-e/908198
+organizational memory	örgüt hafızası	15	iid/1954841
+organizational policies	örgütsel politikalar	15	iid/280898
+organizational renewal	örgütsel yenilenme	15	iid/1954841
+organizational resistance	örgütsel direnç	15	iid/1697899
+paid media	ücretli medya	15	klusbmyo/1803357
+personnel selection methods	personel seçim yöntemleri	15	iid/425996
+professional qualities	mesleki özellikler	15	iid/1659922
+qualification of labour	emeğin vasıflandırılması	15	ajit-e/740881
+recruitment processes	işe alım süreçleri	15	iid/1881133
+revolutionary change	devrimsel değişim	15	iid/104474
+role performance	rol performansı	15	iid/1463454
+service-oriented organizational citizenship behavior	hizmet odaklı örgütsel vatandaşlık davranışı	15	iid/612161
+skilled foreign workers	nitelikli yabancı çalışanlar	15	iid/1627032
+traditional career	geleneksel kariyer	15	iid/724197
+vehicle worked with air	hava ile çalışan araç	15	politeknik/368017
+woman in workforce	iş yaşamında kadın	15	iid/454009
+work engagement scale	işe tutulma ölçeği	15	iid/516921
+work procrastination behaviour	iş erteleme davranışı	15	iid/1512205
+work-related rumination	işle ilgili ruminasyon	15	iid/1835124
+working conditions	çalışma rejimleri	15	politeknik/719875
+workplace envy	iş yeri kıskançlığı	15	iid/953585
+electricity supply security risks	elektrik arz güveliği riskleri	16	politeknik/1915125
+furniture purchasing preference	mobilya satın alma tercihi	16	gujsc/1312640
+group purchasing	grup satına alma	16	ajit-e/740923
+model benchmarking	model karşılaştırması	16	politeknik/1719005
+quality standards	kalite standartları	16	jobda/1258477
+supplier assessment	tedarikçi değerlendirme	16	politeknik/1468860
+ultrasonic inspection	ultrasonik muayene	16	politeknik/367116
+classical type hotel bedroom	klasik tip otel yatak odası	17	politeknik/367224
+digital leisure	dijital serbest zaman	17	ijrss/1608338
+digital leisure flow experience	dijital serbest zaman akış deneyimi	17	ijrss/1608338
+first case cancellation	ilk vaka iptali	17	politeknik/1502400
+hospitality employees	konaklama çalışanları	17	iid/1464432
+hotel industry	otel endüstrisi	17	iid/612161
+leisure constraints	serbest zaman engelleri	17	ijrss/1868491
+leisure internet usage	serbest zaman internet kullanımı	17	ijrss/1601321
+leisure motivation	boş zaman motivasyonu	17	ijrss/455766
+luxury tourism	lüks turizm	17	jobda/1850220
+moving target traveling salesman problem	hareketli hedefli gezgin satıcı problemi	17	politeknik/466393
+operating room planning	ameliyathane planlama	17	politeknik/1502400
+portable base station	taşınabilir baz istasyonu	17	politeknik/1310410
+recreation activities	rekreasyon faaliyetleri	17	ajit-e/741033
+recreation expert	rekreasyon uzmanı	17	ijrss/917073
+recreation industry	rekreasyon endüstrisi	17	ijrss/917073
+recreational participation	rekreatif katılım	17	ijrss/1904407
+stochastic travel time	stokastik seyahat süresi	17	gujsc/1374303
+tour representatives	seyahat acentası temsilcileri	17	iid/521716
+tourism animation	turizm animasyonu	17	ijrss/364928
+tourist quality of life	turistlerin hayat kalitesi	17	cuiibfd/429523
+travel business	seyahat işletmeleri	17	ajit-e/740992
+travel time distribution	seyahat süresi dağılımı	17	politeknik/784652
+travel time estimation	seyahat süresi tahmini	17	politeknik/784652
+youth tourism	gençlik turizmi	17	jag/1651315
+earthquake risk perception	deprem risk algısı	18	iid/1572944
+insurance agency	sigorta acentesi	18	cuiibfd/54437
+maritime and port management	deniz ve liman işletmeciliği	19	iid/1799857
+ship construction	gemi konstrüksiyonu	19	gujsc/1663786
+ship machinery systems	gemi makine sistemleri	19	politeknik/1297917
+ship roll motion	geminin sallanma hareketi	19	politeknik/366937
+wind-assisted ship propulsion	rüzgâr destekli gemi tahriki	19	politeknik/1802855
+aerodynamic coefficients	aerodinamik katsayılar	20	politeknik/1133519
+air traffic management	hava trafik yönetimi	20	politeknik/1293137
+aircraft design	uçak tasarımı	20	politeknik/1660926
+aircraft maintenance	uçak bakımı	20	gujsc/362620
+airline crew scheduling	havayolu ekip çizelgeleme	20	politeknik/629311
+airline efficiency	havayolu etkinliği	20	jobda/1870382
+airport operations	havalimanı işletmeleri	20	jopar/2019701
+armed unmanned aerial vehicle	silahlı insansız hava araçları	20	politeknik/1079334
+drone selection	drone seçimi	20	politeknik/1238267
+flight performance	uçuş performansı	20	politeknik/1660926
+flight test	uçuş testi	20	politeknik/1611963
+free route airspace	serbest rotalı hava sahası	20	politeknik/1293137
+agricultural area change	tarım alanı değişimi	21	tuzal/1002691
+agricultural irrigation ponds	tarımsal sulama göletleri	21	tuzal/1551019
+agricultural technology	tarım teknolojisi	21	gujsc/1659305
+animal behaviors	hayvan davranışları	21	ytea/1397259
+animal symbols	hayvan sembolleri	21	ytea/1961049
+apple drying	elma kurutma	21	politeknik/367127
+bacterial and fungi population	bakteri ve mantar popülasyonu	21	politeknik/1307668
+cattle breed detection	sığır ırk tespiti	21	gujsc/1541362
+cattle weight estimation	sığır ağırlık tahmini	21	gujsc/1541362
+chlorophyll estimate	klorofil tahmini	21	tuzal/1555934
+controlled releasing	kontrollü salınım	21	asujse/1024256
+conventional leaf spring	konvansiyonel yaprak yay	21	politeknik/1074516
+cutting and packing problem	kesme ve paketleme problemi	21	politeknik/487602
+dairy industry wastewater	süt endüstrisi atıksuyu	21	politeknik/403974
+eucalyptus aromatherapy oil	okaliptus aromaterapik yağı	21	jicm/1223171
+fast food consumption	hızlı gıda tüketimi	21	ajit-e/741016
+feed-forward control	ileri beslemeli kontrol	21	politeknik/1170311
+fish oil biodiesel	balık yağı biyodizeli	21	gujsc/466544
+food drying oven insulation	gıda kurutma fırınında yalıtım	21	gujsc/570387
+food freshness	gıda tazeliği	21	gujsc/1816260
+grated apple	rendelenmiş elma	21	politeknik/417750
+ground source heat pump	toprak kaynaklı ısı pompası	21	politeknik/474467
+herbal oil	bitki yağları	21	asujse/1799861
+honeycomb sandwich panels	petek sandviç paneller	21	gujsc/1598098
+human milk oligosaccharides	insan sütü oligosakkaritleri	21	jicm/1271253
+intuitive eating	sezgisel beslenme	21	ijrss/1931467
+irrigation canal	sulama kanalı	21	politeknik/367022
+natural compounds	doğal bileşenler	21	asujse/1369488
+oil cleanser	yağ temizleyici	21	jicm/1580770
+oil cooled condenser	yağ soğutmalı kondenser	21	politeknik/444379
+oil fortifier	yağ takviyesi	21	politeknik/1204731
+olive oil wastewater	zeytinyağı atıksuyu	21	politeknik/1477790
+organic oils	organik yağlar	21	politeknik/1811931
+parabolic leaf spring	parabolik yaprak yay	21	politeknik/389639
+poplar tree bark	kavak ağacı kabuğu	21	politeknik/563697
+practical radial distribution feeder	pratik radyal dağıtım besleyici	21	politeknik/1348672
+predicting blastocyst development	blastosist gelişim tahminlemesi	21	ajit-e/900586
+prediction of soil temperature	toprak sıcaklığı tahmini	21	politeknik/367992
+rare earth magnet assisted motors	nadir toprak elementi mıknatıs destekli motorlar	21	politeknik/1761080
+soil booster	toprak güçlendirici	21	politeknik/766461
+soil burial test	toprağa gömme testi	21	politeknik/1309218
+soil enzyme activity	toprak enzim aktivitesi	21	asujse/316782
+soil nitrogen analysis	toprak azot analizi	21	gujsc/1625155
+soil-foundation-structure interaction	toprak-temel-yapı etkileşimi	21	gujsc/1694985
+soybean oil methyl ester	soya yağı metil esteri	21	politeknik/367235
+space farmers	uzay çiftçileri	21	ytea/1832526
+tall oil	tall yağı	21	politeknik/367191
+apparel measurement tables	giysi ölçü tabloları	22	ajit-e/740640
+baby clothing	bebek giyimi	22	asujse/297987
+glass fiber reinforced polyester	cam elyaf takviyeli polyester	22	politeknik/1105329
+modal plot	modal plan	22	politeknik/810768
+polyester fabric	polyester kumaş	22	politeknik/1309440
+polyester matrix	polyester matris	22	politeknik/1791614
+print on fabric	kumaş baskı	22	politeknik/367814
+real textile wastewater	gerçek tekstil atıksuları	22	gujsc/1179782
+special purpose clothing design	özel amaçlı giysi tasarımı	22	politeknik/1539718
+textile design	tekstil tasarımı	22	gujsc/1835272
+a-class surface modeling	a sınıfı yüzey modelleme	23	gujsc/1531342
+academic studies	akademik çalışmalar	23	ajit-e/741634
+academician couples	akademisyen çiftler	23	iid/368544
+academicians self-efficacy	akademisyen öz-yeterlilik	23	iid/280895
+acoustic analysis	akustik analiz	23	gujsc/371275
+aesthetic elements	estetik unsurlar	23	ytea/746284
+after the pandemic	pandemi sonrası	23	cuiibfd/1258565
+analytical hierarchy method	analitik hiyerarşi yöntemi	23	tuzal/1400620
+angel of history	tarih meleği	23	ytea/1832504
+application method	uygulama yöntemi	23	politeknik/366972
+association rules analysis	birliktelik kuralları analizi	23	politeknik/1432158
+atlas-based volume measurement	atlas tabanlı hacim ölçümü	23	politeknik/728199
+autonomous tractor	otonom traktör	23	gujsc/1932281
+autonomy levels	otonomi seviyeleri	23	gujsc/1565119
+avidity test	avidite testi	23	jicm/1643838
+axiomatic design approach	aksiyomatik tasarım yöntemi	23	politeknik/591154
+azerbaijani national wrestling	azerbaycan milli güreşi	23	ijrss/1734212
+azerbaijani prose	azerbaycan nesri	23	ytea/1833411
+bagged trees classifier	torbalama karar ağaçları sınıflandırıcısı	23	politeknik/391795
+balance and posture failures	denge ve duruş bozuklukları	23	gujsc/98284
+behaviour models	davranış modelleri	23	politeknik/1770179
+bending moment capacity	moment taşıma kapasitesi	23	politeknik/367960
+bibliometric literature survey	bibliyometrik literatür taraması	23	cuiibfd/54378
+bird species classification	kuş türü sınıflandırma	23	politeknik/904933
+blocking ring	bloklama halkası	23	politeknik/1572491
+blue flag	mavi bayrak	23	jopar/2016670
+bond graph	bond graf	23	politeknik/368212
+broaden and build theory	genişleme ve inşa kuramı	23	iid/1350642
+burst test	patlama testi	23	politeknik/1320260
+caffeine expectancies	kafein beklentisi	23	ijrss/1540395
+canal cost	kanal maliyeti	23	politeknik/366954
+capacity spectrum method	kapasite spektrumu yöntemi	23	politeknik/367198
+cell method	hücre yöntemi	23	politeknik/367174
+chill depth	çil derinliği	23	politeknik/367945
+citrate-capped gold nanoparticles	sitrat-kaplı altın nanopartikül	23	politeknik/498477
+class imbalance problem	sınıf dengesizliği problemi	23	politeknik/734916
+color and texture	renk ve doku	23	politeknik/367972
+community media	topluluk medyası	23	ajit-e/741000
+community radio	topluluk radyosu	23	ajit-e/741000
+complaint sites	şikâyet siteleri	23	ajit-e/740876
+completed contract method	tamamlanmış sözleşme yöntemi	23	cuiibfd/54441
+complex stiffness measurement	kompleks sertlik ölçümü	23	gujsc/1694985
+conceptual definition	kavramsal tanımlama	23	ajit-e/1958191
+content recommendation system	içerik öneri sistemi	23	ajit-e/1012354
+content sharing sites	içerik paylaşım siteleri	23	ajit-e/740746
+conventional dried method	klasik kurutma yöntemi	23	politeknik/367846
+cooking time	pişirme süresi	23	politeknik/368033
+country-specific fixed effects model	ülke-spesifik sabit etkiler modeli	23	cuiibfd/908521
+covalent modification	kovalent modifikasyon	23	politeknik/498477
+creativity in education	eğitimde yaratıcılık	23	ajit-e/1718391
+cross cultural studies	kültürlerarası çalışmalar	23	iid/104485
+cross section analysis	kesit analizi	23	politeknik/764745
+cultural dimensions	kültürel boyutlar	23	ajit-e/1026224
+cultural encounters	kültürel karşılaşmalar	23	ajit-e/740862
+cultural protected areas	kültürel koruma alanları	23	jopar/2016736
+culture jamming	kültür bozumu	23	ajit-e/1998279
+debris flow modelling	moloz akması modellemesi	23	gujsc/1929125
+decaying shock method	azalan şok yaklaşımı	23	politeknik/806704
+deep drawing numerical analysis	derin çekme sayısal analizi	23	gujsc/322357
+deep-plan classroom	derin planlı sınıf	23	politeknik/1266467
+depth control	derinlik kontrolü	23	gujsc/98258
+desire model	arzu modeli	23	ytea/435932
+detrended fluctuation analysis	arındırılmış dalgalanma analizi	23	ajit-e/740921
+dimensional measurement	boyutsal ölçüm	23	politeknik/1307207
+domain-specific models	alan özgü modeller	23	politeknik/1719005
+double disadvantage	çifte dezavantaj	23	ijdshs/1600006
+double gap	çift aralık	23	politeknik/368020
+drivability	sürülebilirlik	23	politeknik/368050
+dynamic system modeling	dinamik sistem modellemesi	23	gujsc/1726037
+earthly paradise	yeryüzü cenneti	23	ytea/654808
+education in information age	bilgi çağında eğitim	23	ajit-e/1053770
+education problems	eğitim sorunları	23	iid/1719119
+education technologies	eğitim teknolojileri	23	cuiibfd/54395
+education tool	eğitim seti	23	politeknik/367184
+educational guidance	eğitsel rehberlik	23	politeknik/367839
+elastomer test system	elastomer test sistemi	23	gujsc/1694985
+electrothermal analysis	elektro termal analiz	23	politeknik/1588854
+empirical methods	ampirik yöntemler	23	gujsc/1882792
+endurance test	dayanıklılık testi	23	politeknik/680989
+ensemble learning	topluluk öğrenmesi	23	gujsc/1725034
+erichsen cupping test	erichsen şişirme testi	23	politeknik/1643666
+ethics of journalism	gazetecilik etiği	23	ajit-e/740657
+existential analysis	varoluşsal analiz	23	iid/1627032
+existentialist philosophy	varoluşçu felsefe	23	ytea/1124330
+expectation theories	beklenti kuramları	23	cuiibfd/783064
+experimental setup	deney düzeneği	23	politeknik/682638
+experimental validation	deneysel doğrulama	23	politeknik/719887
+external fire performance	dış yangın performansı	23	politeknik/367859
+facility location problem	tesis yeri seçim problemi	23	ajit-e/741041
+fault analysis	arıza analizi	23	politeknik/551490
+firearm classification	silah türü sınıflandırma	23	gujsc/371275
+flat linear desire	düz çizgisel arzu	23	ytea/435932
+flow measurement	akış ölçümü	23	politeknik/367866
+force model	kuvvet modeli	23	gujsc/1090856
+forecasting accuracy	tahmin doğruluğu	23	asujse/1087288
+framing analysis	çerçeveleme analizi	23	ajit-e/740918
+functional classification	fonksiyonel sınıflandırma	23	politeknik/1832202
+furniture image	mobilya görüntüsü	23	politeknik/1315328
+furniture quality and performance	mobilyada kalite ve performans	23	politeknik/367162
+furniture selection	mobilya seçimi	23	politeknik/367950
+gamma type stirling engine	gama tipi stirling motoru	23	gujsc/2013318
+gas discharge	gaz boşalması	23	politeknik/368020
+Gaussian mixture modeling	Gaussian karışım modellemesi	23	gujsc/1710629
+geotechnical investigation	geoteknik araştırma	23	gujsc/1830035
+global class	küresel sınıf	23	ajit-e/740847
+global distribution system	küresel dağıtım sistemi	23	ajit-e/740992
+global media	küresel medya	23	ajit-e/1909485
+global nearest neighbor method	küresel en yakın komşu yöntemi	23	politeknik/1049933
+global positioning	küresel konumlandırma	23	gujsc/1636087
+gradient descent method	gradyan düşüş yöntemi	23	politeknik/1110349
+graphical model	grafik model	23	politeknik/367843
+gray relational clustering	gri ilişkisel kümeleme	23	ajit-e/740725
+gray theory	gri teori	23	ajit-e/740725
+Haar cascade classifier	Haar cascade sınıflandırıcı	23	gujsc/492108
+happy city	mutlu şehir	23	ijrss/1495661
+harmonic evaluation	harmonik değerlendirme	23	politeknik/1636446
+harmonic response analysis	harmonik cevap analizi	23	politeknik/467624
+hierarchical regression analysis	hiyerarşik regresyon analizi	23	iid/285653
+high chromium cast iron	yüksek kromlu dökme demir	23	politeknik/366931
+high dynamic range	yüksek dinamik aralık	23	ajit-e/740702
+historic school building	tarihi okul binası	23	politeknik/368168
+human reliability analysis	insan güvenilirlik analizi	23	gujsc/1625155
+human-pose estimation	insan pozu tahmini	23	gujsc/1872469
+humanities social sciences	beşeri sosyal bilimler	23	ajit-e/740935
+hybrid classification	hibrit sınıflandırma	23	gujsc/1910949
+ideal life	ideal yaşam	23	ytea/368355
+identity spaces	kimlik mekânları	23	ytea/946260
+importance levels	önemlilik düzeyleri	23	jopar/2018862
+improving vocabulary	kelime bilgisi geliştirme	23	politeknik/367171
+individual realism	bireysel gerçeklik	23	ytea/335682
+individuals intellectual disabilities	zihinsel engelli bireyler	23	ijdshs/1520312
+inert gas condensation method	asal gaz yoğuşma yöntemi	23	gujsc/1868792
+infiltration method	infiltrasyon yöntemi	23	politeknik/389637
+information visualization	bilgi görselleştirme	23	ajit-e/735323
+instructional technologies	öğretim teknolojileri	23	ajit-e/1718391
+integral equations	integral denklemler	23	politeknik/366994
+interpolation methods	interpolasyon yöntemleri	23	politeknik/1262997
+inverse kinematic analysis	ters kinematik analiz	23	politeknik/931177
+joint stabilization	eklem stabilizasyonu	23	politeknik/1586101
+joint type	birleştirme tipi	23	politeknik/367813
+Kalman filter analysis	Kalman filtre analizi	23	cuiibfd/54415
+kinematic bicycle model	kinematik bisiklet modeli	23	gujsc/1932281
+kinetic and thermodynamic analysis	kinetik ve termodinamik analiz	23	gujsc/1518578
+kinetic drying model	kinetik kurutma modeli	23	politeknik/796237
+land classification	arazi sınıflandırması	23	tuzal/1551019
+laser beam welding method	lazer ışın kaynak yöntemi	23	politeknik/681144
+least squares method	en küçük kareler metodu	23	politeknik/367080
+library of babel	babil kütüphanesi	23	ytea/500166
+literature and science	yazın ve bilim	23	ytea/500166
+literature survey	literatür taraması	23	ajit-e/740739
+logarithmic model	logaritmik model	23	politeknik/796237
+low-velocity impact	düşük hızda darbe	23	politeknik/1607678
+mainstream journalism	ana akım gazetecilik	23	ajit-e/740918
+material classes	malzeme sınıfı	23	politeknik/418848
+mathematical simulation model	matematiksel benzetim modeli	23	politeknik/719887
+matrix sparsity	matris seyrekliği	23	politeknik/366994
+maturity model	olgunluk modeli	23	jobda/1607204
+measurement techniques	ölçüm yöntemleri	23	politeknik/682638
+mechanical locking method	mekanik kilitleme yöntemi	23	gujsc/437488
+mechanistic model	mekanistik model	23	gujsc/1090856
+mechanistic modeling	mekanistik modelleme	23	gujsc/1443579
+mechanochemical method	mekanokimyasal yöntem	23	politeknik/1288108
+memory code	bellek kodu	23	ytea/946260
+memory of place	mekânın belleği	23	ytea/1833407
+method of moment	moment metodu	23	politeknik/366994
+micmac analysis	micmac analizi	23	jobda/1215803
+micro reactor concept	mikro reaktör konsepti	23	politeknik/1571850
+microbiological analysis	mikrobiyolojik analiz	23	jicm/1402773
+min-max scaling	min-maks ölçeklendirme	23	politeknik/1348075
+mobil applications	mobil uygulamalar	23	ajit-e/740738
+model predictive control	model öngörülü kontrol	23	gujsc/1528750
+model reference adaptive system	modele uyarlamalı sistem	23	gujsc/1687368
+model validation	model doğrulama	23	gujsc/1015345
+model-based control	model tabanlı kontrol	23	politeknik/1326256
+modify webster	modifiye webster yöntemi	23	politeknik/1369924
+monumental and historical mosques	anıtsal ve tarihi camiler	23	jopar/2020014
+moral metacognition	ahlaki üsbiliş	23	ijrss/1630014
+moral problems	ahlaki sorunlar	23	ytea/1833411
+multilevel model	çok düzeyli model	23	iid/1954841
+multivariate statistical analysis	çok değişkenli istatistiksel analiz	23	ijrss/989536
+nano bainite	nano beynit	23	politeknik/368084
+national allegory	ulusal alegori	23	ytea/1832628
+national values	milli değerler	23	ijrss/1734212
+natural rate hypothesis	doğal oran hipotezi	23	cuiibfd/993063
+neutron shielding	nötron zırhlaması	23	politeknik/367175
+news framing	haber çerçeveleme	23	ajit-e/1262307
+news writing techniques	haber yazım teknikleri	23	klusbmyo/1953782
+nonlinear failure analysis	nonlineer hasar analizi	23	politeknik/1320260
+normalisation process theory	normalleşme süreci kuramı	23	ajit-e/1751847
+object based image analysis	nesne tabanlı görüntü analizi	23	tuzal/647401
+occupational health and safety training	iş sağlığı ve güvenliği eğitimleri	23	gujsc/1893913
+online academic honesty	çevrim içi akademik dürüstlük	23	ajit-e/1575892
+optimized ensemble classifier	optimize edilmiş topluluk sınıflandırıcı	23	politeknik/1705902
+optimum pathfinder	optimum yol bulma	23	gujsc/98270
+organizational psychology	örgüt psikolojisi	23	iid/467698
+orthographic views	ortografik görünüşler	23	politeknik/366876
+otto cycle	otto çevrimi	23	politeknik/368182
+pairwise comparison method	ikili karşılaştırmalar yöntemi	23	ijrss/549144
+parameter learning	parametre öğrenimi	23	ajit-e/900586
+parametric analysis	parametrik analiz	23	politeknik/1183354
+participant culture	katılımcı kültür	23	ajit-e/740752
+path tracking control	yol takip kontrolü	23	gujsc/1932281
+perceived future	algılanan gelecek	23	iid/593944
+percentage of completion method	tamamlanma yüzdesi yöntemi	23	cuiibfd/54441
+performance sorting	performans sınıflandırma	23	politeknik/1172615
+personal and cultural nostalgia	kişisel ve kültürel nostalji	23	ytea/1030918
+phenomenological perception	fenomenolojik algılama	23	ytea/746583
+phenomenology of love	aşkın fenomenolojisi	23	ytea/325523
+philosophical worldview	felsefi dünya algısı	23	ytea/325504
+piston compressors	pistonlu kompresörler	23	politeknik/1569099
+piston secondary motion	piston ikincil hareketi	23	politeknik/1569099
+piston theory	piston teorisi	23	politeknik/1139958
+player profiles	oyuncu profilleri	23	ajit-e/740917
+player psychology	oyuncu psikolojisi	23	ajit-e/740916
+pneumatic motor	pnömatik motor	23	politeknik/367140
+power and torque estimation	güç ve tork tahmini	23	politeknik/368088
+power density	güç yoğunluğu	23	politeknik/368182
+practice-based learning	uygulama temelli öğrenme	23	gujsc/1898272
+pre-test post-test	ilk test-son test	23	ajit-e/740718
+press professional principles	basın meslek ilkeleri	23	ajit-e/1338159
+principles of consolidation	sağlamlaştırma ilkeleri	23	politeknik/368233
+protected area history	korunan alan tarihi	23	jopar/2016529
+psychological interventions	psikolojik müdahaleler	23	ijrss/1802286
+psychological performance	psikolojik performans	23	ijrss/1636702
+psychosocial risks of teachers	öğretmenlerin psikososyal riskleri	23	politeknik/886593
+public universities	kamu üniversiteleri	23	iid/1342592
+purdue model	purdue modeli	23	ajit-e/1358741
+quality and performance tests	mobilyada kalite ve performans deneyleri	23	politeknik/367162
+quartering method	çeyrekleme yöntemi	23	politeknik/368022
+random field theory	rasgele alan teorisi	23	politeknik/1324358
+real-time estimation	gerçek zamanlı tahmin	23	politeknik/1458878
+real-time performance analysis	gerçek zamanlı performans analizi	23	gujsc/1708098
+rectifier harmonics	doğrultucu harmonikleri	23	politeknik/367107
+recursive least squares method	yinelenen en küçük kareler metodu	23	politeknik/367804
+reference model	referans model	23	politeknik/877909
+reflexive thematic analysis	refleksif tematik analiz	23	ijrss/1767218
+regression analyses	regresyon analizi	23	politeknik/368270
+relational text classification	ilişkisel metin sınıflandırma	23	politeknik/1423293
+relativity theory	izafiyet teorisi	23	klusbmyo/1935218
+remote accessed laboratory	uzaktan erişimli laboratuvar	23	politeknik/367809
+renewal theory	yenileme teorisi	23	gujsc/1881374
+rescaled range analysis	dönüştürülmüş genişlik analizi	23	ajit-e/740921
+research policy	araştırma politikası	23	politeknik/1543710
+risk analysis methods	risk analizi yöntemleri	23	gujsc/1702673
+rotating divider method	dönen numune bölme yöntemi	23	politeknik/368022
+rotor sails	rotor yelkenleri	23	politeknik/1802855
+salt spray test	beyaz tuz testi	23	gujsc/98236
+satellite image classification	uydu görüntüsü sınıflandırması	23	gujsc/1958797
+saving method	tasarruf yöntemi	23	cuiibfd/54422
+scale parameter	ölçek parametresi	23	politeknik/781397
+scale validity	ölçek geçerliliği	23	jobda/1814036
+scenario analysis	senaryo analizi	23	politeknik/1464250
+school commitment	okula bağlılık	23	ijrss/1678273
+selective catalytic reduction method	seçici katalitik indirgeme metodu	23	politeknik/403973
+semi-circular bending test	yarı dairesel eğilme testi	23	politeknik/1125034
+semi-melted agglomeration analysis	yarı ergimiş yıgılma analizi	23	politeknik/824615
+sensitivity training	duyarlık eğitimi	23	ytea/1833409
+serological tests	serolojik testler	23	jicm/1643838
+short link analysis	kısa bağlantı analizi	23	politeknik/933785
+simulated applications	benzetim uygulamaları	23	ajit-e/741045
+smart park model	akıllı park modeli	23	jopar/2019531
+social comparison theory	sosyal karşılaştırma teorisi	23	iid/1128078
+social subject	toplumsal özne	23	ytea/653800
+socialist agitation	sosyalist ajitasyon	23	ytea/946295
+soil classes	zemin sınıfları	23	politeknik/680595
+solid modelling	katı modelleme	23	politeknik/367142
+sound level	ses seviyesi	23	gujsc/891815
+speed fluctuations	hız dalgalanmaları	23	politeknik/368088
+spin density	spin yoğunluğu	23	politeknik/367051
+spread spectrum communication	yayılı spektrum haberleşmesi	23	politeknik/366874
+static stability factor	statik stabilite faktörü	23	gujsc/1750103
+statistical analyses	istatistiksel analizler	23	politeknik/1126580
+statistical and bibliometric analysis	istatistiksel ve bibliyometrik analiz	23	ajit-e/1533233
+statistical convergence	istatistiksel yakınsama	23	asujse/1682667
+stellar parameters	yıldız parametreleri	23	gujsc/1952299
+storytelling techniques	hikâyeleştirme teknikleri	23	ytea/1833414
+student conference	öğrenci konferansı	23	reforma/1322485
+student engagement	öğrenci bağlılığı	23	jobda/1969150
+student modelling	öğrenci modelleme	23	gujsc/929365
+student success analysis	öğrenci başarısı analizi	23	politeknik/367951
+subsurface damage	yüzeyaltı hasarları	23	politeknik/1880999
+suitability analysis	uygunluk analizi	23	tuzal/1268275
+super slacks based model	süper aylak tabanlı model	23	cuiibfd/54460
+supervised classification	kontrollü sınıflandırma	23	tuzal/1383784
+supervisory control	denetleyici kontrol	23	ajit-e/1995083
+supranational media theory	uluslarüstü medya teorisi	23	ajit-e/740691
+suspension mechanism	süspansiyon mekanizması	23	politeknik/368096
+SVM regression	svm regresyonu	23	politeknik/1475944
+symbol classification	sembol sınıflandırma	23	politeknik/1664072
+target classification	hedef sınıflama	23	politeknik/366879
+teaching-learning based algorithm	öğretme-öğrenme tabanlı algoritma	23	politeknik/1496489
+technical education	teknik eğitim	23	politeknik/367809
+test kit	test kiti	23	jicm/1141566
+thermodynamic analysis	termodinamik analiz	23	politeknik/1053483
+time domain analysis	zaman bölgesinde analiz	23	politeknik/1139517
+tolerance analysis	tolerans analizi	23	politeknik/367093
+training systems	eğitim sistemleri	23	cuiibfd/1328301
+transdermal penetration	transdermal penetrasyon	23	jicm/1830496
+trap performance	trap performansı	23	ijrss/989536
+trapezoidal integral method	trapezoidal integral yöntemi	23	politeknik/367866
+triangular desire	üçgen arzu	23	ytea/435932
+troll culture	trol kültürü	23	ajit-e/740752
+turning by electro discharge	elektroerozyon ile tornalama	23	politeknik/367239
+two-factorial analysis	iki-faktörlü analiz	23	politeknik/1480738
+unavailable time periods	kullanılamayan zaman dilimleri	23	gujsc/1086402
+uncertainty in measurement	ölçme belirsizliği	23	politeknik/367187
+underground power cable	yeraltı güç kablosu	23	politeknik/367091
+underwater systems	sualtı sistemleri	23	gujsc/98258
+unethical behaviour	etik dışı davranış	23	cuiibfd/54397
+unit area cost method	birim alan maliyeti yöntemi	23	politeknik/368093
+unit price method	birim fiyat yöntemi	23	politeknik/368093
+university course timetabling problem	üniversite ders çizelgeleme problemi	23	gujsc/98326
+university development	üniversite gelişimi	23	politeknik/1832202
+university librarians	üniversite kütüphanecileri	23	ajit-e/740749
+upper bainite	üst beynit	23	politeknik/368084
+vacuum dried method	vakumlu kurutma yöntemi	23	politeknik/367846
+vibration method	titreşim yöntemi	23	politeknik/467624
+video classification	video sınıflandırma	23	politeknik/775185
+visual education	görsel eğitim	23	politeknik/368014
+visual effects	görsel efektler	23	ajit-e/1995083
+voting methods	oylama yöntemleri	23	cuiibfd/54470
+waqf-imaret system	vakıf-imaret sistemi	23	jopar/2019941
+white cast iron	beyaz dökme demir	23	politeknik/366931
+woman in social life	sosyal hayatta kadın	23	ytea/328586
+wood drying	ahşap kurutma	23	politeknik/367846
+wood stain	ahşap boyası	23	politeknik/366933
+wooden furniture	ahşap mobilya	23	politeknik/367162
+young swimmer	genç yüzücü	23	ijdshs/1348271
+zero-shot learning	sıfır atışlı öğrenme	23	politeknik/1719005
+agonistic democracy	agonistik demokrasi	24	ajit-e/740745
+algorithmic governance	algoritmik yönetişim	24	gujsc/1924721
+citizenship behavior	vatandaşlık davranışı	24	iid/1553538
+debates on system	sistem tartışmaları	24	ajit-e/740919
+democratization of consumption	tüketimin demokratikleşmesi	24	klusbmyo/1824908
+digital government	dijital devlet	24	ajit-e/1958191
+directions of development	kalkınma yönleri	24	reforma/1326234
+election decision	seçim kararı	24	cuiibfd/54470
+election security	seçim güvenliği	24	jobda/1343141
+enron scandal	enron skandalı	24	cuiibfd/54501
+expansionary fiscal policy	genişletici maliye politikası	24	reforma/483135
+government regulation	devlet düzenlemesi	24	reforma/1318579
+illegal immigration	yasadışı göçmenlik	24	ajit-e/741001
+international media	uluslararası medya	24	ajit-e/740691
+international outsourcing	uluslararası outsourcing	24	cuiibfd/998478
+media diplomacy	medya diplomasisi	24	ajit-e/2004377
+monetary and monetary policy	para ve maliye politikası	24	reforma/1322485
+multi-party system	çok partili sistem	24	klusbmyo/1939587
+nobel peace prize	nobel barış ödülü	24	ajit-e/1909485
+peace discourse	barış söylemi	24	ajit-e/1909485
+policy-making state	politika yapan devlet	24	cuiibfd/482693
+political ethics	siyasi ahlak	24	ytea/946295
+political news actors	siyasi haber aktörleri	24	ajit-e/740859
+political propaganda	siyasal propaganda	24	ajit-e/1636807
+poverty eradication	yoksulluğun yok edilmesi	24	cuiibfd/462759
+presidency election	cumhurbaşkanlığı seçimi	24	ajit-e/740910
+public projects	kamu projeleri	24	ajit-e/740986
+social media democracy	sosyal medya demokrasisi	24	ajit-e/1998313
+world citizenship	dünya vatandaşlığı	24	ajit-e/740691

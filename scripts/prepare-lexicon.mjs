@@ -10,6 +10,7 @@ import { REVIEWED_PAIRS } from "../src/data/reviewed.ts";
 import { foldTurkish, spelling, sameSpelling } from "../src/lib/turkish.ts";
 import { readDomainData } from "./domain-data.ts";
 import { readProfessionalData } from "./professional-data.ts";
+import { readSectorData } from "./sector-data.ts";
 import { normalizeSpellings } from "./turkish-spelling.mjs";
 
 const { pairs: domains, supplements } = readDomainData();
@@ -76,6 +77,14 @@ try {
   const token = db.prepare("INSERT INTO compound_tokens VALUES (?,?,?,?)");
   const clearTokens = db.prepare("DELETE FROM compound_tokens WHERE pair_id=?");
   db.exec("CREATE INDEX idx_token_pair ON compound_tokens(pair_id)");
+  // Repair a corrupt suffix in the archive. The idiom index is rebuilt below.
+  const proverb = db.prepare("SELECT id FROM pairs WHERE en=? AND tr_clean=?")
+    .get("The tree bearing fruit, gets stonedgehfydhtyjtyjnghndgfng", "meyve veren ağaç taşlanır");
+  if (proverb) {
+    const text = "A tree that bears fruit gets stoned";
+    clearTokens.run(proverb.id);
+    db.prepare("UPDATE pairs SET en=?, en_fold=? WHERE id=?").run(text, foldTurkish(text), proverb.id);
+  }
   const candidates = db.prepare(`SELECT * FROM pairs
     WHERE en_fold=? AND tr_fold=? ORDER BY tier, cat_id, sort_rank, popularity DESC, id`);
   const findPair = (en, tr) => candidates.all(foldTurkish(en), foldTurkish(tr))
@@ -126,6 +135,10 @@ try {
   const newCount = db.prepare("SELECT COUNT(*) n FROM pairs").get().n - initial - added;
   console.log("New professional terms and expressions:", newCount, "enriched:", batch.length - newCount);
 
+  const sectors = readSectorData();
+  for (const pair of sectors) writePair(pair, true, pair.tier);
+  console.log("New sector pairs:", sectors.length);
+
   db.exec(`
     DROP INDEX idx_token_pair;
     DELETE FROM compound_tokens WHERE pair_id NOT IN (SELECT id FROM pairs);
@@ -142,6 +155,9 @@ try {
     DROP INDEX idx_headwords_p2_pop;
     DROP INDEX idx_headwords_p3_pop;
     DELETE FROM headwords;
+    CREATE TABLE inner_prefixes (
+      prefix TEXT, id INTEGER, PRIMARY KEY(prefix,id)
+    ) WITHOUT ROWID;
     CREATE TABLE sitemap_terms (term TEXT UNIQUE);
     CREATE TABLE category_letters AS SELECT cat_id, upper(substr(en_fold,1,1)) letter, count(*) n
       FROM pairs GROUP BY cat_id, letter;
@@ -168,6 +184,7 @@ try {
   // The accent-free fold is only a lookup key. Index each spelling independently.
   const insert = db.prepare("INSERT INTO headwords (lang,term,term_fold,pos,preview_target,category_tr,popularity,is_compound) VALUES (?,?,?,?,?,?,?,?)");
   const sitemap = db.prepare("INSERT OR IGNORE INTO sitemap_terms VALUES (?)");
+  const inner = db.prepare("INSERT OR IGNORE INTO inner_prefixes VALUES (?,?)");
   for (const lang of ["en", "tr"]) {
     const seen = new Set();
     const rows = db.prepare(`
@@ -184,8 +201,12 @@ try {
       if (row.tier <= 2 && /^[\p{L}][\p{L} \u2019'-]*$/u.test(term) && foldTurkish(term) === fold) {
         sitemap.run(term);
       }
-      insert.run(lang, term, fold, row[lang + "_pos"], lang === "en" ? row.tr_clean : row.en,
+      const { lastInsertRowid: id } = insert.run(lang, term, fold, row[lang + "_pos"], lang === "en" ? row.tr_clean : row.en,
         row.name_tr, row.popularity, /[ -]/.test(fold) ? 1 : 0);
+      // The fallback matches a prefix anywhere after a space, even across words.
+      for (let i = fold.indexOf(" "); i >= 0 && i + 3 < fold.length; i = fold.indexOf(" ", i + 1)) {
+        inner.run(fold.slice(i + 1, i + 4), id);
+      }
     }
   }
   db.exec(`
@@ -201,8 +222,9 @@ try {
         FROM headwords CROSS JOIN (SELECT 1 AS n UNION ALL SELECT 2)
         WHERE length(term_fold)>=n
       ) WHERE rn<=16;
-    UPDATE meta SET value='v9-law-tech' WHERE key='version';
+    UPDATE meta SET value='v10-sectors' WHERE key='version';
     UPDATE meta SET value=value || ' + Tilmaç alan terimleri ve kalıplar + Unicode CLDR 48 (Unicode-3.0) + Tatoeba / ManyThings (CC BY 2.0 FR) + Microsoft Terminology + Wikidata (CC0) + Tilmaç hukuk ve teknik İngilizce seçkisi' WHERE key='sources';
+    UPDATE meta SET value=value || ' + Tilmaç 24 alan + DergiPark (CC BY, CC BY-SA) + Odoo Community (LGPL v3)' WHERE key='sources';
     UPDATE meta SET value=(SELECT count(*) FROM pairs) WHERE key='pairs_count';
     UPDATE meta SET value=(SELECT count(*) * 2 FROM pairs) WHERE key='directional_senses';
     UPDATE meta SET value=(SELECT count(*) FROM headwords) WHERE key='headwords_count';
