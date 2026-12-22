@@ -1,28 +1,20 @@
 import { connection, NextResponse } from "next/server";
-import { hasDatabaseConfigured } from "@/db";
-import { hasRedisConfigured } from "@/lib/redis";
+import { limitApi } from "@/lib/api-request";
 import { CATEGORIES, SEED_PAIRS } from "@/data/seed-lexicon";
-import {
-  getSqliteLexiconStats,
-  isSqliteLexiconAvailable,
-} from "@/lib/sqlite-lexicon";
+import { getSqliteLexiconStats } from "@/lib/sqlite-lexicon";
 
-export async function GET() {
+export async function GET(request: Request) {
   await connection();
+  const limited = await limitApi(request, "health");
+  if (limited) return limited;
   const sqliteStats = getSqliteLexiconStats();
 
   return NextResponse.json({
     status: "ok",
     app: "tilmac",
-    integrations: {
-      neonPostgresConfigured: hasDatabaseConfigured(),
-      upstashRedisConfigured: hasRedisConfigured(),
-      openLexiconSqliteActive: isSqliteLexiconAvailable(),
-    },
     corpus: {
       version: sqliteStats?.version ?? "embedded",
       categoriesCount: CATEGORIES.length,
-      curatedSeedPairsCount: SEED_PAIRS.length,
       pairsCount: sqliteStats?.pairsCount ?? SEED_PAIRS.length,
       directionalSenses:
         sqliteStats?.directionalSenses ?? SEED_PAIRS.length * 2,
@@ -30,7 +22,6 @@ export async function GET() {
       compoundsCount: sqliteStats?.compoundsCount ?? 0,
       examplesCount: sqliteStats?.examplesCount ?? 0,
       inflectionsCount: sqliteStats?.inflectionsCount ?? 0,
-      sources: sqliteStats?.sources ?? "embedded-curated",
     },
-  });
+  }, { headers: { "Cache-Control": "public, max-age=0, s-maxage=60" } });
 }

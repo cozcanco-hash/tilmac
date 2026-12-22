@@ -1,29 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
 import { metric } from "@vercel/functions";
 import { searchDictionary } from "@/lib/dictionary";
-import { checkRateLimit } from "@/lib/redis";
+import { limitApi, readQuery } from "@/lib/api-request";
 
 export async function GET(request: NextRequest) {
   const startedAt = performance.now();
-  const q = request.nextUrl.searchParams.get("q")?.trim() ?? "";
-
-  if (!q) {
-    return NextResponse.json(
-      { error: "Arama terimi gerekli (?q=...)" },
-      { status: 400 }
-    );
-  }
-
-  const ip =
-    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "anon";
-  const rl = await checkRateLimit(`search:${ip}`);
-  if (!rl.allowed) {
-    metric("dictionary.searches", 1, { outcome: "rate_limited" });
-    return NextResponse.json(
-      { error: "İstek sınırına ulaşıldı. Lütfen biraz bekleyin." },
-      { status: 429 }
-    );
-  }
+  const limited = await limitApi(request, "search");
+  if (limited) return limited;
+  const q = readQuery(request.nextUrl.searchParams);
+  if (typeof q !== "string") return q;
 
   try {
     const lang = request.nextUrl.searchParams.get("lang");

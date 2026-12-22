@@ -6,6 +6,14 @@ Tek kutuya Türkçe veya İngilizce bir kelime, terim, deyim ya da kalıp yazın
 - `/kaynaklar` sözlük verilerinin atıflarını ve lisanslarını içerir.
 - Eski kategori, bağlam ve alıştırma bağlantıları çeviri kutusuna yönlendirilir. Tilmaç son aramaları yerel depolamaya yazmaz. Açık veya koyu tema tercihi korunur.
 
+## İstek sınırları ve yayın güvenliği
+
+- `/api/search`, `/api/autocomplete` ve `/api/health` salt okunur. Aramalar en fazla 200 karakter kabul eder. Kullanılmayan analiz, bağlam, kategori ve günlük seçim API’leri kaldırıldı.
+- Her çalışan sunucu kendi belleğinde son 10 saniyeyi sayar. Bir IP adresine otomatik tamamlama için 60, arama API’si ve çeviri sayfası için ayrı ayrı 30, durum kontrolü için 15 istek tanınır. Adresler kalıcı depoya yazılmaz. CDN önbelleğinden sunulan yanıtlar işlevi çalıştırmaz. Yeni bir sunucu kendi sayacıyla başlar. Bu sınırlar tüm bölgeler için ortak bir kota oluşturmaz.
+- API sınırı aşılırsa yanıt `429`, `Retry-After` ve `private, no-store` içerir. Çeviri ekranında kısa bir bekleme mesajı gösterilir. İsteğe bağlı Redis bağlantısı arama ve öneri API’lerinde ikinci bir kontrol sağlar. Yerel sınırlar Redis olmadan da çalışır.
+- `vercel.ts` dosyasındaki kurallar kullanılmayan yolları, yazma isteklerini, siteler arası API isteklerini ve kendini toplu veri toplayıcısı olarak tanıtan bazı tarayıcıları sınırlar. Yeni bir yazma işlemi eklenirse bu dosyayı da kontrol edin. `next.config.ts` güvenlik başlıklarını ve eski çeviri bağlantılarını yönetir.
+- `npm test` sözlükle birlikte güvenlik kurallarını sınar. Yayın sonrası iki adreste de ana sayfayı, aramayı, önerileri ve `/api/health` yanıtını kontrol edin. Fatura uyarıları ve harcama sınırları Vercel Spend Management üzerinden ayrıca yönetilir.
+
 ## Vercel Üzerinde Neon Postgres ve Upstash Bağlantısı
 
 1. Vercel Dashboard → **tilmac** projesi → **Storage** sekmesine (`https://vercel.com/sadurtye/tilmac/stores`) gidin.

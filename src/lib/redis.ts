@@ -35,17 +35,15 @@ export function getSearchRatelimit(): Ratelimit | null {
   return _ratelimit;
 }
 
-export async function checkRateLimit(identifier: string): Promise<{
-  allowed: boolean;
-  remaining?: number;
-}> {
-  const limiter = getSearchRatelimit();
-  if (!limiter) return { allowed: true };
+// An optional second check across instances, after the local limit.
+export async function sharedRetryAfter(identifier: string): Promise<number> {
   try {
+    const limiter = getSearchRatelimit();
+    if (!limiter) return 0;
     const res = await limiter.limit(identifier);
-    return { allowed: res.success, remaining: res.remaining };
+    return res.success ? 0 : Math.max(1, Math.ceil((res.reset - Date.now()) / 1000));
   } catch {
-    // Fail-open if Redis experiences transient network issues
-    return { allowed: true };
+    // The local budget is still enforced during a Redis outage.
+    return 0;
   }
 }

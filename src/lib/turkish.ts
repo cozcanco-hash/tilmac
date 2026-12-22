@@ -39,6 +39,12 @@ export function toTurkishLower(input: string): string {
     .replace(/\s+/g, " ");
 }
 
+export const MAX_TERM_LENGTH = 200;
+
+export function validTerm(text: string): boolean {
+  return text.length <= MAX_TERM_LENGTH && text.trim().length > 0 && !/\p{Cc}/u.test(text);
+}
+
 // Phone keyboards often insert curly apostrophes and non-breaking hyphens.
 export function lookupText(input: string): string {
   return input.trim().normalize("NFC").replace(/[‘’ʼ]/g, "'").replace(/[‐‑]/g, "-");

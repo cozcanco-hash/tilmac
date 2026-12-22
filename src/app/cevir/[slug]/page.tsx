@@ -1,12 +1,15 @@
 import { cache, Suspense } from "react";
 import type { Metadata } from "next";
+import { headers } from "next/headers";
+import { connection } from "next/server";
 import Link from "next/link";
 import { ArrowLeftRight, ChevronDown } from "lucide-react";
 import { SearchBar } from "@/components/SearchBar";
 import { CopyTranslation } from "@/components/CopyTranslation";
 import { getCachedDictionaryResult, getCachedTopHeadwords } from "@/lib/dictionary-cached";
 import type { WordExpression } from "@/lib/word-expressions";
-import { fromTermSlug, isCircumflexVariant, termPath } from "@/lib/turkish";
+import { fromTermSlug, isCircumflexVariant, termPath, validTerm } from "@/lib/turkish";
+import { clientAddress, retryAfter } from "@/lib/request-limits";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://tilmac.vercel.app";
 
@@ -16,7 +19,13 @@ type TermProps = {
 };
 
 const loadTerm = cache(async (slug: string, language?: "en" | "tr") => {
+  // React shares this call between the metadata and the page for one request.
+  // Never put the visitor's address or a denial inside the shared term cache.
+  await connection();
+  const seconds = retryAfter("page", clientAddress(await headers()));
+  if (seconds) return { message: "Çok sık arama yapıldı. Birkaç saniye sonra tekrar deneyin." };
   const query = fromTermSlug(slug);
+  if (!validTerm(query)) return { message: "Geçerli bir kelime veya ifade girin." };
   const result = await getCachedDictionaryResult(query, language);
   const term = result.canonicalDisplayTerm || query;
   const rows = result.primaryLang === "tr" ? result.trToEn : result.enToTr;
@@ -43,7 +52,9 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata(props: TermProps): Promise<Metadata> {
-  const { term, translations, source, other } = await readTerm(props);
+  const data = await readTerm(props);
+  if ("message" in data) return { robots: { index: false, follow: false } };
+  const { term, translations, source, other } = data;
   if (!translations.length) {
     return { title: "Çeviri bulunamadı", robots: { index: false, follow: true } };
   }
@@ -78,7 +89,15 @@ function ExpressionList({ items, source }: { items: WordExpression[]; source: "t
 }
 
 async function TermResults(props: TermProps) {
-  const { query, term, language, translations, source, other, variant, suggestion, expressions } = await readTerm(props);
+  const data = await readTerm(props);
+  if ("message" in data) {
+    return (
+      <SearchBar>
+        <section className="empty-result" role="status"><p>{data.message}</p></section>
+      </SearchBar>
+    );
+  }
+  const { query, term, language, translations, source, other, variant, suggestion, expressions } = data;
   const [first, ...rest] = translations;
   const target = source === "en" ? "tr" : "en";
   const key = `${query}:${language ?? ""}`;

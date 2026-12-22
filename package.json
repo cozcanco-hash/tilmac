@@ -7,7 +7,7 @@
     "predev": "npm run lexicon",
     "prebuild": "npm run lexicon",
     "pretest": "npm run lexicon",
-    "test": "tsx --test scripts/dictionary.test.ts",
+    "test": "tsx --test scripts/dictionary.test.ts scripts/security.test.ts",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

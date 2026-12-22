@@ -4,7 +4,7 @@ import { useEffect, useId, useLayoutEffect, useRef, useState, useTransition } fr
 import { useRouter } from "next/navigation";
 import { Search, X } from "lucide-react";
 import type { AutocompleteItem } from "@/lib/dictionary";
-import { lookupText, termPath } from "@/lib/turkish";
+import { lookupText, MAX_TERM_LENGTH, termPath } from "@/lib/turkish";
 
 interface SearchBarProps {
   initialQuery?: string;
@@ -111,6 +111,7 @@ export function SearchBar({
           <input
             className="search-input"
             ref={input}
+            maxLength={MAX_TERM_LENGTH}
             autoFocus={autoFocus}
             autoComplete="off"
             autoCapitalize="off"
