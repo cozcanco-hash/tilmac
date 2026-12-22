@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { termSources } from "@/data/term-sources";
 import styles from "./sources.module.css";
 
 export const metadata: Metadata = {
@@ -50,6 +51,17 @@ export default function SourcesPage() {
 
       <section>
         <h2>Mesleki terimler</h2>
+        <p><a href="/kaynak/terimler.txt">Hukuk ve teknik İngilizce seçkisinde</a> her satırın son iki sütununda
+          kaynak kodunu ve metinde geçen biçimi bulabilirsiniz. “=” işareti, büyük harf ve noktalama
+          farkları dışında aynı sözcüklerin geçtiğini gösterir. Türkçe karşılıkları Tilmaç için hazırladık.</p>
+        <details>
+          <summary>Seçkinin kaynakları</summary>
+          <ul>
+            {Object.entries(termSources).map(([code, source]) => (
+              <li key={code}><code>{code}</code> · <a href={source.url}>{source.title}</a></li>
+            ))}
+          </ul>
+        </details>
         <p>Bilişim ve iş süreçleriyle ilgili terimleri <a href="https://learn.microsoft.com/en-us/globalization/reference/microsoft-terminology">Microsoft Terminology Collection</a> içinden seçtik.
           Bir terimin farklı sektörlerde başka karşılıkları olabilir.
           <a href="https://github.com/cozcanco-hash/tilmac/blob/main/data/professional/microsoft.tsv"> Terim listesi</a> özgün kayıt numaralarını içerir.
@@ -73,6 +85,7 @@ export default function SourcesPage() {
         <h2>Hukuk</h2>
         <p>Hukuki kavramların kapsamı ülkeye ve yargı sistemine göre değişebilir. Örnek cümleler dil öğrenimi içindir.</p>
         <ul>
+          <li><a href="https://sozluk.adalet.gov.tr/Harf/%C3%82">Adalet Bakanlığı Hukuk Sözlüğü</a> · âkit</li>
           <li>Avrupa İnsan Hakları Sözleşmesi · <a href="https://www.echr.coe.int/documents/d/echr/convention_tur">Türkçe</a> ve <a href="https://www.echr.coe.int/documents/d/echr/convention_eng">İngilizce</a></li>
           <li>6698 sayılı Kişisel Verilerin Korunması Kanunu · <a href="https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6698.pdf">Türkçe</a> ve <a href="https://www.kvkk.gov.tr/Icerik/6649/Personal-Data-Protection-Law">İngilizce</a></li>
           <li><a href="https://www.justice.gov/usao/justice-101/glossary">ABD Adalet Bakanlığı hukuk terimleri sözlüğü</a></li>
@@ -89,6 +102,8 @@ export default function SourcesPage() {
 
       <section>
         <h2>Temel sözlük</h2>
+        <p>Türkçe yazımda <a href="https://tdk.gov.tr/icerik/yazim-kurallari/duzeltme-isareti/">TDK’nın düzeltme işareti kurallarını</a> esas aldık.
+          “Hala” ve “hâlâ” gibi anlamı değişen sözcükler ayrı sonuçlarda gösterilir.</p>
         <p><a href="https://kaikki.org/">Kaikki</a> üzerinden derlenen <a href="https://en.wiktionary.org/">Wiktionary</a> ve <a href="https://tr.wiktionary.org/">Vikisözlük</a> verileri
           <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr"> CC BY-SA 4.0</a> kapsamındadır.
           Maddelere yazım, sınıflandırma ve sıralama düzenlemeleri uyguladık. Diğer kaynaklar arasında <a href="https://freedict.org/">FreeDict</a> ve Tatoeba yer alır.</p>

@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { CATEGORIES, type PosCode, type SeedPair } from "../src/data/seed-lexicon";
+import { termSources } from "../src/data/term-sources";
 import { foldTurkish } from "../src/lib/turkish";
 
 type Origin = "editorial" | "microsoft" | "wikidata" | "tatoeba";
@@ -52,6 +53,31 @@ export function readExpressions() {
   });
 }
 
+// Prefer common collocations to long specialist phrases on busy word pages.
+const featuredTerms = new Set([
+  "breach of contract", "conclude a contract", "file a motion", "grant a motion", "pay damages",
+  "lodge a complaint", "present evidence", "enter into force", "unless otherwise agreed",
+  "pressure drop", "reduce the pressure", "open the valve", "emergency stop", "electrical circuit",
+  "send a request", "establish a connection", "raise an exception", "trigger a workflow", "create a new branch",
+]);
+
+export function readSpecialistTerms() {
+  const seen = new Set<string>();
+  const terms = rows("public/kaynak/terimler.txt", "en tr category pos source form");
+  return terms.map(([en, tr, cat, code, ref, form]) => {
+    const key = foldTurkish(en);
+    if (seen.has(key) || !/^[12347]$/.test(code)) throw new Error("Repeated or invalid term: " + en);
+    seen.add(key);
+    if (!Object.hasOwn(termSources, ref) || termSources[ref as keyof typeof termSources].category !== cat ||
+        (form !== "=" && !/^[a-z]+( [a-z]+)*$/.test(form))) {
+      throw new Error("Check reference for " + en);
+    }
+    const pos = Number(code) as PosCode;
+    const popularity = featuredTerms.has(en) ? 925 : pos === 2 ? 850 : en.split(" ").length <= 3 ? 835 : 810;
+    return { en, tr, cat, enPos: pos, trPos: pos, origin: "editorial", rank: 6, popularity } satisfies ProfessionalPair;
+  });
+}
+
 // Inputs are fixed snapshots with per-item credits. Never fetch them in a request.
 export function readProfessionalData() {
   const pairs: ProfessionalPair[] = [];
@@ -69,6 +95,7 @@ export function readProfessionalData() {
       rank: exEn ? 2 : 5, popularity: exEn ? 890 : 820 });
   }
   for (const expression of readExpressions()) add(expression);
+  for (const term of readSpecialistTerms()) add(term);
   for (const [en, tr, cat, code, id] of rows("data/professional/microsoft.tsv", "en tr category pos tbx_id")) {
     if (!/^[1-4]$/.test(code) || !/^\d+_\d+_\d+$/.test(id)) throw new Error("Check TBX entry for " + en);
     const pos = Number(code) as PosCode;

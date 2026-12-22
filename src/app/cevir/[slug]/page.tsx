@@ -6,7 +6,7 @@ import { SearchBar } from "@/components/SearchBar";
 import { CopyTranslation } from "@/components/CopyTranslation";
 import { getCachedDictionaryResult, getCachedTopHeadwords } from "@/lib/dictionary-cached";
 import type { WordExpression } from "@/lib/word-expressions";
-import { fromTermSlug, termPath } from "@/lib/turkish";
+import { fromTermSlug, isCircumflexVariant, termPath } from "@/lib/turkish";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://tilmac.vercel.app";
 
@@ -22,8 +22,10 @@ const loadTerm = cache(async (slug: string, language?: "en" | "tr") => {
   const rows = result.primaryLang === "tr" ? result.trToEn : result.enToTr;
   const translations = [...new Set(rows.map(row => row.targetTerm))];
   const other = result.alternatives?.find(item => item.term === term && item.lang !== result.primaryLang);
+  const variant = result.primaryLang === "tr" ? result.alternatives?.find(item =>
+    item.lang === "tr" && isCircumflexVariant(term, item.term)) : undefined;
   return {
-    query, term, language, translations, other,
+    query, term, language, translations, other, variant,
     source: result.primaryLang,
     suggestion: result.suggestions[0],
     expressions: result.expressions,
@@ -76,7 +78,7 @@ function ExpressionList({ items, source }: { items: WordExpression[]; source: "t
 }
 
 async function TermResults(props: TermProps) {
-  const { query, term, language, translations, source, other, suggestion, expressions } = await readTerm(props);
+  const { query, term, language, translations, source, other, variant, suggestion, expressions } = await readTerm(props);
   const [first, ...rest] = translations;
   const target = source === "en" ? "tr" : "en";
   const key = `${query}:${language ?? ""}`;
@@ -141,6 +143,11 @@ async function TermResults(props: TermProps) {
               {rest.slice(3).map(text => <li key={text}>{text}</li>)}
             </ul>
           </details>
+        )}
+        {variant && (
+          <Link className="spelling-variant" href={termPath(variant.term, "tr")} prefetch={false}>
+            <span>{variant.term}</span> → <span lang="en">{variant.target}</span>
+          </Link>
         )}
         {source && expressions.length > 0 && (
           <section className="word-expressions" aria-label="Deyimler ve kalıplar">

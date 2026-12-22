@@ -3,7 +3,7 @@ import os from "node:os";
 import path from "node:path";
 import zlib from "node:zlib";
 import { CATEGORIES, POS_MAP, type CategoryDef, type LanguageCode, type PosCode } from "@/data/seed-lexicon";
-import { foldTurkish, lookupText, sameSpelling, spelling } from "./turkish";
+import { foldTurkish, lookupText, spellingPriority, spelling, isCircumflexVariant } from "./turkish";
 
 interface SqliteStatement {
   all(...params: unknown[]): Record<string, unknown>[];
@@ -113,7 +113,7 @@ function resolveSqlitePath(): string | null {
   const stat = fs.statSync(/*turbopackIgnore: true*/ gzPath);
   const tmpTarget = path.join(
     os.tmpdir(),
-    `tilmac-lexicon-v8-${stat.size}-${Math.trunc(stat.mtimeMs)}.sqlite`
+    `tilmac-lexicon-v9-${stat.size}-${Math.trunc(stat.mtimeMs)}.sqlite`
   );
   if (fs.existsSync(/*turbopackIgnore: true*/ tmpTarget)) {
     return tmpTarget;
@@ -416,9 +416,12 @@ export function sqliteAutocomplete(
     : _stmts.autocompleteRange.all(prefixFold, nextPrefixBound(prefixFold), limit).map(mapHeadword);
 
   const exact = _stmts.exactTerms.all(prefixFold).map(mapHeadword);
-  const priority = (item: SqliteHeadwordRecord) =>
-    (sameSpelling(query, item.term, item.lang) ? 4 : 0) +
-    (item.term === query ? 2 : 0) + (item.categoryTr === "Yaygın Kullanım" ? 1 : 0);
+  const loanword = exact.some(item => item.lang === "en" && isCircumflexVariant(query, item.previewTarget));
+  const priority = (item: SqliteHeadwordRecord) => {
+    const match = spellingPriority(query, item.term, item.lang);
+    return match * 4 + (loanword && item.lang === "tr" && match ? 12 : 0) +
+      (item.term === query ? 2 : 0) + (item.categoryTr === "Yaygın Kullanım" ? 1 : 0);
+  };
   exact.sort((a, b) => priority(b) - priority(a));
   const results: SqliteHeadwordRecord[] = [];
   const seen = new Set<string>();

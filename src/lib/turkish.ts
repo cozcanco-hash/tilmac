@@ -66,6 +66,26 @@ export function sameSpelling(a: string, b: string, lang: "tr" | "en"): boolean {
   return spelling(phrase(a), lang) === spelling(phrase(b), lang);
 }
 
+// Narrower than foldTurkish: aşık/âşık are alternatives, asık is unrelated.
+export function isCircumflexVariant(a: string, b: string): boolean {
+  const left = spelling(a, "tr");
+  const right = spelling(b, "tr");
+  return left !== right && left.replaceAll("â", "a") === right.replaceAll("â", "a");
+}
+
+// Prefer the actual spelling, then an undotted keyboard I (HAKIM), then
+// a circumflex variant. Do not treat other diacritics as interchangeable.
+export function spellingPriority(input: string, term: string, lang: "tr" | "en"): number {
+  if (sameSpelling(input, term, lang)) return 3;
+  if (lang !== "tr" || !/[aâ]/i.test(input)) return 0;
+  if (input.includes("I")) {
+    const latin = input.replaceAll("I", "i");
+    if (sameSpelling(latin, term, "tr")) return 2;
+    if (isCircumflexVariant(latin, term)) return 1;
+  }
+  return isCircumflexVariant(input, term) ? 1 : 0;
+}
+
 export function termPath(term: string, lang?: "tr" | "en") {
   return `/cevir/${toTermSlug(term)}${lang ? `?lang=${lang}` : ""}`;
 }
@@ -95,6 +115,8 @@ const TR_NOMINAL_AND_VERBAL_SUFFIXES = [
   "lerinden",
   "larinda",
   "lerinde",
+  "larini",
+  "lerini",
   "lariyla",
   "leriyle",
   "ebileceklerdi",

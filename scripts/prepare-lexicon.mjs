@@ -10,6 +10,7 @@ import { REVIEWED_PAIRS } from "../src/data/reviewed.ts";
 import { foldTurkish, spelling, sameSpelling } from "../src/lib/turkish.ts";
 import { readDomainData } from "./domain-data.ts";
 import { readProfessionalData } from "./professional-data.ts";
+import { normalizeSpellings } from "./turkish-spelling.mjs";
 
 const { pairs: domains, supplements } = readDomainData();
 const dir = mkdtempSync(join(tmpdir(), "tilmac-build-"));
@@ -30,6 +31,9 @@ const exclude = [
   ["let someone down", ["tekme atmak"]], ["pull someone's leg", ["dalga deçmek"]],
   ["a word of advice", ["hikmet"]], ["out of hand", ["kudurgan", "kuduruk"]],
   ["catch the bus", ["otobüsü yakalamak", "kendini öldürmek", "intihar etmek"]],
+  ["synonym of bagitci", ["âkit"]], ["synonym of toprak", ["hâk"]],
+  ["ascendantent", ["hâkim"]], ["payeble", ["karlı"]], ["heirer", ["varis"]],
+  ["snowy all senses", ["karlı"]], ["cannot", ["ama"]], ["dukhan", ["dükkân"]],
 ];
 const dbFile = zlib.gunzipSync(readFileSync("data/tilmac-lexicon.sqlite.gz"));
 writeFileSync(path, dbFile);
@@ -54,14 +58,13 @@ try {
   `);
   const remove = db.prepare("DELETE FROM pairs WHERE en_fold=? AND tr_clean=?");
   for (const [en, words] of exclude) for (const tr of words) remove.run(en, tr);
+  normalizeSpellings(db);
 
   // These spelling corrections preserve the lookup key. Reuse the original IDs.
   db.exec(`
-    UPDATE pairs SET tr='hâkim', tr_clean='hâkim' WHERE en='judge' AND tr='hakim';
-    UPDATE pairs SET tr='mülakat', tr_clean='mülakat' WHERE en='interview' AND tr='mülâkat';
-    UPDATE pairs SET tr='vekâletname', tr_clean='vekâletname' WHERE en='power of attorney' AND tr='vekaletname';
     UPDATE pairs SET tier=2 WHERE (en='court' AND tr_clean='kort')
       OR (en='bandwidth' AND cat_id=5) OR (en='power of attorney' AND cat_id=6);
+    UPDATE pairs SET cat_id=7, tier=1, sort_rank=12 WHERE en='contract' AND tr_clean='akit';
     UPDATE pairs SET cat_id=2 WHERE en='server' AND tr_clean='hizmetçi';
   `);
   const save = db.prepare("INSERT OR REPLACE INTO pairs VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)");
@@ -193,8 +196,8 @@ try {
         FROM headwords CROSS JOIN (SELECT 1 AS n UNION ALL SELECT 2)
         WHERE length(term_fold)>=n
       ) WHERE rn<=16;
-    UPDATE meta SET value='v8-everyday-business' WHERE key='version';
-    UPDATE meta SET value=value || ' + Tilmaç alan terimleri ve kalıplar + Unicode CLDR 48 (Unicode-3.0) + Tatoeba / ManyThings (CC BY 2.0 FR) + Microsoft Terminology + Wikidata (CC0)' WHERE key='sources';
+    UPDATE meta SET value='v9-law-tech' WHERE key='version';
+    UPDATE meta SET value=value || ' + Tilmaç alan terimleri ve kalıplar + Unicode CLDR 48 (Unicode-3.0) + Tatoeba / ManyThings (CC BY 2.0 FR) + Microsoft Terminology + Wikidata (CC0) + Tilmaç hukuk ve teknik İngilizce seçkisi' WHERE key='sources';
     UPDATE meta SET value=(SELECT count(*) FROM pairs) WHERE key='pairs_count';
     UPDATE meta SET value=(SELECT count(*) * 2 FROM pairs) WHERE key='directional_senses';
     UPDATE meta SET value=(SELECT count(*) FROM headwords) WHERE key='headwords_count';

@@ -3,14 +3,14 @@ import assert from "node:assert/strict";
 import { autocompleteTerms, searchDictionary } from "../src/lib/dictionary";
 import { getWordExpressions } from "../src/lib/word-expressions";
 import { getCategoryCatalog, getCategoryDetails, getDailyPick } from "../src/lib/word-of-day";
-import { fromTermSlug, toTermSlug } from "../src/lib/turkish";
+import { fromTermSlug, toTermSlug, isCircumflexVariant } from "../src/lib/turkish";
 import { getSqliteLexiconStats, sitemapPages, sitemapTerms, sqliteGetCategoryEntries } from "../src/lib/sqlite-lexicon";
 import { readDomainData } from "./domain-data";
-import { readExpressions, readProfessionalData } from "./professional-data";
+import { readExpressions, readProfessionalData, readSpecialistTerms } from "./professional-data";
 
 test("the reviewed archive is the serving dictionary", () => {
   const stats = getSqliteLexiconStats();
-  assert.equal(stats?.version, "v8-everyday-business");
+  assert.equal(stats?.version, "v9-law-tech");
   assert.ok(stats.pairsCount >= 250000 && stats.headwordsCount >= 270000);
   assert.equal(getCategoryCatalog().reduce((n,c) => n + c.count, 0), stats.pairsCount);
 });
@@ -309,5 +309,91 @@ test("common phrases are reachable from the matching word in either language", a
     const result = await searchDictionary(word, undefined, "translation");
     const list = await getWordExpressions(result);
     assert.ok(list.some(item => item.term === term && item.translations.includes(meaning)), word + " → " + term);
+  }
+});
+
+test("Turkish circumflex aliases share translations, expressions and suggestions", async () => {
+  for (const [query, canonical, translation] of [
+    ["aşık olmak", "âşık olmak", "fall in love"], ["ilâm", "ilam", "court judgment"],
+    ["nikah", "nikâh", "marriage"], ["alim", "âlim", "scholar"],
+    ["HAKIM", "hâkim", "judge"], ["HÂKIM", "hâkim", "judge"],
+    ["HAKİM", "hâkim", "judge"], ["vekaletname", "vekâletname", "power of attorney"],
+    ["şikayet", "şikâyet", "complaint"], ["kağıt", "kâğıt", "paper"], ["imkan", "imkân", "possibility"],
+    ["dükkan", "dükkân", "shop"], ["hikaye", "hikâye", "story"], ["rüzgar", "rüzgâr", "wind"],
+    ["ZEKA", "zekâ", "intelligence"], ["yapay zeka", "yapay zekâ", "artificial intelligence"],
+    ["kar marjı", "kâr marjı", "profit margin"], ["hakim karşısına ilk çıkış", "hâkim karşısına ilk çıkış", "initial appearance"],
+  ]) {
+    const original = await searchDictionary(canonical, undefined, "translation");
+    const result = await searchDictionary(query, undefined, "translation");
+    assert.equal(result.canonicalDisplayTerm, canonical, query);
+    assert.equal(result.trToEn[0]?.targetTerm, translation, query);
+    assert.deepEqual(result.trToEn, original.trToEn, query);
+    assert.deepEqual(await getWordExpressions(result), await getWordExpressions(original), query);
+    const suggestions = await autocompleteTerms(query);
+    assert.equal(suggestions[0]?.term, canonical, query);
+    assert.equal(suggestions[0]?.previewTarget, translation, query);
+    assert.ok(!suggestions.some(item => item.lang === "tr" && isCircumflexVariant(item.term, canonical)), query);
+  }
+  for (const [q, target] of [
+    ["kârlar", "profit"], ["kârı", "profit"], ["kârım", "profit"], ["karlar", "snow"],
+    ["karı", "wife"], ["karın", "stomach"], ["kârın", "profit"], ["kağıtlarını", "paper"],
+    ["kâğıtlarını", "paper"], ["hakîm", "wise"], ["ka\u0302r", "profit"], ["HÂLÂ", "still"],
+  ]) {
+    assert.equal((await searchDictionary(q)).trToEn[0]?.targetTerm, target, q);
+  }
+  assert.equal((await searchDictionary("nikah", "en")).enToTr[0]?.targetTerm, "nikâh");
+  assert.equal((await autocompleteTerms("KÂRLAR"))[0]?.term, "kâr");
+});
+
+test("distinct Turkish words retain their own senses and a linkable counterpart", async () => {
+  for (const [a, b, x, y] of [
+    ["kar", "kâr", "snow", "profit"], ["karlı", "kârlı", "snowy", "profitable"],
+    ["hala", "hâlâ", "aunt", "still"], ["adet", "âdet", "number", "custom"],
+    ["dahi", "dâhi", "even", "genius"], ["aşık", "âşık", "knucklebone", "in love"],
+    ["hal", "hâl", "wholesale market", "state"], ["akit", "âkit", "contract", "contracting party"],
+  ]) {
+    assert.ok(isCircumflexVariant(a, b));
+    for (const [q, first, alt, other] of [[a, x, b, y], [b, y, a, x]]) {
+      const result = await searchDictionary(q);
+      assert.equal(result.canonicalDisplayTerm, q);
+      assert.equal((await searchDictionary(q, "tr")).canonicalDisplayTerm, q);
+      assert.equal(result.trToEn[0]?.targetTerm, first, q);
+      assert.ok(!result.trToEn.some(row => row.targetTerm === other), q);
+      assert.ok(result.alternatives?.some(row => row.lang === "tr" && row.term === alt && row.target === other), q);
+      const tips = await autocompleteTerms(q);
+      assert.equal(tips[0].term, q);
+      assert.ok(tips.slice(1,4).some(t => t.term === alt && t.previewTarget === other), q);
+    }
+  }
+  assert.ok(!isCircumflexVariant("su", "şu"));
+  assert.ok(!isCircumflexVariant("asık", "âşık"));
+  assert.ok(!isCircumflexVariant("KÂR", "ka\u0302r"));
+});
+
+test("legal and technical entries are searchable in both languages and suggested as written", async () => {
+  const entries = readSpecialistTerms();
+  for (const area of ["law", "eng", "comp"]) {
+    assert.ok(entries.some(row => row.cat === area && row.enPos === 2));
+  }
+  for (const { en, tr, cat } of entries) {
+    const result = await searchDictionary(en, undefined, "translation");
+    assert.ok(result.enToTr.some(row => row.categorySlug === cat && row.targetTerm === tr), en);
+    const reverse = await searchDictionary(tr, undefined, "translation");
+    assert.ok(reverse.trToEn.some(row => row.targetTerm === en), tr);
+    assert.equal((await autocompleteTerms(en))[0]?.term, en);
+  }
+  for (const [word, term, meaning] of [
+    ["motion", "file a motion", "mahkemeye talep dilekçesi sunmak"],
+    ["complaint", "lodge a complaint", "şikâyette bulunmak"],
+    ["evidence", "present evidence", "delil sunmak"],
+    ["contract", "conclude a contract", "sözleşme akdetmek"],
+    ["valve", "open the valve", "vanayı açmak"],
+    ["pressure", "reduce the pressure", "basıncı düşürmek"],
+    ["workflow", "trigger a workflow", "iş akışını tetiklemek"],
+    ["request", "send a request", "istek göndermek"],
+    ["pleading", "amended pleading", "değiştirilmiş dilekçe"],
+  ]) {
+    const items = await getWordExpressions(await searchDictionary(word, undefined, "translation"));
+    assert.ok(items.slice(0, 8).some(r => r.term === term && r.translations.includes(meaning)), word);
   }
 });

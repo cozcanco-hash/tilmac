@@ -17,6 +17,8 @@
 .page h2 { font-size: 1.2rem; }
 .page section { border-top: 1px solid var(--border-strong); margin-top: 1.5rem; padding-top: 1.5rem; }
 .page p + p, .page ul { margin-top: .65rem; }
+.page details { margin: .75rem 0; }
+.page summary { cursor: pointer; color: var(--text-primary); }
 .page ul { padding-left: 1.25rem; }
 .page li + li { margin-top: .35rem; }
 .page a { color: var(--emerald-ink); text-decoration: underline; text-underline-offset: .18em; }

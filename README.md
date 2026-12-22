@@ -71,3 +71,17 @@ Seçki hazırlanırken yazım, biçim ve tekrar denetimlerine ek olarak çok dil
 | negotiate, payment, jobs | [Pazarlık](https://www.teachingenglish.org.uk/teaching-resources/teaching-adults/english-business/negotiations-4-bargaining), [ödeme koşulları](https://www.business.gov.uk/export-from-uk/learn/categories/funding-financing-and-getting-paid/get-paid/decide-when-get-paid-export-orders/), [iş görüşmeleri](https://learnenglish.britishcouncil.org/free-resources/business/youre-hired), [fazla mesai](https://www.acas.org.uk/pay-for-working-extra-hours) |
 
 `npm test` her yeni ifadenin doğrudan çevirisini, ters yöndeki eşleşmesini ve otomatik tamamlama sonucunu kontrol eder. Öneri sırası editoryal tercihtir. Kaynakların tüm İngilizce konuşurlar için bir kullanım sıklığı sıralaması verdiği varsayılmaz.
+
+## Hukuk ve teknik İngilizce (v9-law-tech)
+
+[Seçkideki](public/kaynak/terimler.txt) 1.336 çeviri çiftinin 582’si hukuk, 504’ü mühendislik, 250’si bilişim alanındadır. 1.333 İngilizce madde yenidir. "Breach of contract", "give notice" ve "pressure drop" için birer Türkçe karşılık ekledik. Özgün Türkçe karşılıklar birer çeviri önerisidir. Yargı sistemi ve teknik bağlam çeviriyi etkileyebilir.
+
+- İngilizce adayları [31 başvuru metninde](src/data/term-sources.ts) geçen sözcük dizileriyle karşılaştırdık. "Acceptance of an offer" gibi aynı dizilerde büyük harf, boşluk ve noktalama farklarını göz ardı ettik. "Concluding a contract" gibi çekimli örnekleri sözlükte "conclude a contract" biçiminde gösteriyoruz. Günlük mesleki kullanıma öncelik verdik. Liste istatistiksel bir sıklık sıralaması sunmaz.
+- Dosya sekmeyle ayrılmıştır. İlk dört sütun İngilizce, Türkçe, kategori ve sözcük türü kodudur. Son iki sütunda başvuru kaynağının kodu ve kaynakta görülen İngilizce biçim yer alır. Aynı sözcük dizisi için `=` kullanılır. Kaynak bağlantıları `/kaynaklar` sayfasındadır.
+- `npm run lexicon` listeyi yerel sözlüğe ve kelime dizinine ekler. Yeni bir satır eklerken örneği kaynağında kontrol edin. `npm test` kaynak kodu ile alanın uyumunu, çevirinin her iki yönde bulunmasını ve otomatik tamamlama sonucunu kontrol eder.
+
+### Türkçede düzeltme işareti
+
+[TDK’nın açıklamasını](https://tdk.gov.tr/icerik/yazim-kurallari/duzeltme-isareti/) ve [Adalet Bakanlığının âkit maddesini](https://sozluk.adalet.gov.tr/Harf/%C3%82) göz önünde bulundurduk. Yalnızca aynı anlamdaki yazımları [tercih edilen biçimler](data/domains/yazim.txt) listesine ekleyin. Derleme sırasında `scripts/turkish-spelling.mjs` bu sözcüklerin â ve a ile yazılan biçimlerini birleştirir ve kaynak arşivindeki bazı çevirileri doğru anlama taşır. Özgün arşiv korunur.
+
+Arama, öneriler ve ifade listeleri farklı anlamları ayrı tutar. "Vekaletname" ve "vekâletname" tek başlığa ulaşır. "Kar" ve "kâr" aramalarında önce yazılan sözcük gelir, diğerinin çevirisi ayrı bir bağlantıda görünür. Çekimli biçimlerde de belirgin bir düzeltme işareti varsa kökü seçerken korunur.

@@ -256,7 +256,20 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
 .result li { border-bottom: 1px solid var(--border-subtle); }
 .result > details li { padding: .5rem 0; }
 
+.spelling-variant {
+  display: inline-block;
+  margin-top: .5rem;
+  padding-block: .7rem;
+  color: var(--text-secondary);
+  font-size: .95rem;
+}
+.spelling-variant span:first-child {
+  color: var(--emerald-ink);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
 .word-expressions { margin-top: 2rem; }
+.spelling-variant + .word-expressions { margin-top: 1rem; }
 .word-expressions h2 {
   font-size: 1.05rem;
   font-weight: 600;

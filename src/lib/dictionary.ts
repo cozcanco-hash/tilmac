@@ -19,6 +19,8 @@ import {
   toTurkishLower,
   spelling,
   sameSpelling,
+  isCircumflexVariant,
+  spellingPriority,
 } from "./turkish";
 import {
   analyzeSentence,
@@ -441,9 +443,14 @@ function selectHeadword(
   const surface = lemma?.lemma ?? query;
   const language = lemma?.lang ?? preferred;
   const candidates = [...en, ...tr];
+  // For loanwords such as nikah → nikâh, offer the translation instead of
+  // echoing the same word. A chosen language always disambiguates the pair.
+  const preferTurkish = language === "tr" || (!language && tr.length > 0 &&
+    en.some(row => isCircumflexVariant(surface, row.targetTerm)));
   const score = (row: TranslationRow) => {
-    const exact = sameSpelling(surface, row.sourceTerm, row.sourceLang);
-    return (exact ? 16 : 0) +
+    const match = spellingPriority(surface, row.sourceTerm, row.sourceLang);
+    return match * 16 +
+      (preferTurkish && row.sourceLang === "tr" && match ? 48 : 0) +
       (language === row.sourceLang ? 8 : 0) +
       (surface === row.sourceTerm ? 4 : 0) +
       (row.categoryOrder === 1 ? 2 : 0) +
@@ -701,6 +708,21 @@ function separatedVerb(folded: string) {
   return [joined, ...guessFoldedStems(joined)].find(form => separableVerbs.has(form));
 }
 
+// A marked stem can survive a suffix even when the folded surface is a
+// different word (kârı → kâr, but karı is a headword in its own right).
+function markedTurkishStem(query: string, direct: SqlitePairRecord[]) {
+  const word = toTurkishLower(query);
+  if (!word.includes("â") || word.includes(" ")) return;
+  if (direct.some(row => /[Ââ]/.test(row.trClean) &&
+    (sameSpelling(word, row.trClean, "tr") || isCircumflexVariant(word, row.trClean)))) return;
+  for (const fold of guessFoldedStems(word)) {
+    if (fold.length >= word.length) continue;
+    const rows = sqliteLookupByTrFold(fold, 50);
+    const stem = rows.find(row => row.trClean.includes("â") && word.startsWith(toTurkishLower(row.trClean)));
+    if (stem) return { rows, stem };
+  }
+}
+
 function searchSqliteLexicon(rawQuery: string, language: LanguageCode | undefined, mode: SearchMode): DictionarySearchResult {
   const trimmed = rawQuery.trim();
   const qFold = foldTurkish(trimmed);
@@ -712,10 +734,16 @@ function searchSqliteLexicon(rawQuery: string, language: LanguageCode | undefine
   let enRaw = sqliteLookupByEnFold(effectiveFold, 50);
   let trRaw = sqliteLookupByTrFold(effectiveFold, 50);
 
-  const exact = trRaw.some(p => sameSpelling(p.trClean, trimmed, "tr")) ||
+  const directMatch = trRaw.some(p => spellingPriority(trimmed, p.trClean, "tr") > 0) ||
     enRaw.some(p => sameSpelling(p.en, trimmed, "en"));
   const curatedInf = CURATED_INFLECTION_MAP.get(qFold);
-  if (!exact && curatedInf &&
+  const marked = language !== "en" && markedTurkishStem(trimmed, trRaw);
+  if (marked) {
+    effectiveFold = marked.stem.trFold;
+    trRaw = marked.rows;
+    enRaw = sqliteLookupByEnFold(effectiveFold, 50);
+    resolvedLemma = { originalQuery: trimmed, lemma: marked.stem.trClean, lang: "tr", note: "çekimli kelimenin sözlük kökü" };
+  } else if (!directMatch && curatedInf &&
       (curatedInf.rawFormLower === qLowerTr || (!enRaw.length && !trRaw.length))) {
     const hitEn = sqliteLookupByEnFold(curatedInf.lemmaFold, 50);
     const hitTr = sqliteLookupByTrFold(curatedInf.lemmaFold, 50);
@@ -734,7 +762,7 @@ function searchSqliteLexicon(rawQuery: string, language: LanguageCode | undefine
     // Also disambiguate explicit Turkish diacritic forms like "kitabı" (book-ACC) vs "kitabi" (bookish)
     // when the user typed exact Turkish letters that do NOT match the folded homograph!
     (enRaw.length > 0 || trRaw.length > 0) &&
-    !exact &&
+    !directMatch &&
     /[çğıöşü]/.test(qLowerTr) &&
     qFold.length >= 4
   ) {
@@ -1268,11 +1296,13 @@ export async function autocompleteTerms(
     const verb = separatedVerb(prefixFold);
     const useLemma = verb && !sqliteLookupByEnFold(prefixFold, 1).length &&
       !sqliteLookupByTrFold(prefixFold, 1).length && sqliteLookupByEnFold(verb, 1).length > 0;
-    const sqItems = sqliteAutocomplete(useLemma ? verb : rawPrefix, limit);
+    const marked = /[âÂ]/.test(rawPrefix) && markedTurkishStem(rawPrefix, sqliteLookupByTrFold(prefixFold));
+    const lemma = marked ? marked.stem.trClean : useLemma ? verb : undefined;
+    const sqItems = sqliteAutocomplete(lemma || rawPrefix, limit);
     if (sqItems.length > 0) {
       return sqItems.map((item) => ({
         term: item.term,
-        matchedForm: useLemma && item.term === verb ? rawPrefix : undefined,
+        matchedForm: item.term === lemma ? rawPrefix : undefined,
         lang: item.lang,
         posAbbr: getPosAbbrByCode(item.pos, item.lang),
         previewTarget: item.previewTarget,
