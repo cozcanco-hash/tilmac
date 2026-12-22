@@ -315,6 +315,7 @@ test("common phrases are reachable from the matching word in either language", a
 test("Turkish circumflex aliases share translations, expressions and suggestions", async () => {
   for (const [query, canonical, translation] of [
     ["aşık olmak", "âşık olmak", "fall in love"], ["ilâm", "ilam", "court judgment"],
+    ["mani olmak", "mâni olmak", "hinder"], ["lâyık", "layık", "worthy"],
     ["nikah", "nikâh", "marriage"], ["alim", "âlim", "scholar"],
     ["HAKIM", "hâkim", "judge"], ["HÂKIM", "hâkim", "judge"],
     ["HAKİM", "hâkim", "judge"], ["vekaletname", "vekâletname", "power of attorney"],
@@ -335,6 +336,7 @@ test("Turkish circumflex aliases share translations, expressions and suggestions
     assert.ok(!suggestions.some(item => item.lang === "tr" && isCircumflexVariant(item.term, canonical)), query);
   }
   for (const [q, target] of [
+    ["hâla", "still"], ["halâ", "still"], ["âla", "excellent"], ["alâ", "excellent"],
     ["kârlar", "profit"], ["kârı", "profit"], ["kârım", "profit"], ["karlar", "snow"],
     ["karı", "wife"], ["karın", "stomach"], ["kârın", "profit"], ["kağıtlarını", "paper"],
     ["kâğıtlarını", "paper"], ["hakîm", "wise"], ["ka\u0302r", "profit"], ["HÂLÂ", "still"],
@@ -350,6 +352,7 @@ test("distinct Turkish words retain their own senses and a linkable counterpart"
     ["kar", "kâr", "snow", "profit"], ["karlı", "kârlı", "snowy", "profitable"],
     ["hala", "hâlâ", "aunt", "still"], ["adet", "âdet", "number", "custom"],
     ["dahi", "dâhi", "even", "genius"], ["aşık", "âşık", "knucklebone", "in love"],
+    ["mani", "mâni", "mania", "obstacle"], ["ala", "âlâ", "multicolored", "excellent"],
     ["hal", "hâl", "wholesale market", "state"], ["akit", "âkit", "contract", "contracting party"],
   ]) {
     assert.ok(isCircumflexVariant(a, b));

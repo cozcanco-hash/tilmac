@@ -34,6 +34,11 @@ const exclude = [
   ["synonym of bagitci", ["âkit"]], ["synonym of toprak", ["hâk"]],
   ["ascendantent", ["hâkim"]], ["payeble", ["karlı"]], ["heirer", ["varis"]],
   ["snowy all senses", ["karlı"]], ["cannot", ["ama"]], ["dukhan", ["dükkân"]],
+  ["condign", ["Iayık"]], ["fit", ["Iâyık"]], ["wellworn", ["layık"]],
+  ["unreligious", ["layik"]], ["lay", ["layik"]], ["secular", ["layik"]],
+  ["gilt", ["âla"]], ["spankiny", ["ala"]], ["always", ["mani"]], ["everyday", ["mani"]],
+  ["eloq", ["mani olmak", "mani olunmak"]], ["impeach", ["mani olmak", "mâni olmak"]],
+  ["mania", ["engel"]], ["couplet", ["mani"]], ["deter", ["mani"]],
 ];
 const dbFile = zlib.gunzipSync(readFileSync("data/tilmac-lexicon.sqlite.gz"));
 writeFileSync(path, dbFile);

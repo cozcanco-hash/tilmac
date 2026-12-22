@@ -83,7 +83,9 @@ export function spellingPriority(input: string, term: string, lang: "tr" | "en")
     if (sameSpelling(latin, term, "tr")) return 2;
     if (isCircumflexVariant(latin, term)) return 1;
   }
-  return isCircumflexVariant(input, term) ? 1 : 0;
+  if (!isCircumflexVariant(input, term)) return 0;
+  // A partially marked word (hâla or halâ) is closer to hâlâ than to hala.
+  return /â/i.test(input) && /â/i.test(term) ? 2 : 1;
 }
 
 export function termPath(term: string, lang?: "tr" | "en") {

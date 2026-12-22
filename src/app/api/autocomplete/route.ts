@@ -25,7 +25,7 @@ export async function GET(request: NextRequest) {
   }
 
   const prefixFold = foldTurkish(q).slice(0, 32);
-  const cacheKey = `tilmac:ac:v9:${q.normalize("NFC").slice(0, 120)}`;
+  const cacheKey = `tilmac:ac:v9.1:${q.normalize("NFC").slice(0, 120)}`;
   const redis = getRedis();
 
   try {

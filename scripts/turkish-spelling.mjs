@@ -27,8 +27,10 @@ const distinctions = [
   ["adet kesilmesi", "âdet kesilmesi", "climacteric"],
   ["haya", "hayâ", "modesty|chaste"],
   ["ama", "âmâ", "sightless"],
-  ["mani olmak", "mâni olmak", "impeach|foil|encumber|hamper|hinder"],
-  ["mani", "mâni", "obstacle|hazard"],
+  // TDK: mani (mania), mâni (obstacle or folk poem), mâni olmak (hinder).
+  ["mani", "mâni", "obstacle|hazard|obstruction|impediment|remora|fetter|poem|four liner"],
+  ["ala", "âlâ", "bully|divine|fine"],
+  ["ali", "âli", "high"],
   ["amin", "âmin", "amen"],
   ["âla", "âlâ", "superduper"],
   ["Kur'ân", "Kur'an", "Qur'an"],
@@ -57,7 +59,8 @@ export function normalizeSpellings(db) {
   const rows = db.prepare("SELECT id,tr_clean FROM pairs WHERE tr_clean GLOB '*[aAâÂ]*'");
   const changes = [];
   for (const { id, tr_clean: term } of rows.iterate()) {
-    const next = term.replace(/\p{L}+/gu, correctWord);
+    const next = term.replace(/\p{L}+/gu, (word) =>
+      word === "mani" && term !== word ? "mâni" : correctWord(word));
     if (next === term) continue;
     if (key(term) !== key(next)) throw new Error("Changed more than a circumflex: " + term);
     changes.push([next, id]);
