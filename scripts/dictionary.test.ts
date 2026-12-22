@@ -195,3 +195,20 @@ test("terms, idioms and business messages have direct mobile search results", as
     assert.equal((await autocompleteTerms(q))[0].previewTarget, target, q);
   }
 });
+
+test("the translation page returns only direct senses, without breaking the full search API", async () => {
+  for (const q of ["kitap", "su", "şu", "run", "kitaplarımızdan", "called it off", "the last straw", "I’m on my way!"]) {
+    const full = await searchDictionary(q);
+    const direct = await searchDictionary(q, undefined, "translation");
+    assert.deepEqual(direct.enToTr, full.enToTr, q);
+    assert.deepEqual(direct.trToEn, full.trToEn, q);
+    assert.equal(direct.totalCount, full.enToTr.length + full.trToEn.length, q);
+    assert.equal(direct.sentenceBreakdown, undefined, q);
+  }
+  const missing = await searchDictionary("The court granted a stay of execution pending customs clearance", undefined, "translation");
+  assert.equal(missing.totalCount, 0);
+  assert.equal(missing.sentenceBreakdown, undefined);
+  assert.deepEqual(missing.suggestions, []);
+  assert.equal((await searchDictionary("definately", undefined, "translation")).suggestions[0], "definitely");
+  assert.equal((await searchDictionary("is", "tr", "translation")).trToEn[0].targetTerm, "soot");
+});

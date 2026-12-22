@@ -20,7 +20,7 @@ export async function getCachedDictionaryResult(
   const fold = foldTurkish(rawQuery) || "empty";
   cacheLife("days");
   cacheTag("dictionary", `term:${fold.slice(0, 180)}`);
-  return searchDictionary(rawQuery, language);
+  return searchDictionary(rawQuery, language, "translation");
 }
 
 export async function getCachedTopHeadwords(limit = 40) {

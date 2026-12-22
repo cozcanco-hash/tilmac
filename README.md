@@ -1,18 +1,10 @@
-# Tilmaç — Çok Bağlamlı Türkçe ↔ İngilizce Sözlük
+# Tilmaç — Türkçe ↔ İngilizce Çeviri
 
-> **Tilmaç** (*Eski Türkçe: tılmaç* — Tonyukuk Yazıtı ve *Dîvânu Lugâti't-Türk*'te *"diller arası aktarıcı, çevirmen, tercüman"*).
+Tek kutuya Türkçe veya İngilizce bir kelime, terim, deyim ya da kalıp yazın. Tilmaç dili belirler ve sözlükteki karşılıkları gösterir. Yazarken önerilerden birini seçerek iki dilde de kullanılan sözcükleri ayırt edebilirsiniz.
 
-Tureng benzeri hız ve sektörel derinlik sunan, **Next.js 16.5 (Cache Components + Partial Prefetching)**, **Neon Serverless Postgres (Drizzle ORM)** ve **Upstash Redis** üzerine inşa edilmiş modern çift yönlü sözlük ve terim platformu.
-
-## Öne Çıkan Özellikler
-
-- **Tek Kutudan Çift Yönlü Arama (TR ↔ EN):** Dil seçmeden Türkçe veya İngilizce kelime, deyim ve *phrasal verb* sorgulama.
-- **18 Sektörel Kategori Matrisi:** *Yaygın Kullanım, Hukuk, Ticaret / Ekonomi, Bilişim / Yazılım, Denizcilik, Havacılık, Lojistik / Gümrük, Tıp, Mühendislik, Deyim, Fiil Öbeği* vb.
-- **Türkçe Karakter & Çekim Eki Çözümleyici:** `tilmac` → `tilmaç`, `dilmac` → `tilmaç`, `cagrisim` → `çağrışım`, `tahliyesine` → `tahliye`, `kitaplarımızdan` → `kitap`, `went` → `go`.
-- **İçinde Geçen Terimler & Örnek Cümleler:** Bileşik terimler için ayrı tablo ve çift dilli bağlamsal örnek cümleler.
-- **US / UK / AU / TR Sesli Telaffuz & IPA Fonetik**
-- **Programatik SEO & Vercel CDN ISR:** `DefinedTerm` ve `SearchAction` JSON-LD yapısal verisi, dinamik `sitemap.xml`, `use cache` ile sıfır veritabanı uyandırmalı CDN önbellekleme.
-- **Gözlemlenebilirlik & Koruma:** `@vercel/functions` Custom Metrics (`dictionary.searches`, `dictionary.search_duration_ms`, `autocomplete.queries`, `autocomplete.duration_ms`) ve `@upstash/ratelimit`.
+- `/cevir/[slug]` doğrudan çevirilere ayrılmıştır. Kayıtlı ifadeler ve çekimli biçimler de aranabilir.
+- `/kaynaklar` sözlük verilerinin atıflarını ve lisanslarını içerir.
+- Eski kategori, bağlam ve alıştırma bağlantıları çeviri kutusuna yönlendirilir. Tilmaç son aramaları yerel depolamaya yazmaz. Açık veya koyu tema tercihi korunur.
 
 ## Vercel Üzerinde Neon Postgres ve Upstash Bağlantısı
 

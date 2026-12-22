@@ -504,7 +504,11 @@ function finishSearch(
 }
 
 
-function searchEmbeddedCorpus(rawQuery: string, language?: LanguageCode): DictionarySearchResult {
+// The translation page only needs matches for the entire query. The existing
+// search API also includes compounds and a word-by-word analysis.
+type SearchMode = "full" | "translation";
+
+function searchEmbeddedCorpus(rawQuery: string, language: LanguageCode | undefined, mode: SearchMode): DictionarySearchResult {
   const corpus = buildEmbeddedCorpus();
   const trimmed = rawQuery.trim();
   const qFold = foldTurkish(trimmed);
@@ -552,7 +556,7 @@ function searchEmbeddedCorpus(rawQuery: string, language?: LanguageCode): Dictio
   }
 
   // Tier 4: O(1) inverted token index lookup for compounds, idioms & phrasal verbs
-  const compoundsEnToTr = lookupCompoundsByToken(
+  const compoundsEnToTr = mode === "translation" ? [] : lookupCompoundsByToken(
     corpus.byTokenEn,
     corpus.rowFoldById,
     effectiveFold,
@@ -560,7 +564,7 @@ function searchEmbeddedCorpus(rawQuery: string, language?: LanguageCode): Dictio
     24
   );
 
-  const compoundsTrToEn = lookupCompoundsByToken(
+  const compoundsTrToEn = mode === "translation" ? [] : lookupCompoundsByToken(
     corpus.byTokenTr,
     corpus.rowFoldById,
     effectiveFold,
@@ -577,7 +581,7 @@ function searchEmbeddedCorpus(rawQuery: string, language?: LanguageCode): Dictio
 
   // Tier 5: Multi-word sentence & expression breakdown (2+ words)
   const isMultiWord = !enToTr.length && !trToEn.length && countSentenceWords(trimmed) >= 2;
-  const sentenceBreakdown = isMultiWord
+  const sentenceBreakdown = mode === "full" && isMultiWord
     ? analyzeSentenceEmbedded(trimmed, corpus)
     : undefined;
 
@@ -585,7 +589,7 @@ function searchEmbeddedCorpus(rawQuery: string, language?: LanguageCode): Dictio
   let suggestions: string[] = [];
   if (
     allMatched.length === 0 &&
-    (!sentenceBreakdown || sentenceBreakdown.length === 0) &&
+    (mode === "translation" ? !isMultiWord : !sentenceBreakdown?.length) &&
     qFold.length >= 2
   ) {
     const qLen = qFold.length;
@@ -697,7 +701,7 @@ function separatedVerb(folded: string) {
   return [joined, ...guessFoldedStems(joined)].find(form => separableVerbs.has(form));
 }
 
-function searchSqliteLexicon(rawQuery: string, language?: LanguageCode): DictionarySearchResult {
+function searchSqliteLexicon(rawQuery: string, language: LanguageCode | undefined, mode: SearchMode): DictionarySearchResult {
   const trimmed = rawQuery.trim();
   const qFold = foldTurkish(trimmed);
   const qLowerTr = toTurkishLower(trimmed);
@@ -813,7 +817,7 @@ function searchSqliteLexicon(rawQuery: string, language?: LanguageCode): Diction
     ...enRaw.map((p) => p.id),
     ...trRaw.map((p) => p.id),
   ]);
-  const qTokens = effectiveFold.split(/[\s-]+/).filter((t) => t.length >= 2);
+  const qTokens = mode === "translation" ? [] : effectiveFold.split(/[\s-]+/).filter((t) => t.length >= 2);
 
   let compoundsEnToTr: TranslationRow[] = [];
   let compoundsTrToEn: TranslationRow[] = [];
@@ -856,7 +860,7 @@ function searchSqliteLexicon(rawQuery: string, language?: LanguageCode): Diction
 
   // Tier 5: Multi-word sentence & expression breakdown across full open-source lexicon
   const isMultiWord = !enToTr.length && !trToEn.length && countSentenceWords(trimmed) >= 2;
-  const sentenceBreakdown = isMultiWord
+  const sentenceBreakdown = mode === "full" && isMultiWord
     ? analyzeSentenceSqlite(trimmed)
     : undefined;
 
@@ -864,7 +868,7 @@ function searchSqliteLexicon(rawQuery: string, language?: LanguageCode): Diction
   const suggestions: string[] = [];
   if (
     allMatched.length === 0 &&
-    (!sentenceBreakdown || sentenceBreakdown.length === 0) &&
+    (mode === "translation" ? !isMultiWord : !sentenceBreakdown?.length) &&
     qFold.length >= 2
   ) {
     const candidates = sqliteFuzzyCandidates(qFold);
@@ -908,7 +912,8 @@ function searchSqliteLexicon(rawQuery: string, language?: LanguageCode): Diction
  */
 export async function searchDictionary(
   rawQuery: string,
-  language?: LanguageCode
+  language?: LanguageCode,
+  mode: SearchMode = "full"
 ): Promise<DictionarySearchResult> {
   const trimmed = lookupText(rawQuery);
   if (!trimmed) {
@@ -936,9 +941,9 @@ export async function searchDictionary(
   const db = getDb();
   if (!db) {
     if (isSqliteLexiconAvailable()) {
-      return searchSqliteLexicon(trimmed, language);
+      return searchSqliteLexicon(trimmed, language, mode);
     }
-    return searchEmbeddedCorpus(trimmed, language);
+    return searchEmbeddedCorpus(trimmed, language, mode);
   }
 
   try {
@@ -1039,7 +1044,7 @@ export async function searchDictionary(
     }
 
     // Compound rows containing the word in Neon
-    const compoundDbRows = await db
+    const compoundDbRows = mode === "translation" ? [] : await db
       .select({
         id: schema.translations.id,
         sortRank: schema.translations.sortRank,
@@ -1084,7 +1089,7 @@ export async function searchDictionary(
         .select({ count: sql<number>`count(*)::int` })
         .from(schema.terms);
       if (count === 0) {
-        return searchEmbeddedCorpus(trimmed, language);
+        return searchEmbeddedCorpus(trimmed, language, mode);
       }
     }
 
@@ -1155,14 +1160,14 @@ export async function searchDictionary(
     const allMatched = [...enToTr, ...trToEn, ...compoundsEnToTr, ...compoundsTrToEn];
 
     const isMultiWord = !enToTr.length && !trToEn.length && countSentenceWords(trimmed) >= 2;
-    const sentenceBreakdown = isMultiWord
+    const sentenceBreakdown = mode === "full" && isMultiWord
       ? (await analyzeSentence(trimmed, buildEmbeddedCorpus())).sentenceBreakdown
       : undefined;
 
     let suggestions: string[] = [];
     if (
       allMatched.length === 0 &&
-      (!sentenceBreakdown || sentenceBreakdown.length === 0) &&
+      (mode === "translation" ? !isMultiWord : !sentenceBreakdown?.length) &&
       qFold.length >= 2
     ) {
       const fuzzyRows = await db
@@ -1188,7 +1193,7 @@ export async function searchDictionary(
     }, language);
   } catch (err) {
     console.error("Neon query error, serving embedded fallback:", err);
-    return searchEmbeddedCorpus(trimmed, language);
+    return searchEmbeddedCorpus(trimmed, language, mode);
   }
 }
 

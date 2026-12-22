@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { CATEGORIES } from "@/data/seed-lexicon";
 import { sitemapPages, sitemapTerms } from "@/lib/sqlite-lexicon";
 import { toTermSlug } from "@/lib/turkish";
 
@@ -17,35 +16,7 @@ export default async function sitemap({ id }: { id: Promise<string> }): Promise<
   }
 
   return [
-    {
-      url: SITE_URL,
-      changeFrequency: "daily",
-      priority: 1,
-    },
-    {
-      url: `${SITE_URL}/kategori`,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${SITE_URL}/kaynaklar`,
-      changeFrequency: "monthly",
-      priority: 0.4,
-    },
-    {
-      url: `${SITE_URL}/baglam`,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${SITE_URL}/alistirma`,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    ...CATEGORIES.map((cat) => ({
-      url: `${SITE_URL}/kategori/${cat.slug}`,
-      changeFrequency: "weekly" as const,
-      priority: 0.85,
-    })),
+    { url: SITE_URL, priority: 1 },
+    { url: `${SITE_URL}/kaynaklar`, priority: 0.4 },
   ];
 }

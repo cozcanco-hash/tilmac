@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function SourcesPage() {
   return (
     <main className={styles.page}>
-      <Link href="/" prefetch={false}>← Sözlüğe dön</Link>
+      <Link href="/" prefetch={false}>← Çeviriye dön</Link>
       <h1>Kaynaklar ve lisanslar</h1>
       <p>Tilmaç, açık sözlükleri ve çift dilli örnekleri kendi hazırladığı çevirilerle bir araya getirir.
         Alan terimlerini seçerken aşağıdaki kurumların yayınlarından da yararlanıyoruz.</p>

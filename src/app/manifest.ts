@@ -2,10 +2,9 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Tilmaç — Çok Bağlamlı Türkçe ↔ İngilizce Sözlük",
+    name: "Tilmaç — Türkçe ↔ İngilizce Çeviri",
     short_name: "Tilmaç",
-    description:
-      "Hukuk, bilişim, ticaret, denizcilik, tıp ve 18 uzmanlık alanında Türkçe ↔ İngilizce terim, deyim, cümle çözümleme ve alıştırma sözlüğü.",
+    description: "Türkçe ve İngilizce kelimeleri ve ifadeleri iki yönde çevirin.",
     start_url: "/",
     display: "standalone",
     orientation: "portrait-primary",
@@ -19,26 +18,6 @@ export default function manifest(): MetadataRoute.Manifest {
         src: "/favicon.ico",
         sizes: "any",
         type: "image/x-icon",
-      },
-    ],
-    shortcuts: [
-      {
-        name: "Kategoriler",
-        short_name: "Kategoriler",
-        description: "18 uzmanlık kategorisi atlası",
-        url: "/kategori",
-      },
-      {
-        name: "Alıştırma Stüdyosu",
-        short_name: "Alıştırma",
-        description: "Kart çevirme (SRS) ve hızlı quiz",
-        url: "/alistirma",
-      },
-      {
-        name: "Bağlam Stüdyosu",
-        short_name: "Bağlam",
-        description: "Cümle ve bağlam içi çeviri çözümleme",
-        url: "/baglam",
       },
     ],
   };
