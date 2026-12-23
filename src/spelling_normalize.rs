@@ -69,13 +69,52 @@ const DISTINCTIONS: &[(&str, &str, &str)] = &[
     ("yar", "yâr", "lover|love|beloved"),
 ];
 
-pub fn normalize_spellings(db: &Connection) -> Result<(), String> {
+pub fn load_preferred_spellings() -> Result<HashMap<String, String>, String> {
     let raw = fs::read_to_string("data/domains/yazim.txt")
         .map_err(|e| format!("Failed to read data/domains/yazim.txt: {e}"))?;
     let mut preferred = HashMap::new();
     for word in raw.split_whitespace() {
         preferred.insert(circumflex_key(word), word.to_string());
     }
+    Ok(preferred)
+}
+
+/// Normalizes Turkish circumflex spelling according to `data/domains/yazim.txt`
+/// and unambiguous multi-word phrase distinctions (e.g. `aşık olmak` → `âşık olmak`).
+pub fn normalize_tr_spelling(term: &str, preferred: &HashMap<String, String>) -> String {
+    let lower = to_turkish_lower(term);
+    let phrase_fixed = match lower.as_str() {
+        "aşık olmak" => Some("âşık olmak"),
+        "kar etmek" => Some("kâr etmek"),
+        "kar marjı" => Some("kâr marjı"),
+        "adet kesilmesi" => Some("âdet kesilmesi"),
+        "nikah" => Some("nikâh"),
+        _ => None,
+    };
+    if let Some(canonical) = phrase_fixed {
+        return canonical.to_string();
+    }
+
+    let re = word_re();
+    let next = re
+        .replace_all(term, |caps: &Captures| {
+            let w = &caps[0];
+            if w == "mani" && term != w {
+                "mâni".to_string()
+            } else {
+                correct_word(w, preferred)
+            }
+        })
+        .into_owned();
+    if circumflex_key(term) == circumflex_key(&next) {
+        next
+    } else {
+        term.to_string()
+    }
+}
+
+pub fn normalize_spellings(db: &Connection) -> Result<(), String> {
+    let preferred = load_preferred_spellings()?;
 
     db.execute_batch("CREATE INDEX spelling_cleanup ON pairs(tr_clean, en);")
         .map_err(|e| format!("Failed to create spelling_cleanup index: {e}"))?;

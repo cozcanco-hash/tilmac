@@ -316,6 +316,9 @@ async fn http_ssr_pages_headers_redirects_sitemaps_and_apis() {
     assert!(html.contains("Kaynaklar ve lisanslar"));
     assert!(html.contains("/kaynak/alanlar.txt"));
     assert!(html.contains("Anayasa Mahkemesi"));
+    assert!(html.contains("Open English WordNet 2024"));
+    assert!(html.contains("FAO AGROVOC"));
+    assert!(html.contains("PanLex"));
 
     // Legacy permanent redirects
     for (src, dst) in [
@@ -346,8 +349,13 @@ async fn http_ssr_pages_headers_redirects_sitemaps_and_apis() {
     let health: serde_json::Value = serde_json::from_str(&body_text(res).await).unwrap();
     assert_eq!(health["status"], "ok");
     assert_eq!(health["runtime"], "rust");
-    assert_eq!(health["corpus"]["version"], "v10-sectors");
-    assert_eq!(health["corpus"]["pairsCount"], 292_605);
+    assert_eq!(health["corpus"]["version"], "v14-million-expansion");
+    assert!(
+        health["corpus"]["pairsCount"].as_i64().unwrap_or(0) >= 720_000
+            && health["corpus"]["directionalSenses"].as_i64().unwrap_or(0) >= 1_440_000
+            && health["corpus"]["headwordsCount"].as_i64().unwrap_or(0) >= 1_000_000,
+        "health={health}"
+    );
 
     // API rejects POST (405 Method Not Allowed)
     let res = app

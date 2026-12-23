@@ -26,8 +26,20 @@ fn db() -> &'static SqliteLexicon {
 #[test]
 fn test_01_reviewed_archive_is_serving_dictionary() {
     let stats = db().stats();
-    assert_eq!(stats.version, "v10-sectors");
-    assert!(stats.pairs_count >= 250_000 && stats.headwords_count >= 270_000);
+    assert_eq!(stats.version, "v14-million-expansion");
+    assert!(
+        stats.pairs_count >= 720_000
+            && stats.directional_senses >= 1_440_000
+            && stats.headwords_count >= 1_000_000,
+        "pairs={}, senses={}, headwords={}",
+        stats.pairs_count,
+        stats.directional_senses,
+        stats.headwords_count
+    );
+    assert!(stats.directional_senses == stats.pairs_count * 2);
+    assert!(stats.examples_count >= 35_000, "examples={}", stats.examples_count);
+    assert!(stats.inflections_count >= 70_000, "inflections={}", stats.inflections_count);
+    assert!(stats.sitemap_count <= 125_000, "sitemap={}", stats.sitemap_count);
     let cat_sum: i64 = get_category_catalog(db()).iter().map(|c| c.count).sum();
     assert_eq!(cat_sum, stats.pairs_count);
 }
@@ -305,7 +317,7 @@ fn test_09_sector_totals_and_both_directions_agree_with_sources() {
     let raw = fs::read_to_string("public/kaynak/alan-sayilari.txt").unwrap();
     let totals: Vec<&str> = raw.trim_end().lines().skip(1).collect();
     assert_eq!(totals.len(), 24);
-    assert_eq!(db().stats().pairs_count, 252_556 + rows.len() as i64);
+    assert!(db().stats().pairs_count >= 252_556 + rows.len() as i64);
 
     for (index, line) in totals.iter().enumerate() {
         let cols: Vec<&str> = line.split('\t').collect();
@@ -884,3 +896,82 @@ fn test_21_legal_and_technical_entries_searchable_and_suggested() {
         );
     }
 }
+
+#[test]
+fn test_22_wave1_to_4_expansion_quality_ranking_and_zero_conflicts() {
+    // Wave 1: frequency reranking fixes money (para #1, nakit/servet/zenginlik ahead of tıngır/yeken)
+    let money = search_dictionary(db(), "money", Some(LanguageCode::En), SearchMode::Translation);
+    let targets: Vec<&str> = money.en_to_tr.iter().map(|r| r.target_term.as_str()).collect();
+    assert_eq!(targets[0], "para", "money[0]={:?}", &targets[..targets.len().min(8)]);
+    let pos_nakit = targets.iter().position(|&t| t == "nakit").expect("nakit present");
+    let pos_tingir = targets.iter().position(|&t| t == "tıngır").unwrap_or(usize::MAX);
+    assert!(
+        pos_nakit < pos_tingir,
+        "nakit ({pos_nakit}) should rank ahead of tıngır ({pos_tingir}) in {:?}",
+        &targets[..targets.len().min(10)]
+    );
+
+    // Wave 1: Acronyms, CLDR units & WordNet core
+    for (q, expected_sub) in [
+        ("EBITDA", "FAVÖK"),
+        ("GDP", "GSYH"),
+        ("MRI", "MRG"),
+        ("FOB", "gemide teslim"),
+        ("LLM", "büyük dil modeli"),
+        ("radians", "radyan"),
+    ] {
+        let r = search_dictionary(db(), q, Some(LanguageCode::En), SearchMode::Translation);
+        assert!(
+            r.en_to_tr.iter().any(|row| row.target_term.contains(expected_sub)),
+            "acronym/unit missing: {q} -> {expected_sub} (got {:?})",
+            r.en_to_tr.iter().take(5).map(|x| &x.target_term).collect::<Vec<_>>()
+        );
+    }
+
+    // Wave 2: Sectors (DergiPark, AGROVOC, Odoo/OSS) + UK variants & contractions
+    for (q, expected_sub) in [
+        ("bibliometric analysis", "bibliyometrik analiz"),
+        ("panel data analysis", "panel veri analizi"),
+        ("scale development", "ölçek geliştirme"),
+        ("engineered wood products", "mühendislik ürünü ağaç malzeme"),
+    ] {
+        let r = search_dictionary(db(), q, Some(LanguageCode::En), SearchMode::Translation);
+        assert!(
+            r.en_to_tr.iter().any(|row| row.target_term.contains(expected_sub)),
+            "sector pair missing: {q} -> {expected_sub}"
+        );
+        let rev = search_dictionary(db(), expected_sub, Some(LanguageCode::Tr), SearchMode::Translation);
+        assert!(
+            rev.tr_to_en.iter().any(|row| row.target_term.eq_ignore_ascii_case(q)),
+            "sector reverse missing: {expected_sub} -> {q}"
+        );
+    }
+
+    // Wave 2: Contractions & UK variants resolve cleanly without breaking exact terms
+    for (q, expected_lemma) in [("colour", "color"), ("organise", "organize"), ("wanna", "want to")] {
+        let r = search_dictionary(db(), q, None, SearchMode::Full);
+        assert!(
+            r.total_count > 0,
+            "variant/contraction failed: {q} (expected {expected_lemma})"
+        );
+    }
+
+    // Wave 3 & 4: Autocomplete for 1, 2, 3-char prefixes remains clean and fast
+    for prefix in ["a", "co", "con", "mak", "bil", "söz"] {
+        let ac = autocomplete_terms(db(), prefix, 8);
+        assert!(!ac.is_empty(), "empty autocomplete for {prefix}");
+        assert!(
+            ac.iter().all(|item| !item.term.starts_with('-') && !item.term.ends_with('-')),
+            "affix leaked into autocomplete for {prefix}: {:?}",
+            ac.iter().map(|x| &x.term).collect::<Vec<_>>()
+        );
+    }
+
+    // Excluded pairs must NEVER sneak back in via any expansion pack
+    let call_off = search_dictionary(db(), "call off", Some(LanguageCode::En), SearchMode::Translation);
+    assert!(
+        call_off.en_to_tr.iter().all(|r| r.target_term != "iptal"),
+        "excluded pair call off / iptal reappeared"
+    );
+}
+

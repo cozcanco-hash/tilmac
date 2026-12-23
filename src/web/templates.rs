@@ -463,6 +463,17 @@ pub fn render_sources_page(site_url: &str) -> String {
   <p>Tilmaç, açık sözlükleri ve çift dilli örnekleri kendi hazırladığı çevirilerle bir araya getirir. Alan terimlerini seçerken aşağıdaki kurumların yayınlarından da yararlanıyoruz.</p>
 
   <section>
+    <h2>Milyon ölçeği genişleme paketleri (Dalga 1–4)</h2>
+    <p>Tilmaç’ın kelime, deyim, sektörel terim, bilimsel kavram, kolokasyon ve örnek cümle kapsamı tümüyle açık lisanslı kaynakların birleştirilmesi ve otomatik kalite/anlam filtrelerinden geçirilmesiyle genişletilmiştir. Her katman kendi lisans ve kaynak izlenebilirliğini korur:</p>
+    <ul>
+      <li><strong>Sözcük ağları ve temel söz varlığı:</strong> <a href="https://en-word.net/">Open English WordNet 2024</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) ile <a href="https://github.com/StarlangSoftware/TurkishWordNet">Türkçe WordNet KeNet</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) eşanlam kümesi (synset) eşleştirmeleri; <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a> (MIT/CC) sıklık sıralaması.</li>
+      <li><strong>Sektörel ve teknik terminoloji:</strong> <a href="https://www.fao.org/agrovoc/">FAO AGROVOC</a> tarım, gıda ve çevre kavramları (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), <a href="https://huggingface.co/datasets/musapeker/dergipark-tr-en-abstracts">DergiPark</a> (yalnızca CC BY ve CC BY-SA etiketli makale anahtar sözcükleri ayrı paketlerde), <a href="https://github.com/odoo/odoo">Odoo Community 19.0</a> (<a href="/kaynak/odoo-lisans.txt">LGPL v3</a>), <a href="https://opus.nlpl.eu/">OPUS</a> açık yazılım ve kamu derlemleri (KDE4, translatewiki, PHP, tldr-pages, infopankki, EUbookshop, Bianet).</li>
+      <li><strong>Bilimsel ve ansiklopedik kavramlar:</strong> <a href="https://dumps.wikimedia.org/trwiki/">Türkçe Vikipedi</a> dil bağlantıları ve yönlendirmeleri (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://www.wikidata.org/">Vikiveri</a> Q-kimlikleri (<a href="https://www.wikidata.org/wiki/Wikidata:Licensing">CC0</a>) ve OPUS LinguaTools-WikiTitles (CC BY-SA).</li>
+      <li><strong>Kolokasyonlar, örnek cümleler ve çok dilli köprü:</strong> <a href="https://opus.nlpl.eu/">OPUS</a> açık paralel derlemleri — MaCoCu v2 (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), WikiMatrix, wikimedia, SETIMES, Wikipedia (CC BY-SA) ve Tatoeba v2026 (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>); çok dilli <a href="https://kaikki.org/">Kaikki / Wiktionary</a> üçgenlemesi (DE, FR, ES, RU, AZ; CC BY-SA 4.0) ve <a href="https://huggingface.co/datasets/cointegrated/panlex-meanings">PanLex</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>).</li>
+    </ul>
+  </section>
+
+  <section>
     <h2>24 alanda terimler ve kalıplar</h2>
     <p><a href="/kaynak/alanlar.txt">Tilmaç için hazırladığımız çevirileri</a> ve <a href="/kaynak/alan-sayilari.txt">alanlara göre yeni kayıt sayılarını</a> inceleyebilirsiniz. Listelerdeki kodlar konu alanlarını gösterir. Bir terim birden çok sektörde kullanılabilir. Kaynaklardan seçilen çiftleri yazım ve anlam yakınlığı açısından otomatik olarak taradık. Her çeviri alan uzmanı incelemesinden geçmedi.</p>
     <details>

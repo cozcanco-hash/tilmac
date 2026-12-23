@@ -147,7 +147,7 @@ impl Drop for PooledConn<'_> {
     fn drop(&mut self) {
         if let Some(conn) = self.conn.take() {
             let mut guard = self.pool.pool.lock().unwrap_or_else(|e| e.into_inner());
-            if guard.len() < 16 {
+            if guard.len() < 8 {
                 guard.push(conn);
             }
         }
@@ -159,6 +159,7 @@ pub struct SqliteLexicon {
     pool: Mutex<Vec<Connection>>,
     stats: SqliteLexiconStats,
     has_short_prefixes: bool,
+    has_short_prefix3: bool,
     has_inner_prefixes: bool,
     has_category_letters: bool,
 }
@@ -262,7 +263,7 @@ fn open_immutable_conn(uri: &str) -> rusqlite::Result<Connection> {
             | OpenFlags::SQLITE_OPEN_URI,
     )?;
     conn.execute_batch(
-        "PRAGMA query_only = ON; PRAGMA mmap_size = 268435456; PRAGMA cache_size = -16000;",
+        "PRAGMA query_only = ON; PRAGMA mmap_size = 268435456; PRAGMA cache_size = -12000;",
     )?;
     Ok(conn)
 }
@@ -328,6 +329,16 @@ impl SqliteLexicon {
         };
 
         let has_short_prefixes = has_table("short_prefixes");
+        let has_short_prefix3 = if has_short_prefixes {
+            conn.query_row(
+                "SELECT 1 FROM short_prefixes WHERE length(prefix) = 3 LIMIT 1",
+                [],
+                |_| Ok(true),
+            )
+            .unwrap_or(false)
+        } else {
+            false
+        };
         let has_inner_prefixes = has_table("inner_prefixes");
         let has_category_letters = has_table("category_letters");
 
@@ -375,6 +386,7 @@ impl SqliteLexicon {
             pool: Mutex::new(vec![conn]),
             stats,
             has_short_prefixes,
+            has_short_prefix3,
             has_inner_prefixes,
             has_category_letters,
         })
@@ -514,8 +526,11 @@ impl SqliteLexicon {
         }
         let conn = self.conn();
 
-        let exact_prefix: Vec<SqliteHeadwordRecord> =
-            if prefix_fold.chars().count() <= 2 && limit <= 16 && self.has_short_prefixes {
+        let prefix_len = prefix_fold.chars().count();
+        let use_short = self.has_short_prefixes
+            && limit <= 16
+            && (prefix_len <= 2 || (prefix_len == 3 && self.has_short_prefix3));
+        let exact_prefix: Vec<SqliteHeadwordRecord> = if use_short {
                 let mut stmt = conn
                     .prepare_cached(
                         "SELECT h.term, h.term_fold, h.lang, h.pos, h.preview_target, h.category_tr, h.popularity, h.is_compound \

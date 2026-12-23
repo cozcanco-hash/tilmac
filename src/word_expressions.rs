@@ -56,7 +56,7 @@ pub fn get_word_expressions(
     let raw_candidates: Vec<Candidate> = db
         .lookup_compounds(&fold_turkish(word), lang, 128)
         .into_iter()
-        .filter(|p| p.tier != 4 && !(p.tier == 5 && p.en_pos == 7))
+        .filter(|p| p.tier != 4 && p.tier != 6 && !(p.tier == 5 && p.en_pos == 7))
         .map(|p| {
             let (term, target) = if lang == LanguageCode::En {
                 (p.en, p.tr_clean)

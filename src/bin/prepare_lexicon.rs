@@ -14,8 +14,13 @@ use regex::Regex;
 use rusqlite::{Connection, params};
 
 use tilmac::lexicon_data::{category_by_slug, reviewed_pairs};
-use tilmac::sources::{PairInput, read_domain_data, read_professional_data, read_sector_data};
-use tilmac::spelling_normalize::normalize_spellings;
+use tilmac::sources::{
+    PairInput, read_domain_data, read_expansion_examples, read_expansion_inflections,
+    read_expansion_packs, read_frequency_ranks, read_professional_data, read_sector_data,
+};
+use tilmac::spelling_normalize::{
+    load_preferred_spellings, normalize_spellings, normalize_tr_spelling,
+};
 use tilmac::turkish::{LanguageCode, fold_turkish, same_spelling, spelling};
 
 const EXCLUDE: &[(&str, &[&str])] = &[
@@ -426,6 +431,371 @@ fn compile_database(
         println!("New sector pairs: {}", sectors.len());
     }
 
+    // ------------------------------------------------------------------------
+    // Wave 1 Frequency Reranking on base archive tier 2..3 general entries
+    // (fixes archaic ordering such as money -> tıngır ahead of nakit/servet)
+    // without touching any Tier 1 curated or v7-v10 sector/editorial senses.
+    // ------------------------------------------------------------------------
+    let (en_freq, tr_freq) = read_frequency_ranks()?;
+    if !tr_freq.is_empty() {
+        let mut groups: HashMap<(String, i32), Vec<(i64, String, i32, i32)>> = HashMap::new();
+        {
+            let mut stmt = db
+                .prepare(
+                    "SELECT id, en_fold, tr_fold, tier, sort_rank FROM pairs \
+                     WHERE tier IN (2, 3) AND cat_id = 2 AND id <= 250000",
+                )
+                .map_err(|e| e.to_string())?;
+            let mut rows = stmt.query([]).map_err(|e| e.to_string())?;
+            while let Some(r) = rows.next().map_err(|e| e.to_string())? {
+                let id: i64 = r.get(0).map_err(|e| e.to_string())?;
+                let ef: String = r.get(1).map_err(|e| e.to_string())?;
+                let tf: String = r.get(2).map_err(|e| e.to_string())?;
+                let tier: i32 = r.get(3).map_err(|e| e.to_string())?;
+                let sr: i32 = r.get(4).map_err(|e| e.to_string())?;
+                let score = tr_freq.get(&tf).copied().unwrap_or(0);
+                groups.entry((ef, tier)).or_default().push((id, tf, sr, score));
+            }
+        }
+        let mut updates: Vec<(i32, i64)> = Vec::new();
+        for (_key, mut items) in groups {
+            if items.len() < 2 {
+                continue;
+            }
+            items.sort_by_key(|x| x.2);
+            // Keep rank-1 sense pinned if it already has healthy frequency (>= 250)
+            let start_idx = if items[0].3 >= 250 { 1 } else { 0 };
+            let slice = &mut items[start_idx..];
+            if slice.len() < 2 {
+                continue;
+            }
+            let max_sc = slice.iter().map(|x| x.3).max().unwrap_or(0);
+            let min_sc = slice.iter().map(|x| x.3).min().unwrap_or(0);
+            if max_sc - min_sc < 120 {
+                continue;
+            }
+            slice.sort_by(|a, b| b.3.cmp(&a.3).then(a.2.cmp(&b.2)));
+            for (offset, item) in slice.iter().enumerate() {
+                let new_rank = (start_idx + offset + 1) as i32;
+                if new_rank != item.2 {
+                    updates.push((new_rank, item.0));
+                }
+            }
+        }
+        let mut upd = db
+            .prepare("UPDATE pairs SET sort_rank = ?1 WHERE id = ?2")
+            .map_err(|e| e.to_string())?;
+        for (sr, id) in &updates {
+            upd.execute(params![sr, id]).map_err(|e| e.to_string())?;
+        }
+        println!("Frequency-reranked {} base archive senses (en_freq={}, tr_freq={})", updates.len(), en_freq.len(), tr_freq.len());
+    }
+
+    // ------------------------------------------------------------------------
+    // Wave 1–4 Million-Scale Expansion Packs (strictly conflict-free!)
+    // Snapshot existing v10 keys, min tiers, and max popularity BEFORE loading
+    // so NO existing pair is duplicated and NO existing first-sense is displaced.
+    // ------------------------------------------------------------------------
+    let mut existing_pairs: HashSet<(String, String)> = HashSet::with_capacity(400_000);
+    let mut existing_en_min_tier: HashMap<String, i32> = HashMap::with_capacity(300_000);
+    let mut existing_tr_min_tier: HashMap<String, i32> = HashMap::with_capacity(300_000);
+    let mut existing_en_max_pop: HashMap<String, i32> = HashMap::with_capacity(300_000);
+    let mut existing_tr_max_pop: HashMap<String, i32> = HashMap::with_capacity(300_000);
+    let mut tier1_en_folds: HashSet<String> = HashSet::with_capacity(20_000);
+    let mut tier1_tr_folds: HashSet<String> = HashSet::with_capacity(20_000);
+
+    {
+        let mut stmt = db
+            .prepare("SELECT en_fold, tr_fold, tier, popularity FROM pairs")
+            .map_err(|e| e.to_string())?;
+        let mut rows = stmt.query([]).map_err(|e| e.to_string())?;
+        while let Some(r) = rows.next().map_err(|e| e.to_string())? {
+            let ef: String = r.get(0).map_err(|e| e.to_string())?;
+            let tf: String = r.get(1).map_err(|e| e.to_string())?;
+            let tier: i32 = r.get(2).map_err(|e| e.to_string())?;
+            let pop: i32 = r.get(3).map_err(|e| e.to_string())?;
+            if tier == 1 {
+                tier1_en_folds.insert(ef.clone());
+                tier1_tr_folds.insert(tf.clone());
+            }
+            existing_en_min_tier
+                .entry(ef.clone())
+                .and_modify(|v| *v = (*v).min(tier))
+                .or_insert(tier);
+            existing_tr_min_tier
+                .entry(tf.clone())
+                .and_modify(|v| *v = (*v).min(tier))
+                .or_insert(tier);
+            existing_en_max_pop
+                .entry(ef.clone())
+                .and_modify(|v| *v = (*v).max(pop))
+                .or_insert(pop);
+            existing_tr_max_pop
+                .entry(tf.clone())
+                .and_modify(|v| *v = (*v).max(pop))
+                .or_insert(pop);
+            existing_pairs.insert((ef, tf));
+        }
+    }
+
+    // Snapshot base inflections so expansion packs never shadow Tilmaç's lemmatizer
+    // (e.g., "queries", "matrices", "bekliyor" continue resolving cleanly to "query", "matrix", "beklemek").
+    let mut base_inflections_en: HashSet<String> = HashSet::with_capacity(30_000);
+    let mut base_inflections_tr: HashSet<String> = HashSet::with_capacity(20_000);
+    {
+        let mut stmt = db
+            .prepare("SELECT lang, inflected_fold FROM inflections")
+            .map_err(|e| e.to_string())?;
+        let mut rows = stmt.query([]).map_err(|e| e.to_string())?;
+        while let Some(r) = rows.next().map_err(|e| e.to_string())? {
+            let lang: String = r.get(0).map_err(|e| e.to_string())?;
+            let inf: String = r.get(1).map_err(|e| e.to_string())?;
+            if lang == "en" {
+                base_inflections_en.insert(inf);
+            } else if lang == "tr" {
+                base_inflections_tr.insert(inf);
+            }
+        }
+    }
+
+    let mut excluded_pairs: HashSet<(String, String)> = HashSet::new();
+    for &(en, words) in EXCLUDE {
+        let ef = fold_turkish(en);
+        for &tr in words {
+            excluded_pairs.insert((ef.clone(), fold_turkish(tr)));
+        }
+    }
+
+    let locked_en: HashSet<&str> = HashSet::from([
+        "once in a blue moon",
+        "it slipped my mind",
+        "you're on mute",
+        "keep me in the loop",
+        "could you share your screen",
+        "let someone down",
+        "pull someone's leg",
+        "catch the bus",
+        "thank you for your cooperation",
+        "run into",
+        "put out",
+        "contiguous",
+        "accomodation",
+    ]);
+    let locked_tr: HashSet<&str> = HashSet::from([
+        "kar", "kâr", "karlı", "kârlı", "hala", "hâlâ", "adet", "âdet",
+        "dahi", "dâhi", "aşık", "âşık", "mani", "mâni", "ala", "âlâ",
+        "hal", "hâl", "akit", "âkit", "hâk", "su", "şu", "is", "iş",
+    ]);
+
+    // Drop heavy secondary indexes before bulk-loading 1M+ rows (recreated cleanly below)
+    db.execute_batch(
+        r#"
+        DROP INDEX IF EXISTS idx_pairs_en_fold;
+        DROP INDEX IF EXISTS idx_pairs_tr_fold;
+        DROP INDEX IF EXISTS idx_pairs_cat_pop;
+        DROP INDEX IF EXISTS idx_headwords_fold;
+        DROP INDEX IF EXISTS idx_headwords_pop;
+        DROP INDEX IF EXISTS idx_inflections_fold;
+        "#,
+    )
+    .map_err(|e| e.to_string())?;
+
+    {
+        let preferred_spellings = load_preferred_spellings()?;
+        let packs = read_expansion_packs()?;
+        let mut insert_pair = db
+            .prepare(
+                "INSERT INTO pairs (en, en_fold, en_pos, en_ipa, tr, tr_clean, tr_fold, tr_pos, cat_id, sort_rank, popularity, tier, ex_en, ex_tr) \
+                 VALUES (?1,?2,?3,NULL,?4,?5,?6,?7,?8,?9,?10,?11,NULL,NULL)",
+            )
+            .map_err(|e| e.to_string())?;
+        let mut total_exp_added: usize = 0;
+
+        for (label, rows) in packs {
+            let mut pack_added: usize = 0;
+            for p in rows {
+                if p.en.chars().filter(|&c| c == '(').count() != p.en.chars().filter(|&c| c == ')').count()
+                    || p.tr.chars().filter(|&c| c == '(').count() != p.tr.chars().filter(|&c| c == ')').count()
+                {
+                    continue;
+                }
+                let tr_norm = normalize_tr_spelling(&p.tr, &preferred_spellings);
+                let en_fold = fold_turkish(&p.en);
+                let tr_fold = fold_turkish(&tr_norm);
+                if en_fold.len() < 2 || tr_fold.len() < 2 || en_fold == tr_fold {
+                    continue;
+                }
+                if locked_en.contains(en_fold.as_str()) {
+                    continue;
+                }
+                let tr_sp = spelling(&tr_norm, LanguageCode::Tr);
+                if locked_tr.contains(tr_sp.as_str()) {
+                    continue;
+                }
+                if !en_fold.contains([' ', '-'])
+                    && !existing_en_min_tier.contains_key(&en_fold)
+                    && base_inflections_en.contains(&en_fold)
+                {
+                    continue;
+                }
+                if !tr_fold.contains([' ', '-'])
+                    && !existing_tr_min_tier.contains_key(&tr_fold)
+                    && base_inflections_tr.contains(&tr_fold)
+                {
+                    continue;
+                }
+                let key = (en_fold.clone(), tr_fold.clone());
+                if excluded_pairs.contains(&key) || existing_pairs.contains(&key) {
+                    continue;
+                }
+                let Some(cat) = category_by_slug(&p.cat) else {
+                    continue;
+                };
+
+                // Zero-conflict tier & popularity assignment:
+                // Never place a new expansion sense ahead of an existing v10 sense for the same headword.
+                let mut eff_tier = p.tier.clamp(2, 6);
+                let mut eff_rank = p.rank;
+                let mut eff_pop = p.popularity;
+                let en_mt = existing_en_min_tier.get(&en_fold).copied();
+                let tr_mt = existing_tr_min_tier.get(&tr_fold).copied();
+                let bump_mt = match (en_mt, tr_mt) {
+                    (Some(a), Some(b)) => Some(a.max(b)),
+                    (Some(a), None) => Some(a),
+                    (None, Some(b)) => Some(b),
+                    (None, None) => None,
+                };
+                if let Some(mt) = bump_mt {
+                    if eff_tier <= mt {
+                        eff_tier = (mt + 1).min(6);
+                    }
+                    eff_rank = eff_rank.max(35);
+                    eff_pop = eff_pop.min(340);
+                    if let Some(&ep) = existing_en_max_pop.get(&en_fold) {
+                        eff_pop = eff_pop.min((ep - 5).max(30));
+                    }
+                    if let Some(&tp) = existing_tr_max_pop.get(&tr_fold) {
+                        eff_pop = eff_pop.min((tp - 5).max(30));
+                    }
+                }
+
+                existing_pairs.insert(key);
+                insert_pair
+                    .execute(params![
+                        p.en,
+                        en_fold,
+                        p.en_pos,
+                        tr_norm,
+                        tr_norm,
+                        tr_fold,
+                        p.tr_pos,
+                        cat.id,
+                        eff_rank,
+                        eff_pop,
+                        eff_tier,
+                    ])
+                    .map_err(|e| e.to_string())?;
+                pack_added += 1;
+            }
+            total_exp_added += pack_added;
+            println!("Expansion pack {label}: +{pack_added} pairs");
+        }
+        println!("Total expansion pairs added across Waves 1-4: {total_exp_added}");
+    }
+
+    // Attach Wave 2 bilingual examples ONLY to pairs currently missing an example
+    {
+        let examples = read_expansion_examples()?;
+        if !examples.is_empty() {
+            let mut missing_ex: HashMap<(String, String), i64> = HashMap::with_capacity(200_000);
+            {
+                let mut stmt = db
+                    .prepare("SELECT id, en_fold, tr_fold FROM pairs WHERE ex_en IS NULL AND ex_tr IS NULL AND tier <= 3")
+                    .map_err(|e| e.to_string())?;
+                let mut rows = stmt.query([]).map_err(|e| e.to_string())?;
+                while let Some(r) = rows.next().map_err(|e| e.to_string())? {
+                    let id: i64 = r.get(0).map_err(|e| e.to_string())?;
+                    let ef: String = r.get(1).map_err(|e| e.to_string())?;
+                    let tf: String = r.get(2).map_err(|e| e.to_string())?;
+                    missing_ex.entry((ef, tf)).or_insert(id);
+                }
+            }
+            let mut attach_ex = db
+                .prepare("UPDATE pairs SET ex_en=?1, ex_tr=?2 WHERE id=?3")
+                .map_err(|e| e.to_string())?;
+            let mut attached = 0usize;
+            for ex in examples {
+                if let Some(id) = missing_ex.remove(&(ex.en_fold, ex.tr_fold)) {
+                    attach_ex
+                        .execute(params![ex.ex_en, ex.ex_tr, id])
+                        .map_err(|e| e.to_string())?;
+                    attached += 1;
+                }
+            }
+            println!("Expansion bilingual examples attached: {attached}");
+        }
+    }
+
+    // Insert Wave 2 compact high-value inflections & contractions (never overriding Tier 1 headwords)
+    {
+        let infs = read_expansion_inflections()?;
+        if !infs.is_empty() {
+            let mut seen_inf: HashSet<(String, String)> = HashSet::with_capacity(80_000);
+            {
+                let mut stmt = db
+                    .prepare("SELECT lang, inflected_fold FROM inflections")
+                    .map_err(|e| e.to_string())?;
+                let mut rows = stmt.query([]).map_err(|e| e.to_string())?;
+                while let Some(r) = rows.next().map_err(|e| e.to_string())? {
+                    seen_inf.insert((
+                        r.get::<_, String>(0).map_err(|e| e.to_string())?,
+                        r.get::<_, String>(1).map_err(|e| e.to_string())?,
+                    ));
+                }
+            }
+            let mut ins_inf = db
+                .prepare(
+                    "INSERT INTO inflections (inflected_fold, lang, lemma_fold, lemma_term, note) \
+                     VALUES (?1,?2,?3,?4,?5)",
+                )
+                .map_err(|e| e.to_string())?;
+            let mut added_inf = 0usize;
+            for inf in infs {
+                if (inf.lang == "en" && tier1_en_folds.contains(&inf.inflected_fold))
+                    || (inf.lang == "tr" && tier1_tr_folds.contains(&inf.inflected_fold))
+                {
+                    continue;
+                }
+                if seen_inf.insert((inf.lang.clone(), inf.inflected_fold.clone())) {
+                    ins_inf
+                        .execute(params![
+                            inf.inflected_fold,
+                            inf.lang,
+                            inf.lemma_fold,
+                            inf.lemma_term,
+                            inf.note
+                        ])
+                        .map_err(|e| e.to_string())?;
+                    added_inf += 1;
+                }
+            }
+            println!("Expansion compact inflections added: {added_inf}");
+        }
+    }
+
+    // Free build-time dedupe structures before headword & index rebuild to minimize peak RAM
+    drop(existing_pairs);
+    drop(base_inflections_en);
+    drop(base_inflections_tr);
+    drop(existing_en_min_tier);
+    drop(existing_tr_min_tier);
+    drop(existing_en_max_pop);
+    drop(existing_tr_max_pop);
+    drop(tier1_en_folds);
+    drop(tier1_tr_folds);
+    drop(en_freq);
+    drop(tr_freq);
+
     db.execute_batch(
         r#"
         DROP INDEX idx_token_pair;
@@ -439,9 +809,9 @@ fn compile_database(
           FROM compound_tokens t JOIN pairs p ON p.id=t.pair_id;
         DROP TABLE compound_tokens;
         ALTER TABLE ordered_tokens RENAME TO compound_tokens;
-        DROP INDEX idx_headwords_p1_pop;
-        DROP INDEX idx_headwords_p2_pop;
-        DROP INDEX idx_headwords_p3_pop;
+        DROP INDEX IF EXISTS idx_headwords_p1_pop;
+        DROP INDEX IF EXISTS idx_headwords_p2_pop;
+        DROP INDEX IF EXISTS idx_headwords_p3_pop;
         DELETE FROM headwords;
         CREATE TABLE inner_prefixes (
           prefix TEXT, id INTEGER, PRIMARY KEY(prefix,id)
@@ -449,7 +819,11 @@ fn compile_database(
         CREATE TABLE sitemap_terms (term TEXT UNIQUE);
         CREATE TABLE category_letters AS SELECT cat_id, upper(substr(en_fold,1,1)) letter, count(*) n
           FROM pairs GROUP BY cat_id, letter;
-        CREATE INDEX idx_cat_letter ON pairs(cat_id,en_fold);
+        CREATE INDEX idx_pairs_en_fold ON pairs(en_fold, tier, cat_id, sort_rank);
+        CREATE INDEX idx_pairs_tr_fold ON pairs(tr_fold, tier, cat_id, sort_rank);
+        CREATE INDEX idx_pairs_cat_pop ON pairs(cat_id, tier, popularity DESC);
+        CREATE INDEX idx_cat_letter ON pairs(cat_id, en_fold);
+        CREATE INDEX idx_inflections_fold ON inflections(inflected_fold, lang);
         UPDATE categories SET entry_count = (SELECT count(*) FROM pairs WHERE cat_id=categories.id),
           sample_json = (SELECT json_group_array(en) FROM
             (SELECT DISTINCT en FROM pairs WHERE cat_id=categories.id ORDER BY tier, popularity DESC, id LIMIT 4));
@@ -457,7 +831,7 @@ fn compile_database(
     )
     .map_err(|e| e.to_string())?;
 
-    // Fill compound token gaps once at build time for dictionary entries and idioms.
+    // Fill compound token gaps once at build time for Tier 1-2 dictionary entries and Tier 3 idioms/phrasals.
     {
         let mut add_token = db
             .prepare("INSERT OR IGNORE INTO compound_tokens VALUES (?1,?2,?3,?4,?5)")
@@ -492,8 +866,10 @@ fn compile_database(
         }
     }
 
-    // Rebuild headwords, sitemap_terms, and inner_prefixes.
+    // Rebuild headwords, bounded sitemap_terms (<= 125k SEO terms), and bounded inner_prefixes
+    // (only Tier <= 2 or high-popularity phrases so index size & autocomplete latency stay ultra-lean).
     {
+        const MAX_SITEMAP_TERMS: usize = 125_000;
         let sitemap_re = Regex::new(r"^[\p{L}][\p{L} \u{2019}'-]*$").unwrap();
         let mut insert_hw = db
             .prepare(
@@ -508,20 +884,10 @@ fn compile_database(
             .prepare("INSERT OR IGNORE INTO inner_prefixes VALUES (?1,?2)")
             .map_err(|e| e.to_string())?;
 
-        // Read all pairs once into memory for the two language passes (fast & clean).
-        struct PairRow {
-            en: String,
-            tr_clean: String,
-            en_fold: String,
-            tr_fold: String,
-            en_pos: i32,
-            tr_pos: i32,
-            popularity: i32,
-            name_tr: String,
-            tier: i32,
-        }
+        let mut sitemap_seen: HashSet<String> = HashSet::with_capacity(MAX_SITEMAP_TERMS);
 
-        let all_pairs: Vec<PairRow> = {
+        for lang in [LanguageCode::En, LanguageCode::Tr] {
+            let mut seen = HashSet::with_capacity(800_000);
             let mut stmt = db
                 .prepare(
                     "SELECT en, tr_clean, en_fold, tr_fold, en_pos, tr_pos, popularity, name_tr, tier \
@@ -529,36 +895,32 @@ fn compile_database(
                      ORDER BY tier, display_order, sort_rank, popularity DESC, pairs.id",
                 )
                 .map_err(|e| e.to_string())?;
-            let rows = stmt
-                .query_map([], |r| {
-                    Ok(PairRow {
-                        en: r.get(0)?,
-                        tr_clean: r.get(1)?,
-                        en_fold: r.get(2)?,
-                        tr_fold: r.get(3)?,
-                        en_pos: r.get(4)?,
-                        tr_pos: r.get(5)?,
-                        popularity: r.get(6)?,
-                        name_tr: r.get(7)?,
-                        tier: r.get(8)?,
-                    })
-                })
-                .map_err(|e| e.to_string())?;
-            rows.collect::<Result<Vec<_>, _>>().map_err(|e| e.to_string())?
-        };
+            let mut rows = stmt.query([]).map_err(|e| e.to_string())?;
+            while let Some(r) = rows.next().map_err(|e| e.to_string())? {
+                let en: String = r.get(0).map_err(|e| e.to_string())?;
+                let tr_clean: String = r.get(1).map_err(|e| e.to_string())?;
+                let en_fold: String = r.get(2).map_err(|e| e.to_string())?;
+                let tr_fold: String = r.get(3).map_err(|e| e.to_string())?;
+                let en_pos: i32 = r.get(4).map_err(|e| e.to_string())?;
+                let tr_pos: i32 = r.get(5).map_err(|e| e.to_string())?;
+                let popularity: i32 = r.get(6).map_err(|e| e.to_string())?;
+                let name_tr: String = r.get(7).map_err(|e| e.to_string())?;
+                let tier: i32 = r.get(8).map_err(|e| e.to_string())?;
 
-        for lang in [LanguageCode::En, LanguageCode::Tr] {
-            let mut seen = HashSet::with_capacity(200_000);
-            for row in &all_pairs {
                 let (term, fold, pos, preview) = match lang {
-                    LanguageCode::En => (&row.en, &row.en_fold, row.en_pos, &row.tr_clean),
-                    LanguageCode::Tr => (&row.tr_clean, &row.tr_fold, row.tr_pos, &row.en),
+                    LanguageCode::En => (en.as_str(), en_fold.as_str(), en_pos, tr_clean.as_str()),
+                    LanguageCode::Tr => (tr_clean.as_str(), tr_fold.as_str(), tr_pos, en.as_str()),
                 };
                 let key = spelling(term, lang);
                 if !seen.insert(key) {
                     continue;
                 }
-                if row.tier <= 2 && sitemap_re.is_match(term) && fold_turkish(term) == *fold {
+                if tier <= 2
+                    && sitemap_seen.len() < MAX_SITEMAP_TERMS
+                    && sitemap_re.is_match(term)
+                    && fold_turkish(term) == fold
+                    && sitemap_seen.insert(term.to_string())
+                {
                     insert_sitemap
                         .execute(params![term])
                         .map_err(|e| e.to_string())?;
@@ -571,15 +933,15 @@ fn compile_database(
                         fold,
                         pos,
                         preview,
-                        row.name_tr,
-                        row.popularity,
+                        name_tr,
+                        popularity,
                         is_compound
                     ])
                     .map_err(|e| e.to_string())?;
                 let id = db.last_insert_rowid();
 
-                // Match prefix anywhere after a space, even across words.
-                if fold.contains(' ') {
+                // Match prefix anywhere after a space for Tier 1-2 & high-priority phrases
+                if (tier <= 2 || popularity >= 520) && fold.contains(' ') {
                     let chars: Vec<char> = fold.chars().collect();
                     for i in 0..chars.len() {
                         if chars[i] == ' ' && i + 3 < chars.len() {
@@ -596,6 +958,8 @@ fn compile_database(
 
     db.execute_batch(
         r#"
+        CREATE INDEX idx_headwords_fold ON headwords(term_fold, popularity DESC);
+        CREATE INDEX idx_headwords_pop ON headwords(popularity DESC);
         INSERT OR REPLACE INTO meta VALUES('sitemap_count',(SELECT count(*) FROM sitemap_terms));
         CREATE TABLE short_prefixes (
           prefix TEXT, popularity INTEGER, id INTEGER,
@@ -605,17 +969,20 @@ fn compile_database(
           SELECT prefix, popularity, id FROM (
             SELECT substr(term_fold,1,n) AS prefix, popularity, id,
               row_number() OVER (PARTITION BY substr(term_fold,1,n) ORDER BY popularity DESC, id) AS rn
-            FROM headwords CROSS JOIN (SELECT 1 AS n UNION ALL SELECT 2)
+            FROM headwords CROSS JOIN (SELECT 1 AS n UNION ALL SELECT 2 UNION ALL SELECT 3)
             WHERE length(term_fold)>=n
           ) WHERE rn<=16;
-        UPDATE meta SET value='v10-sectors' WHERE key='version';
+        UPDATE meta SET value='v14-million-expansion' WHERE key='version';
         UPDATE meta SET value=value || ' + Tilmaç alan terimleri ve kalıplar + Unicode CLDR 48 (Unicode-3.0) + Tatoeba / ManyThings (CC BY 2.0 FR) + Microsoft Terminology + Wikidata (CC0) + Tilmaç hukuk ve teknik İngilizce seçkisi' WHERE key='sources';
         UPDATE meta SET value=value || ' + Tilmaç 24 alan + DergiPark (CC BY, CC BY-SA) + Odoo Community (LGPL v3)' WHERE key='sources';
+        UPDATE meta SET value=value || ' + Open English WordNet 2024 (CC BY 4.0) + KeNet (CC BY-SA 4.0) + FAO AGROVOC (CC BY 4.0) + Wikipedia/Wikidata (CC BY-SA/CC0) + OPUS MaCoCu/WikiMatrix/SETIMES/Tatoeba 2026/OSS + Kaikki Multi-Pivot + PanLex (CC0) + FrequencyWords' WHERE key='sources';
         UPDATE meta SET value=(SELECT count(*) FROM pairs) WHERE key='pairs_count';
         UPDATE meta SET value=(SELECT count(*) * 2 FROM pairs) WHERE key='directional_senses';
         UPDATE meta SET value=(SELECT count(*) FROM headwords) WHERE key='headwords_count';
         UPDATE meta SET value=(SELECT count(*) FROM pairs WHERE ex_en IS NOT NULL AND ex_tr IS NOT NULL) WHERE key='examples_count';
         UPDATE meta SET value=(SELECT count(*) FROM pairs WHERE en_fold GLOB '*[ -]*' OR tr_fold GLOB '*[ -]*') WHERE key='compounds_count';
+        UPDATE meta SET value=(SELECT count(*) FROM inflections) WHERE key='inflections_count';
+        ANALYZE;
         COMMIT;
         VACUUM;
         "#,
@@ -647,10 +1014,13 @@ fn compile_database(
     }
 
     println!(
-        "Reviewed lexicon: {} headwords, {} pairs, {} examples",
+        "Reviewed lexicon ({}): {} headwords, {} pairs ({} senses), {} examples, {} inflections",
+        counts.get("version").map(String::as_str).unwrap_or("?"),
         counts.get("headwords_count").map(String::as_str).unwrap_or("0"),
         pairs_count,
+        counts.get("directional_senses").map(String::as_str).unwrap_or("0"),
         counts.get("examples_count").map(String::as_str).unwrap_or("0"),
+        counts.get("inflections_count").map(String::as_str).unwrap_or("0"),
     );
 
     drop(db);

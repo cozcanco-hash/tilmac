@@ -457,7 +457,7 @@ async fn api_autocomplete_handler(
 
     let prefix_fold = fold_turkish(&q);
     let q_nfc: String = q.nfc().take(120).collect();
-    let cache_key = format!("tilmac:ac:v10:{q_nfc}");
+    let cache_key = format!("tilmac:ac:v14:{q_nfc}");
     let can_cache = has_redis_configured() && q.chars().count() <= 120 && !prefix_fold.is_empty();
 
     if can_cache

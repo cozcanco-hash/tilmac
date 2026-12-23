@@ -1,8 +1,10 @@
 //! Readers and strict validators for the snapshot TSV / TXT data files under
 //! `data/domains/`, `data/professional/`, and `public/kaynak/`.
 
-use std::collections::HashSet;
-use std::fs;
+use std::collections::{HashMap, HashSet};
+use std::fs::{self, File};
+use std::io::{BufRead, BufReader};
+use std::path::Path;
 use std::sync::OnceLock;
 
 use regex::Regex;
@@ -801,3 +803,214 @@ pub fn read_sector_data() -> Result<Vec<PairInput>, String> {
 
     Ok(records)
 }
+
+// ============================================================================
+// Wave 1–4 Million-Scale Expansion Packs (v11–v14, Zstd-compressed TSVs)
+// ============================================================================
+
+#[derive(Debug, Clone)]
+pub struct ExpansionPair {
+    pub en: String,
+    pub tr: String,
+    pub cat: String,
+    pub en_pos: i32,
+    pub tr_pos: i32,
+    pub rank: i32,
+    pub popularity: i32,
+    pub tier: i32,
+}
+
+#[derive(Debug, Clone)]
+pub struct ExpansionExample {
+    pub en_fold: String,
+    pub tr_fold: String,
+    pub ex_en: String,
+    pub ex_tr: String,
+}
+
+#[derive(Debug, Clone)]
+pub struct ExpansionInflection {
+    pub inflected_fold: String,
+    pub lang: String,
+    pub lemma_fold: String,
+    pub lemma_term: String,
+    pub note: String,
+}
+
+pub const EXPANSION_PAIR_PACKS: &[(&str, &str)] = &[
+    ("wave1-core-wordnet", "data/packs/w1_core_wordnet.tsv.zst"),
+    ("wave1-idioms-phrasals", "data/packs/w1_idioms_phrasals.tsv.zst"),
+    ("wave1-acronyms-units", "data/packs/w1_acronyms_units.tsv.zst"),
+    ("wave2-dergipark-ccby", "data/packs/w2_sectors_dergipark_ccby.tsv.zst"),
+    ("wave2-dergipark-ccbysa", "data/packs/w2_sectors_dergipark_ccbysa.tsv.zst"),
+    ("wave2-agrovoc-ccby", "data/packs/w2_sectors_agrovoc_ccby.tsv.zst"),
+    ("wave2-oss-tech", "data/packs/w2_sectors_oss_tech.tsv.zst"),
+    ("wave3-wiki-concepts", "data/packs/w3_wiki_concepts.tsv.zst"),
+    ("wave3-wiki-proper", "data/packs/w3_wiki_proper_nouns.tsv.zst"),
+    ("wave4-opus-colloc", "data/packs/w4_opus_collocations.tsv.zst"),
+    ("wave4-pivot-multilingual", "data/packs/w4_pivot_multilingual.tsv.zst"),
+];
+
+fn open_zst_lines(path: &str) -> Result<BufReader<zstd::stream::Decoder<'static, BufReader<File>>>, String> {
+    let file = File::open(path).map_err(|e| format!("Failed to open {path}: {e}"))?;
+    let decoder = zstd::stream::Decoder::new(file)
+        .map_err(|e| format!("Failed to init zstd decoder for {path}: {e}"))?;
+    Ok(BufReader::with_capacity(256 * 1024, decoder))
+}
+
+pub fn read_frequency_ranks() -> Result<(HashMap<String, i32>, HashMap<String, i32>), String> {
+    let path = "data/packs/w1_frequency_ranks.tsv.zst";
+    let mut en = HashMap::with_capacity(150_000);
+    let mut tr = HashMap::with_capacity(150_000);
+    if !Path::new(path).exists() {
+        return Ok((en, tr));
+    }
+    let reader = open_zst_lines(path)?;
+    let mut lines = reader.lines();
+    let header = lines
+        .next()
+        .transpose()
+        .map_err(|e| format!("Read error in {path}: {e}"))?
+        .unwrap_or_default();
+    if header != "lang\tword_fold\tscore" {
+        return Err(format!("Invalid frequency pack header in {path}: {header}"));
+    }
+    for line in lines {
+        let line = line.map_err(|e| format!("Read error in {path}: {e}"))?;
+        let mut parts = line.split('\t');
+        let (Some(lang), Some(word), Some(score_s)) = (parts.next(), parts.next(), parts.next()) else {
+            continue;
+        };
+        let Ok(score) = score_s.parse::<i32>() else {
+            continue;
+        };
+        if lang == "en" {
+            en.insert(word.to_string(), score);
+        } else if lang == "tr" {
+            tr.insert(word.to_string(), score);
+        }
+    }
+    Ok((en, tr))
+}
+
+pub fn read_expansion_packs() -> Result<Vec<(String, Vec<ExpansionPair>)>, String> {
+    let mut packs = Vec::with_capacity(EXPANSION_PAIR_PACKS.len());
+    for &(label, path) in EXPANSION_PAIR_PACKS {
+        if !Path::new(path).exists() {
+            continue;
+        }
+        let reader = open_zst_lines(path)?;
+        let mut lines = reader.lines();
+        let header = lines
+            .next()
+            .transpose()
+            .map_err(|e| format!("Read error in {path}: {e}"))?
+            .unwrap_or_default();
+        if header != "en\ttr\tcat\ten_pos\ttr_pos\trank\tpopularity\ttier\tsource\tref_id" {
+            return Err(format!("Invalid pack header in {path}: {header}"));
+        }
+        let mut out = Vec::new();
+        for (idx, line) in lines.enumerate() {
+            let line = line.map_err(|e| format!("Read error in {path} line {}: {e}", idx + 2))?;
+            if line.is_empty() {
+                continue;
+            }
+            let cols: Vec<&str> = line.split('\t').collect();
+            if cols.len() < 8 {
+                return Err(format!("{path} line {} has fewer than 8 columns", idx + 2));
+            }
+            let en = cols[0];
+            let tr = cols[1];
+            let cat = cols[2];
+            if en.is_empty() || tr.is_empty() || !is_valid_category(cat) {
+                continue;
+            }
+            let en_pos: i32 = cols[3].parse().unwrap_or(1).clamp(1, 10);
+            let tr_pos: i32 = cols[4].parse().unwrap_or(1).clamp(1, 10);
+            let rank: i32 = cols[5].parse().unwrap_or(25).clamp(1, 100);
+            let popularity: i32 = cols[6].parse().unwrap_or(300).clamp(1, 790);
+            let tier: i32 = cols[7].parse().unwrap_or(4).clamp(2, 6);
+            out.push(ExpansionPair {
+                en: en.to_string(),
+                tr: tr.to_string(),
+                cat: cat.to_string(),
+                en_pos,
+                tr_pos,
+                rank,
+                popularity,
+                tier,
+            });
+        }
+        packs.push((label.to_string(), out));
+    }
+    Ok(packs)
+}
+
+pub fn read_expansion_examples() -> Result<Vec<ExpansionExample>, String> {
+    let path = "data/packs/w2_examples.tsv.zst";
+    if !Path::new(path).exists() {
+        return Ok(Vec::new());
+    }
+    let reader = open_zst_lines(path)?;
+    let mut lines = reader.lines();
+    let header = lines
+        .next()
+        .transpose()
+        .map_err(|e| format!("Read error in {path}: {e}"))?
+        .unwrap_or_default();
+    if header != "en_fold\ttr_fold\tex_en\tex_tr\tsource\tref_id" {
+        return Err(format!("Invalid example pack header in {path}: {header}"));
+    }
+    let mut out = Vec::new();
+    for line in lines {
+        let line = line.map_err(|e| format!("Read error in {path}: {e}"))?;
+        let cols: Vec<&str> = line.split('\t').collect();
+        if cols.len() < 4 || cols[0].is_empty() || cols[1].is_empty() || cols[2].is_empty() || cols[3].is_empty() {
+            continue;
+        }
+        out.push(ExpansionExample {
+            en_fold: cols[0].to_string(),
+            tr_fold: cols[1].to_string(),
+            ex_en: cols[2].to_string(),
+            ex_tr: cols[3].to_string(),
+        });
+    }
+    Ok(out)
+}
+
+pub fn read_expansion_inflections() -> Result<Vec<ExpansionInflection>, String> {
+    let path = "data/packs/w2_inflections.tsv.zst";
+    if !Path::new(path).exists() {
+        return Ok(Vec::new());
+    }
+    let reader = open_zst_lines(path)?;
+    let mut lines = reader.lines();
+    let header = lines
+        .next()
+        .transpose()
+        .map_err(|e| format!("Read error in {path}: {e}"))?
+        .unwrap_or_default();
+    if header != "inflected_fold\tlang\tlemma_fold\tlemma_term\tnote" {
+        return Err(format!("Invalid inflection pack header in {path}: {header}"));
+    }
+    let mut out = Vec::new();
+    for line in lines {
+        let line = line.map_err(|e| format!("Read error in {path}: {e}"))?;
+        let cols: Vec<&str> = line.split('\t').collect();
+        if cols.len() < 5 || cols[0].is_empty() || cols[2].is_empty() || cols[3].is_empty() {
+            continue;
+        }
+        if cols[1] != "en" && cols[1] != "tr" {
+            continue;
+        }
+        out.push(ExpansionInflection {
+            inflected_fold: cols[0].to_string(),
+            lang: cols[1].to_string(),
+            lemma_fold: cols[2].to_string(),
+            lemma_term: cols[3].to_string(),
+            note: cols[4].to_string(),
+        });
+    }
+    Ok(out)
+}
+
