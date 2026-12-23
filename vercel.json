@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "container",
+  "routes": [
+    {
+      "src": "/api/(analyze|category|context|daily)(/.*)?",
+      "mitigate": {
+        "action": "deny"
+      }
+    },
+    {
+      "src": "/(api|cevir)/.*",
+      "methods": ["POST", "PUT", "PATCH", "DELETE"],
+      "mitigate": {
+        "action": "deny"
+      }
+    },
+    {
+      "src": "/api/.*",
+      "has": [
+        { "type": "header", "key": "sec-fetch-site", "value": "cross-site" },
+        { "type": "header", "key": "sec-fetch-mode", "value": "(cors|no-cors)" }
+      ],
+      "mitigate": {
+        "action": "deny"
+      }
+    },
+    {
+      "src": "/(api|cevir|dizin)/.*",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*\\b(CCBot|GPTBot|ClaudeBot|Bytespider)\\b.*"
+        }
+      ],
+      "mitigate": {
+        "action": "deny"
+      }
+    }
+  ]
+}

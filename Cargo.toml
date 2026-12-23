@@ -1,0 +1,45 @@
+[package]
+name = "tilmac"
+version = "0.2.0"
+edition = "2024"
+description = "Tilmaç — Türkçe ↔ İngilizce sözlük ve çeviri motoru"
+
+[lib]
+name = "tilmac"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tilmac"
+path = "src/main.rs"
+
+[[bin]]
+name = "prepare-lexicon"
+path = "src/bin/prepare_lexicon.rs"
+
+[[bin]]
+name = "benchmark"
+path = "src/bin/benchmark.rs"
+
+[dependencies]
+axum = "0.8"
+flate2 = "1"
+percent-encoding = "2"
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rusqlite = { version = "0.35", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread", "signal", "time"] }
+tower = { version = "0.5", features = ["util"] }
+tower-http = { version = "0.6", features = ["compression-br", "compression-gzip", "fs"] }
+unicode-normalization = "0.1"
+zstd = "0.13"
+
+[dev-dependencies]
+http-body-util = "0.1"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+opt-level = 3
+strip = true

@@ -1,0 +1,16 @@
+.git
+.gitignore
+.vercel
+.env
+.env.*
+!.env.example
+target/
+tests/
+README.md
+data/tilmac-lexicon.sqlite
+data/tilmac-reviewed.sqlite
+data/tilmac-reviewed.sqlite-*
+data/tilmac-reviewed.sqlite.gz*
+data/tilmac-reviewed.sqlite.pack*
+.DS_Store
+*.pem

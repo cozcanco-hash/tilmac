@@ -1,64 +1,84 @@
-# Tilmaç — Türkçe ↔ İngilizce Çeviri
+# Tilmaç — Türkçe ↔ İngilizce Çeviri (Rust)
 
 Tek kutuya Türkçe veya İngilizce bir kelime, terim, deyim ya da kalıp yazın. Tilmaç dili belirler ve sözlükteki karşılıkları gösterir. Yazarken önerilerden birini seçerek iki dilde de kullanılan sözcükleri ayırt edebilirsiniz.
 
-- `/cevir/[slug]` önce doğrudan çevirileri, tek kelimelik aramalarda da kelimenin geçtiği deyim ve kalıpları gösterir. İlk sekiz ifade açıktır. Listede en fazla 40 ifade yer alır. Çekimli kelimeler için sözlükteki madde başı kullanılır. İfade bağlantıları yalnızca seçildiğinde yüklenir.
+Uygulama bütünüyle **Rust** (`axum`, `tokio`, `rusqlite`) ile yazılmıştır; tarayıcıya sıfır framework yüküyle sunucu tarafında üretilen HTML (SSR), gömülü CSS/font ve minimal saf JavaScript sunar.
+
+- `/cevir/{slug}` önce doğrudan çevirileri, tek kelimelik aramalarda da kelimenin geçtiği deyim ve kalıpları gösterir. İlk sekiz ifade açıktır. Listede en fazla 40 ifade yer alır. Çekimli kelimeler için sözlükteki madde başı kullanılır. İfade bağlantıları yalnızca seçildiğinde yüklenir.
 - `/kaynaklar` sözlük verilerinin atıflarını ve lisanslarını içerir.
-- Eski kategori, bağlam ve alıştırma bağlantıları çeviri kutusuna yönlendirilir. Tilmaç son aramaları yerel depolamaya yazmaz. Açık veya koyu tema tercihi korunur.
+- Eski kategori, bağlam ve alıştırma bağlantıları (`/tr-en/{slug}`, `/en-tr/{slug}`, `/baglam`, `/alistirma`, `/kategori/...`) kalıcı yönlendirme (`308`) ile yeni adreslere aktarılır. Tilmaç son aramaları yerel depolamaya yazmaz. Açık veya koyu tema tercihi korunur.
+
+## Yerel kurulum, sözlük derleme ve test
+
+Rust 1.85+ (Edition 2024) ile ek bir sistem bağımlılığı olmadan derlenir (`rusqlite` SQLite motorunu statik olarak gömer).
+
+```bash
+# 1. Yerel sözlük veritabanını derle (data/tilmac-reviewed.sqlite)
+cargo run --release --bin prepare-lexicon
+
+# 2. Tüm sözlük, güvenlik ve HTTP entegrasyon testlerini çalıştır
+cargo test --release
+
+# 3. Performans ve kapsam kıyaslamasını çalıştır
+cargo run --release --bin benchmark
+
+# 4. Web sunucusunu yerelde başlat
+PORT=3000 cargo run --release --bin tilmac
+```
+
+- `data/tilmac-lexicon.sqlite.gz` özgün arşivdir. `src/bin/prepare_lexicon.rs` bu arşivi açar; parantezi bozuk satırları, tek başına çeviri oluşturmayan yönlendirmeleri ve belirlenen yanlış çiftleri ayırır; `src/lexicon_data.rs` içindeki gözden geçirilmiş maddeleri, alan sözlüklerini, mesleki terimleri ve 24 alan seçkisini işler; başlıkları, harf sayılarını ve site haritalarını yeniden hesaplar.
+- Üretilen `data/tilmac-reviewed.sqlite` dosyası Git’e girmez. Sunucu bu dosyayı `immutable=1` ve `mmap` (256 MB) ile salt okunur bağlantı havuzu üzerinden açar; soğuk açılışta açma/sıkıştırma maliyeti yoktur (< 1 ms). İsteğe bağlı olarak `--pack` parametresiyle Zstandard sıkıştırmalı arşiv de üretilebilir.
+- `/api/health` üzerinden sözlük sürümünü ve güncel sayıları kontrol edebilirsiniz. `/api/search?q=is&lang=tr` ve `/api/search?q=is&lang=en` aynı yazımdaki iki dil seçeneğini gösterir. `/sitemap.xml` ana sayfaları ve ilk iki kaynak katmanından seçilen kelime sayfalarını listeler.
+
+## Vercel Container Runtime ile yayınlama
+
+Tilmaç, Vercel üzerinde **Container Runtime** (`Dockerfile.vercel` + `vercel.json`) ile çalışır:
+
+- `Dockerfile.vercel` çok aşamalı (`rust:1-bookworm` → `gcr.io/distroless/cc-debian12`) derleme yapar. Derleme aşamasında `prepare-lexicon` çalıştırılıp önceden dizinlenmiş `data/tilmac-reviewed.sqlite` imaj içine gömülür; çalışma zamanında yalnızca tek bir derlenmiş Rust ikilisi, veritabanı ve `public/kaynak/` dosyaları bulunur.
+- Sunucu varsayılan olarak `0.0.0.0:80` (veya `PORT` ortam değişkeni) üzerinde dinler ve ölçek küçültme sırasında `SIGTERM` sinyaliyle bekleyen istekleri temiz biçimde sonlandırır.
+- Daha önce Next.js olarak yapılandırılmış mevcut bir Vercel projesini Container Runtime’a geçirmek için bir kez şu komutu çalıştırın (veya Vercel Dashboard → Project Settings → Build and Deployment → Framework Preset üzerinden **Container** seçin):
+
+```bash
+vercel project update --framework container --yes
+```
+
+Yerel Docker doğrulaması:
+
+```bash
+docker build -f Dockerfile.vercel -t tilmac .
+docker run --rm -p 8080:80 tilmac
+```
 
 ## İstek sınırları ve yayın güvenliği
 
-- `/api/search`, `/api/autocomplete` ve `/api/health` salt okunur. Aramalar en fazla 200 karakter kabul eder. Kullanılmayan analiz, bağlam, kategori ve günlük seçim API’leri kaldırıldı.
-- Her çalışan sunucu kendi belleğinde son 10 saniyeyi sayar. Bir IP adresine otomatik tamamlama için 60, arama API’si ve çeviri sayfası için ayrı ayrı 30, durum kontrolü için 15 istek tanınır. Adresler kalıcı depoya yazılmaz. CDN önbelleğinden sunulan yanıtlar işlevi çalıştırmaz. Yeni bir sunucu kendi sayacıyla başlar. Bu sınırlar tüm bölgeler için ortak bir kota oluşturmaz.
-- API sınırı aşılırsa yanıt `429`, `Retry-After` ve `private, no-store` içerir. Çeviri ekranında kısa bir bekleme mesajı gösterilir. İsteğe bağlı Redis bağlantısı arama ve öneri API’lerinde ikinci bir kontrol sağlar. Yerel sınırlar Redis olmadan da çalışır.
-- `vercel.ts` dosyasındaki kurallar kullanılmayan yolları, yazma isteklerini, siteler arası API isteklerini ve kendini toplu veri toplayıcısı olarak tanıtan bazı tarayıcıları sınırlar. Yeni bir yazma işlemi eklenirse bu dosyayı da kontrol edin. `next.config.ts` güvenlik başlıklarını ve eski çeviri bağlantılarını yönetir.
-- `npm test` sözlükle birlikte güvenlik kurallarını sınar. Yayın sonrası iki adreste de ana sayfayı, aramayı, önerileri ve `/api/health` yanıtını kontrol edin. Fatura uyarıları ve harcama sınırları Vercel Spend Management üzerinden ayrıca yönetilir.
-
-## Vercel Üzerinde Neon Postgres ve Upstash Bağlantısı
-
-1. Vercel Dashboard → **tilmac** projesi → **Storage** sekmesine (`https://vercel.com/sadurtye/tilmac/stores`) gidin.
-2. Takımınızda kurulu olan **Neon Postgres** entegrasyonundan yeni bir veritabanı bağlayın (Türkiye gecikmesi için **`fra1` — Frankfurt** bölgesi önerilir). `DATABASE_URL` otomatik tanımlanır.
-3. İsteğe bağlı olarak **Upstash Redis** bağlayarak `UPSTASH_REDIS_REST_URL` ve `UPSTASH_REDIS_REST_TOKEN` değişkenlerini otomatik ekleyin.
-4. Yerelde `.env.local` dosyanıza değişkenleri çekip şemayı ve tohum sözlüğü yükleyin:
-
-```bash
-npm install
-npm run db:push
-npm run db:seed
-npm run dev
-```
-
-## Yerel sözlük ve yayın doğrulaması
-
-Node.js 24 ve `npm ci` ile kurulum yapın. `npm run dev`, `npm test` ve `npm run build` öncesinde `npm run lexicon` otomatik çalışır. Neon ve Redis tanımlanmadan da SQLite ile arama yapılabilir.
-
-- `data/tilmac-lexicon.sqlite.gz` özgün arşivdir. `scripts/prepare-lexicon.mjs` bu arşivi geçici dizinde açar. Parantezi bozuk satırları, tek başına çeviri oluşturmayan yönlendirmeleri ve belirlenen yanlış çiftleri ayırır. `src/data/reviewed.ts` içindeki örnekli maddeleri uygular. Başlıkları, harf sayılarını ve site haritalarını yeniden hesaplar.
-- Vercel işlevlerine yalnızca üretilen `data/tilmac-reviewed.sqlite.pack` eklenir. Bu dosya Git'e girmez. Geri alınacak veya düzeltilecek maddeler özgün arşivden karşılaştırılabilir. Yeni bir kaynak derlenirse yayından önce aynı hazırlık adımını ve testleri çalıştırın.
-- `npm test` tam yazım, dil seçimi, çekim, öneri, örnek cümle, kategori sayfalaması ve site haritası kontrollerini çalıştırır. `npm run lint`, `npm run typecheck` ve `npm run build` uygulamanın diğer kontrolleridir.
-- `/api/health` üzerinden sözlük sürümünü ve güncel sayıları kontrol edebilirsiniz. `/api/search?q=is&lang=tr` ve `/api/search?q=is&lang=en` aynı yazımdaki iki dil seçeneğini gösterir. `/sitemap.xml` ana sayfaları ve ilk iki kaynak katmanından seçilen kelime sayfalarını listeler.
+- `/api/search`, `/api/autocomplete` ve `/api/health` salt okunur (`GET`). Aramalar en fazla 200 karakter kabul eder. Kullanılmayan analiz, bağlam, kategori ve günlük seçim API’leri kaldırıldı.
+- Her çalışan sunucu kendi belleğinde son 10 saniyeyi sayar (`src/request_limits.rs`). Bir IP adresine otomatik tamamlama için 60, arama API’si ve çeviri sayfası için ayrı ayrı 30, durum kontrolü için 15 istek tanınır. Adresler kalıcı depoya yazılmaz. CDN önbelleğinden sunulan yanıtlar sunucuyu çalıştırmaz.
+- API sınırı aşılırsa yanıt `429`, `Retry-After` ve `private, no-store` içerir. Çeviri ekranında kısa bir bekleme mesajı gösterilir. İsteğe bağlı Upstash Redis bağlantısı (`UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN`) arama ve öneri API’lerinde ikinci bir ortak kontrol sağlar; yerel sınırlar Redis olmadan da çalışır.
+- `vercel.json` içindeki WAF kuralları kullanılmayan yolları, yazma isteklerini, siteler arası API isteklerini ve kendini toplu veri toplayıcısı olarak tanıtan tarayıcıları (`CCBot`, `GPTBot`, `ClaudeBot`, `Bytespider`) kenarda engeller. `src/web/mod.rs` sıkı güvenlik başlıklarını (`'unsafe-inline'` içermeyen CSP dahil) ve eski çeviri yönlendirmelerini yönetir.
+- `cargo test --release` sözlükle birlikte güvenlik kurallarını ve HTTP uç noktalarını sınar.
 
 ## Alan sözlükleri (v6-domains)
 
-`scripts/domain-data.ts` günlük kullanım (`common`, `daily`), iş İngilizcesi (`trade`), hukuk (`law`), bilişim (`comp`) ve mühendislik (`eng`) için `data/domains/` altındaki TSV dosyalarını okur. Her satırda İngilizce terim, Türkçe karşılık, sözcük türü kodu ve kaynak kodu bulunur. Örnek varsa İngilizce ve Türkçe cümleleri son iki sütuna birlikte ekleyin. Derleme sırasında veriler yerel SQLite arşivine işlenir. Arama sırasında kaynak sitelere istek gönderilmez.
+`src/sources.rs` günlük kullanım (`common`, `daily`), iş İngilizcesi (`trade`), hukuk (`law`), bilişim (`comp`) ve mühendislik (`eng`) için `data/domains/` altındaki TSV dosyalarını okur. Her satırda İngilizce terim, Türkçe karşılık, sözcük türü kodu ve kaynak kodu bulunur. Örnek varsa İngilizce ve Türkçe cümleleri son iki sütuna birlikte ekleyin. Derleme sırasında veriler yerel SQLite arşivine işlenir. Arama sırasında kaynak sitelere istek gönderilmez.
 
 - `cldr-` ile başlayan kodlar Unicode CLDR JSON 48.0.0 içindeki ölçü birimi tanımlayıcılarını veya nesne adlarının Unicode kod noktalarını belirtir. İngilizce ve Türkçe adlar aynı kimlik üzerinden eşleştirilir. Lisans `public/kaynak/unicode.txt` dosyasındadır.
 - `tcmb`, `echr`, `kvkk`, `justice`, `platform` ve `metrology` ilgili kurumun terim veya bağlam için başvuru kaynağı olduğunu gösterir. `spoken`, `office`, `legal`, `software`, `engineering` ve `abbreviation` editoryal katkılardır. Kaynak bağlantıları ve kullanım notları `/kaynaklar` sayfasındadır.
 - `public/kaynak/tatoeba-talk.txt` son noktalama işaretleri kaldırılan 299 konuşma kalıbını, `public/kaynak/tatoeba-examples.txt` ise anlamla eşleştirilen 89 özgün cümle çiftini içerir. Her iki dil için yazar ve cümle bağlantılarını koruyun. Kaynak [ManyThings](https://www.manythings.org/anki/) üzerinden alınan 13 Şubat 2026 tarihli `tur-eng.zip` arşividir (SHA-256 `ba3f28044f920aa8cd8239f7cced0d5eb7c326071185ad1343cb3be15d05306b`).
 
-Yeni kayıt ekledikten sonra `npm test` ile arşivi yeniden oluşturup her kaydın iki yönde de bulunabildiğini ve örneklerin doğru karşılığa bağlı olduğunu denetleyin.
+Yeni kayıt ekledikten sonra `cargo run --release --bin prepare-lexicon && cargo test --release` ile arşivi yeniden oluşturup her kaydın iki yönde de bulunabildiğini ve örneklerin doğru karşılığa bağlı olduğunu denetleyin.
 
 ## Mesleki terimler ve kalıplar (v7-expressions)
 
-`scripts/professional-data.ts` sürüme sabitlenen seçkileri okur. `npm test` her satıra ait anlamın aynı kayıt numarasıyla her iki yönde bulunduğunu denetler. Sütunları sekmeyle ayırın. Yalnızca iki dildeki karşılığı birlikte bulunan örnekleri ekleyin.
+`src/sources.rs` sürüme sabitlenen seçkileri okur. `cargo test --release` her satıra ait anlamın aynı kayıt numarasıyla her iki yönde bulunduğunu denetler. Sütunları sekmeyle ayırın. Yalnızca iki dildeki karşılığı birlikte bulunan örnekleri ekleyin.
 
 - `data/professional/editorial.tsv` öbek fiil, deyim ve ticari yazışma kalıplarını içerir. Satırlarda İngilizce, Türkçe, kategori ve varsa iki örnek bulunur. Var olan bir anlama örnek eklenirken özgün kayıt numarası ve öncelikli karşılık korunur.
-- `data/professional/microsoft.tsv`, [Microsoft Terminology Collection](https://learn.microsoft.com/en-us/globalization/reference/microsoft-terminology) içindeki 6 Kasım 2024 tarihli `TURKISH.tbx` dosyasından seçilen terim çiftlerini içerir. SHA-256 özeti `953389e4ef83087413850c42dc8c7264326910938e2f981bec88a8a9fea46efc`. İngilizce ve Türkçe terimler aynı `termEntry` kaydından alınmıştır. Tanımlar aktarılmadı. Terim listesinin kaynağı Microsoft Corporation'dır. [Microsoft veri kartı](https://huggingface.co/datasets/microsoft/ms_terms) ve [Microsoft Public License](public/kaynak/ms-pl.txt) ile birlikte kayıt kimliklerini koruyun.
+- `data/professional/microsoft.tsv`, [Microsoft Terminology Collection](https://learn.microsoft.com/en-us/globalization/reference/microsoft-terminology) içindeki 6 Kasım 2024 tarihli `TURKISH.tbx` dosyasından seçilen terim çiftlerini içerir. SHA-256 özeti `953389e4ef83087413850c42dc8c7264326910938e2f981bec88a8a9fea46efc`. İngilizce ve Türkçe terimler aynı `termEntry` kaydından alınmıştır. Tanımlar aktarılmadı. Terim listesinin kaynağı Microsoft Corporation’dır. [Microsoft veri kartı](https://huggingface.co/datasets/microsoft/ms_terms) ve [Microsoft Public License](public/kaynak/ms-pl.txt) ile birlikte kayıt kimliklerini koruyun.
 - `data/professional/wikidata.tsv` [Vikiveri](https://www.wikidata.org/wiki/Wikidata:Licensing) kimlikleriyle eşleştirilmiş başlıkları içerir. [1 Aralık 2026 tarihli Wikimedia dökümünde](https://dumps.wikimedia.org/trwiki/20261201/) Türkçe başlıkların İngilizce dil bağlantıları ve konu kategorileri birlikte incelendi. Metinler veya tanımlar kopyalanmadı. Başlıklarda büyük harf düzenlemeleri yapıldı. Son sütun CC0 kapsamındaki kavramın Q kimliğidir.
 - `public/kaynak/tatoeba-daily.txt` ve `public/kaynak/tatoeba-trade.txt`, yukarıda belirtilen ManyThings arşivindeki seçili konuşma ve iş kalıplarını içerir. Sondaki noktalama işareti kaldırılmıştır. Her iki dilde cümle numarası ve katkıcı adı CC BY 2.0 Fransa atfı için dosyada tutulur. Özgün cümle bağlantısı `https://tatoeba.org/en/sentences/show/{id}` biçimindedir.
 
 Seçki hazırlanırken yazım, biçim ve tekrar denetimlerine ek olarak çok dilli MiniLM ve LaBSE ile anlam yakınlığı kontrol edildi. Bunlar otomatik ön eleme araçlarıdır. Her kayıt bir alan uzmanı tarafından doğrulanmadı. Model dosyaları ve kaynak derlemleri web uygulamasına eklenmez. Kaynak sitelere arama isteği gönderilmez.
 
-Üretilen SQLite arşivi Node.js 24'te Zstandard ile sıkıştırılır. Eski arşivlerin gzip biçimi de okunabilir. Bir ve iki harfli ön eklerde en popüler 16 öneri derleme sırasında hesaplanır. Yeni doğrudan eşleşmeler sözlüğe eklenir, çekimli ve araya zamir giren biçimler aramada çözümlenir. Bu biçimler çeviri sayısını artırmaz.
+Bir ve iki harfli ön eklerde en popüler 16 öneri derleme sırasında hesaplanır. Yeni doğrudan eşleşmeler sözlüğe eklenir, çekimli ve araya zamir giren biçimler aramada çözümlenir. Bu biçimler çeviri sayısını artırmaz.
 
 ## Günlük konuşma ve iş İngilizcesi (v8-everyday-business)
 
@@ -78,19 +98,19 @@ Seçki hazırlanırken yazım, biçim ve tekrar denetimlerine ek olarak çok dil
 | mail, arrangements | [İş yazışmaları](https://learnenglish.britishcouncil.org/free-resources/business/english-emails), [randevu ayarlama](https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-5-making-arrangements) |
 | negotiate, payment, jobs | [Pazarlık](https://www.teachingenglish.org.uk/teaching-resources/teaching-adults/english-business/negotiations-4-bargaining), [ödeme koşulları](https://www.business.gov.uk/export-from-uk/learn/categories/funding-financing-and-getting-paid/get-paid/decide-when-get-paid-export-orders/), [iş görüşmeleri](https://learnenglish.britishcouncil.org/free-resources/business/youre-hired), [fazla mesai](https://www.acas.org.uk/pay-for-working-extra-hours) |
 
-`npm test` her yeni ifadenin doğrudan çevirisini, ters yöndeki eşleşmesini ve otomatik tamamlama sonucunu kontrol eder. Öneri sırası editoryal tercihtir. Kaynakların tüm İngilizce konuşurlar için bir kullanım sıklığı sıralaması verdiği varsayılmaz.
+`cargo test --release` her yeni ifadenin doğrudan çevirisini, ters yöndeki eşleşmesini ve otomatik tamamlama sonucunu kontrol eder. Öneri sırası editoryal tercihtir. Kaynakların tüm İngilizce konuşurlar için bir kullanım sıklığı sıralaması verdiği varsayılmaz.
 
 ## Hukuk ve teknik İngilizce (v9-law-tech)
 
 [Seçkideki](public/kaynak/terimler.txt) 1.336 çeviri çiftinin 582’si hukuk, 504’ü mühendislik, 250’si bilişim alanındadır. 1.333 İngilizce madde yenidir. "Breach of contract", "give notice" ve "pressure drop" için birer Türkçe karşılık ekledik. Özgün Türkçe karşılıklar birer çeviri önerisidir. Yargı sistemi ve teknik bağlam çeviriyi etkileyebilir.
 
-- İngilizce adayları [31 başvuru metninde](src/data/term-sources.ts) geçen sözcük dizileriyle karşılaştırdık. "Acceptance of an offer" gibi aynı dizilerde büyük harf, boşluk ve noktalama farklarını göz ardı ettik. "Concluding a contract" gibi çekimli örnekleri sözlükte "conclude a contract" biçiminde gösteriyoruz. Günlük mesleki kullanıma öncelik verdik. Liste istatistiksel bir sıklık sıralaması sunmaz.
+- İngilizce adayları [31 başvuru metninde](src/lexicon_data.rs) geçen sözcük dizileriyle karşılaştırdık. "Acceptance of an offer" gibi aynı dizilerde büyük harf, boşluk ve noktalama farklarını göz ardı ettik. "Concluding a contract" gibi çekimli örnekleri sözlükte "conclude a contract" biçiminde gösteriyoruz. Günlük mesleki kullanıma öncelik verdik. Liste istatistiksel bir sıklık sıralaması sunmaz.
 - Dosya sekmeyle ayrılmıştır. İlk dört sütun İngilizce, Türkçe, kategori ve sözcük türü kodudur. Son iki sütunda başvuru kaynağının kodu ve kaynakta görülen İngilizce biçim yer alır. Aynı sözcük dizisi için `=` kullanılır. Kaynak bağlantıları `/kaynaklar` sayfasındadır.
-- `npm run lexicon` listeyi yerel sözlüğe ve kelime dizinine ekler. Yeni bir satır eklerken örneği kaynağında kontrol edin. `npm test` kaynak kodu ile alanın uyumunu, çevirinin her iki yönde bulunmasını ve otomatik tamamlama sonucunu kontrol eder.
+- `cargo run --release --bin prepare-lexicon` listeyi yerel sözlüğe ve kelime dizinine ekler. Yeni bir satır eklerken örneği kaynağında kontrol edin. `cargo test --release` kaynak kodu ile alanın uyumunu, çevirinin her iki yönde bulunmasını ve otomatik tamamlama sonucunu kontrol eder.
 
 ### Türkçede düzeltme işareti
 
-[TDK’nın açıklamasını](https://tdk.gov.tr/icerik/yazim-kurallari/duzeltme-isareti/) ve [Adalet Bakanlığının âkit maddesini](https://sozluk.adalet.gov.tr/Harf/%C3%82) göz önünde bulundurduk. Yalnızca aynı anlamdaki yazımları [tercih edilen biçimler](data/domains/yazim.txt) listesine ekleyin. Derleme sırasında `scripts/turkish-spelling.mjs` bu sözcüklerin â ve a ile yazılan biçimlerini birleştirir ve kaynak arşivindeki bazı çevirileri doğru anlama taşır. Özgün arşiv korunur.
+[TDK’nın açıklamasını](https://tdk.gov.tr/icerik/yazim-kurallari/duzeltme-isareti/) ve [Adalet Bakanlığının âkit maddesini](https://sozluk.adalet.gov.tr/Harf/%C3%82) göz önünde bulundurduk. Yalnızca aynı anlamdaki yazımları [tercih edilen biçimler](data/domains/yazim.txt) listesine ekleyin. Derleme sırasında `src/spelling_normalize.rs` bu sözcüklerin â ve a ile yazılan biçimlerini birleştirir ve kaynak arşivindeki bazı çevirileri doğru anlama taşır. Özgün arşiv korunur.
 
 Arama, öneriler ve ifade listeleri farklı anlamları ayrı tutar. "Vekaletname" ve "vekâletname" tek başlığa ulaşır. "Kar" ve "kâr" aramalarında önce yazılan sözcük gelir, diğerinin çevirisi ayrı bir bağlantıda görünür. Çekimli biçimlerde de belirgin bir düzeltme işareti varsa kökü seçerken korunur.
 
@@ -98,11 +118,11 @@ Arama, öneriler ve ifade listeleri farklı anlamları ayrı tutar. "Vekaletname
 
 Sözlük 252.556 çeviri çiftinden 292.605 çifte çıktı. [Alan tablosunda](public/kaynak/alan-sayilari.txt) 100.000 çiftlik planın hedefleri ve alınan kayıtlar ayrı sütunlardadır. Bu yayında 28.055 terim, 11.994 kalıp ve kısa cümle olmak üzere 40.049 yeni çift var. Bir madde iki yönde aranabilse de bir kez sayılır. Alan kodları yaklaşık konu etiketleridir. Yayınların alan dağılımı, özellikle eğitim ve sağlıkta, ilk plandaki oranlardan farklıdır.
 
-`scripts/sector-data.ts` UTF-8 dosyalarını derleme sırasında okur. İlk üç sütunda İngilizce, Türkçe ve alan numarası bulunur. Sekme ile ayrılmış kaynak dosyaları [kaynaklar sayfasından](src/app/kaynaklar/page.tsx) indirilebilir.
+`src/sources.rs` UTF-8 dosyalarını derleme sırasında okur. İlk üç sütunda İngilizce, Türkçe ve alan numarası bulunur. Sekme ile ayrılmış kaynak dosyaları `/kaynaklar` sayfasından (`src/web/templates.rs`) indirilebilir.
 
 - [Tilmaç seçkisinde](public/kaynak/alanlar.txt) 1.858 çeviri bulunur. Son sütunda 1 terim, 2 fiil veya fiil grubu, 7 ise iletişim kalıbı anlamına gelir. Mesleki işlerden yola çıkarak bir nesneyle kullanılan farklı eylemler için de Türkçe karşılıklar hazırladık. Örneğin `review the lease agreement` ve `terminate the lease agreement` farklı işlemlerdir. Başvuru örnekleri arasında [SKF](https://www.skf.com/binaries/pub12/Images/0901d1968065f1f4-Bearing-preload_tcm_12-299896.pdf), [Kubernetes](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/), [NAIC](https://content.naic.org/glossary-insurance-terms), [IMO](https://www.imo.org/en/ourwork/safety/pages/cargosecuring-default.aspx) ve [FAA](https://www.faa.gov/airports/runway_safety/excursion) yayınları var. Türkçe çevirileri bu kurumlar onaylamadı.
 - [DergiPark derleminden](https://huggingface.co/datasets/musapeker/dergipark-tr-en-abstracts/tree/99db31b5de3f6230f1131dc4ff0afdf7b3dc32b7) 19.236 makaleye dayanan 27.223 kısa terim seçildi. Derlem kartındaki yönlendirmeyle yalnızca CC BY (24.856 çift) ve CC BY-SA (2.367 çift) etiketli satırlar kullanıldı. CC BY-SA seçkisi `dergipark-sa.txt` içinde ayrı tutulur. Son sütundaki her `dergi/numara` ikilisi `https://dergipark.org.tr/en/pub/{dergi}/article/{numara}` adresine karşılık gelir. İki makalede birlikte görülen sözcük öbekleri iki kimlik taşır. Büyük harf ve yazım düzenlemeleri yapıldı.
 - [Konuşma](public/kaynak/tatoeba-konusma.txt) ve [diğer alanlar](public/kaynak/tatoeba-is-seyahat.txt) için v6 bölümündeki Tatoeba arşivinden 10.814 cümle çifti seçildi. Sondaki noktalama işaretleri kaldırıldı ve bazı Türkçe yazımlar düzeltildi. Her iki cümle numarasını ve katkıcı adını koruyun. Bu cümleler doğrudan aranabilir. Tek kelimenin altında bunlar yerine kısa editoryal kalıplar ve alan terimleri gösterilir.
 - [Odoo Community 19.0](https://github.com/odoo/odoo/tree/f45e40046f1e9e43fb5b0f47f48d4941cf7408b9) için [79 çevirinin düzenlenebilir kaynağını](public/kaynak/odoo.txt) ve [lisansını](public/kaynak/odoo-lisans.txt) birlikte saklayın. Çevirmen bilgileri her modülün `addons/{source}/i18n/tr.po` dosyasındadır. [Microsoft](public/kaynak/microsoft-alan.txt) için 31, [Vikiveri](public/kaynak/vikiveri-alan.txt) için 44 madde v7 ile aynı kaynaklardan geldi. Son sütunda özgün kimlikler bulunur.
 
-Çeviri adaylarının seçiminde çok dilli MiniLM ve LaBSE ile anlam yakınlığını, yazım ve tekrar kontrollerini ve örnek incelemelerini kullandık. Bu kontroller alan uzmanı incelemesinin yerini tutmaz. `npm test` alan sayılarını ve her çiftin aynı kayıt numarasıyla iki yönde bulunduğunu sınar. Çeviri ekranında yeni bir alan seçici veya harici veri isteği yoktur. Önerilerde bir ifadenin ikinci veya sonraki sözcüklerinden başlayan aramalar için `inner_prefixes` dizini boşluktan sonraki ilk üç karakterle adayları daraltır, ardından tam ön ek denetlenir.
+Çeviri adaylarının seçiminde çok dilli MiniLM ve LaBSE ile anlam yakınlığını, yazım ve tekrar kontrollerini ve örnek incelemelerini kullandık. Bu kontroller alan uzmanı incelemesinin yerini tutmaz. `cargo test --release` alan sayılarını ve her çiftin aynı kayıt numarasıyla iki yönde bulunduğunu sınar. Çeviri ekranında yeni bir alan seçici veya harici veri isteği yoktur. Önerilerde bir ifadenin ikinci veya sonraki sözcüklerinden başlayan aramalar için `inner_prefixes` dizini boşluktan sonraki ilk üç karakterle adayları daraltır, ardından tam ön ek denetlenir.

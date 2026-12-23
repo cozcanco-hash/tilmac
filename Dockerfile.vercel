@@ -1,0 +1,42 @@
+# syntax=docker/dockerfile:1
+
+FROM rust:1-bookworm AS builder
+
+WORKDIR /app
+
+# Cache Cargo dependencies before copying full application source and lexicon datasets
+COPY Cargo.toml Cargo.lock ./
+RUN mkdir -p src/bin \
+    && echo "pub fn _dummy() {}" > src/lib.rs \
+    && echo "fn main() {}" > src/main.rs \
+    && echo "fn main() {}" > src/bin/prepare_lexicon.rs \
+    && echo "fn main() {}" > src/bin/benchmark.rs \
+    && cargo build --release --bin tilmac --bin prepare-lexicon \
+    && rm -rf src
+
+# Copy real source, embedded UI assets, attribution texts, and lexicon source datasets
+COPY assets ./assets
+COPY src ./src
+COPY public/kaynak ./public/kaynak
+COPY data ./data
+
+# Rebuild release binaries and compile the pre-indexed SQLite lexicon into the image
+RUN touch src/lib.rs src/main.rs src/bin/prepare_lexicon.rs \
+    && cargo build --release --bin tilmac --bin prepare-lexicon \
+    && /app/target/release/prepare-lexicon
+
+# Minimal distroless runtime (no shell, no package manager, glibc 2.36 matching Debian Bookworm)
+FROM gcr.io/distroless/cc-debian12
+
+WORKDIR /app
+
+COPY --from=builder /app/target/release/tilmac /usr/local/bin/tilmac
+COPY --from=builder /app/data/tilmac-reviewed.sqlite /app/data/tilmac-reviewed.sqlite
+COPY --from=builder /app/public/kaynak /app/public/kaynak
+
+ENV PORT=80
+ENV TILMAC_DB_PATH=/app/data/tilmac-reviewed.sqlite
+
+EXPOSE 80
+
+ENTRYPOINT ["/usr/local/bin/tilmac"]
