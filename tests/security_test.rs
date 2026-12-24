@@ -351,9 +351,9 @@ async fn http_ssr_pages_headers_redirects_sitemaps_and_apis() {
     assert_eq!(health["runtime"], "rust");
     assert_eq!(health["corpus"]["version"], "v14-million-expansion");
     assert!(
-        health["corpus"]["pairsCount"].as_i64().unwrap_or(0) >= 720_000
-            && health["corpus"]["directionalSenses"].as_i64().unwrap_or(0) >= 1_440_000
-            && health["corpus"]["headwordsCount"].as_i64().unwrap_or(0) >= 1_000_000,
+        health["corpus"]["pairsCount"].as_i64().unwrap_or(0) >= 620_000
+            && health["corpus"]["directionalSenses"].as_i64().unwrap_or(0) >= 1_240_000
+            && health["corpus"]["headwordsCount"].as_i64().unwrap_or(0) >= 900_000,
         "health={health}"
     );
 

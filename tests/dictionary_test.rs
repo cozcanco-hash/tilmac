@@ -28,9 +28,9 @@ fn test_01_reviewed_archive_is_serving_dictionary() {
     let stats = db().stats();
     assert_eq!(stats.version, "v14-million-expansion");
     assert!(
-        stats.pairs_count >= 720_000
-            && stats.directional_senses >= 1_440_000
-            && stats.headwords_count >= 1_000_000,
+        stats.pairs_count >= 620_000
+            && stats.directional_senses >= 1_240_000
+            && stats.headwords_count >= 900_000,
         "pairs={}, senses={}, headwords={}",
         stats.pairs_count,
         stats.directional_senses,
@@ -967,11 +967,26 @@ fn test_22_wave1_to_4_expansion_quality_ranking_and_zero_conflicts() {
         );
     }
 
-    // Excluded pairs must NEVER sneak back in via any expansion pack
+    // Excluded pairs and purged noise classes must NEVER reappear via any expansion pack
     let call_off = search_dictionary(db(), "call off", Some(LanguageCode::En), SearchMode::Translation);
     assert!(
         call_off.en_to_tr.iter().all(|r| r.target_term != "iptal"),
         "excluded pair call off / iptal reappeared"
     );
+    for (en_q, forbidden_tr) in [
+        ("Turkey", "Turhal"),
+        ("Error", "HataValidation status"),
+        ("grenade", "Grenada"),
+        ("last", "gayet"),
+        ("clove oil", "Yağ balığı"),
+    ] {
+        let r = search_dictionary(db(), en_q, Some(LanguageCode::En), SearchMode::Translation);
+        assert!(
+            r.en_to_tr.iter().all(|row| row.target_term != forbidden_tr),
+            "purged noise reappeared: {en_q} -> {forbidden_tr}"
+        );
+    }
+    let dup_opus = search_dictionary(db(), "march march", Some(LanguageCode::En), SearchMode::Translation);
+    assert!(dup_opus.en_to_tr.is_empty(), "duplicate OPUS token 'march march' reappeared");
 }
 
